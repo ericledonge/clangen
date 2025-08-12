@@ -1,0 +1,16 @@
+{
+  "fr": {
+    "heading": "Changer le Genre de %{nom}",
+    "description": "<br>Vous pouvez définir ceci comme vous le souhaitez ! L'identité genre n'affecte pas le gameplay.",
+    "add_pronouns": "Ajouter de Nouveaux Pronoms",
+    "current_pronouns": "Pronoms Actuels",
+    "saved_pronouns": "Pronoms Sauvegardés",
+    "demo": "{PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} a {ADJ/m_c/cat/tom/she-cat}.<br>Tout le monde l'a vu {PRONOUN/m_c/object}.<br>{PRONOUN/m_c/poss/CAP} patte a glissé.<br>Cette tanière est {PRONOUN/m_c/inposs}.<br>m_c chasse {PRONOUN/m_c/self}.",
+    "identity_changed_confirmation": "Identité genre changée !",
+    "conju0": "singulier",
+    "conju1": "pluriel",
+    "gender0": "neutre",
+    "gender1": "masculin",
+    "gender2": "féminin"
+  }
+}

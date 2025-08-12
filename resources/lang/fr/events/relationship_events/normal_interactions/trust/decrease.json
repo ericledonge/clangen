@@ -1,0 +1,235 @@
+[
+  {
+    "id": "trust_de_low1",
+    "intensity": "bas",
+    "interactions": [
+      "m_c ne fait pas penser ce r_c a été completely honest lately.",
+      "m_c thinks r_c a été acting strangely.",
+      "r_c ne voudra pas dire m_c what's a obtenu {PRONOUN/r_c/object} acting weird.",
+      "m_c sees r_c whispering suspiciously a Clanmate.",
+      "m_c smells quelque chose strange sur r_c.",
+      "m_c estime aimer r_c a été quieter que usual.",
+      "m_c noticed ce r_c n'était pas dans {PRONOUN/r_c/poss} nid la nuit dernière.",
+      "Though m_c asks around, {PRONOUN/m_c/subject} can't trouver r_c anywhere.",
+      "m_c asks r_c a simple question mais r_c reacts strangely il",
+      "r_c oublié quelque chose ce m_c demandé {PRONOUN/r_c/object} remember.",
+      "r_c ne voudra pas stop looking a specific Clanmate pendant que talking m_c.",
+      "m_c has a weird feeling propos quelque chose r_c dit le other jour."
+    ]
+  },
+  {
+    "id": "trust_de_low2",
+    "intensity": "bas",
+    "interactions": [
+      "m_c partagé a embarrassing histoire propos r_c {PRONOUN/m_c/subject} {VERB/m_c/were/was} demandé ne... pas partager",
+      "m_c's ami ne fait pas confiance r_c.",
+      "m_c learns ce r_c raconté a Clanmate one de {PRONOUN/m_c/poss} secrets.",
+      "r_c snitches sur m_c pour quelque chose minor.",
+      "m_c vu r_c hide quelque chose avant talking à {PRONOUN/m_c/object}.",
+      "r_c ne voudra pas dire m_c quoi {PRONOUN/r_c/subject} mangé ce matin.",
+      "r_c a obtenu a weird regarder sur {PRONOUN/r_c/poss} visage quand m_c approached {PRONOUN/r_c/object}.",
+      "m_c a snap r_c en dehors a daze demander un(e) question",
+      "r_c keeps asking m_c si {PRONOUN/m_c/subject} {VERB/m_c/trust/trusts} {PRONOUN/r_c/object}.",
+      "m_c finds en dehors quelque chose petit propos r_c ce r_c avait lied propos avant"
+    ],
+    "reaction_random_cat": {
+      "trust": "decrease"
+    }
+  },
+  {
+    "id": "trust_de_med1",
+    "interactions": [
+      "m_c knows ce r_c juste lied!",
+      "r_c donné m_c a gift ce ne fait pas faire sense.",
+      "r_c forgot quelque chose important propos m_c.",
+      "r_c keeps calling m_c par le faux nom",
+      "r_c sides avec a Clanmate instead m_c sur quelque chose",
+      "m_c thinks ce r_c spread a rumor propos de {PRONOUN/m_c/object}.",
+      "m_c ne fait pas penser ce r_c's intentions are tout pure.",
+      "m_c swears {PRONOUN/m_c/subject} {VERB/m_c/see/sees} r_c sneaking around le camp nuit",
+      "r_c keeps making excuses propos quelque chose m_c wants savoir",
+      "m_c ne peut pas sembler obtenir a straight réponse r_c lately.",
+      "r_c let m_c bas quand m_c was counting sur {PRONOUN/r_c/object}."
+    ]
+  },
+  {
+    "id": "trust_de_med2",
+    "interactions": [
+      "m_c dit {PRONOUN/m_c/subject}'d cover pour r_c, mais quand il venu temps {PRONOUN/m_c/subject} a obtenu r_c dans trouble.",
+      "r_c ne fait pas vouloir apologize m_c pour quelque chose",
+      "r_c asks m_c stop suivi {PRONOUN/r_c/object} around.",
+      "r_c keeps avoiding œil contact avec m_c.",
+      "m_c learns ce r_c a été misleading {PRONOUN/m_c/object} propos quelque chose trivial.",
+      "r_c fait quelque chose ce badly affects m_c.",
+      "r_c volunteers m_c pour quelque chose ce {PRONOUN/m_c/subject} n'ont pas fait vouloir faire",
+      "m_c et r_c ne peut pas sembler agree sur le truth propos quelque chose",
+      "m_c asks r_c propos a lie r_c a dit mais {PRONOUN/r_c/subject} {VERB/r_c/dodge/dodges} le question",
+      "m_c realizes ce r_c's been avoiding {PRONOUN/m_c/object}.",
+      "m_c knows ce r_c is hiding quelque chose",
+      "m_c was convinced ce r_c was lying propos quelque chose mais r_c n'était pas."
+    ],
+    "reaction_random_cat": {
+      "trust": "decrease"
+    }
+  },
+  {
+    "id": "trust_de_med3",
+    "interactions": [
+      "r_c is gossiping propos m_c.",
+      "r_c tries dig into one m_c's secrets.",
+      "m_c finds r_c en essayant de eavesdrop into one de {PRONOUN/m_c/poss} conversations.",
+      "m_c wakes haut r_c en essayant de steal a piece de {PRONOUN/m_c/poss} nid.",
+      "m_c is spreading a rumor propos r_c."
+    ],
+    "random_trait_constraint": [
+      "sneaky",
+      "childish",
+      "vengeful"
+    ]
+  },
+  {
+    "id": "trust_kit_de_med1",
+    "interactions": [
+      "m_c constantly pulling pranks sur r_c.",
+      "m_c toujours shifts le blâme r_c!",
+      "m_c ne voudra pas stop crying whenever r_c starts winning dans a game.",
+      "m_c grins pendant que r_c est en train d'être grondé par un older Clanmate.",
+      "m_c is relentlessly pestering r_c."
+    ],
+    "relationship_constraint": [
+      "dislikes"
+    ],
+    "main_status_constraint": [
+      "chaton"
+    ],
+    "reaction_random_cat": {
+      "trust": "decrease",
+      "like": "decrease"
+    }
+  },
+  {
+    "id": "trust_de_high1",
+    "intensity": "haut",
+    "interactions": [
+      "m_c goes dire a secret r_c seulement pour r_c dire someone else's secret à {PRONOUN/m_c/object}.",
+      "r_c ne fait pas believe m_c quand {PRONOUN/m_c/subject} {VERB/m_c/explain/explains} ce a rumor propos de {PRONOUN/m_c/object} is false.",
+      "m_c learns ce r_c a été using {PRONOUN/m_c/object} pour quelque chose",
+      "m_c doubts whether r_c even likes {PRONOUN/m_c/object} tout",
+      "r_c uses one m_c's fears against {PRONOUN/m_c/object}.",
+      "r_c accidentally hurts m_c pendant un argument entre eux",
+      "m_c thinks r_c is en essayant de steal one de {PRONOUN/m_c/poss} amis",
+      "m_c a tourné r_c dans a temps avoir besoin seulement pour r_c abandon {PRONOUN/m_c/object}."
+    ]
+  },
+  {
+    "id": "trust_de_high2",
+    "intensity": "haut",
+    "interactions": [
+      "m_c tries scare r_c.",
+      "m_c accuses r_c being dans cahoots avec a chat another clan",
+      "m_c publicly accuses r_c breaking le Code du Guerrier.",
+      "m_c is blindsided par r_c completely betraying {PRONOUN/m_c/object}.",
+      "m_c threatens blackmail r_c.",
+      "m_c et r_c refuse confiance one another, which nearly leads one eux getting blessé.",
+      "r_c's prank sur m_c almost a tourné deadly.",
+      "r_c a été pitting a Clanmate against m_c.",
+      "m_c claims have avait a prophetic rêve propos r_c betraying le clan",
+      "m_c et r_c dire everyone embarrassing secrets propos chaque other.",
+      "r_c destroys quelque chose dear m_c.",
+      "r_c blackmails m_c avec one de {PRONOUN/m_c/poss} secrets."
+    ],
+    "relationship_constraint": [
+      "hates"
+    ],
+    "reaction_random_cat": {
+      "trust": "decrease"
+    }
+  },
+  {
+    "id": "trust_for_medcat_de_high1",
+    "intensity": "haut",
+    "interactions": [
+      "m_c peut jamais sembler explain {PRONOUN/r_c/poss} health dans a façon ce fait r_c listen...",
+      "m_c estime aimer r_c is downplaying le severity m_c's health concerns.",
+      "m_c accuses r_c ne... pas prendre care chats properly.",
+      "m_c ne fait pas bother demander r_c pour help avec a minor blessure inquiet ce {PRONOUN/r_c/subject} pourrait faire il pire",
+      "m_c complains ce r_c ne fait pas sembler understand signs de clan des Étoiles très well.",
+      "m_c estime pire après r_c donné {PRONOUN/m_c/object} le faux treatment pour quelque chose minor.",
+      "m_c thinks ce r_c donné {PRONOUN/m_c/object} le faux herbes"
+    ],
+    "random_status_constraint": [
+      "guérisseur"
+    ]
+  },
+  {
+    "id": "trust_for_medcat_de_high2",
+    "intensity": "haut",
+    "interactions": [
+      "m_c is dissatisfied ce r_c ne peut pas sembler obtenir rid de {PRONOUN/m_c/poss} chronic douleur",
+      "m_c is upset ce r_c seems ignore {PRONOUN/r_c/object} plus que le other chats",
+      "m_c thinks ce r_c prioritizes other cat's issues instead m_c's chronic ones."
+    ],
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "guérisseur"
+    ]
+  },
+  {
+    "id": "trust_for_medcat_de_high3",
+    "intensity": "haut",
+    "interactions": [
+      "m_c accuses r_c treating chats incorrectly sur purpose!",
+      "m_c vu r_c bringing deathberries into le médecine tanière.",
+      "r_c was rough avec m_c pendant a récents treatment.",
+      "m_c n'est pas sûr pourquoi r_c est devenu a guérisseur tout depuis {PRONOUN/r_c/subject} {VERB/r_c/seem/seems} ne... pas aimer helping n'importe chats",
+      "m_c ne voulait pas be surpris si r_c faked signs de clan des Étoiles..."
+    ],
+    "random_status_constraint": [
+      "guérisseur"
+    ],
+    "random_trait_constraint": [
+      "froid",
+      "bloodthirsty",
+      "vengeful"
+    ]
+  },
+  {
+    "id": "trust_for_medcat_de_high4",
+    "intensity": "haut",
+    "interactions": [
+      "m_c is choqué quand r_c casually admet forgetting a basic treatment.",
+      "m_c grogne frustratingly r_c quand {PRONOUN/r_c/subject} {VERB/r_c/don't/doesn't} payer attention m_c's health concerns... encore",
+      "m_c looks pour r_c pour treatment sur a minor blessure seulement trouver {PRONOUN/r_c/object} playing avec catmint!",
+      "m_c hopes jamais have a serious maladie avec r_c dans charge treatments...",
+      "m_c complains ce r_c jamais takes {PRONOUN/r_c/poss} role guérisseur seriously."
+    ],
+    "random_status_constraint": [
+      "guérisseur"
+    ],
+    "random_trait_constraint": [
+      "oblivious",
+      "childish"
+    ]
+  },
+  {
+    "id": "trust_for_leader_de_high1",
+    "intensity": "haut",
+    "interactions": [
+      "m_c cowers loin r_c après r_c barks un order à {PRONOUN/m_c/object}.",
+      "Après hearing r_c's le plus récents demands, m_c is concerned propos le futur le clan",
+      "m_c ne fait pas believe ce r_c has le clan's meilleur interests dans mind.",
+      "m_c ne fait pas understand comment clan des Étoiles pourrait grant a chat as froid et uncaring as r_c neuf vies.",
+      "Quand il comes bas il m_c ne fait pas penser {PRONOUN/m_c/subject} pourrait follow r_c's chaque order."
+    ],
+    "random_status_constraint": [
+      "chef"
+    ],
+    "random_trait_constraint": [
+      "froid",
+      "bloodthirsty",
+      "vengeful"
+    ]
+  }
+]

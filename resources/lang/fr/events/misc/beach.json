@@ -1,0 +1,145 @@
+[
+  {
+    "event_id": "bch_misc_war_anyclanapprentice1",
+    "location": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [
+      "clan:apprenti"
+    ],
+    "frequency": 3,
+    "event_text": "Le apprentis are apprentissage comment disguise leur sent ennemis avec kelp et seawater.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ]
+    }
+  },
+  {
+    "event_id": "bch_misc_anyprophecymedcatprophet1",
+    "location": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "en tant que storm rages across le plage et waves crash upon le shore, m_c is tucked haut dans le guérisseur tanière, {PRONOUN/m_c/poss} dormir n'importe quoi mais restful. {PRONOUN/m_c/subject/CAP} {VERB/m_c/keep/keeps} seeing flashes prophecy_list_sight/m_c. {PRONOUN/m_c/subject/CAP} {VERB/m_c/wake/wakes} avec a shiver, wondering quoi {PRONOUN/m_c/poss} rêves mean pour le clan",
+    "m_c": {
+      "status": [
+        "guérisseur",
+        "guérisseur apprenti"
+      ],
+      "skill": [
+        "PROPHET,2"
+      ]
+    }
+  },
+  {
+    "event_id": "bch_misc_anyomenmedcatomen1",
+    "location": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Le choses {PRONOUN/m_c/subject} vu aujourd'hui omen_list_sight/m_c... m_c dips a patte dans a rockpool, observe le tiny, crawling vie inside, et considering quoi le présages foretell.",
+    "m_c": {
+      "status": [
+        "guérisseur",
+        "guérisseur apprenti"
+      ],
+      "skill": [
+        "OMEN,2"
+      ]
+    }
+  },
+  {
+    "event_id": "bch_misc_war_leadercontemplates",
+    "location": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 3,
+    "event_text": "m_c s'est assis par le eau wondering pourquoi times are ne... pas as peaceful as le tides.",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "trait": [
+        "thoughtful",
+        "wise",
+        "righteous",
+        "lonesome",
+        "playful",
+        "childish",
+        "compatissant",
+        "calm",
+        "aimer",
+        "gloomy",
+        "sincere"
+      ]
+    }
+  },
+  {
+    "event_id": "bch_misc_herb_leafbareflooddestruction1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 1,
+    "event_text": "A huge wave crashes into camp leaving everyone soaked et le herbe réserves quite damaged.",
+    "supplies": [
+      {
+        "type": "all_herb",
+        "trigger": [
+          "excess"
+        ],
+        "adjust": "reduce_half"
+      }
+    ]
+  },
+  {
+    "event_id": "bch_misc_any_gull_accessory",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 1,
+    "event_text": "m_c finds un vieux seagull nid pendant que en dehors chasse. Il seems be long abandoned, mais quelques joli feathers have remained intact! m_c decides prendre quelques avec {PRONOUN/m_c/object}.",
+    "new_accessory": [
+      "GULL FEATHERS"
+    ],
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    }
+  }
+]

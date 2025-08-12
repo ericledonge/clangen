@@ -1,0 +1,1563 @@
+[
+  {
+    "patrol_id": "mtn_train_snowcrunching2",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "rom_two_apps",
+      "romance"
+    ],
+    "patrol_art": "mtn_train_snowcrunching",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        2,
+        2
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Le apprentices emerge dans a predawn monde hushed et smothered dans a bon blanket neige app1 et app2 tear éteint dans la territoire près camp looking jouer",
+    "decline_text": "leur mentors are déjà haut pour le jour et call eux/elles retour There'll be temps jouer later.",
+    "chance_of_success": 70,
+    "success_outcomes": [
+      {
+        "text": "Le neige seems have melted et refrozen pendant le nuit et app1 darts lightly au-dessus le top le thin crust. app2 suit {PRONOUN/app1/object}, seulement immédiatement entendre a crack et sink haut à {PRONOUN/app2/poss} ear tips dans le fluffy stuff. Teasingly, app1 court autour près de {PRONOUN/app2/object}, et il turns dans a game app2 romping travers le neige en essayant de catch {PRONOUN/app1/object}.",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "app1 trouve un/une snowdrift, et au-dessus le course un heure {PRONOUN/app1/subject} et app2 tourner il dans a très respectable neige den, complete avec a court entrance tunnel. ils/elles're debating quoi call le camp leur petit clan quand leur mentors arrive, congratulating eux/elles sur running un excellent wilderness survival session sans supervision.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Après pendant que romping autour dans le heavy neige app1 complains le froid seeping dans {PRONOUN/app1/poss} fur. s_c digs a petit hollow, et invite {PRONOUN/app1/object} dans curl haut avec {PRONOUN/s_c/object}. Strictly pour warmth purposes course. ils/elles both reste là comme le soleil se lève. Strictly pour warmth.",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "can_have_stat": [
+          "app2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le apprentices trouver a promising looking patch bon neige seulement trouver il conceals un vieux dirtplace trench underneath. Ne... pas seulement fait il stink, mais ils/elles maintenant have propre il haut <i>et</i> hide le fait ce ils/elles disturbed il dans le premier lieu Il partie le both eux/elles irritated et stressed.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "As ils/elles jouer dans le neige app1 tombe sur {PRONOUN/app1/self} embarrassingly, et suddenly decides {PRONOUN/app1/subject} {VERB/app1/remember/remembers} que {PRONOUN/app1/subject} {VERB/app1/have/has} other choses {PRONOUN/app1/subject} devrait be doing.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Both apprentices are au camp dans temps pour a normal jour formation mais app1 a confess {PRONOUN/app1/poss} predawn aventure quand {PRONOUN/app1/subject} {VERB/app1/go/goes} guérisseur/guérisseuse den avec un(e) running nose.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "shivering"
+            ],
+            "scars": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_wolfravens1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "mtn_train_wolfravens",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As ils/elles trudge travers le neige p_l aperçoit a loup pack round a kill dans le distant vallée below et convoque app1 au-dessus",
+    "decline_text": "Thinking mieux il le chats essayer chasse instead.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "It's a bon opportunity observe le dangereux predators afar. app1 is surpris watch eux/elles jouer prendre turns chasing et running chaque other dans a façon que reminds eux/elles le games ils/elles jouer avec le other apprentices.",
+        "exp": 15,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "le/la/les wolves sembler sleepy et plein quoi/que a utilisé be un(e) adult élan, massive et spread en dehors dans bits across le/la/les vallée. un(e) coyote s'approche et steals un(e) bite. quand le/la/les wolves remarque et courir le/la/les scavenger bas wagging leur tails as ils/elles tear il apart, La patrouille observe silencieusement, un(e) grim reminder quoi/que loup packs sont capable de.",
+        "exp": 15,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c veut point en dehors ne... pas le wolves, mais le ravens autour eux/elles. Wolves mostly tolerate ravens leur tue parce que il aide eux/elles trouver proie Long ago, que bargain was offered le chats le monde mais ils/elles foolishly betrayed le ravens et a pris le oiseaus pour nourriture instead, et depuis alors seulement le dogs have benefited alliés dans le ciel",
+        "exp": 15,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "One le/la/les wolves peels éteint le/la/les sleepy pack et commence ambling dans le/la/les general direction le/la/les chats et p_l décide caution est wise. La patrouille retourne au camp sans seeing n'importe quoi plus",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_wolfravens2",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "mtn_train_wolfravens",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As ils/elles trudge travers le neige p_l aperçoit a loup pack round a kill dans le distant vallée below et convoque app1 au-dessus",
+    "decline_text": "Thinking mieux il le chats essayer chasse instead.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "It's a bon opportunity observe le dangereux predators afar. app1 is surpris watch eux/elles jouer prendre turns chasing et running chaque other dans a façon que reminds eux/elles le games ils/elles jouer avec le other apprentices.",
+        "exp": 15,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "le/la/les wolves sembler sleepy et plein quoi/que a utilisé be un(e) adult élan, massive et spread en dehors dans bits across le/la/les vallée. un(e) coyote s'approche et steals un(e) bite. quand le/la/les wolves remarque et courir le/la/les scavenger bas wagging leur tails as ils/elles tear il apart, La patrouille observe silencieusement, un(e) grim reminder quoi/que loup packs sont capable de.",
+        "exp": 15,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c montre app1 que, même ceci/cela distance, ils peut judge comment le wolves killed leur proie nipping il exhaustion et alors wrestling il bas It's ne... pas c_n's usual façon mais it's important remember que whatever works, works, et keep il dans mind pour app1 si ils/elles're ever partie a chasser patrouille targeting grand proie",
+        "exp": 15,
+        "weight": 20,
+        "stat_skill": [
+          "TEACHER,1"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "One le/la/les wolves peels éteint le/la/les sleepy pack et commence ambling dans le/la/les general direction le/la/les chats et p_l décide caution est wise. La patrouille retourne au camp sans seeing n'importe quoi plus",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_wolfravens3",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "mtn_train_wolfravens",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        2,
+        2
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As ils/elles trudge travers le neige p_l aperçoit a loup pack round a kill dans le distant vallée below et convoque le apprentices au-dessus",
+    "decline_text": "Thinking mieux il le chats essayer chasse instead.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "It's a bon opportunity observe le dangereux predators afar. app1 is surpris et app2 shocked watch eux/elles jouer prendre turns chasing et running chaque other dans a façon que reminds eux/elles le games ils/elles jouer avec le other apprentices.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "le/la/les wolves sembler sleepy et plein quoi/que a utilisé be un(e) adult élan, massive et spread en dehors dans bits across le/la/les vallée. un(e) coyote s'approche et steals un(e) bite. quand le/la/les wolves remarque et courir le/la/les scavenger bas wagging leur tails as ils/elles tear il apart, La patrouille observe silencieusement, un(e) grim reminder quoi/que loup packs sont capable de.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c veut point en dehors ne... pas le wolves, mais le ravens autour eux/elles. Wolves mostly tolerate ravens leur tue parce que il aide eux/elles trouver proie Long ago, que bargain was offered le chats le monde mais ils/elles foolishly betrayed le ravens et a pris le oiseaus pour nourriture instead, et depuis alors seulement le dogs have benefited alliés dans le ciel",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "One le/la/les wolves peels éteint le/la/les sleepy pack et commence ambling dans le/la/les general direction le/la/les chats et p_l décide caution est wise. La patrouille retourne au camp sans seeing n'importe quoi plus",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_wolfravens4",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "mtn_train_wolfravens",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        2,
+        2
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As ils/elles trudge travers le neige p_l aperçoit a loup pack round a kill dans le distant vallée below et convoque le apprentices au-dessus",
+    "decline_text": "Thinking mieux il le chats essayer chasse instead.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "It's a bon opportunity observe le dangereux predators afar. app1 is surpris et app2 shocked watch eux/elles jouer prendre turns chasing et running chaque other dans a façon que reminds eux/elles le games ils/elles jouer avec le other apprentices.",
+        "exp": 15,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "le/la/les wolves sembler sleepy et plein quoi/que a utilisé be un(e) adult élan, massive et spread en dehors dans bits across le/la/les vallée. un(e) coyote s'approche et steals un(e) bite. quand le/la/les wolves remarque et courir le/la/les scavenger bas wagging leur tails as ils/elles tear il apart, La patrouille observe silencieusement, un(e) grim reminder quoi/que loup packs sont capable de.",
+        "exp": 15,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c montre le apprentices que, même ceci/cela distance, ils peut judge comment le wolves killed leur proie nipping il exhaustion et alors wrestling il bas It's ne... pas c_n's usual façon mais it's important remember que whatever works, works, et keep il dans mind pour app1 et app2 si ils/elles're ever partie a chasser patrouille targeting grand proie",
+        "exp": 15,
+        "weight": 20,
+        "stat_skill": [
+          "TEACHER,1"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "One le/la/les wolves peels éteint le/la/les sleepy pack et commence ambling dans le/la/les general direction le/la/les chats et p_l décide caution est wise. La patrouille retourne au camp sans seeing n'importe quoi plus",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_leafbare_darkforestfable_storylorelocked1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "train_general_intro",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,1",
+      "tradition,1"
+    ],
+    "intro_text": "Once, avant myth et magic, là était seulement StarClan, et non Dark forêt. p_l gathers La patrouille, talking dans hushed meows le/la/les birth que lieu",
+    "decline_text": "A happier histoire le chats demander please. Non one veut trouble dormir tonight.",
+    "success_outcomes": [
+      {
+        "text": "A mort guerrier woke dans StarClan, business unfinished et haïr pour le living dans leur heart. ils/elles a apporté ruin et destruction upon le living clan - mais c_n was ne... pas sans alliés Le other chats de StarClan leapt bataille et tore a hole dans Silverpelt, casting en dehors le traitor, condemning eux/elles walk a chemin decay et cruelty.",
+        "exp": 30,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort"
+            ],
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "text": "s_c can't help mais be overly fascinated as p_l parle propos comment a guerrier was donc powerful ce ils avait besoin tear a hole dans Silverpelt juste be able stop eux s_c hopes one jour be ce powerful.",
+        "exp": 30,
+        "weight": 20,
+        "can_have_stat": [
+          "not_pl_rc"
+        ],
+        "stat_skill": [
+          "DARK,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "s_c"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "s_c entend le tale et est inspired. {PRONOUN/s_c/subject/CAP} {VERB/s_c/wish/wishes} {PRONOUN/s_c/subject} {VERB/s_c/were/was} as fort as le chats dans le tale.",
+        "exp": 30,
+        "weight": 20,
+        "can_have_stat": [
+          "not_pl_rc"
+        ],
+        "stat_trait": [
+          "bloodthirsty",
+          "troublesome",
+          "arrogant",
+          "confident"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "s_c"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "À le end le tale, s_c is inspired par comment fort le outcast guerrier is, mais going against StarClan, que seems aimer a fool's errand. Pendant que s_c wouldn't mind being libre quelques le rules le clan {PRONOUN/s_c/subject} wouldn't dare aller against StarClan.",
+        "exp": 30,
+        "weight": 20,
+        "can_have_stat": [
+          "not_pl_rc"
+        ],
+        "stat_trait": [
+          "rebellious"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "s_c"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c écoute, shivering, as p_l describes le birth le Dark Forêt le ancient, barely won bataille entre le bon chats le étoiles et le traitor amidst. {PRONOUN/r_c/subject/CAP} can't stop thinking propos il dans {PRONOUN/r_c/poss} nest que nuit {PRONOUN/r_c/poss} dormir cassé et uneasy.",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "constant cauchemars"
+            ],
+            "scars": [],
+            "no_results": false
+          }
+        ],
+        "history_text": {
+          "reg_death": "m_c died lack dormir {PRONOUN/m_c/poss} vision haunted par dark shadows.",
+          "lead_death": "de lack dormir {PRONOUN/m_c/poss} vision haunted par dark shadows"
+        }
+      },
+      {
+        "text": "p_l remarque comment eager et heureux s_c seems be, et se sent bit uneasy après finishing le tale. Non chat devrait be que pleased entendre ceci/cela histoire",
+        "exp": 0,
+        "weight": 20,
+        "can_have_stat": [
+          "not_pl_rc"
+        ],
+        "stat_skill": [
+          "DARK,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "À le end le tale, p_l asks s_c quoi {PRONOUN/s_c/subject} {VERB/s_c/think/thinks}. s_c admet ne... pas paying attention quelques nursery histoire meant scare chatons",
+        "exp": 30,
+        "weight": 20,
+        "can_have_stat": [
+          "not_pl_rc"
+        ],
+        "stat_trait": [
+          "rebellious"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": -10
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_leafbare_warmthoftheclan_storylorelocked1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "train_general_intro",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,1",
+      "tradition,1"
+    ],
+    "intro_text": "p_l gathers quelques de {PRONOUN/p_l/poss} Clanmates, huddled together pour warmth, et offers a tale prendre everyone's mind éteint le storm raging outside camp",
+    "decline_text": "Le vent hchouetteing et vast, drowns p_l en dehors There'll be non stories aujourd'hui",
+    "success_outcomes": [
+      {
+        "text": "Once, long ago, chats roamed sans a clan fending pour themselves. Leaf-bare picked éteint le elderly, faible et unlucky one par one, manger loin eux/elles. mais one chat opened le warmth leur heart un abri others dans leur nest, pelts partage heat, beaucoup paws making light work. ils/elles est devenu le premier Chef et ceux chats le premier clan",
+        "exp": 40,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l essaie, mais le vent keeps creeping travers le outer walls le den, et le histoire is cut court as le chats work repair il r_c commence shivering halfway travers le repair travail",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "shivering"
+            ],
+            "scars": [],
+            "no_results": false
+          }
+        ],
+        "history_text": {
+          "reg_death": "m_c died en tant que consequence poor den construction, getting trop froid dans leaf-bare.",
+          "lead_death": "en tant que consequence poor den construction, getting trop froid dans leaf-bare"
+        }
+      },
+      {
+        "text": "p_l essaie, mais le vent keeps creeping travers le outer walls le den, et le histoire is cut court as le chats work repair il",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_leafbare_thecurseofleafbare_lorelocked1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_story",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "tradition,1"
+    ],
+    "intro_text": "beaucoup saisons ago, p_l begins, là was né(e) a powerful, Stars-gifted apprenti one coveted par le Clans autour eux/elles. Pulled dans beaucoup directions, ils/elles pourrait ne... pas keep le peace, as tout demanded leur temps et compétence",
+    "decline_text": "r_c doesn't have temps listen p_l's histoire - {PRONOUN/r_c/subject} {VERB/r_c/apologize/apologizes}, mais {PRONOUN/r_c/subject} rather {VERB/r_c/feel/estime} aimer ce long mort overworked apprenti {PRONOUN/r_c/self}, correct maintenant",
+    "success_outcomes": [
+      {
+        "text": "Après moons having leur clan attacked et targeted, le apprenti raged, calling sur leur hidden pouvoir ils/elles summoned a powerful snowstorm et created leaf-bare dans leur anger avant fleeing le Clans jamais return et jamais walk le étoiles leur vie et talents wasted par cruel petty combattre",
+        "exp": 30,
+        "weight": 20,
+        "art": "scaryghost_INTRO",
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance",
+              "aimer"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "grossièrement, r_c partie dans le middle p_l's tale, stealing le momentum il p_l trails éteint embarrassed.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "respect",
+              "aimer",
+              "comfort"
+            ],
+            "amount": -5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "s_c is si/tellement concerned avec le health le long mort apprenti il en réalité derails p_l's histoire et {PRONOUN/p_l/subject} {VERB/p_l/have/has} gently remind {PRONOUN/s_c/object} que ceci/cela apprenti is long beyond helping.",
+        "exp": 0,
+        "weight": 20,
+        "art": "scaryghost_INTRO",
+        "can_have_stat": [
+          "not_pl"
+        ],
+        "stat_trait": [
+          "nervous",
+          "insecure",
+          "gloomy"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "respect",
+              "aimer",
+              "comfort"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_leafbare_avalanche_storylorecleverinsightteacherlocked1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "mtn_hunt_leaffallsnowstorm",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        2,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,1",
+      "tradition,1",
+      "CLEVER,1",
+      "INSIGHTFUL,1",
+      "TEACHER,1"
+    ],
+    "intro_text": "It's un(e) vieux important lesson. le/la/les apprentices sont a apporté en dehors un(e) vallée, one side, steep, one shallow. La patrouille settles sur le/la/les shallow side, et le/la/les jeune chats sont a demandé study le/la/les clumped neige sur le/la/les sharp wall across eux/elles. aujourd'hui, ils/elles va apprendre avalanches.",
+    "decline_text": "...ou ils/elles voudrait si le vallée wasn't si/tellement misted au-dessus it's barely possible voir le other side.",
+    "success_outcomes": [
+      {
+        "text": "Le Mountain's Roar is ne... pas rage sang et sinew, non anger tooth ou claw. It's unfeeling, unthinking, et uncaring, le deep rumble le snowcaps themselves falling leur doom, p_l dit eux/elles. si ils/elles ever, <i>ever</i> sentir leur whiskers tremble avec le noise, le seulement solution is courir - ne... pas bas mais le side, loin où le neige va flow. Faire ils/elles understand?",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_train_ghost",
+        "stat_skill": [
+          "récit,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1",
+              "app2"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort"
+            ],
+            "amount": -3
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Somberly, p_l lists le chats {PRONOUN/p_l/subject} {VERB/p_l/know/knows} qui died un avalanche, qui a pensé ils/elles were faster, qui didn't heed le signs. Le plus ces chats were mort long avant p_l was né(e), {PRONOUN/p_l/poss} knchouetteedge history going retour generations, mais c'est une quoi history is <i>pour</i>. apprendre il",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_train_ghost",
+        "stat_skill": [
+          "tradition,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1",
+              "app2"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort"
+            ],
+            "amount": -3
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Là are tricks il p_l explains. Avalanches automne aimer sudden floods eau ou boue mais avec unimaginable force. si you're caught, it's luck whether tu survive. si/tellement don't obtenir caught - courir le side le slope, en dehors le chemin le flow, horizontal, ne... pas en essayant de race n'importe quoi Climb, climb n'importe quoi Le arbre va obtenir swept loin mais ils/elles pourrait float.",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_train_ghost",
+        "stat_skill": [
+          "CLEVER,1",
+          "INSIGHTFUL,1",
+          "TEACHER,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1",
+              "app2"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort"
+            ],
+            "amount": -3
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l voit le/la/les apprentices nerves, et prend un(e) moment reassure eux/elles. La patrouille est sûr sur ceci/cela side le/la/les vallée. le/la/les important choses remember avec avalanches est le/la/les warning sides, le/la/les trembling snowpack sous paw, le/la/les quiver dans ton whiskers que warns danger.",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_bord_story",
+        "stat_skill": [
+          "CLEVER,1",
+          "INSIGHTFUL,1",
+          "TEACHER,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1",
+              "app2"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le apprentices immédiatement commencer daring chaque other aller au-dessus et poke le precarious neige Highing disapproving, p_l cancels le lesson et pose eux/elles cleaning le dirtplace instead.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1",
+              "app2"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Le chats penser ils/elles're sûr sur le other side le vallée It's a well-connu aperçoivent pour enseignement distant mais avec a view le avalanche prone aperçoivent sur le other side, c_n chats ont été ici avant sûrement ils/elles're sûr ils/elles are mistaken.",
+        "exp": 0,
+        "weight": 1,
+        "injury": [
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "shivering"
+            ],
+            "scars": []
+          }
+        ],
+        "dead_cats": [
+          "multi"
+        ],
+        "history_text": {
+          "scar": "m_c was scarred le bite le froid un avalanche, though {PRONOUN/m_c/subject} escaped avec {PRONOUN/m_c/poss} vie",
+          "reg_death": "Le view point c_n a pensé was sûr avalanches... was ne... pas",
+          "lead_death": "chose le faux spot enseigner le apprentices propos avalanches"
+        }
+      }
+    ]
+  }
+]

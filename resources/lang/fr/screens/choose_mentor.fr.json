@@ -1,0 +1,28 @@
+{
+  "fr": {
+    "heading": "Choisir un nouveau mentorer pour m_c",
+    "info": "Si un apprenti a 6 lunes et que son mentorer est changé, il ne sera pas listé comme ancien apprenti sur le profil son ancien mentorer. Les apprentis sans mentorer se verront automatiquement assigner un mentorer la lune suivante. Le mentorer d'un apprenti peut avoir une influence sur son trait et ses compétences plus tard dans la vie. Choisissez vos mentors avec sagesse.",
+    "current_mentor": {
+      "zero": "m_c n'a pas mentorer",
+      "one": "Le mentorer actuel m_c est r_c"
+    },
+    "set_mentor": "Confirmer le mentorer",
+    "unset_mentor": "Retirer le mentorer",
+    "current_mentor_warning": "mentorer actuel sélectionné",
+    "no_mentor_warning": "<font color=#FF0000>Aucun mentorer sélectionné</font>",
+    "no_current_apprentices": "Aucun apprenti actuel",
+    "no_current_apprentices_tooltip": "Afficher seulement les mentors sans apprenti actuel",
+    "no_former_apprentices": "Aucun ancien apprenti",
+    "no_former_apprentices_tooltip": "Afficher seulement les mentors qui n'ont jamais eu d'apprenti",
+    "former_apps": {
+      "zero": "",
+      "one": "%{count} ancien apprenti",
+      "many": "%{count} anciens apprentis"
+    },
+    "current_apps": {
+      "zero": "",
+      "one": "%{count} apprenti actuel",
+      "many": "%{count} apprentis actuels"
+    }
+  }
+}

@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "warrior_apprentice_gen",
+    "thoughts": [
+      "Se sent worn en en dehors entraînement",
+      "Wonders si {PRONOUN/m_c/subject}'ll be allowed aller night-chasse soon",
+      "Est se reposer dans le soleil après un long jour entraînement",
+      "Wonders si {PRONOUN/m_c/subject}'ll ont pour se battre un combat anytime soon",
+      "Practices {PRONOUN/m_c/poss} newest combat moves",
+      "Practices {PRONOUN/m_c/poss} chasse sur un smooth rocher {PRONOUN/m_c/subject} a trouvé",
+      "Se sent déçu après un missed chatch",
+      "Espère there's un juicy souris est parti sur le gibier bon pile pour {PRONOUN/m_c/object}",
+      "Practices {PRONOUN/m_c/poss} highest jump",
+      "Practices {PRONOUN/m_c/poss} farthest leap",
+      "Se sent fier de {PRONOUN/m_c/self} pour doing donc well dans entraînement aujourd'hui",
+      "Pense comment bon it'll be quand {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} un guerrier",
+      "Veut devenir un fierce guerrier someday",
+      "Veut pour apprendre as beaucoup les techniques combat as {PRONOUN/m_c/subject} peut",
+      "Est determined master un chasse technique par crépuscule",
+      "Veut be taught un advanced chasse bouger",
+      "A été entraînement très difficile récemment",
+      "Est anxious propos becoming un guerrier",
+      "Ne peut pas wait obtenir en arrière entraînement as bientôt as le soleil rises",
+      "Wonders si {PRONOUN/m_c/subject} peut s's'entraîner tard ce soir",
+      "Espère ont un facile entraînement session",
+      "Est relaxing dans entre entraînement et patrouilles",
+      "Discovers ce gibier Est beaucoup harder pour chasser que bugs",
+      "Pense le temps {PRONOUN/m_c/subject} caught un huge lapin",
+      "Practices quelques combat moves",
+      "Caught Le BIGGEST souris EVER, aimer seriously!",
+      "Basks dans le glory night-chasse",
+      "A été boasting propos de {PRONOUN/m_c/poss} latest night-chasser",
+      "Chatters loin propos le beauty night-chasse",
+      "Claims gibier tastes mieux sous lunelight",
+      "Complains propos having pour chasser nuit",
+      "Hesitates aller en en dehors chasse nuit",
+      "Stretches en en dehors dans l'apprentis' den carelessly",
+      "Huffs propos needing soak dans chaque ray sunlight avant entraînement",
+      "Insists sur sharpening {PRONOUN/m_c/poss} claws sur un specific surface",
+      "Est jumpy après combat practice",
+      "Whirls autour et bares {PRONOUN/m_c/poss} fangs, seulement realize entraînement Est sur",
+      "Was overzealous pendant combat entraînement et a obtenu un stern lecture",
+      "Espère {PRONOUN/m_c/subject}'ll be remembered as un mighty guerrier",
+      "Wonders si là voudrait ever be un histoire propos de {PRONOUN/m_c/poss} deeds",
+      "Puffs en en dehors {PRONOUN/m_c/poss} chest après hearing someone praise {PRONOUN/m_c/object}",
+      "Boasts ce {PRONOUN/m_c/subject} {VERB/m_c/were/was} un lapin dans {PRONOUN/m_c/poss} past vie parce que de {PRONOUN/m_c/poss} mighty leap",
+      "Swears {PRONOUN/m_c/poss} haunches ont given haut sur being le meilleur jumper",
+      "Espère everyone ignores {PRONOUN/m_c/poss} failed leap",
+      "Prances autour camp après being given le title highest jumper",
+      "Prances autour camp après being given le title farthest jumper",
+      "Jokes {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} un grasshopper avec comment adept jumping {PRONOUN/m_c/subject} {VERB/m_c/are/is}",
+      "Debates si {PRONOUN/m_c/subject} devrait sneak en en dehors obtenir dans un bit plus entraînement",
+      "Essaie slip en en dehors camp obtenir dans plus entraînement",
+      "Est dans un foul mood après manque un chatch",
+      "Refuses be un bon sport après being defeated",
+      "Frets propos futur combats {PRONOUN/m_c/subject} pourrait combat dans",
+      "Wonders comment beaucoup defeat hurts",
+      "Bristles le a pensé being beneath un ennemi",
+      "Se sent antsy autour autre Clans knowing ils pourrait rencontrer dans combat",
+      "Gulps quand {PRONOUN/m_c/subject} {VERB/m_c/see/sees} claws unsheathe pendant un frontière patrouille",
+      "Huffs as {PRONOUN/m_c/subject} {VERB/m_c/fly/flies} past {PRONOUN/m_c/poss} target et {VERB/m_c/flop/flops} onto le sol",
+      "Swears {PRONOUN/m_c/subject}'ll chatch le balle mousse ce temps",
+      "Struts travers camp avec un venomous serpent",
+      "Essaie convince {PRONOUN/m_c/self} ce un bug un le même worth as un souris",
+      "Mistook un spider pour un souris...",
+      "Grins upon se souvient de {PRONOUN/m_c/poss} meilleur chasser ever",
+      "Spends le nuit pense propos quoi il means be un guerrier",
+      "Questions si {PRONOUN/m_c/subject} encore {VERB/m_c/want/wants} be un guerrier après un brush avec mort",
+      "Est trembling le a pensé ne... pas being fort enough save someone",
+      "Est struggling venir terms avec quoi 'being un guerrier' entails",
+      "Se sent {PRONOUN/m_c/poss} chatonhood admiration guerriers waning"
+    ]
+  },
+  {
+    "id": "warrior_apprentice_to_alive_leader_or_deputy",
+    "thoughts": [
+      "Est panicking as r_c approaches le disheveled apprentis' den",
+      "Est attempting be composed whenever r_c says {PRONOUN/r_c/subject} va oversee entraînement aujourd'hui",
+      "Longs taste le pouvoir r_c has",
+      "Gives il {PRONOUN/m_c/poss} tous pendant combat entraînement avec r_c",
+      "Shows éteint dans front r_c... Seulement face-plant dans le sol",
+      "A été bragging propos le praise r_c a donné {PRONOUN/m_c/object} tous jour",
+      "Attempts prove {PRONOUN/m_c/poss} worth r_c",
+      "Acts daring dans Espère gaining r_c's respect",
+      "Finds r_c's work overwhelming penser propos de",
+      "Chatalogues r_c's day-à-day dans {PRONOUN/m_c/poss} tête",
+      "Est raring join r_c sur patrouille",
+      "admire r_c's status dans c_n",
+      "Wonders quoi il voudrait prendre be dans r_c's pattes",
+      "Insists sur lending un patte dans Espère chatching r_c's attention",
+      "Spends le jour shadowing sous r_c",
+      "Brings r_c le meilleur piece gibier",
+      "Est asking r_c propos de {PRONOUN/r_c/poss} duties",
+      "Propose r_c {PRONOUN/m_c/poss} chatch en en dehors respect"
+    ],
+    "random_status_constraint": [
+      "chef",
+      "lieutenant"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "warrior_apprentice_to_alive_leader",
+    "thoughts": [
+      "Believes {PRONOUN/m_c/subject} pourrait devenir un chef aimer r_c",
+      "Insists ce one jour {PRONOUN/m_c/subject} va se tenir debout dans r_c's position",
+      "Refuses listen anyone, including r_c",
+      "Pays attention comment r_c commands c_n",
+      "admire r_c's ability se tenir debout unwavering au-dessus c_n"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "warrior_apprentice_to_alive_deputy",
+    "thoughts": [
+      "Veut r_c assign {PRONOUN/m_c/object} le suivant patrouille",
+      "Regarde et apprentissage r_c",
+      "Souhaite r_c voudrait let {PRONOUN/m_c/object} dormir instead assigning {PRONOUN/m_c/object} le aube patrouille",
+      "Voudrait aimer devenir as grand as r_c one jour",
+      "Espère r_c notices comment well {PRONOUN/m_c/poss} entraînement Est going",
+      "Propose pour aider r_c aujourd'hui",
+      "Demande r_c pour un extra task",
+      "Begs r_c let {PRONOUN/m_c/object} dormir pour once",
+      "Prays r_c doesn't réveiller {PRONOUN/m_c/object} haut aujourd'hui",
+      "Essaie ignore r_c attempting réveiller {PRONOUN/m_c/object} haut",
+      "Debates biting r_c whenever {PRONOUN/m_c/subject} {VERB/m_c/hear/hears} {PRONOUN/r_c/object} entering le den",
+      "Pleads avec r_c allow {PRONOUN/m_c/object} sur un solo patrouille",
+      "Essaie convince r_c ce {PRONOUN/m_c/subject} {VERB/m_c/are/is} prêt pour un assessment",
+      "Veut montrer r_c {PRONOUN/m_c/poss} worth",
+      "Shows éteint dans front r_c dans Espère {PRONOUN/r_c/subject} {VERB/r_c/put/puts} dans un bon mot pour {PRONOUN/m_c/object}",
+      "Believes {PRONOUN/m_c/subject} pourrait devenir un lieutenant aimer r_c"
+    ],
+    "random_status_constraint": [
+      "lieutenant"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "warrior_apprentice_to_alive_warrior",
+    "thoughts": [
+      "Regarde et apprentissage r_c",
+      "Est asking r_c questions propos guerrier vie",
+      "Est re-enacting un bouger ce {PRONOUN/m_c/subject} a vu r_c faire",
+      "A obtenu caught en essayant de sneak en en dehors camp sans un guerrier",
+      "Demande r_c pour quelques advice",
+      "Demande r_c pour chasse tips",
+      "Demande r_c pour advice sur passing un assessment",
+      "Regarde r_c s's'entraîner"
+    ],
+    "random_status_constraint": [
+      "guerrier"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "warrior_apprentice_to_clanborn_warrior",
+    "thoughts": [
+      "Wonders si r_c était un bon apprenti"
+    ],
+    "backstory_constraint": {
+      "r_c": [
+        "clan_founder_backstories",
+        "clanborn_backstories",
+        "outsider_roots_backstories",
+        "half_clan_backstories"
+      ]
+    },
+    "random_living_status": [
+      "living"
+    ],
+    "random_status_constraint": [
+      "guerrier"
+    ]
+  },
+  {
+    "id": "warrior_apprentice_to_medcat",
+    "thoughts": [
+      "Ne peut pas obtenir le taste herbes médicinales en en dehors de {PRONOUN/m_c/poss} mouth après helping r_c",
+      "Est gagging après helping r_c",
+      "Glances r_c tending herbes médicinales et Se sent thankful ont chosen le chemin un guerrier",
+      "Hates le fort stench herbes médicinales",
+      "Est swallowing un remark après being a dit prendre quelque chose nasty",
+      "Gasps pour air après leaving le guérisseur den",
+      "Est écoute r_c discuss le intricacies de clan des Étoiles",
+      "Se sent puzzled après asking r_c propos de clan des Étoiles",
+      "Est tuning en en dehors pendant r_c's lecture propos dangereux herbes médicinales",
+      "Écoute intently pendant r_c's lecture propos dangereux herbes médicinales",
+      "Spots un herbe médicinale r_c talked propos et reports il",
+      "Est en essayant de ne... pas groan whenever r_c goes sur autre tangent propos herbes médicinales",
+      "Demande r_c propos le le pire blessures {PRONOUN/r_c/subject} {VERB/r_c/have/has} seen",
+      "Est sore après entraînement et Demande r_c pour advice",
+      "Was tasked avec helping r_c toute la journée",
+      "Ne peut pas imagine quoi il Est aimer be dans r_c's pattes",
+      "Wonders comment r_c peut handle having donc beaucoup vies rely sur {PRONOUN/r_c/object}",
+      "Est curieux comment plants tous choses peut guérir blessures"
+    ],
+    "random_living_status": [
+      "living"
+    ],
+    "random_status_constraint": [
+      "médecine chat",
+      "médecine chat apprenti"
+    ]
+  },
+  {
+    "id": "warrior_apprentice_to_clanborn_warrior",
+    "thoughts": [
+      "Wonders si r_c était un bon apprenti",
+      "Demande r_c quoi le clan était aimer quand {PRONOUN/r_c/subject} {VERB/r_c/were/was} {PRONOUN/m_c/poss} age",
+      "Demande r_c si l'apprentis' den un changed depuis {PRONOUN/r_c/subject} {VERB/r_c/were/was} un apprenti",
+      "A entendu un scary histoire propos l'apprentis' den r_c",
+      "Est jumpy propos un particular spot dans l'apprentis' den r_c claimed était haunted",
+      "Est écoute un histoire r_c a entendu quand {PRONOUN/r_c/subject} {VERB/r_c/were/was} un chaton"
+    ],
+    "backstory_constraint": {
+      "r_c": [
+        "clan_founder_backstories",
+        "clanborn_backstories",
+        "outsider_roots_backstories",
+        "half_clan_backstories"
+      ]
+    },
+    "random_living_status": [
+      "living"
+    ],
+    "random_status_constraint": [
+      "guerrier"
+    ]
+  },
+  {
+    "id": "warrior_apprentice_to_alive_apprentice",
+    "thoughts": [
+      "Est apprentissage comment pour chasser avec r_c",
+      "Teases r_c pour manque un facile chatch",
+      "Est heureux ce {PRONOUN/m_c/subject} {VERB/m_c/are/is} going pour s's'entraîner avec r_c",
+      "Est having un chasse contest avec r_c",
+      "Helps r_c perfect un combattre pose",
+      "Hangs en en dehors avec r_c après un entraînement session",
+      "Écoute le latest gossip r_c",
+      "Est practicing sparring avec r_c",
+      "Veut compare chatches avec r_c",
+      "Demande r_c pour help avec un upcoming assessment",
+      "Demande r_c si {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} prêt be un guerrier",
+      "Espère aller sur le même patrouille as r_c",
+      "Demande r_c réveiller {PRONOUN/m_c/object} haut si {PRONOUN/m_c/subject} {VERB/m_c/oversleep/oversleeps}",
+      "Veut be un guerrier avant r_c",
+      "Swaps nouveau techniques avec r_c",
+      "Demande r_c quiz {PRONOUN/m_c/object} sur types chasse techniques",
+      "Demande r_c quiz {PRONOUN/m_c/object} sur types combat moves",
+      "Demande r_c pour s's'entraîner avec {PRONOUN/m_c/object} soon",
+      "Est dans un squabble propos le meilleur temps pour chasser"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "warrior_apprentice_to_alive_nonwar_app",
+    "thoughts": [
+      "Ne peut pas understand pourquoi r_c doesn't vouloir pour apprendre pour se battre",
+      "Shows r_c quelques defensive moves",
+      "Promises r_c ce once {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} un guerrier, {PRONOUN/m_c/subject}'ll prendre care de {PRONOUN/r_c/object}"
+    ],
+    "main_status_constraint": [
+      "apprenti"
+    ],
+    "random_status_constraint": [
+      "médecine chat apprenti",
+      "mediator apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "warrior_apprentice_to_alive_elder",
+    "thoughts": [
+      "Est dreading having propre l'anciens' den later",
+      "Est picking ticks éteint r_c",
+      "Écoute un histoire r_c",
+      "S'assure que l'anciens sont comfortable",
+      "Est asking r_c comment choses ont changed depuis {PRONOUN/m_c/subject} {VERB/m_c/were/was} un 'patte",
+      "Appreciates r_c's words sagesse",
+      "Doesn't mind prendre care l'anciens",
+      "Est cleaning en en dehors l'anciens' den aujourd'hui",
+      "Espère r_c Est dans un mieux mood aujourd'hui",
+      "Demande r_c quoi it's aimer be un ancien",
+      "Est doing {PRONOUN/m_c/poss} meilleur keep r_c heureux",
+      "Est bringing r_c un agréable piece gibier",
+      "Est complaining propos picking ticks en en dehors l'anciens' pelts"
+    ],
+    "random_status_constraint": [
+      "ancien"
+    ],
+    "random_age_constraint": [
+      "senior"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "warrior_apprentice_to_alive_kits",
+    "thoughts": [
+      "Feuilles gibier bon outside le nursery pour le chatons",
+      "Est showing r_c le proper façon faire un chasserer's crouch",
+      "Essaie ne... pas giggle as r_c fails un chasse crouch",
+      "Regarde r_c et wonders si {PRONOUN/m_c/subject} {VERB/m_c/were/was} ever ce petit",
+      "A apporté en arrière quelques feathers pour le chatons pour jouer avec",
+      "Est showing éteint {PRONOUN/m_c/poss} nouveau combat moves le chatons",
+      "Wonders si r_c peut be {PRONOUN/m_c/poss} apprenti someday",
+      "Veut be un guerrier avant r_c Est un apprenti",
+      "Espère r_c va be un apprenti avec {PRONOUN/m_c/object}",
+      "Est laissant r_c voir l'apprentis' den",
+      "Takes temps pour jouer avec r_c dans entre entraînement sessions",
+      "Est scolded par un guerrier pour wrestling avec r_c",
+      "Essaie pour enseigner r_c quelque chose nouveau mais {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} ne... pas listening",
+      "Wonders si tous chatons sont gross ou si it's juste r_c"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "ambitious_warrior_apprentice",
+    "thoughts": [
+      "Begs be a fait un guerrier tôt",
+      "Veut aller sur les deux un frontière et chasse patrouille",
+      "Est asking pour extra, extra entraînement",
+      "Veut be a fait un guerrier donc {PRONOUN/m_c/subject} peut hurry haut et obtenir {PRONOUN/m_c/poss} own apprenti",
+      "Est staying en en dehors tard pour chasser",
+      "Doesn't aimer prendre breaks",
+      "Propose aller sur chaque patrouille aujourd'hui",
+      "Est toujours busy avec quelque chose",
+      "Veut pour s's'entraîner jusqu'à ce que {PRONOUN/m_c/subject} {VERB/m_c/have/has} learned tout",
+      "Doesn't stop practicing un bouger jusqu'à ce que it's done perfectly",
+      "Est settling pour rien moins que perfect",
+      "Est trop busy entraînement pour aider en en dehors autour camp"
+    ],
+    "main_trait_constraint": [
+      "ambitious"
+    ]
+  },
+  {
+    "id": "ambitious_warrior_apprentice_to_other_apps",
+    "thoughts": [
+      "A été chatching le le plus gibier en en dehors tous l'apprentis",
+      "Est confident ce {PRONOUN/m_c/subject} pourrait beat le autre apprentis",
+      "Veut be le le plus promising apprenti",
+      "Est en essayant de outshine le autre apprentis",
+      "Veut be a fait un guerrier avant r_c"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ],
+    "main_trait_constraint": [
+      "ambitious"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "bold_warrior_apprentice",
+    "thoughts": [
+      "Taunted un rival clan's apprenti le frontière",
+      "A pris le biggest piece gibier le pile",
+      "Est claiming be prêt pour {PRONOUN/m_c/poss} assessment tôt",
+      "Assigns {PRONOUN/m_c/self} un patrouille",
+      "Isn't planning sur asking pour permission",
+      "Tells {PRONOUN/m_c/poss} mentorer {PRONOUN/m_c/subject} {VERB/m_c/are/is} doing combat entraînement aujourd'hui",
+      "Tells {PRONOUN/m_c/poss} mentorer {PRONOUN/m_c/subject} {VERB/m_c/are/is} going chasse instead entraînement",
+      "Tells {PRONOUN/m_c/poss} mentorer {PRONOUN/m_c/subject} {VERB/m_c/are/is} going sur patrouille sans {PRONOUN/r_c/object}"
+    ],
+    "main_status_constraint": [
+      "apprenti"
+    ],
+    "main_trait_constraint": [
+      "bold"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "bold_warrior_apprentice_to_warrior",
+    "thoughts": [
+      "Est looking challenge un guerrier un sparring match",
+      "Est joli sûr r_c voudrait perdre dans un combat avec {PRONOUN/m_c/object}",
+      "Doesn't listen r_c's advice"
+    ],
+    "main_status_constraint": [
+      "apprenti"
+    ],
+    "random_status_constraint": [
+      "guerrier"
+    ],
+    "main_trait_constraint": [
+      "bold"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "bloodthirsty_warrior_apprentice",
+    "thoughts": [
+      "Pesters {PRONOUN/m_c/poss} mentorer pour plus combat entraînement",
+      "Est practicing forbidden combat moves",
+      "Drew sang pendant {PRONOUN/m_c/poss} combat entraînement",
+      "Sinks {PRONOUN/m_c/poss} teeth dans gibier, pretending it's autre chat's pelt",
+      "Est caught playing avec {PRONOUN/m_c/poss} gibier instead chasse",
+      "Est cleaning sang de {PRONOUN/m_c/poss} claws",
+      "Est hissing defiantly r_c",
+      "Veut scratch r_c's whiskers éteint",
+      "Est glaring r_c",
+      "Est covered dans gibier-blood après chasse",
+      "Est clawing haut moss pour fun",
+      "Est asking quoi mortberries regarder aimer - pour sécurité reasons, course...",
+      "Espère obtenir un scar combat"
+    ],
+    "main_trait_constraint": [
+      "bloodthirsty"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "calm_warrior_apprentice",
+    "thoughts": [
+      "Likes pour attraper gibier",
+      "Est prendre extra temps finish {PRONOUN/m_c/poss} task pour aujourd'hui",
+      "Est calm et focused"
+    ],
+    "main_trait_constraint": [
+      "calm"
+    ]
+  },
+  {
+    "id": "competitive_warrior_apprentice",
+    "thoughts": [
+      "Est busy mastering un combattre technique"
+    ],
+    "main_trait_constraint": [
+      "competitive"
+    ]
+  },
+  {
+    "id": "childish_warrior_apprentice",
+    "thoughts": [
+      "Wonders si {PRONOUN/m_c/subject} pourrait encore fit dans le nursery",
+      "Turns {PRONOUN/m_c/poss} sparring practice dans un tickle combat",
+      "Demande si {PRONOUN/m_c/subject} peut chase joli bugs instead gibier",
+      "Isn't paying attention le lesson... encore",
+      "Overslept et missed le aube patrouille",
+      "Says {PRONOUN/m_c/subject} {VERB/m_c/don't/doesn't} vouloir faire n'importe quoi aujourd'hui",
+      "Est ne... pas allowed partir camp sans asking premier"
+    ],
+    "main_trait_constraint": [
+      "childish"
+    ]
+  },
+  {
+    "id": "childish_apprentice_to_elder",
+    "thoughts": [
+      "Pouts propos being a demandé vérification l'anciens pour ticks",
+      "Est hiding instead prendre care l'anciens",
+      "Est écoute r_c dire stories instead cleaning en en dehors le den"
+    ],
+    "main_trait_constraint": [
+      "childish"
+    ],
+    "random_status_constraint": [
+      "ancien"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "cold_warrior_apprentice",
+    "thoughts": [
+      "Doesn't react quand {PRONOUN/m_c/poss} mentorer praises {PRONOUN/m_c/object} pour un bon chatch"
+    ],
+    "main_trait_constraint": [
+      "froid"
+    ]
+  },
+  {
+    "id": "confident_warrior_apprentice",
+    "thoughts": [
+      "Est sûr qu\\'{PRONOUN/m_c/subject} sera a fait dans un guerrier soon",
+      "Pense ce {PRONOUN/m_c/subject} va be le strongest guerrier ever vivre",
+      "Isn't inquiet propos n'importe quoi",
+      "Est planning sur bringing un lot gibier bon en arrière patrouille",
+      "Veut lead le suivant aube patrouille",
+      "Perfects un nouveau combattre stance pendant aujourd'hui son entraînement session",
+      "Est sûr ce r_c thinks {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} le meilleur apprenti",
+      "Est un très quick learner",
+      "Est sûr {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} doing un bon travail aujourd'hui",
+      "Sait {PRONOUN/m_c/subject} va obtenir picked premier pour aujourd'hui's chasse patrouille"
+    ],
+    "main_trait_constraint": [
+      "confident"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "fierce_warrior_apprentice",
+    "thoughts": [
+      "Est showing éteint {PRONOUN/m_c/poss} nouveau combat moves",
+      "Est pushing difficile pour plus combat entraînement",
+      "Was récemment chastised par {PRONOUN/m_c/poss} mentorer pour reckless behavior en en dehors sur patrouille",
+      "Practices combat moves avec {PRONOUN/m_c/poss} claws en en dehors",
+      "Est keeping {PRONOUN/m_c/poss} claws extra sharp",
+      "Est hissing r_c",
+      "Est toujours looking pour un combat",
+      "Est espérer be sent combat",
+      "Est picking un combat avec r_c",
+      "Est bored pendant un chasse patrouille",
+      "Est busy mastering un combattre technique",
+      "Est dans trouble après scratching r_c pendant un argument",
+      "Snarls ce r_c's problems aren't {PRONOUN/m_c/poss} issue"
+    ],
+    "main_trait_constraint": [
+      "fierce"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "insecure_warrior_apprentice",
+    "thoughts": [
+      "Doesn't penser {PRONOUN/m_c/poss} hauls sur chasse patrouilles ont been substantial enough",
+      "Est sûr {PRONOUN/m_c/subject} va fail {PRONOUN/m_c/poss} assessment",
+      "Pense ce {PRONOUN/m_c/subject}'ll mess haut sur un frontière patrouille",
+      "Isn't sûr si anyone voudrait confiance {PRONOUN/m_c/object} faire un bon travail",
+      "Est s'inquiète propos quelque chose",
+      "Says sorry plus souvent que {PRONOUN/m_c/subject} avoir besoin à",
+      "Est hiding après receiving un compliment",
+      "Has avait un bon jour aujourd'hui, et actually Se sent confident dans {PRONOUN/m_c/self}"
+    ],
+    "main_trait_constraint": [
+      "insecure"
+    ]
+  },
+  {
+    "id": "insecure_nervous_warrior_apprentice",
+    "thoughts": [
+      "Est se demande si {PRONOUN/m_c/subject} {VERB/m_c/are/is} bon enough be un guerrier...",
+      "Est reluctant spar avec {PRONOUN/m_c/poss} mentorer aujourd'hui",
+      "Espère {PRONOUN/m_c/subject} {VERB/m_c/are/is} ne... pas assigned un frontière patrouille",
+      "Est inquiet propos being un apprenti forever",
+      "Est combattre en arrière tears après manque un chatch",
+      "Est afraid perdre dans un real combat",
+      "Est avoiding everyone aujourd'hui",
+      "Believes {PRONOUN/m_c/subject} peut faire well aujourd'hui",
+      "Gives {PRONOUN/m_c/self} un stomachache par s'inquiète donc beaucoup",
+      "Est fretting propos quelque chose donc beaucoup ce {PRONOUN/m_c/subject} {VERB/m_c/give/gives} {PRONOUN/m_c/self} un headache"
+    ],
+    "main_trait_constraint": [
+      "insecure",
+      "nervous"
+    ]
+  },
+  {
+    "id": "nervous_warrior_apprentice",
+    "thoughts": [
+      "Est effrayé aller sur frontière patrouille",
+      "Fled upon hearing le distant barking un dog",
+      "Wonders si {PRONOUN/m_c/subject}'ll ever devenir un guerrier",
+      "Jumps à {PRONOUN/m_c/poss} own shadow",
+      "Est nerveux propos quelque chose",
+      "Stumbled sur {PRONOUN/m_c/poss} words quand talking avec r_c",
+      "Souhaite qu\\'one jour {PRONOUN/m_c/subject} sera courageux enough be le lieutenant, ou even le chef...",
+      "Est effrayé autour eau après un cauchemar",
+      "Est nerveux propos de {PRONOUN/m_c/poss} upcoming assessment",
+      "Souhaite be aimer le guerriers dans le stories a dit à {PRONOUN/m_c/object} dans le nursery"
+    ],
+    "main_trait_constraint": [
+      "nervous"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "responsible_warrior_apprentice",
+    "thoughts": [
+      "Spent tous matin practicing et mastering le chasse crouch",
+      "fait sûr ce everyone else Est fed avant prendre gibier le gibier bon pile",
+      "Écoute à {PRONOUN/m_c/poss} mentorer's advice"
+    ],
+    "main_trait_constraint": [
+      "responsable"
+    ]
+  },
+  {
+    "id": "thoughtful_warrior_apprentice",
+    "thoughts": [
+      "A proposé aller sur le aube patrouille avec {PRONOUN/m_c/poss} mentorer",
+      "Veut cueillir moss pour l'anciens' den",
+      "S'assure que there's rien autour camp ce needs be done",
+      "Demande r_c si {PRONOUN/r_c/subject} avoir besoin n'importe quoi avant going sur patrouille",
+      "Demande r_c si {PRONOUN/r_c/subject} avoir besoin n'importe quoi avant going chasse",
+      "Est a perdu dans a pensé",
+      "Toujours double checks tout",
+      "Wonders quoi {PRONOUN/m_c/subject} peut faire pour aider"
+    ],
+    "main_trait_constraint": [
+      "thoughtful"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "warrior_apprentice_to_alive_mentor",
+    "thoughts": [
+      "Est en essayant de perfect le latest bouger ce r_c taught {PRONOUN/m_c/object}",
+      "Est asking r_c questions",
+      "Est grumbling après r_c woke {PRONOUN/m_c/object} haut pour le aube patrouille",
+      "Obediently follows r_c en en dehors camp pour aujourd'hui's lesson",
+      "Est doing {PRONOUN/m_c/poss} meilleur listen r_c",
+      "Espère be juste aimer r_c as un guerrier",
+      "admire r_c's connaissance et compétences",
+      "Veut pour apprendre tout ce r_c Sait",
+      "Veut faire r_c fier aujourd'hui",
+      "Appreciates r_c's words sagesse",
+      "Écoute r_c's advice",
+      "Takes r_c's advice heart",
+      "Keeps asking r_c difficult questions",
+      "Est annoyed r_c pour quelque chose minor",
+      "Demande be taught un specific compétence r_c Est knowledgeable dans",
+      "Essaie mimic {PRONOUN/m_c/poss} mentorer, beaucoup r_c's obvious endearment",
+      "Wonders si r_c Est fier de {PRONOUN/m_c/object}",
+      "Est asking r_c montrer {PRONOUN/m_c/object} comment faire quelque chose encore",
+      "Est being difficult quand r_c Demande {PRONOUN/m_c/object} faire quelque chose"
+    ],
+    "relationship_constraint": [
+      "app/mentorer"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "warrior_apprentice_to_comforting_mentor",
+    "thoughts": [
+      "Se sent comfortable talking avec r_c",
+      "Sait {PRONOUN/m_c/subject} peut toujours venir r_c si {PRONOUN/m_c/subject} {VERB/m_c/have/has} n'importe issues",
+      "espère que one jour {PRONOUN/m_c/subject} va be as bon as un mentorer as r_c Est",
+      "Seeks r_c en en dehors après un cauchemar",
+      "Veut be as kind as r_c Est",
+      "Est a demandé quoi {PRONOUN/m_c/subject} voudrait aimer focus sur aujourd'hui pour entraînement",
+      "Sait ce r_c Est là pour {PRONOUN/m_c/object} whenever {PRONOUN/m_c/subject} {VERB/m_c/need/needs} il",
+      "Se sent awkward propos r_c's kindness, mais doesn't push il loin"
+    ],
+    "random_trait_constraint": [
+      "charismatic",
+      "compatissant",
+      "thoughtful",
+      "confident",
+      "calm",
+      "faithful",
+      "aimer",
+      "responsable",
+      "wise",
+      "cunning",
+      "sincere"
+    ],
+    "random_living_status": [
+      "living"
+    ],
+    "relationship_constraint": [
+      "app/mentorer"
+    ]
+  },
+  {
+    "id": "warrior_apprentice_to_harsher_mentor",
+    "thoughts": [
+      "Has difficulty suivi r_c's lessons",
+      "Sait ce r_c son entraînement va faire {PRONOUN/m_c/object} un stronger guerrier",
+      "Souhaite r_c voudrait let {PRONOUN/m_c/object} relax pour un jour",
+      "Se sent awkward autour {PRONOUN/m_c/poss} mentorer"
+    ],
+    "random_trait_constraint": [
+      "troublesome",
+      "fierce",
+      "bloodthirsty",
+      "froid",
+      "strict",
+      "ambitious",
+      "vengeful",
+      "arrogant"
+    ],
+    "random_living_status": [
+      "living"
+    ],
+    "relationship_constraint": [
+      "app/mentorer"
+    ]
+  },
+  {
+    "id": "warrior_apprentice_to_outgoing_mentor",
+    "thoughts": [
+      "Gets dragged en en dehors de {PRONOUN/m_c/poss} nest pour un all-day, out-de-camp entraînement session",
+      "Est wide-eyed comment r_c seems savoir <i>everyone</i>",
+      "Finds r_c's energy contagious, et Est excité pour s's'entraîner aujourd'hui",
+      "Begs clan des Étoiles pour r_c stop making petit talk",
+      "Peut sentir {PRONOUN/m_c/poss} pattes falling éteint waiting pour r_c finish {PRONOUN/r_c/poss} conversation",
+      "Craves silence, mais unfortunately, r_c Est entraînement {PRONOUN/m_c/object} aujourd'hui"
+    ],
+    "random_trait_constraint": [
+      "childish",
+      "playful",
+      "charismatic",
+      "bold",
+      "daring",
+      "adventurous",
+      "flamboyant",
+      "arrogant",
+      "competitive",
+      "oblivious"
+    ],
+    "random_living_status": [
+      "living"
+    ],
+    "relationship_constraint": [
+      "app/mentorer"
+    ]
+  },
+  {
+    "id": "warrior_apprentice_to_withdrawn_mentor",
+    "thoughts": [
+      "Has seek r_c en en dehors pour entraînement",
+      "Essaie commencer un conversation avec r_c... il falls flat quickly",
+      "Accidentally startles {PRONOUN/m_c/poss} mentorer",
+      "Realizes ce r_c pushes {PRONOUN/r_c/self} en en dehors de {PRONOUN/r_c/poss} comfort zone pour aider {PRONOUN/m_c/object}",
+      "Has learned enjoy le silence pendant r_c son entraînement exercises",
+      "Souhaite r_c voudrait talk plus souvent"
+    ],
+    "random_trait_constraint": [
+      "gloomy",
+      "lonesome",
+      "nervous",
+      "insecure",
+      "grumpy"
+    ],
+    "random_living_status": [
+      "living"
+    ],
+    "relationship_constraint": [
+      "app/mentorer"
+    ]
+  },
+  {
+    "id": "insecure_nervous_warrior_apprentice_to_mentor",
+    "thoughts": [
+      "Se sent inquiet propos going sur patrouille aujourd'hui",
+      "Demande {PRONOUN/m_c/poss} mentorer si {PRONOUN/m_c/subject} {VERB/m_c/are/is} meant be un guerrier",
+      "Pense ce {PRONOUN/m_c/subject} pourrait be doing mieux",
+      "Souhaite {PRONOUN/m_c/subject} {VERB/m_c/were/was} plus aimer r_c, {PRONOUN/m_c/poss} mentorer Est donc bon"
+    ],
+    "main_trait_constraint": [
+      "insecure",
+      "nervous"
+    ],
+    "random_living_status": [
+      "living"
+    ],
+    "relationship_constraint": [
+      "app/mentorer"
+    ]
+  },
+  {
+    "id": "insecure_nervous_warrior_apprentice_to_comforting_mentor",
+    "thoughts": [
+      "Seeks en en dehors r_c's comfort après un difficile jour",
+      "Est glad ont r_c as {PRONOUN/m_c/poss} mentorer",
+      "Wouldn't trade {PRONOUN/m_c/poss} mentorer pour anyone else dans le clan",
+      "Est thankful pour comment patient r_c Est avec {PRONOUN/m_c/object}",
+      "Est being comforted par r_c après admitting ne... pas pense {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} doing bon enough",
+      "Demande r_c si {PRONOUN/r_c/subject} {VERB/r_c/think/thinks} ce {PRONOUN/m_c/subject}'ll ever be un fort guerrier",
+      "admet r_c ce {PRONOUN/m_c/subject} {VERB/m_c/feel/estime} aimer un failure, et {PRONOUN/m_c/poss} mentorer reassures {PRONOUN/m_c/subject}",
+      "Se sent mal quand r_c doesn't remarque {PRONOUN/m_c/object} struggling",
+      "Wonders si r_c vraiment likes {PRONOUN/m_c/object}, ou juste pretends à",
+      "Doesn't sentir worthy being r_c's apprenti"
+    ],
+    "main_trait_constraint": [
+      "insecure",
+      "nervous"
+    ],
+    "random_trait_constraint": [
+      "charismatic",
+      "compatissant",
+      "thoughtful",
+      "confident",
+      "calm",
+      "faithful",
+      "aimer",
+      "responsable",
+      "wise",
+      "cunning",
+      "sincere"
+    ],
+    "random_living_status": [
+      "living"
+    ],
+    "relationship_constraint": [
+      "app/mentorer"
+    ]
+  },
+  {
+    "id": "insecure_nervous_warrior_apprentice_to_harsher_mentor",
+    "thoughts": [
+      "Seeks comfort r_c, mais doesn't obtenir il",
+      "Se sent aimer {PRONOUN/m_c/subject} va jamais vivre haut r_c's expectations",
+      "espère que entraînement sous r_c va help {PRONOUN/m_c/object} be as confident as {PRONOUN/m_c/poss} mentorer",
+      "Runs éteint crying après getting un stern lecture par r_c",
+      "Souhaite r_c pourrait be un bit plus understanding",
+      "Se sent aimer r_c doesn't aimer {PRONOUN/m_c/object}",
+      "Est surpris quand r_c gives {PRONOUN/m_c/object} le jour éteint sur un difficile jour",
+      "Complained propos jamais succeeding avec un particular bouger et était lectured sur being plus confident",
+      "Sait r_c Est en essayant de {PRONOUN/r_c/poss} meilleur pour aider {PRONOUN/m_c/object}",
+      "Est a trouvé crying dans {PRONOUN/m_c/poss} nest par r_c, et Est comforted",
+      "Est surpris quand {PRONOUN/m_c/poss} mentorer brings {PRONOUN/m_c/object} {PRONOUN/m_c/poss} favorite gibier",
+      "Gets lessons sur posturing confidently r_c",
+      "Gets effrayé de {PRONOUN/m_c/poss} mentorer après r_c snaps à {PRONOUN/m_c/object}",
+      "Est surpris quand r_c apologizes pour snapping à {PRONOUN/m_c/object} l'autre jour",
+      "Snaps en arrière r_c après un lecture goes trop far"
+    ],
+    "main_trait_constraint": [
+      "insecure",
+      "nervous"
+    ],
+    "random_trait_constraint": [
+      "troublesome",
+      "fierce",
+      "bloodthirsty",
+      "froid",
+      "strict",
+      "ambitious",
+      "vengeful",
+      "arrogant",
+      "rebellious"
+    ],
+    "random_living_status": [
+      "living"
+    ],
+    "relationship_constraint": [
+      "app/mentorer"
+    ]
+  },
+  {
+    "id": "insecure_nervous_warrior_apprentice_to_outgoing_mentor",
+    "thoughts": [
+      "Souhaite {PRONOUN/m_c/poss} mentorer didn't essayer encourage {PRONOUN/m_c/object} speak avec others donc beaucoup",
+      "Hides derrière r_c pendant le Cueillette",
+      "Wonders comment r_c peut speak avec others donc easily",
+      "Essaie en en dehors quelques suggestions r_c a donné {PRONOUN/m_c/object} be able be plus outgoing",
+      "Hid de {PRONOUN/m_c/poss} mentorer quand {PRONOUN/m_c/subject} learned {PRONOUN/r_c/subject} {VERB/r_c/want/wants} prendre {PRONOUN/m_c/object} le loin edges le territoire aujourd'hui"
+    ],
+    "main_trait_constraint": [
+      "insecure",
+      "nervous"
+    ],
+    "random_trait_constraint": [
+      "childish",
+      "playful",
+      "charismatic",
+      "bold",
+      "daring",
+      "righteous",
+      "adventurous",
+      "flamboyant",
+      "arrogant",
+      "competitive",
+      "oblivious"
+    ],
+    "random_living_status": [
+      "living"
+    ],
+    "relationship_constraint": [
+      "app/mentorer"
+    ]
+  },
+  {
+    "id": "insecure_nervous_warrior_apprentice_to_withdrawn_mentor",
+    "thoughts": [
+      "Fidgets anxiously as un awkward silence settles entre {PRONOUN/m_c/object} et r_c",
+      "Se sent understood par r_c",
+      "Partage gibier avec r_c dans comfortable silence",
+      "Est being taught quelques techniques r_c uses quand being autour others gets be trop beaucoup",
+      "Doesn't mind comment petit r_c talks",
+      "Internally Souhaite r_c voudrait explain choses un bit mieux"
+    ],
+    "main_trait_constraint": [
+      "insecure",
+      "nervous"
+    ],
+    "random_trait_constraint": [
+      "gloomy",
+      "lonesome",
+      "nervous",
+      "insecure",
+      "grumpy"
+    ],
+    "random_living_status": [
+      "living"
+    ],
+    "relationship_constraint": [
+      "app/mentorer"
+    ]
+  },
+  {
+    "id": "formerly_rogue_warrior_apprentice",
+    "thoughts": [
+      "A obtenu scolded pour manger quoi {PRONOUN/m_c/subject} caught",
+      "Est having quelques trouble adjusting",
+      "Forgets le Code du Guerrier parfois",
+      "Veut prove le clan ce {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} going be un bon guerrier",
+      "Doesn't vouloir pour courir dans n'importe chats errants pendant que sur patrouille",
+      "Doesn't miss being un chat errant",
+      "Est heureux be entraînement as un guerrier instead living as un chat errant"
+    ],
+    "main_backstory_constraint": [
+      "rogue1",
+      "rogue2",
+      "rogue3",
+      "refugee4",
+      "tragedy_survivor2",
+      "guided2"
+    ]
+  },
+  {
+    "id": "formerly_kittypet_warrior_apprentice",
+    "thoughts": [
+      "Espère devenir un guerrier bientôt donc others va stop teasing {PRONOUN/m_c/object} propos being un chat domestique",
+      "Espère earn quelques fierce scars hide {PRONOUN/m_c/poss} past",
+      "S'entraîners tous jour long prove {PRONOUN/m_c/self} be as bon as n'importe autre apprenti"
+    ],
+    "main_backstory_constraint": [
+      "kittypet1",
+      "kittypet2",
+      "kittypet3",
+      "kittypet4",
+      "refugee3",
+      "tragedy_survivor3",
+      "guided1"
+    ],
+    "main_status_constraint": [
+      "apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "formerly_kittypet_warrior_apprentice_to_apprentice",
+    "thoughts": [
+      "Essaie prove former chats domestiques sont juste as bon as Clanborn apprentis par one-upping r_c",
+      "Essaie convince r_c slice {PRONOUN/m_c/poss} ear dans Espère it'll scar"
+    ],
+    "main_backstory_constraint": [
+      "kittypet1",
+      "kittypet2",
+      "kittypet3",
+      "kittypet4",
+      "refugee3",
+      "tragedy_survivor3",
+      "guided1"
+    ],
+    "main_status_constraint": [
+      "apprenti"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ],
+    "random_backstory_constraint": [
+      "clan_founder",
+      "clanborn"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "warrior_apprentice_to_dead_warrior",
+    "thoughts": [
+      "Souhaite {PRONOUN/m_c/subject} pourrait apprendre r_c",
+      "Veut be un grand guerrier, juste aimer r_c"
+    ],
+    "random_status_constraint": [
+      "guerrier"
+    ],
+    "random_living_status": [
+      "starclan"
+    ]
+  }
+]

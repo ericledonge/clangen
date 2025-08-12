@@ -1,0 +1,50 @@
+[
+  {
+    "patrol_id": "fst_bord_shortswim1",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_shortswim",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "r_c regarde le petit ruisseau {PRONOUN/r_c/subject} {VERB/r_c/have/has} cross continuer marking le frontière et {VERB/r_c/debate/debates} stopping pour a quick swim bon éteint",
+    "decline_text": "r_c décide continuer avec La patrouille instead.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "{PRONOUN/r_c/subject/CAP} {VERB/r_c/stop/stops} swim pour quelques instants, et soon {VERB/r_c/feel/estime} rejuvenated, cooled, et prêt carry sur marking le frontière",
+        "exp": 5,
+        "weight": 20
+      },
+      {
+        "text": "{PRONOUN/r_c/subject/CAP} {VERB/r_c/stick/sticks} à {PRONOUN/r_c/poss} task, although instead leaping le petit ruisseau r_c wades travers il Le eau cools {PRONOUN/r_c/poss} paws agréablement.",
+        "exp": 5,
+        "weight": 20,
+        "stat_trait": [
+          "responsable",
+          "thoughtful",
+          "loyal",
+          "righteous",
+          "froid",
+          "strict"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "{PRONOUN/r_c/subject/CAP} {VERB/r_c/get/gets} distracted pendant que splashing dans le eau r_c swears {PRONOUN/r_c/subject} a vu a poisson, mais il derails {PRONOUN/r_c/poss} frontière patrouille completely, et {PRONOUN/r_c/subject} {VERB/r_c/get/gets} rien done.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  }
+]

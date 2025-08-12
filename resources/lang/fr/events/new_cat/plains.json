@@ -1,0 +1,110 @@
+[
+  {
+    "event_id": "pln_new_cat_litter_deadparent1",
+    "location": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c revenu camp carrying a litter chatons, explaining ce {PRONOUN/m_c/subject} trouvé eux mewling dans a patch herbe near le cooling corps a loner.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "age:has_kits",
+        "réunion",
+        "loner",
+        "mort"
+      ],
+      [
+        "new_name",
+        "parent:0",
+        "backstory:orphaned1, orphaned2",
+        "litter"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:1"
+        ],
+        "mutual": true,
+        "values": [
+          "comfort",
+          "aimer"
+        ],
+        "amount": 5
+      }
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "pln_new_cat_lost_kittypet1",
+    "location": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c rescued a kittypet hopelessly perdu dans quelques tunnels, qui is donc impressionné, {PRONOUN/n_c:0/subject} {VERB/n_c:0/ask/asks} join le clan",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "kittypet",
+        "exists"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "comfort",
+          "aimer"
+        ],
+        "amount": 10
+      }
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  }
+]

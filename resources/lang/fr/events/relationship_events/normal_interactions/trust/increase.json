@@ -1,0 +1,428 @@
+[
+  {
+    "id": "trust_inc_low1",
+    "intensity": "bas",
+    "interactions": [
+      "m_c appreciates r_c telling {PRONOUN/m_c/object} ce {PRONOUN/m_c/subject} avait a feather stuck à {PRONOUN/m_c/poss} visage",
+      "r_c follows travers sur a petit promise a fait avec m_c.",
+      "r_c says quelque chose vulnerable m_c.",
+      "m_c se sent petit safer quand r_c joins {PRONOUN/m_c/object} dans le clairière.",
+      "m_c gets quelques bon advice r_c propos quelque chose trivial.",
+      "r_c respects m_c's opinion despite disagreeing avec il",
+      "r_c vents propos quelque chose trivial m_c.",
+      "r_c sends a Clanmate help m_c avec quelque chose {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} struggling avec",
+      "r_c respects m_c's opinion despite disagreeing avec il"
+    ]
+  },
+  {
+    "id": "trust_inc_low2",
+    "intensity": "bas",
+    "interactions": [
+      "m_c includes r_c dans a conversation ce r_c struggled join.",
+      "r_c helps m_c hide a Clanmate.",
+      "r_c fait a petit sacrifice ce benefits m_c.",
+      "r_c lets m_c savoir ce a Clanmate was talking badly propos de {PRONOUN/m_c/object}.",
+      "r_c tells m_c ce {PRONOUN/r_c/subject} was inquiet propos de {PRONOUN/m_c/object}."
+    ],
+    "reaction_random_cat": {
+      "trust": "increase"
+    }
+  },
+  {
+    "id": "trust_inc_low3",
+    "intensity": "bas",
+    "interactions": [
+      "m_c bestows sagesse onto r_c."
+    ],
+    "reaction_random_cat": {
+      "trust": "increase",
+      "respect": "increase"
+    },
+    "main_status_constraint": [
+      "ancien"
+    ]
+  },
+  {
+    "id": "trust_inc_low4",
+    "intensity": "bas",
+    "interactions": [
+      "r_c tells m_c obtenir {PRONOUN/m_c/poss} ailment treated as soon as possible",
+      "r_c is chiding m_c pour being donc reckless.",
+      "r_c apologized m_c pour possibly souffrir {PRONOUN/m_c/poss} feelings."
+    ],
+    "random_trait_constraint": [
+      "prudent"
+    ]
+  },
+  {
+    "id": "trust_inc_med1",
+    "interactions": [
+      "m_c thinks propos comment r_c is toujours reliable.",
+      "m_c notices comment r_c est en train d'être helpful around camp",
+      "m_c has faith dans r_c.",
+      "m_c is reconnaissant que r_c a gardé un(e) secret de {PRONOUN/m_c/inposs}.",
+      "r_c seems respectful m_c's boundaries as tard",
+      "r_c explained quelque chose dans detail m_c ce others ne voulait pas explain à {PRONOUN/m_c/object}.",
+      "m_c entend r_c dissiper une fausse rumeur à propos d\\'un membre du clan.",
+      "r_c helps m_c fix a matted piece fur sur {PRONOUN/m_c/poss} retour",
+      "m_c notices comment r_c est en train d'être helpful around camp"
+    ]
+  },
+  {
+    "id": "trust_inc_med2",
+    "interactions": [
+      "m_c comes haut avec a plan sneak en dehors camp avec r_c.",
+      "r_c ne fait pas entertain a rumor ce est en train d'être spread propos m_c.",
+      "r_c takes m_c's side pendant que m_c is dans a debate.",
+      "m_c nearly tripped, mais was caught par r_c.",
+      "m_c asks r_c watch {PRONOUN/m_c/poss} gibier bon donc {PRONOUN/m_c/subject} peut aller le dirtplace.",
+      "Seulement m_c et r_c savoir le details propos a specific piece de clan drama."
+    ],
+    "reaction_random_cat": {
+      "trust": "increase"
+    }
+  },
+  {
+    "id": "trust_inc_medpat",
+    "interactions": [
+      "quelque chose embarrassing happens m_c sur a patrouille, mais r_c promises ne... pas dire anyone.",
+      "m_c lets r_c apporter retour gibier bon {PRONOUN/m_c/subject} caught sur a patrouille.",
+      "m_c offers prendre r_c's lieu sur a patrouille quand {PRONOUN/r_c/subject} {VERB/r_c/aren't/isn't} feeling well.",
+      "r_c se dresse haut pour m_c pendant a patrouille.",
+      "m_c et r_c trouver a hidden partie le territoire et keep il a secret together.",
+      "m_c et r_c work well sur a patrouille together."
+    ],
+    "main_status_constraint": [
+      "apprenti",
+      "guerrier",
+      "lieutenant",
+      "chef"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "guerrier",
+      "lieutenant",
+      "chef"
+    ],
+    "reaction_random_cat": {
+      "trust": "increase"
+    }
+  },
+  {
+    "id": "trust_inc_med3",
+    "interactions": [
+      "r_c is telling m_c dans formidable detail comment {PRONOUN/r_c/subject} voudrait protect {PRONOUN/m_c/object} n'importe danger.",
+      "r_c gets riled haut sur m_c's behalf pendant a debate.",
+      "r_c snaps a Clanmate pour disagreeing avec m_c."
+    ],
+    "random_trait_constraint": [
+      "fierce"
+    ]
+  },
+  {
+    "id": "trust_inc_med4",
+    "interactions": [
+      "r_c is building haut m_c's confidence.",
+      "r_c promises m_c ce tout va be okay."
+    ],
+    "random_trait_constraint": [
+      "confident"
+    ]
+  },
+  {
+    "id": "trust_inc_med5",
+    "interactions": [
+      "r_c let m_c lean sur {PRONOUN/r_c/poss} shoulder Après récents blessure",
+      "r_c skips manger a meal donc m_c peut have nourriture",
+      "r_c offers prendre le blâme pour quelque chose ce m_c a fait",
+      "r_c is poised help s'entraîner m_c."
+    ],
+    "random_trait_constraint": [
+      "aimer",
+      "thoughtful",
+      "compatissant"
+    ]
+  },
+  {
+    "id": "trust_de_med3",
+    "interactions": [
+      "r_c is enseignement m_c comment walk sans making a sound.",
+      "r_c is showing m_c comment sneak haut sur {PRONOUN/m_c/poss} ennemis",
+      "r_c convinces m_c help {PRONOUN/r_c/object} pull a prank sur a Clanmate.",
+      "m_c is whispering quietly avec r_c."
+    ],
+    "random_trait_constraint": [
+      "sneaky"
+    ]
+  },
+  {
+    "id": "trust_de_med3",
+    "interactions": [
+      "r_c is donner m_c advice.",
+      "r_c is enseignement m_c quelque chose important"
+    ],
+    "random_trait_constraint": [
+      "wise"
+    ]
+  },
+  {
+    "id": "trust_adult_inc_med1",
+    "interactions": [
+      "m_c is donner advice r_c.",
+      "m_c asks r_c montrer éteint {PRONOUN/r_c/poss} compétences",
+      "m_c compliments r_c sur a compétence {PRONOUN/r_c/subject} trained difficile sur",
+      "m_c talks avec r_c propos de {PRONOUN/r_c/poss} potential nom de guerrier",
+      "m_c is looking en dehors pour r_c's well-being."
+    ],
+    "main_status_constraint": [
+      "ancien",
+      "guerrier",
+      "médiateur",
+      "guérisseur",
+      "lieutenant",
+      "chef"
+    ],
+    "random_status_constraint": [
+      "chaton",
+      "apprenti",
+      "médiateur apprenti",
+      "guérisseur apprenti"
+    ],
+    "reaction_random_cat": {
+      "trust": "increase"
+    }
+  },
+  {
+    "id": "trust_adult_inc_med2",
+    "interactions": [
+      "m_c goes r_c demander pour {PRONOUN/r_c/poss} sagesse",
+      "m_c is faced avec a tough decision et wonders quoi r_c voudrait faire",
+      "m_c turns r_c dans a temps avoir besoin",
+      "m_c is feeling perdu et asks r_c pour advice sur quoi faire"
+    ],
+    "main_status_constraint": [
+      "chaton",
+      "apprenti",
+      "guerrier",
+      "médiateur apprenti",
+      "médiateur",
+      "guérisseur apprenti",
+      "guérisseur",
+      "lieutenant",
+      "chef"
+    ],
+    "random_status_constraint": [
+      "ancien",
+      "médiateur",
+      "guérisseur",
+      "chef"
+    ],
+    "reaction_random_cat": {
+      "trust": "increase"
+    }
+  },
+  {
+    "id": "trust_inc_high1",
+    "intensity": "haut",
+    "interactions": [
+      "m_c thinks {PRONOUN/m_c/subject} peut dire r_c quelque chose important",
+      "m_c estime sûr avec r_c around.",
+      "r_c ne voudra pas dos bas quand défense m_c sur quelque chose",
+      "r_c convoque en dehors le clan pour targeting m_c.",
+      "m_c estime comfortable challenging r_c sur quelque chose {PRONOUN/r_c/subject} said.",
+      "m_c n'est pas afraid demander r_c a difficult question",
+      "m_c ne fait pas shy loin r_c's presence.",
+      "m_c knows ce le advice r_c donné {PRONOUN/m_c/object} va be helpful."
+    ]
+  },
+  {
+    "id": "trust_inc_high2",
+    "intensity": "haut",
+    "interactions": [
+      "m_c is letting r_c partager {PRONOUN/r_c/poss} troubles avec {PRONOUN/m_c/object}, espérer {PRONOUN/r_c/subject}'ll sentir mieux afterwards.",
+      "m_c promises toujours regarder en dehors pour r_c.",
+      "m_c trusts r_c avec a très important task.",
+      "m_c souvent goes r_c pour guidance.",
+      "r_c admet a mistake m_c et asks pour forgiveness.",
+      "r_c believes dans m_c's version events quand quelque chose happens et le clan doubts {PRONOUN/m_c/object}.",
+      "m_c backs haut one r_c's claims pendant one r_c's arguments.",
+      "m_c et r_c agree sur quelque chose le repos le clan finds contentious.",
+      "m_c tells r_c count sur {PRONOUN/m_c/object} dans a difficult situation."
+    ],
+    "reaction_random_cat": {
+      "trust": "increase"
+    }
+  },
+  {
+    "id": "trust_inc_highpat",
+    "interactions": [
+      "m_c et r_c watch one another's dos sur a patrouille.",
+      "m_c protects r_c quelque chose sur a patrouille.",
+      "m_c et r_c chase éteint a predator sur a patrouille together.",
+      "m_c et r_c faire un elaborate plan evict a predator le clan's territoire.",
+      "m_c et r_c volunteer aller sur un extra frontière patrouille together.",
+      "m_c notices ce r_c has finished tout {PRONOUN/r_c/poss} tasks sans issues lately.",
+      "Pendant a patrouille, m_c et r_c have a long conversation propos leur beliefs et agree sur beaucoup choses",
+      "Pendant le dernier Assemblée, m_c et r_c défendu leur clan against another clan's heckling."
+    ],
+    "main_status_constraint": [
+      "apprenti",
+      "guerrier",
+      "médiateur",
+      "guérisseur",
+      "lieutenant",
+      "guérisseur apprenti",
+      "chef"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "guerrier",
+      "médiateur",
+      "guérisseur",
+      "lieutenant",
+      "chef",
+      "guérisseur apprenti"
+    ],
+    "reaction_random_cat": {
+      "trust": "increase"
+    }
+  },
+  {
+    "id": "trust_inc_high3",
+    "intensity": "haut",
+    "interactions": [
+      "m_c tells r_c a deep, dark secret.",
+      "m_c confesses quelque chose r_c.",
+      "m_c depends sur r_c dos {PRONOUN/m_c/object} haut pendant a debate.",
+      "m_c et r_c swap secrets avec chaque other."
+    ],
+    "relationship_constraint": [
+      "listens_to"
+    ],
+    "reaction_random_cat": {
+      "trust": "increase"
+    }
+  },
+  {
+    "id": "trust_inc_high4",
+    "intensity": "haut",
+    "interactions": [
+      "m_c goes r_c pour advice propos quelques récents troubles.",
+      "m_c asks r_c help {PRONOUN/m_c/object} trouver le correct words say a Clanmate.",
+      "m_c asks r_c pour help resolving un argument avec a ami"
+    ],
+    "relationship_constraint": [
+      "listens_to"
+    ],
+    "random_status_constraint": [
+      "ancien",
+      "médiateur",
+      "médiateur apprenti"
+    ]
+  },
+  {
+    "id": "trust_star_inc_high1",
+    "intensity": "haut",
+    "interactions": [
+      "m_c tells r_c propos de {PRONOUN/m_c/poss} dernier encounter avec clan des Étoiles.",
+      "m_c debates le meaning a prophetic rêve avec r_c.",
+      "r_c has a lot faith dans m_c's compétence"
+    ],
+    "main_status_constraint": [
+      "guérisseur apprenti",
+      "guérisseur",
+      "chef"
+    ],
+    "relationship_constraint": [
+      "listens_to"
+    ],
+    "random_status_constraint": [
+      "ancien",
+      "guerrier",
+      "médiateur",
+      "guérisseur apprenti",
+      "guérisseur",
+      "lieutenant",
+      "chef"
+    ],
+    "reaction_random_cat": {
+      "trust": "increase"
+    }
+  },
+  {
+    "id": "trust_led_inc_high1",
+    "interactions": [
+      "m_c talks avec r_c propos difficult decisions."
+    ],
+    "relationship_constraint": [
+      "trusts"
+    ],
+    "main_status_constraint": [
+      "chef"
+    ],
+    "random_status_constraint": [
+      "lieutenant",
+      "ancien",
+      "guérisseur"
+    ],
+    "reaction_random_cat": {
+      "trust": "increase"
+    }
+  },
+  {
+    "id": "trust_led_inc_high2",
+    "interactions": [
+      "m_c fait bataille plans avec r_c.",
+      "m_c discusses futur plans pour le clan avec r_c.",
+      "m_c catches haut sur current clan relationships avec r_c.",
+      "m_c discusses plans expand le territoire avec r_c."
+    ],
+    "relationship_constraint": [
+      "trusts"
+    ],
+    "main_status_constraint": [
+      "chef"
+    ],
+    "random_status_constraint": [
+      "lieutenant",
+      "guérisseur"
+    ],
+    "reaction_random_cat": {
+      "trust": "increase"
+    }
+  },
+  {
+    "id": "trust_med_inc_high1",
+    "interactions": [
+      "m_c tells r_c a trick propos a certain herbe",
+      "m_c shows r_c comment faire un herbe taste mieux",
+      "m_c et r_c invent a nouveau treatment method together.",
+      "m_c knows ce r_c va toujours apporter dos le correct herbes a patrouille.",
+      "m_c trusts r_c avec a patient {PRONOUN/m_c/subject} {VERB/m_c/were/was} treating.",
+      "m_c goes r_c demander pour {PRONOUN/r_c/poss} sagesse",
+      "m_c asks r_c propos a specific treatment method."
+    ],
+    "main_status_constraint": [
+      "guérisseur apprenti",
+      "guérisseur"
+    ],
+    "random_status_constraint": [
+      "guérisseur apprenti",
+      "guérisseur"
+    ],
+    "reaction_random_cat": {
+      "trust": "increase"
+    }
+  },
+  {
+    "id": "trust_med_inc_high2",
+    "interactions": [
+      "m_c observes r_c carefully attending n'importe chat ce needs help.",
+      "m_c estime aimer {PRONOUN/m_c/subject} peut count sur r_c donner {PRONOUN/m_c/object} le meilleur treatment possible"
+    ],
+    "random_status_constraint": [
+      "guérisseur apprenti",
+      "guérisseur"
+    ]
+  }
+]

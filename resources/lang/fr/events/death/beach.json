@@ -1,0 +1,701 @@
+[
+  {
+    "event_id": "bch_death_drown_any1",
+    "location": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "no_body",
+      "all_lives"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was washed en dehors sea, jamais be seen encore",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was washed en dehors sea.",
+        "lead_death": "{VERB/m_c/were/was} washed en dehors sea"
+      }
+    ]
+  },
+  {
+    "event_id": "bch_death_poison_any1",
+    "location": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 2,
+    "event_text": "m_c was poisoned par a sea creature et est mort.",
+    "m_c": {
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was killed par a poisonous sea creature.",
+        "lead_death": "{VERB/m_c/were/was} tué par a poisonous sea creature"
+      }
+    ]
+  },
+  {
+    "event_id": "bch_death_drown_any2",
+    "location": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "no_body",
+      "all_lives"
+    ],
+    "frequency": 3,
+    "event_text": "m_c was perdu le sea pendant que en essayant de save r_c drowning.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "trait": [
+        "bold",
+        "ambitious",
+        "compatissant",
+        "daring",
+        "confident",
+        "fierce",
+        "loyal",
+        "aimer",
+        "responsable"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "r_c"
+        ],
+        "injuries": [
+          "eau dans leur lungs",
+          "shock"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was perdu le sea pendant que en essayant de save r_c.",
+        "lead_death": "{VERB/m_c/were/was} washed en dehors sea pendant que en essayant de save r_c"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "confiance",
+          "respect"
+        ],
+        "amount": 15
+      },
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "bch_death_abyss_any1",
+    "location": [
+      "beach:camp3"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "no_body"
+    ],
+    "frequency": 1,
+    "event_text": "Quand m_c tombé into le eau quelque chose grand et unseen dragged {PRONOUN/m_c/object} beneath le waves.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was taken par a sea creature.",
+        "lead_death": "{VERB/m_c/were/was} taken par a sea creature"
+      }
+    ]
+  },
+  {
+    "event_id": "bch_death_drown_any3",
+    "location": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [],
+    "frequency": 3,
+    "event_text": "m_c drowned après being pushed en dehors sea par o_c_n guerriers.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "chef",
+        "lieutenant",
+        "médiateur",
+        "médiateur apprenti",
+        "guérisseur",
+        "guérisseur apprenti"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was pushed en dehors sea par ennemi guerriers.",
+        "lead_death": "{VERB/m_c/were/was} pushed en dehors sea par ennemi guerriers"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "bch_death_heat_multiapp1",
+    "location": [
+      "beach"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "tags": [
+      "classic"
+    ],
+    "frequency": 2,
+    "event_text": "m_c carelessly est mort dehydration et heat.",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ],
+      "status": [
+        "apprenti"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c succumbed dehydration et overheating."
+      }
+    ]
+  },
+  {
+    "event_id": "bch_death_heat_multiapp3",
+    "location": [
+      "beach"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "tags": [],
+    "frequency": 2,
+    "event_text": "r_c découvert m_c's mort corps Il seems {PRONOUN/m_c/subject} est mort dehydration et heat.",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ],
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort due dehydration et heat exhaustion."
+      }
+    ]
+  },
+  {
+    "event_id": "bch_death_heat_multiapp4",
+    "location": [
+      "beach"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "tags": [],
+    "frequency": 2,
+    "event_text": "m_c misjudged le weather et succumbed le intense heat le jour.",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ],
+      "status": [
+        "apprenti"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was claimed par dehydration et heat exhaustion."
+      }
+    ]
+  },
+  {
+    "event_id": "bch_death_heat_multiapp6",
+    "location": [
+      "beach"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "tags": [],
+    "frequency": 2,
+    "event_text": "r_c was surpris stumble upon m_c's mort corps Il seems {PRONOUN/m_c/subject} est mort le heat.",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ],
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was claimed par dehydration et heat exhaustion."
+      }
+    ]
+  },
+  {
+    "event_id": "bch_death_murder_cliffdrop1",
+    "location": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [
+      "all_lives",
+      "no_body"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was pushed éteint a cliff into le rocher-filled waves below. r_c s'est tenu debout le edge jusqu'à le corps slid beneath le waves.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "relationship_status": [],
+      "trait": [
+        "adventurous",
+        "daring",
+        "bold",
+        "childish",
+        "confident",
+        "playful"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "HUNTER,2",
+        "CLEVER,2",
+        "SENSE,2",
+        "INSIGHTFUL,1"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "ambitious",
+        "bold",
+        "prudent",
+        "calm",
+        "froid",
+        "fierce",
+        "insecure",
+        "nervous",
+        "responsable",
+        "sneaky",
+        "strict",
+        "vengeful",
+        "wise"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort quand {PRONOUN/m_c/subject} {VERB/m_c/were/was} shoved éteint a cliff par r_c",
+        "lead_death": "{VERB/m_c/were/was} shoved éteint a cliff par r_c"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "aimer"
+        ],
+        "amount": -25
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "bch_death_murder_cliffdrop2",
+    "location": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [
+      "all_lives",
+      "no_body"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was pushed éteint a cliff into le rocher-filled waves below. r_c insists il was un accident et ce m_c slipped sur loose shale.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "trait": [
+        "adventurous",
+        "daring",
+        "bold",
+        "childish",
+        "confident",
+        "playful"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "adult",
+        "jeune adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "HUNTER,2",
+        "CLEVER,2",
+        "SENSE,2",
+        "INSIGHTFUL,1"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "ambitious",
+        "bold",
+        "prudent",
+        "calm",
+        "froid",
+        "fierce",
+        "insecure",
+        "nervous",
+        "responsable",
+        "sneaky",
+        "strict",
+        "vengeful",
+        "wise"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort quand {PRONOUN/m_c/subject} {VERB/m_c/were/was} shoved éteint a cliff par r_c",
+        "lead_death": "{VERB/m_c/were/was} shoved éteint a cliff par r_c"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "aimer"
+        ],
+        "amount": -25
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "bch_death_murder_anyleader1",
+    "location": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [
+      "all_lives",
+      "no_body"
+    ],
+    "frequency": 4,
+    "event_text": "Distracted par other matters, m_c oublié le tide. {PRONOUN/m_c/subject/CAP} est mort trapped entre le waves et le cliffs as r_c watched.",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "HUNTER,2",
+        "CLEVER,2",
+        "SENSE,2",
+        "SPEAKER,2"
+      ],
+      "trait": [
+        "ambitious",
+        "bold",
+        "prudent",
+        "calm",
+        "froid",
+        "confident",
+        "daring",
+        "lonesome",
+        "shameless",
+        "sneaky",
+        "strange",
+        "vengeful",
+        "wise"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "{VERB/m_c/were/was} trapped dans le tides par r_c"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "aimer"
+        ],
+        "amount": -25
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "fr": {
+    "general": "paramètres généraux",
+    "general_info": "Changer les paramètres généraux spécifiques au clan",
+    "relation": "paramètres relations",
+    "relation_info": "Changer les paramètres spécifiques au clan concernant les relations entre chats",
+    "role": "paramètres rôles",
+    "role_info": "Changer les paramètres spécifiques au clan concernant les rôles des chats",
+    "stats": "statistiques du clan",
+    "stats_text": "Chats vivants du clan : %{living} Chats du clan des Étoiles : %{starclan} Chats la Forêt Sombre : %{darkforest} Chats résidence inconnue : %{unknownresidence} Guérisseurs : %{medcats} Apprentis guérisseurs : %{medcatapps} Guerriers : %{warriors} Apprentis guerriers : %{apps} Médiateurs : %{mediators} Apprentis médiateurs : %{mediatorapps} Anciens : %{elders} Chatons et nouveau-nés : %{kits} Chats effacés : %{faded}"
+  }
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "gen_dead_leader",
+    "thoughts": [
+      "Regarde c_n proudly",
+      "Espère {PRONOUN/m_c/subject} {VERB/m_c/have/has} been un bon chef",
+      "Est contemplating {PRONOUN/m_c/poss} legacy",
+      "Pense {PRONOUN/m_c/subject} pourrait ont a fait un mieux decision pendant {PRONOUN/m_c/poss} vie"
+    ]
+  },
+  {
+    "id": "dead_leader_to_alive_leader",
+    "thoughts": [
+      "Approves r_c's chefship choices",
+      "Walks dans r_c ses rêves impart sagesse et guidance",
+      "Pense r_c a fait quelques mauvais decisions récemment",
+      "Est glad ce {PRONOUN/m_c/subject} chose r_c as {PRONOUN/m_c/poss} successor"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "dead_leader_founder",
+    "thoughts": [
+      "Est fier being one c_n's premier chefs"
+    ],
+    "main_backstory_constraint": [
+      "clan_founder"
+    ]
+  }
+]

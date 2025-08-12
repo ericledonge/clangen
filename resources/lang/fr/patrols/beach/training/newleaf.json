@@ -1,0 +1,630 @@
+[
+  {
+    "patrol_id": "bch_train_elephantseal1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "train_general_intro",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        2,
+        2
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As le/la/les soleil creeps au-dessus le/la/les horizon, p_l leads La patrouille carefully vers un(e) familiar plage, stopping le/la/les chats sur le/la/les clifftop. Below eux/elles, le/la/les sable est hidden sous un(e) mass boulders, tant que twenty chats et as wide as ten.",
+    "decline_text": "ils/elles return camp report le nouveau/nouvelle beach layout.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "As le chats watch, le silence is cassé quand one le massive boulders rears haut et snorts. app1's fur se dresse sur end et app2 regarde seconds loin fleeing, mais p_l flicks {PRONOUN/p_l/poss} tail encouragingly. Ces are nosy-seals, {PRONOUN/p_l/subject} {VERB/p_l/explain/explains}, et le beach plein de 'boulders' suddenly seems far plus intimidating, mais moins disturbing.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "app1 et app2's jaws drop dans disbelief quand p_l explains ces are animals, ne... pas a rockslide. ils/elles stare en tant que nosy-seal se réveille son slumber et bellows a challenge son neighbor, flinching as le monolithic animals crash vers chaque other. Chaque drips enough sang fill le veins un entire chat crashing et careening éteint chaque other.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "As le rochers réveiller et reveal themselves be le le plus massive animals app1 et app2 have ever seen, s_c reassures eux/elles - ils/elles peut jamais have seen ces frightening seals avant mais c_n has. s_c spends le matin quizzing le apprentices jusqu'à chaque is able identify a male nosy-seal avec son trunk versus le comparatively smaller females.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "TEACHER,1"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "As le soleil hits eux/elles et le massive boulders réveiller avec grumbling snorts, app1 et app2 both regarder propos courir s_c quickly calms eux/elles, explaining que ces massive yearly visitors c_n are nosy-seals et que si le chats don't bother eux/elles, ils/elles won't bother le chats",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "quand one le/la/les boulders abruptly commence roaring, app1 shrieks et bolts. Il prend le/la/les reste de La patrouille trouver {PRONOUN/app1/object}, et le/la/les enseignement moment est forgotten as le/la/les chats cueillir comfort {PRONOUN/app1/object}.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_romantic_oceanswim2",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "train_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l suggests r_c que le weather's perfect pour a swim dans le ocean together.",
+    "decline_text": "r_c isn't convinced et suggests ils/elles devrait probablement focus sur La patrouille instead.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "p_l flashes r_c a playful regarder et bondit smoothly dans le eau Quand p_l emerges le eau {PRONOUN/p_l/poss} slicked fur accrochées à {PRONOUN/p_l/poss} muscles, r_c can't help mais admire p_l pour {PRONOUN/p_l/poss} force avec le façon r_c's heart is fluttering, il peut ne... pas juste be p_l's force {PRONOUN/r_c/subject} {VERB/r_c/admire/admire}. {PRONOUN/r_c/subject/CAP} {VERB/r_c/brush/brushes} il aside et {VERB/r_c/plunge/plunges} dans après {PRONOUN/p_l/object}.",
+        "exp": 5,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "romance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Silence rencontre {PRONOUN/p_l/poss} question et juste as p_l is propos tourner et demander encore r_c shoves {PRONOUN/p_l/object} dans le eau Spluttering le froid saltwater, p_l can't keep a scchouette sur {PRONOUN/p_l/poss} visage captivated par le sound r_c's joyous laughter et le sunlight catching sur {PRONOUN/r_c/poss} pelt dans juste le correct façon",
+        "exp": 5,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "romance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c dips one paw dans le eau et hisses, announcing que it's beaucoup aussi/trop froid et urging p_l reviens camp avec {PRONOUN/r_c/object} instead.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "romance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "s_c essaie montrer éteint {PRONOUN/s_c/poss} nage compétences mais {PRONOUN/s_c/poss} companion juste isn't paying attention, trop focused sur {PRONOUN/r_c/poss} own nage remarque. s_c donne haut discouraged.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "childish",
+          "insecure",
+          "lonesome"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "romance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_newleaf_keepyourfooting_loreteacherswimmerrunnerlocked1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "bch_train_session1",
+    "min_cats": 2,
+    "max_cats": 3,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ],
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "tradition,1",
+      "TEACHER,1",
+      "SWIMMER,1",
+      "RUNNER,1"
+    ],
+    "intro_text": "app1 doesn't understand quoi 'footing' formation is supposed mean. {PRONOUN/app1/subject/CAP} {VERB/app1/know/knows} comment à <i>walk</i>. What're ils <i>vraiment</i> ici s'entraîner",
+    "decline_text": "Unable convince app1 le/la/les importance formation keep {PRONOUN/app1/poss} footing, p_l donne haut et prend La patrouille maison",
+    "success_outcomes": [
+      {
+        "text": "s_c rolls {PRONOUN/s_c/poss} eyes. Oui ils/elles <i>are</i> vraiment ici walk et courir et jump autour le rockpools. Il rained la nuit dernière et le rocher is slippery, si/tellement ces are perfect conditions. s_c dit le tale a chaton once saved par a guerrier sprinting le long de le rochers dans a storm, as app1 tombe sur et skids harmlessly dans a pool.",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_train_soggykitty_happy_app",
+        "stat_skill": [
+          "tradition,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "bruises"
+            ],
+            "scars": []
+          }
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "s_c chides app1 pour {PRONOUN/app1/poss} skepticism. Rocher scrambling is son own art form, dans c_n's territoire Quoi si app1 a besoin cross un exposed area pendant a storm, ou si a bataille entre Clans occurred dans le tide pools? app1 concedes et pays attention as s_c teaches, gaining sure-footed confidence que va serve {PRONOUN/app1/object} well.",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_train_soggykitty_happy_app",
+        "stat_skill": [
+          "TEACHER,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "s_c rit. Non ils/elles're ici pour quelque chose façon cooler - littéralement. Wetter, aussi/trop. Ici le rocher pools are deceptively différent depths, si/tellement s_c's going enseigner app1 comment judge which ones are deep enough dive dans et which ones won't même obtenir {PRONOUN/app1/poss} belly fur wet.",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_train_soggykitty_happy_app",
+        "stat_skill": [
+          "SWIMMER,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "si app1 thinks {PRONOUN/app1/subject} {VERB/app1/know/knows} comment walk sur le rochers {PRONOUN/app1/subject}'ll have prove il - et catch s_c. app1 scrambles après {PRONOUN/s_c/object}, autour et autour le slick rochers mais s_c is toujours a renard-length loin taunting et encouraging par turns, et app1 is est parti panting, épuisé et admiring.",
+        "exp": 30,
+        "weight": 20,
+        "art": "fst_hunt_fun1",
+        "stat_skill": [
+          "RUNNER,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "dans {PRONOUN/app1/poss} haste prove {PRONOUN/app1/subject} {VERB/app1/need/needs} non lessons sur rocher scrambling, app1... miscalculates. p_l hauls {PRONOUN/app1/object} le rockpool par le scruff, espérer le automne va faire le lesson stick quand {PRONOUN/p_l/poss} enseignement couldn't.",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_train_soggykitty_mad_app",
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "bruises"
+            ],
+            "scars": []
+          },
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "sore"
+            ],
+            "scars": []
+          },
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "sprain"
+            ],
+            "scars": []
+          }
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": true,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "dans {PRONOUN/app1/poss} haste prove {PRONOUN/app1/subject} {VERB/app1/need/needs} non lessons sur rocher scrambling, app1... miscalculates. Le eau dans nouvelle saison isn't leaf-bare chill, mais le froid fait {PRONOUN/app1/poss} mouth ouvert dans surprise, et par le temps p_l hauls {PRONOUN/app1/object} en dehors {PRONOUN/app1/subject}{VERB/app1/'ve/'s} inhaled sea eau",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_train_soggykitty_mad_app",
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "bruises"
+            ],
+            "scars": []
+          },
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "sore"
+            ],
+            "scars": []
+          },
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "sprain"
+            ],
+            "scars": []
+          },
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "eau dans leur lungs"
+            ],
+            "scars": []
+          }
+        ],
+        "history_text": {
+          "reg_death": "m_c died complications caused par inhaling eau après falling into a rocher pool.",
+          "lead_death": "complications caused par inhaling eau après falling into a rocher pool"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": true,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  }
+]

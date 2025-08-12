@@ -1,0 +1,17 @@
+{
+  "fr": {
+    "heading": "Choisir un compagnon pour %{nom}",
+    "info": "Si un chat a des compagnons, alors il sera loyal et n'aura des chatons qu'avec ses compagnons (sauf si les aventures sont activées). Les compagnons potentiels sont listés ci-dessous ! Les lignes reliant les deux chats peuvent donner un indice sur leur compatibilité, et tout sentiment romantique existant sera montré avec petits cœurs.",
+    "potential": "Compagnons Potentiels",
+    "current": "Compagnons",
+    "offspring": "Descendance",
+    "with_selected_cat": "Descendance avec le chat sélectionné",
+    "no_mates": "Pas compagnons",
+    "can_have_kits": "Peut avoir des chatons biologiques",
+    "no_kits_pair": "m_c n'a pas descendance avec r_c.",
+    "no_kits_single": "m_c n'a pas descendance.",
+    "no_kit_warning": "Ce couple ne peut pas avoir chatons biologiques.",
+    "set_mate": "C'est Officiel !",
+    "unset_mate": "Rompre"
+  }
+}

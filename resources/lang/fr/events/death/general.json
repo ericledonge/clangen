@@ -1,0 +1,8187 @@
+[
+  {
+    "event_id": "gen_death_murder_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c a été assassiné. Le coupable est inconnu.",
+    "m_c": {
+      "status": [
+        "kitten",
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "guérisseur apprenti",
+        "guérisseur",
+        "médiateur apprenti",
+        "médiateur",
+        "ancien"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "exclude_involved": [
+      "r_c"
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c a été secrètement assassiné par r_c."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_any2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was murdered. r_c se dresse au-dessus {PRONOUN/m_c/object}, sang dripping de {PRONOUN/r_c/poss} pelt.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "kitten",
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "guérisseur apprenti",
+        "guérisseur",
+        "médiateur apprenti",
+        "médiateur",
+        "ancien"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "skill": [
+        "FIGHTER,2"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was murdered par r_c."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_any3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was murdered par r_c dans froid sang",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "kitten",
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "guérisseur apprenti",
+        "guérisseur",
+        "médiateur apprenti",
+        "médiateur",
+        "ancien"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "skill": [
+        "FIGHTER,2"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was murdered par r_c."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_any4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was murdered par r_c dans froid sang r_c has a fait le death regarder accidental.",
+    "m_c": {
+      "status": [
+        "kitten",
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "guérisseur apprenti",
+        "guérisseur",
+        "médiateur apprenti",
+        "médiateur",
+        "ancien"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "FIGHTER,2",
+        "CLEVER,3"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was secretly murdered par r_c, qui a fait le death regarder accidental."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_anymed1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "r_c killed m_c par feeding {PRONOUN/m_c/object} deathberries.",
+    "m_c": {
+      "status": [
+        "kitten",
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "guérisseur apprenti",
+        "guérisseur",
+        "médiateur apprenti",
+        "médiateur",
+        "ancien"
+      ],
+      "not_skill": [
+        "CLEVER,2"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guérisseur apprenti",
+        "guérisseur"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was murdered par r_c, qui fed {PRONOUN/m_c/object} deathberries."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_anymed2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "r_c killed m_c par feeding {PRONOUN/m_c/object} foxglove seeds.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "kitten",
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "guérisseur apprenti",
+        "guérisseur",
+        "médiateur apprenti",
+        "médiateur",
+        "ancien"
+      ],
+      "not_skill": [
+        "CLEVER,2"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guérisseur apprenti",
+        "guérisseur"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was murdered par r_c, qui fed {PRONOUN/m_c/object} foxglove seeds."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_anymed3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "r_c killed m_c par feeding {PRONOUN/m_c/object} nightshade berries.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "kitten",
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "guérisseur apprenti",
+        "guérisseur",
+        "médiateur apprenti",
+        "médiateur",
+        "ancien"
+      ],
+      "not_skill": [
+        "CLEVER,2"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guérisseur apprenti",
+        "guérisseur"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was murdered par r_c, qui fed {PRONOUN/m_c/object} nightshade berries."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_anymed4",
+    "location": [
+      "forêt",
+      "plains",
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "r_c killed m_c par feeding {PRONOUN/m_c/object} eau hemlock.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "kitten",
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "guérisseur apprenti",
+        "guérisseur",
+        "médiateur apprenti",
+        "médiateur",
+        "ancien"
+      ],
+      "not_skill": [
+        "CLEVER,2"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guérisseur apprenti",
+        "guérisseur"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was murdered par r_c, qui fed {PRONOUN/m_c/object} eau hemlock."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_anymed5",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "r_c killed m_c par consciously donner {PRONOUN/m_c/object} le faux herbes",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "kitten",
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "guérisseur apprenti",
+        "guérisseur",
+        "médiateur apprenti",
+        "médiateur",
+        "ancien"
+      ],
+      "not_skill": [
+        "CLEVER,2"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guérisseur apprenti",
+        "guérisseur"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was murdered par r_c, qui purposefully fed {PRONOUN/m_c/object} le faux herbes"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_fox_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 3,
+    "event_text": "m_c was a trouvé mort near a fox den.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "daring",
+        "adventurous",
+        "bold",
+        "fierce",
+        "loyal",
+        "lonesome",
+        "troublesome"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was killed par a fox.",
+        "lead_death": "{VERB/m_c/were/was} tué par a renard"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_snake_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 3,
+    "event_text": "m_c was bitten par a serpent et succumbed le venom.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was killed par a snake.",
+        "lead_death": "{VERB/m_c/were/was} bitten par a serpent"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_snake_any2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c sauvé r_c a serpent mais was bitten dans le process. Le venom tué {PRONOUN/m_c/object}.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "bold",
+        "ambitious",
+        "compatissant",
+        "daring",
+        "confident",
+        "fierce",
+        "loyal",
+        "aimer",
+        "responsable",
+        "righteous",
+        "vengeful"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "newborn",
+        "kitten"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was tué par a serpent pendant que saving a chaton.",
+        "lead_death": "est mort saving a chaton a snake"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_missing_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c allé missing et was trouvé mort en dehors dans le territoire.",
+    "m_c": {
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c allé missing et was trouvé mort",
+        "lead_death": "allé missing et {VERB/m_c/were/was} trouvé mort"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_border_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was trouvé mort near le o_c_n frontière.",
+    "m_c": {
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was trouvé mort near le o_c_n frontière.",
+        "lead_death": "à mysterious circumstances near le o_c_n frontière"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_siege_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "o_c_n attempted break into le camp m_c et r_c are parti froid sur le sol dans le aftermath.",
+    "m_c": {
+      "dies": true
+    },
+    "r_c": {
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "reg_death": "Ce chat est mort quand o_c_n essayé break into camp",
+        "lead_death": "essayé défendre le clan o_c_n",
+        "scar": ""
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_siege_any2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "o_c_n attempted break into le camp m_c est mort défense le nursery, r_c huddled beneath {PRONOUN/m_c/poss} cooling corps",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "trait": [
+        "vengeful",
+        "bloodthirsty",
+        "aimer",
+        "bold",
+        "confident",
+        "daring",
+        "faithful",
+        "fierce",
+        "loyal",
+        "responsable",
+        "righteous"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "newborn",
+        "kitten"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort défense r_c o_c_n guerriers.",
+        "lead_death": "est mort défense le nursery"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "respect"
+        ],
+        "amount": 15
+      },
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "confiance"
+        ],
+        "amount": 25
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_fire_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 2,
+    "event_text": "m_c was burnt vivant pendant que en essayant de save r_c a feu.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "relationship_status": [],
+      "trait": [
+        "bold",
+        "ambitious",
+        "compatissant",
+        "daring",
+        "confident",
+        "fierce",
+        "loyal",
+        "aimer",
+        "responsable"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was tué dans a feu pendant que en essayant de save r_c.",
+        "lead_death": "{VERB/m_c/were/was} burnt vivant saving r_c"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "confiance",
+          "respect"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_greencough_leafbare1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [
+      "classic"
+    ],
+    "frequency": 4,
+    "event_text": "m_c est mort après catching greencough.",
+    "m_c": {
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort greencough.",
+        "lead_death": "est mort greencough"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_infection_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "classic"
+    ],
+    "frequency": 4,
+    "event_text": "m_c est mort infected blessures",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort infected blessures",
+        "lead_death": "est mort infected blessures"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_badprey_anydoubledeath1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "classic"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c die manger tainted proie.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "relationship_status": [],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "reg_death": "m_c est mort manger tainted proie.",
+        "lead_death": "ate tainted proie"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_drown_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 3,
+    "event_text": "m_c tombé into le rivière. r_c drowned alongside m_c pendant que en essayant de rescue {PRONOUN/m_c/object}.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "bold",
+        "ambitious",
+        "compatissant",
+        "daring",
+        "confident",
+        "fierce",
+        "loyal",
+        "aimer",
+        "responsable"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "reg_death": "Ce chat drowned alongside a Clanmate.",
+        "lead_death": "drowned alongside a Clanmate"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_rogue_anydoubledeath1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c et r_c are tué par a gang rogues.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "reg_death": "m_c was tué par a gang rogues.",
+        "lead_death": "{VERB/m_c/were/was} tué par a gang rogues"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_greencough_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "classic"
+    ],
+    "frequency": 4,
+    "event_text": "r_c et m_c die greencough.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "reg_death": "Ce chat est mort greencough.",
+        "lead_death": "est mort greencough"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_yellowcough_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "classic"
+    ],
+    "frequency": 4,
+    "event_text": "r_c et m_c die yellowcough.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "reg_death": "Ce chat est mort yellowcough.",
+        "lead_death": "est mort yellowcough"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "classic"
+    ],
+    "frequency": 4,
+    "event_text": "A mauvais case greencough strikes le clan prendre r_c et m_c's vies.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "reg_death": "Ce chat est mort greencough.",
+        "lead_death": "est mort greencough"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_curious_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 2,
+    "event_text": "m_c sneaked en dehors camp intending discover plus propos de {PRONOUN/m_c/poss} origins. Après long matin search, c_n trouvé {PRONOUN/m_c/poss} cooling corps",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult"
+      ],
+      "status": [
+        "apprenti",
+        "médiateur apprenti",
+        "guérisseur apprenti",
+        "guerrier",
+        "médiateur",
+        "guérisseur",
+        "lieutenant"
+      ],
+      "backstory": [
+        "abandoned1",
+        "abandoned2",
+        "abandoned3"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "Curiosity killed ce chat"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_war_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c sacrificed {PRONOUN/m_c/self} pour r_c dans a bataille avec o_c_n.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c sacrificed {PRONOUN/m_c/self} pour r_c dans bataille.",
+        "lead_death": "sacrificed {PRONOUN/m_c/self} pour r_c dans bataille."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "confiance",
+          "respect"
+        ],
+        "amount": 15
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_war_any2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c threw {PRONOUN/m_c/self} dans front un oncoming attaque meant pour r_c, prendre le deadly blow instead.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c sacrificed {PRONOUN/m_c/self} pour r_c dans bataille.",
+        "lead_death": "sacrificed {PRONOUN/m_c/self} pour r_c dans bataille."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "confiance",
+          "respect"
+        ],
+        "amount": 15
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_war_any3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c resté behind et combattu a losing bataille donner r_c temps escape.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c sacrificed {PRONOUN/m_c/self} pour r_c dans bataille.",
+        "lead_death": "sacrificed {PRONOUN/m_c/self} pour r_c dans bataille."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "confiance",
+          "respect"
+        ],
+        "amount": 15
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_war_any4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c a utilisé {PRONOUN/m_c/poss} own corps shield r_c a surprise o_c_n ambush, even though il meant certain death.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c sacrificed {PRONOUN/m_c/self} pour r_c dans un ambush.",
+        "lead_death": "sacrificed {PRONOUN/m_c/self} pour r_c dans un ambush."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "confiance",
+          "respect"
+        ],
+        "amount": 15
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_war_sacrifice1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was tué pendant que investigating ennemi territoire.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was killed investigating ennemi territoire."
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_war_multi1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent",
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c drowned dans a rivière pendant que en essayant de escape a sudden o_c_n attaque",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "SWIMMER,2"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c drowned dans a rivière attempting escape un ennemi attaque",
+        "lead_death": "drowned dans a rivière attempting escape un ennemi attaque"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -2
+    }
+  },
+  {
+    "event_id": "gen_death_war_any7",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "m_c tombé into a pit trap set par o_c_n's guerriers.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c fell into a pit trap set par un ennemi clan",
+        "lead_death": "fell into a pit trap set par un ennemi clan",
+        "scar": ""
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_war_any8",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 3,
+    "event_text": "m_c was hit par a monster pendant que escaping across a Thunderpath o_c_n guerriers.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was hit par a monster.",
+        "lead_death": "{VERB/m_c/were/was} hit par a monster.",
+        "scar": ""
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_age_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "old_age"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c wandered en dehors into le territoire et was later trouvé mort a peaceful expression sur {PRONOUN/m_c/poss} visage",
+    "m_c": {
+      "age": [
+        "senior"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort vieux age.",
+        "lead_death": "est mort vieux age"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_age_any2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "old_age"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was trouvé stiff et curled haut dans {PRONOUN/m_c/poss} nid. Il seems {PRONOUN/m_c/subject} est mort dans {PRONOUN/m_c/poss} dormir",
+    "m_c": {
+      "age": [
+        "senior"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort vieux age.",
+        "lead_death": "est mort vieux age"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_age_any3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "old_age"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c faded plus et plus as le days allé par jusqu'à one jour, {PRONOUN/m_c/subject} {VERB/m_c/were/was} trouvé mort dans {PRONOUN/m_c/poss} nid.",
+    "m_c": {
+      "age": [
+        "senior"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort vieux age.",
+        "lead_death": "est mort vieux age"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_age_any4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "old_age"
+    ],
+    "tags": [],
+    "frequency": 2,
+    "event_text": "m_c is suddenly struck par a sharp douleur dans {PRONOUN/m_c/poss} poitrine. {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} trouvé later ce jour, froid.",
+    "m_c": {
+      "age": [
+        "senior"
+      ],
+      "status": [
+        "guérisseur",
+        "médiateur",
+        "ancien"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort a heart attaque"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_age_any5",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "old_age"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c aimé chaque other donc beaucoup ils pourrait ne... pas be parted, even par death. c_n trouvé leur bodies encore wrapped around chaque other dans le matin.",
+    "m_c": {
+      "age": [
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "relationship_status": [
+        "mates"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "reg_death": "Ce chat est mort vieux age.",
+        "lead_death": "est mort vieux age."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_predator_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "no_body",
+      "all_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c rencontré leur end le long griffes a predator. Later, c_n trouvé seulement {PRONOUN/m_c/poss} sang et a foul smell.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was killed par un unknown predator.",
+        "lead_death": "{VERB/m_c/were/was} tué par un unknown predator."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_anydep1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was murdered par r_c dans froid sang dans le espoir prendre {PRONOUN/m_c/poss} lieu",
+    "m_c": {
+      "status": [
+        "lieutenant"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guerrier"
+      ],
+      "skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "ambitious",
+        "froid",
+        "righteous",
+        "loyal",
+        "vengeful",
+        "sneaky",
+        "bloodthirsty"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was murdered par r_c."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "confiance",
+          "comfort"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_anydep2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was murdered par r_c dans froid sang r_c staged le death as un accident et hopes prendre {PRONOUN/m_c/poss} lieu",
+    "m_c": {
+      "status": [
+        "lieutenant"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guerrier"
+      ],
+      "skill": [
+        "CLEVER,2"
+      ],
+      "trait": [
+        "ambitious",
+        "froid",
+        "righteous",
+        "loyal",
+        "vengeful",
+        "sneaky"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "reg_death": "m_c a été secrètement assassiné par r_c."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "confiance",
+          "comfort"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_any5",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 4,
+    "event_text": "Lured par trickery et deceptive words, m_c was shoved into a ravine par r_c, killing {PRONOUN/m_c/object}.",
+    "m_c": {
+      "status": [
+        "lieutenant",
+        "chef"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guerrier",
+        "lieutenant"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c {VERB/m_c/were/was} pushed into a ravine par r_c.",
+        "lead_death": "{VERB/m_c/were/was} pushed into a ravine par r_c"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "confiance",
+          "comfort"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_leafbareice1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 4,
+    "event_text": "r_c tricked m_c into playing sur thin ice. {PRONOUN/r_c/subject/CAP} watched closely as m_c disappeared beneath le surface.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "not_skill": [
+        "PROPHET,3",
+        "OMEN,3",
+        "SWIMMER,3"
+      ],
+      "trait": [
+        "daring",
+        "adventurous",
+        "oblivious",
+        "bold",
+        "childish"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was lured onto thin ice par r_c, resulting dans {PRONOUN/m_c/poss} death.",
+        "lead_death": "{VERB/m_c/were/was} lured onto thin ice par r_c et tombé travers becoming trapped underwater"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "confiance",
+          "comfort"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_drown_multi1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles",
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 3,
+    "event_text": "Dernier c_n entendu, m_c et r_c were going en dehors jouer Ils ne font pas return, et le ice sur a nearby étang is cracked.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "not_skill": [
+        "PROPHET,3",
+        "OMEN,3",
+        "SWIMMER,3"
+      ],
+      "trait": [
+        "daring",
+        "adventurous",
+        "oblivious",
+        "bold",
+        "childish"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "not_skill": [
+        "PROPHET,3",
+        "OMEN,3",
+        "SWIMMER,3"
+      ],
+      "trait": [
+        "daring",
+        "adventurous",
+        "oblivious",
+        "bold",
+        "childish"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "reg_death": "m_c et r_c allé jouer sur le ice a frozen étang, ne... pas knowing il was trop thin.",
+        "lead_death": "fell travers thin ice et drowned"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_sinkhole_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "no_body",
+      "all_lives"
+    ],
+    "frequency": 2,
+    "event_text": "m_c tombé into a sinkhole et was jamais seen encore",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c fell into a sinkhole.",
+        "lead_death": "fell into a sinkhole"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_bury_any1",
+    "location": [
+      "beach",
+      "plains",
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 2,
+    "event_text": "m_c tombé into a hidden burrow et was buried vivant",
+    "m_c": {
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c fell into a hidden burrow.",
+        "lead_death": "{VERB/m_c/were/was} buried vivant dans a hidden burrow"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_bury_any2",
+    "location": [
+      "plains",
+      "forêt",
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 3,
+    "event_text": "m_c was buried vivant quand a burrow collapsed sur {PRONOUN/m_c/object}.",
+    "m_c": {
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was buried vivant quand a burrow collapsed.",
+        "lead_death": "{VERB/m_c/were/was} buried vivant dans a hidden burrow"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_heat_greenleaf1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "tags": [
+      "classic"
+    ],
+    "frequency": 4,
+    "event_text": "m_c est mort dehydration et heat stroke.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort dehydration et heat stroke.",
+        "lead_death": "est mort dehydration et heat stroke"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_freeze_leafbare1",
+    "location": [
+      "mountainous",
+      "forêt",
+      "plains"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 3,
+    "event_text": "m_c froze death pendant a harsh snowstorm.",
+    "m_c": {
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c froze death.",
+        "lead_death": "froze death"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_freeze_leafbare2",
+    "location": [
+      "mountainous",
+      "forêt",
+      "plains"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was trouvé mort et froid dans le neige",
+    "m_c": {
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c froze death.",
+        "lead_death": "froze death"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_drown_leafbare1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was walking sur le ice, quand il cracked et {PRONOUN/m_c/subject} tombé dans",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c froze death après falling travers ice.",
+        "lead_death": "fell travers thin ice et drowned"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_bury_any3",
+    "location": [
+      "plains",
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [
+      "no_body",
+      "all_lives"
+    ],
+    "frequency": 3,
+    "event_text": "m_c was buried vivant dans a cramped lapin burrow par o_c_n guerriers.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c suffocated underground.",
+        "lead_death": "{VERB/m_c/were/was} suffocated underground.",
+        "scar": ""
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_skirmish_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c est mort dans a frontière skirmish against o_c_n.",
+    "m_c": {
+      "status": [
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort dans a frontière skirmish against o_c_n.",
+        "lead_death": "est mort dans a frontière skirmish against o_c_n"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile",
+        "neutral"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_war_any9",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [],
+    "frequency": 2,
+    "event_text": "Blinded par sang dans le midst bataille, r_c fatally mistakes m_c pour a foe.",
+    "m_c": {
+      "status": [
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "trait": [
+        "fierce",
+        "bloodthirsty",
+        "bold",
+        "ambitious",
+        "arrogant",
+        "competitive"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was accidentally tué par r_c dans bataille.",
+        "lead_death": "{VERB/m_c/were/was} accidentally tué par r_c dans bataille",
+        "scar": ""
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "confiance"
+        ],
+        "amount": -15,
+        "mutual": false
+      },
+      {
+        "cats_from": [
+          "some_clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "comfort"
+        ],
+        "amount": -10
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "gen_death_ocsave_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was tué pendant que en essayant de save le guérisseur o_c_n.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef",
+        "guérisseur apprenti",
+        "guérisseur",
+        "médiateur apprenti",
+        "médiateur"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "bold",
+        "charismatic",
+        "confident",
+        "daring",
+        "compatissant",
+        "aimer",
+        "responsable",
+        "thoughtful",
+        "strange"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was tué pendant que en essayant de save o_c_n's guérisseur.",
+        "lead_death": "{VERB/m_c/were/was} tué pendant que en essayant de save o_c_n's guérisseur"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile",
+        "neutral",
+        "allié"
+      ],
+      "changed": 5
+    }
+  },
+  {
+    "event_id": "gen_death_ockill_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was tué par le lieutenant o_c_n.",
+    "m_c": {
+      "status": [
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,3"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was tué par le lieutenant o_c_n.",
+        "lead_death": "{VERB/m_c/were/was} tué par le lieutenant o_c_n"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile",
+        "neutral"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_ocsave_any2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was tué pendant que en essayant de save le lieutenant o_c_n.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef",
+        "guérisseur apprenti",
+        "guérisseur",
+        "médiateur apprenti",
+        "médiateur"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "bold",
+        "charismatic",
+        "confident",
+        "daring",
+        "compatissant",
+        "aimer",
+        "responsable",
+        "thoughtful",
+        "strange"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was tué pendant que en essayant de save o_c_n's lieutenant.",
+        "lead_death": "{VERB/m_c/were/was} tué pendant que en essayant de save o_c_n's lieutenant"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "neutral",
+        "allié"
+      ],
+      "changed": 5
+    }
+  },
+  {
+    "event_id": "gen_death_ockill_any2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was tué par le chef o_c_n.",
+    "m_c": {
+      "status": [
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,3"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was tué par le chef o_c_n.",
+        "lead_death": "{VERB/m_c/were/was} tué par le chef o_c_n"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile",
+        "neutral"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_ocsave_any3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was tué pendant que en essayant de save le chef o_c_n.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef",
+        "guérisseur apprenti",
+        "guérisseur",
+        "médiateur apprenti",
+        "médiateur"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "bold",
+        "charismatic",
+        "confident",
+        "daring",
+        "compatissant",
+        "aimer",
+        "responsable",
+        "thoughtful",
+        "strange"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was tué pendant que en essayant de save o_c_n's chef.",
+        "lead_death": "{VERB/m_c/were/was} tué pendant que en essayant de save o_c_n's chef"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "neutral",
+        "allié"
+      ],
+      "changed": 5
+    }
+  },
+  {
+    "event_id": "gen_death_skirmish_any2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c et r_c are tué dans a frontière skirmish against o_c_n.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "reg_death": "Ce chat est mort dans a frontière skirmish against o_c_n.",
+        "lead_death": "{VERB/m_c/were/was} tué dans a frontière skirmish against o_c_n."
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile",
+        "neutral"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_bury_multi1",
+    "location": [
+      "mountainous",
+      "forêt"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent",
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [
+      "all_lives",
+      "no_body"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was buried vivant dans un avalanche.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was buried vivant dans un avalanche.",
+        "lead_death": "{VERB/m_c/were/was} buried vivant dans un avalanche"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_bury_multi2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-verte",
+      "Saison-des-nouvelles-feuilles",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "tags": [
+      "all_lives",
+      "no_body"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was buried vivant dans a landslide.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was buried vivant dans a landslide.",
+        "lead_death": "{VERB/m_c/were/was} buried vivant dans a landslide"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_bury_newleaf1",
+    "location": [
+      "plains",
+      "mountainous"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles"
+    ],
+    "tags": [],
+    "frequency": 2,
+    "event_text": "m_c was buried vivant dans a mudslide.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was buried vivant dans a mudslide.",
+        "lead_death": "{VERB/m_c/were/was} buried vivant dans a mudslide"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_cliff_any1",
+    "location": [
+      "mountainous",
+      "beach",
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 3,
+    "event_text": "m_c slipped éteint a cliff onto le sharp rochers le bottom.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "playful",
+        "childish"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c slipped éteint le edge a cliff.",
+        "lead_death": "slipped éteint le edge a cliff"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_cliff_anylead1",
+    "location": [
+      "mountainous",
+      "forêt",
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 3,
+    "event_text": "m_c slipped éteint a cliff onto le sharp rochers le bottom et ne pouvait pas recover.",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "slipped éteint le edge a cliff"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_anycliff1",
+    "location": [
+      "beach",
+      "mountainous",
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was pushed éteint a cliff onto le sharp rochers le bottom.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "médiateur apprenti",
+        "guérisseur apprenti",
+        "guerrier",
+        "guérisseur",
+        "médiateur",
+        "lieutenant"
+      ],
+      "not_skill": [
+        "PROPHET,3",
+        "OMEN,3",
+        "FIGHTER,3"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "status": [
+        "apprenti",
+        "médiateur apprenti",
+        "guérisseur apprenti",
+        "guerrier",
+        "guérisseur",
+        "médiateur",
+        "lieutenant"
+      ],
+      "skill": [
+        "CLEVER,2",
+        "HUNTER,3"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was pushed éteint a cliff par r_c."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "confiance",
+          "comfort"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_war_any5",
+    "location": [
+      "mountainous",
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [],
+    "frequency": 2,
+    "event_text": "m_c was tué par a falling boulder ce o_c_n guerriers pushed a cliff au-dessus de {PRONOUN/m_c/object}.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was crushed par a falling boulder.",
+        "lead_death": "{VERB/m_c/were/was} crushed par a falling boulder",
+        "scar": ""
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_hawk_any1",
+    "location": [
+      "forest:camp1_camp4",
+      "plains:camp1_camp3",
+      "mountainous:camp1_camp4",
+      "beach:camp1_camp3"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "no_body"
+    ],
+    "frequency": 2,
+    "event_text": "r_c yowled a warning as {PRONOUN/r_c/subject} vu a circling shadow, correct au-dessus de m_c. r_c ne pouvait pas obtenir là avant m_c was carried haut into le ciel",
+    "m_c": {
+      "age": [
+        "kitten",
+        "adolescent"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant"
+      ],
+      "not_skill": [
+        "RUNNER,2"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was grabbed par a faucon, jamais be seen encore"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_hawk_any2",
+    "location": [
+      "forest:camp1_camp4",
+      "plains:camp1_camp3",
+      "mountainous:camp1_camp4",
+      "beach:camp1_camp3"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 2,
+    "event_text": "m_c was tué défense r_c a faucon.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "bold",
+        "bloodthirsty",
+        "ambitious",
+        "daring",
+        "confident",
+        "fierce",
+        "loyal",
+        "aimer",
+        "responsable",
+        "righteous",
+        "vengeful"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "kitten",
+        "adolescent"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort défense r_c a hawk",
+        "lead_death": "defended r_c a hawk"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "confiance",
+          "respect"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_eagle_anylead3",
+    "location": [
+      "forest:camp1_camp4",
+      "plains:camp1_camp3",
+      "mountainous:camp1_camp4",
+      "beach:camp1_camp3"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "no_body"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was carried éteint par un aigle, jamais be seen encore",
+    "m_c": {
+      "age": [
+        "kitten",
+        "adolescent"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was carried loin par un eagle."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_river_multiriver2",
+    "location": [
+      "forêt",
+      "mountainous",
+      "plains",
+      "wetlands"
+    ],
+    "season": [
+      "Saison-verte",
+      "Saison-des-nouvelles-feuilles",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "tags": [
+      "all_lives",
+      "no_body"
+    ],
+    "frequency": 3,
+    "event_text": "m_c tombé into a rivière et was swept loin par le current, jamais be seen encore",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was swept loin par le rivière.",
+        "lead_death": "{VERB/m_c/were/was} swept loin par le rivière"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_hawk_any2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "no_body"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was taken par a faucon, jamais be seen encore",
+    "m_c": {
+      "age": [
+        "kitten",
+        "adolescent"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was taken par a hawk."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_weak_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 3,
+    "event_text": "m_c grew faible as le days passed et maintenant walks le étoiles de Silverpelt.",
+    "m_c": {
+      "age": [
+        "kitten"
+      ],
+      "status": [
+        "kitten"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c failed thrive."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_drown_multi2",
+    "location": [
+      "plains",
+      "forêt",
+      "mountainous"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent",
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c tombé into a rivière et drowned.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "not_skill": [
+        "SWIMMER,2"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c tombé into le rivière et drowned.",
+        "lead_death": "tombé into le rivière et drowned"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_drown_multi2_murder",
+    "location": [
+      "plains",
+      "forêt",
+      "mountainous"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent",
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 3,
+    "event_text": "m_c tombé into a rivière et drowned.",
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "not_skill": [
+        "SWIMMER,2"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was thrown into a rivière par r_c et drowned.",
+        "lead_death": "thrown into a rivière par r_c et drowned"
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "hidden_murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ],
+    "exclude_involved": [
+      "r_c"
+    ]
+  },
+  {
+    "event_id": "gen_death_sneak_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was tué quand {PRONOUN/m_c/subject} snuck en dehors camp",
+    "m_c": {
+      "age": [
+        "kitten"
+      ],
+      "status": [
+        "kitten"
+      ],
+      "trait": [
+        "troublesome",
+        "daring",
+        "impulsive",
+        "attention-seeker"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort quand {PRONOUN/m_c/subject} snuck en dehors camp"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_poison_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 2,
+    "event_text": "m_c est mort après getting into le herbe réserves et accidentally manger deathberries.",
+    "m_c": {
+      "age": [
+        "kitten"
+      ],
+      "status": [
+        "kitten"
+      ],
+      "trait": [
+        "troublesome",
+        "impulsive",
+        "attention-seeker"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort quand {PRONOUN/m_c/subject} a obtenu into le herbe réserves et mangé deathberries."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_snake_any3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 3,
+    "event_text": "m_c was tué dans {PRONOUN/m_c/poss} dormir par a serpent ce avait snuck into camp",
+    "m_c": {
+      "age": [
+        "kitten"
+      ],
+      "status": [
+        "kitten"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was killed par a snake."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_kittencough_multi1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent",
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [
+      "classic"
+    ],
+    "frequency": 4,
+    "event_text": "m_c est mort kittencough.",
+    "m_c": {
+      "age": [
+        "kitten"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort kittencough."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_kittencough_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "classic"
+    ],
+    "frequency": 4,
+    "event_text": "r_c et m_c die a bout kittencough.",
+    "m_c": {
+      "age": [
+        "kitten"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "kitten"
+      ],
+      "status": [
+        "kitten"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "reg_death": "Ce chat est mort kittencough."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_greencough_any2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "classic"
+    ],
+    "frequency": 4,
+    "event_text": "Greencough reaches le nursery. r_c et m_c die.",
+    "m_c": {
+      "age": [
+        "kitten"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "kitten"
+      ],
+      "status": [
+        "kitten"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "reg_death": "Ce chat est mort greencough."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_anykit1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "r_c invited m_c private bataille formation Quand m_c slipped et hit {PRONOUN/m_c/poss} tête, {PRONOUN/m_c/subject} jamais réveillé dos haut",
+    "m_c": {
+      "age": [
+        "kitten"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "skill": [
+        "FIGHTER,1"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was tué dans bataille formation avec r_c."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "confiance",
+          "comfort"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_anykit2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "r_c suggested m_c essayer quelques shiny red berries. m_c's excitement faded avec {PRONOUN/m_c/poss} vie",
+    "m_c": {
+      "age": [
+        "kitten"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c mangé deathberries et succumbed le poison"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "confiance",
+          "comfort"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_multikit1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-verte",
+      "Saison-des-nouvelles-feuilles",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c sneaked en dehors camp et misjudged le jump across a ruisseau. r_c watched sans concern as {PRONOUN/m_c/subject} disappeared sous le eau",
+    "m_c": {
+      "age": [
+        "kitten"
+      ],
+      "trait": [
+        "daring",
+        "troublesome",
+        "attention-seeker",
+        "impulsive"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c drowned dans a ruisseau pendant que r_c watched."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "confiance",
+          "comfort"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_ockill_anymed1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "o_c_n guerriers broke into le camp et tué m_c après damaging le herbe réserves.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "guérisseur"
+      ],
+      "not_skill": [
+        "FIGHTER,2",
+        "OMEN,3",
+        "PROPHET,3"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was tué quand o_c_n guerriers broke into camp",
+        "scar": "",
+        "lead_death": ""
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    },
+    "supplies": [
+      {
+        "type": "all_herb",
+        "trigger": [
+          "toujours"
+        ],
+        "adjust": "reduce_half"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_ockill_anymed2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "o_c_n guerriers broke into le camp et tué m_c après damaging le stockpiled proie.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "not_skill": [
+        "FIGHTER,2",
+        "OMEN,3",
+        "PROPHET,3"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was tué quand o_c_n guerriers broke into camp",
+        "lead_death": "quand o_c_n guerrier broke into camp"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    },
+    "supplies": [
+      {
+        "type": "freshkill",
+        "trigger": [
+          "toujours"
+        ],
+        "adjust": "reduce_half"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_ockill_anymed3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was tué par a o_c_n guerrier pendant que pulling un blessé r_c loin bataille.",
+    "m_c": {
+      "status": [
+        "guérisseur apprenti",
+        "guérisseur",
+        "apprenti"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "compatissant",
+        "calm",
+        "bold",
+        "ambitious",
+        "daring",
+        "fierce",
+        "aimer",
+        "loyal",
+        "responsable",
+        "thoughtful"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was tué par a o_c_n guerrier pendant que en essayant de aid un blessé Clanmate.",
+        "scar": "",
+        "lead_death": ""
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "confiance",
+          "respect"
+        ],
+        "amount": 15,
+        "mutual": false
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -4
+    }
+  },
+  {
+    "event_id": "gen_death_greencough_leafbaremed1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [
+      "classic"
+    ],
+    "frequency": 4,
+    "event_text": "m_c attrapé greencough pendant que caring pour {PRONOUN/m_c/poss} patients et ne pouvait pas manage combat il éteint",
+    "m_c": {
+      "status": [
+        "guérisseur"
+      ],
+      "trait": [
+        "compatissant",
+        "calm",
+        "bold",
+        "ambitious",
+        "fierce",
+        "aimer",
+        "loyal",
+        "responsable",
+        "thoughtful"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort greencough."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_wander_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c wandered en dehors into le territoire et was later trouvé mort",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort pendant que wandering le territoire.",
+        "lead_death": "est mort pendant que wandering le territoire"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_wander_any1_murder",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 2,
+    "event_text": "m_c wandered en dehors into le territoire et was later trouvé mort",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was lead en dehors into le territoire et tué par r_c.",
+        "lead_death": "were lead loin camp par r_c et tué"
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "hidden_murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "adolescent",
+              "jeune adult",
+              "adult",
+              "senior adult",
+              "senior"
+            ]
+          }
+        }
+      }
+    ],
+    "exclude_involved": [
+      "r_c"
+    ]
+  },
+  {
+    "event_id": "gen_death_fox_any2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was having a peaceful stroll outside camp quand {PRONOUN/m_c/subject} {VERB/m_c/were/was} attaqué et tué par a renard.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was killed par a fox.",
+        "lead_death": "{VERB/m_c/were/was} tué par a renard"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_badger_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was having a peaceful stroll outside camp quand {PRONOUN/m_c/subject} {VERB/m_c/were/was} attaqué et tué par a blaireau.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was killed par a badger.",
+        "lead_death": "{VERB/m_c/were/was} tué par a blaireau"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_dog_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was having a peaceful stroll outside camp quand {PRONOUN/m_c/subject} {VERB/m_c/were/was} attaqué et tué par a chien.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was killed par a dog.",
+        "lead_death": "{VERB/m_c/were/was} tué par a chien"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_whitecough_leafbare1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [
+      "classic"
+    ],
+    "frequency": 4,
+    "event_text": "m_c, déjà feeling faible, ne pouvait pas faire il travers a case whitecough.",
+    "m_c": {
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort whitecough.",
+        "lead_death": "est mort whitecough"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_illness_leafbare1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [
+      "classic"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was trop faible recover un maladie et passed loin",
+    "m_c": {
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c succumbed maladie",
+        "lead_death": "succumbed maladie"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_greencough_leafbare2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [
+      "classic"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was taken quickly par a case greencough.",
+    "m_c": {
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort greencough.",
+        "lead_death": "est mort greencough"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_stress_anywar1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c suffered a heart attaque due le stress le ongoing guerre.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adult",
+        "senior adult"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort a heart attaque due stress.",
+        "lead_death": "est mort a heart attaque due stress",
+        "scar": ""
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_lightning_multilead1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-verte",
+      "Saison-des-nouvelles-feuilles",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "Lightning struck dans camp killing m_c.",
+    "m_c": {
+      "age": [
+        "kitten",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort quand {PRONOUN/m_c/subject} {VERB/m_c/were/was} struck par lightning.",
+        "lead_death": "{VERB/m_c/were/was} struck par lightning"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_flood_multilead1",
+    "location": [
+      "forêt",
+      "mountainous",
+      "plains",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "Saison-verte",
+      "Saison-des-nouvelles-feuilles"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was swept loin par a inondation.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was swept loin par a inondation.",
+        "lead_death": "{VERB/m_c/were/was} swept loin par a inondation"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_tree_any1",
+    "location": [
+      "beach",
+      "forêt",
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c tombé le top branches a arbre.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c fell a tall arbre",
+        "lead_death": "fell a tall arbre"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_dog_any2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c est mort dans a combat avec a chien.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was mauled par a dog.",
+        "lead_death": "{VERB/m_c/were/was} mauled par a chien"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_badger_anyfight1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c est mort dans a combat avec a blaireau.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was killed par a badger.",
+        "lead_death": "{VERB/m_c/were/was} tué par a blaireau"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_rogue_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c est mort dans a combat avec a rogue.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was tué dans a combat avec a rogue.",
+        "lead_death": "fought a rogue"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_spider_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was bitten par a venomous spider.",
+    "m_c": {
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was bitten par a venomous spider.",
+        "lead_death": "{VERB/m_c/were/was} bitten par a venomous spider"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_badprey_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c ate tainted gibier bon et est mort.",
+    "m_c": {
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort après manger tainted gibier bon.",
+        "lead_death": "ate tainted gibier bon"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_warned_anylead1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c échoué interpret a warning sign de clan des Étoiles et ne pouvait pas foresee le circumstances de {PRONOUN/m_c/poss} death.",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "not_skill": [
+        "CLEVER,2",
+        "STAR,2"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "échoué interpret a warning de clan des Étoiles"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_dog_anylead1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was tué défense r_c a chien.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "bold",
+        "bloodthirsty",
+        "ambitious",
+        "daring",
+        "confident",
+        "fierce",
+        "loyal",
+        "aimer",
+        "responsable",
+        "righteous",
+        "vengeful"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort défense r_c a dog",
+        "lead_death": "defended r_c a dog"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_badger_anylead2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was tué défense r_c a blaireau.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "not_skill": [
+        "FIGHTER,3"
+      ],
+      "trait": [
+        "bold",
+        "bloodthirsty",
+        "ambitious",
+        "daring",
+        "confident",
+        "fierce",
+        "loyal",
+        "aimer",
+        "responsable",
+        "righteous",
+        "vengeful"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort défense r_c a badger.",
+        "lead_death": "defended r_c a badger"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_fox_anylead2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was tué défense r_c a renard.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "bold",
+        "bloodthirsty",
+        "ambitious",
+        "daring",
+        "confident",
+        "fierce",
+        "loyal",
+        "aimer",
+        "responsable",
+        "righteous",
+        "vengeful"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "reg_death": "m_c est mort défense r_c a fox.",
+        "lead_death": "defended r_c a fox"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_drown_anylead1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c est mort pendant que saving r_c drowning.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "trait": [
+        "bold",
+        "compatissant",
+        "ambitious",
+        "daring",
+        "confident",
+        "fierce",
+        "loyal",
+        "aimer",
+        "responsable"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort saving r_c drowning.",
+        "lead_death": "saved r_c drowning"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_monster_anylead1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c sauvé r_c a monster mais was courir au-dessus dans le process.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "trait": [
+        "bold",
+        "ambitious",
+        "compatissant",
+        "daring",
+        "confident",
+        "fierce",
+        "loyal",
+        "aimer",
+        "responsable"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort saving r_c a monster.",
+        "lead_death": "saved r_c a monster"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_snake_anylead2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c sauvé r_c a serpent et was bitten dans le process. Le venom tué {PRONOUN/m_c/object}.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "trait": [
+        "bold",
+        "ambitious",
+        "compatissant",
+        "daring",
+        "confident",
+        "fierce",
+        "loyal",
+        "aimer",
+        "responsable",
+        "righteous",
+        "vengeful"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort saving r_c a snake.",
+        "lead_death": "saved r_c a snake"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_ockill_anylead1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was tué défense le chatons pendant a o_c_n raid.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "not_skill": [
+        "FIGHTER,3"
+      ],
+      "trait": [
+        "bold",
+        "bloodthirsty",
+        "ambitious",
+        "compatissant",
+        "daring",
+        "confident",
+        "fierce",
+        "loyal",
+        "aimer",
+        "responsable",
+        "righteous",
+        "vengeful"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort défense le chatons o_c_n guerriers",
+        "lead_death": "défendu le chatons o_c_n guerriers",
+        "scar": ""
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -5
+    }
+  },
+  {
+    "event_id": "gen_death_ockill_anylead2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was tué défense r_c o_c_n guerriers.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "relationship_status": [],
+      "not_skill": [
+        "FIGHTER,3"
+      ],
+      "trait": [
+        "bold",
+        "bloodthirsty",
+        "ambitious",
+        "compatissant",
+        "daring",
+        "confident",
+        "fierce",
+        "loyal",
+        "aimer",
+        "responsable",
+        "righteous",
+        "vengeful"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "apprenti",
+        "guerrier",
+        "guérisseur apprenti",
+        "guérisseur",
+        "lieutenant"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort défense r_c o_c_n guerriers.",
+        "lead_death": "defended r_c o_c_n guerriers"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 15
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile",
+        "neutral"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_ockill_anylead3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was tué par un apprenti o_c_n.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "not_skill": [
+        "FIGHTER,1"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was killed par a o_c_n apprenti.",
+        "lead_death": "fought un apprenti o_c_n"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile",
+        "neutral"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_ocsave_anylead1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c est mort en essayant de save a o_c_n apprenti.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "bold",
+        "compatissant",
+        "confident",
+        "daring",
+        "fierce",
+        "aimer",
+        "responsable",
+        "strange",
+        "wise"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort en essayant de save un apprenti o_c_n.",
+        "lead_death": "saved un apprenti o_c_n"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "neutral",
+        "allié"
+      ],
+      "changed": 5
+    }
+  },
+  {
+    "event_id": "gen_death_age_anylead1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "old_age"
+    ],
+    "tags": [
+      "some_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c perdu quelques vies à {PRONOUN/m_c/poss} vieux age.",
+    "m_c": {
+      "age": [
+        "senior"
+      ],
+      "status": [
+        "chef"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "succumbed vieux age"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_age_anylead2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "old_age"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c has perdu tout de {PRONOUN/m_c/poss} remaining vies vieux age.",
+    "m_c": {
+      "age": [
+        "senior"
+      ],
+      "status": [
+        "chef"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "succumbed vieux age"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_rogue_anylead2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was brutally attaqué par a rogue, et perdu tout de {PRONOUN/m_c/poss} vies.",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "{VERB/m_c/were/was} brutally attaqué par a rogue"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_dog_anylead2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was mauled par dogs et perdu tout de {PRONOUN/m_c/poss} vies.",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "{VERB/m_c/were/was} mauled par dogs"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_fire_anylead1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "all_lives",
+      "no_body"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was burnt vivant pendant que en essayant de save {PRONOUN/m_c/poss} Clanmates a feu.",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "trait": [
+        "bold",
+        "ambitious",
+        "compatissant",
+        "daring",
+        "confident",
+        "fierce",
+        "loyal",
+        "aimer",
+        "responsable"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "{VERB/m_c/were/was} tué dans a feu en essayant de save {PRONOUN/m_c/poss} Clanmates"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_ockill_anylead7",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was brutally murdered par a guerrier o_c_n, qui cruelly pris tout {PRONOUN/m_c/poss} vies.",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "{VERB/m_c/were/was} brutally murdered par a guerrier o_c_n"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_ockill_anylead8",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was brutally murdered par le chef o_c_n, qui cruelly pris tout {PRONOUN/m_c/poss} vies.",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,3"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "{VERB/m_c/were/was} brutally murdered par le chef o_c_n"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_ockill_anylead9",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was brutally murdered par le lieutenant o_c_n, qui cruelly pris tout {PRONOUN/m_c/poss} vies.",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "{VERB/m_c/were/was} brutally murdered par le lieutenant o_c_n"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_greencough_multilead2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent",
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [
+      "classic",
+      "some_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c attrapé greencough et est mort plus que once, despite le efforts de clan des Étoiles.",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "contracted greencough"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_whitecough_multilead2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent",
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [
+      "classic",
+      "some_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c attrapé whitecough et est mort plus que once, despite le efforts de clan des Étoiles.",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "contracted whitecough"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_yellowcough_multilead2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent",
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [
+      "classic",
+      "some_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c attrapé yellowcough et est mort plus que once, despite le efforts de clan des Étoiles.",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "contracted yellowcough"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_age_anylead3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "old_age"
+    ],
+    "tags": [
+      "some_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c perdu vies vieux age, {PRONOUN/m_c/poss} corps slowly becoming plus et plus frail.",
+    "m_c": {
+      "age": [
+        "senior"
+      ],
+      "status": [
+        "chef"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "est mort vieux age"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_age_anylead4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "old_age"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c collapsed dans le midst camp losing {PRONOUN/m_c/poss} remaining vies vieux age.",
+    "m_c": {
+      "age": [
+        "senior"
+      ],
+      "status": [
+        "chef"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "est mort vieux age"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_age_anylead5",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "old_age"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "One jour, le lieutenant trouvé m_c mort dans le chef's tanière, a vie perdu vieux age.",
+    "m_c": {
+      "age": [
+        "senior"
+      ],
+      "status": [
+        "chef"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "est mort vieux age"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_age_anylead6",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "old_age"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 4,
+    "event_text": "One jour, m_c is trouvé mort dans le chef's tanière, jamais rise encore",
+    "m_c": {
+      "age": [
+        "senior"
+      ],
+      "status": [
+        "chef"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "est mort vieux age"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_age_anylead7",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "old_age"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c's remaining vies were taken par vieux age.",
+    "m_c": {
+      "age": [
+        "senior"
+      ],
+      "status": [
+        "chef"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "est mort vieux age"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_anymonster1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [
+      "low_lives"
+    ],
+    "frequency": 3,
+    "event_text": "m_c was pushed sous a monster par r_c.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef",
+        "guérisseur apprenti",
+        "guérisseur",
+        "médiateur apprenti",
+        "médiateur"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef",
+        "guérisseur apprenti",
+        "guérisseur",
+        "médiateur apprenti",
+        "médiateur"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was pushed sous a monster par r_c.",
+        "lead_death": "{VERB/m_c/were/was} pushed sous a monster par r_c"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_anylead2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was murdered par r_c dans froid sang dans order prendre {PRONOUN/m_c/poss} lieu",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "status": [
+        "lieutenant"
+      ],
+      "skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "vengeful",
+        "ambitious",
+        "bloodthirsty",
+        "righteous",
+        "fierce",
+        "froid",
+        "sneaky"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "{VERB/m_c/were/was} murdered par r_c"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_anylead3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [
+      "some_lives",
+      "mid_lives"
+    ],
+    "frequency": 4,
+    "event_text": "r_c attempted murder m_c, mais miscalculated comment beaucoup vies {PRONOUN/m_c/subject} avait m_c retaliated avec a killing blow.",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "skill": [
+        "FIGHTER,2"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "status": [
+        "lieutenant"
+      ],
+      "not_skill": [
+        "CLEVER,2",
+        "CLEVER,3"
+      ],
+      "trait": [
+        "vengeful",
+        "ambitious",
+        "bloodthirsty",
+        "righteous",
+        "fierce",
+        "froid",
+        "sneaky"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "{VERB/m_c/were/was} murdered par r_c dans un attempt usurp {PRONOUN/m_c/poss} position"
+      },
+      {
+        "cats": [
+          "r_c"
+        ],
+        "reg_death": "m_c was tué par r_c dans self-defense."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "confiance",
+          "respect"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_anylead4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [
+      "all_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c were ambushed par a pack dogs, mais r_c was nowhere be trouvé quand m_c a regardé pour help.",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,3"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "{VERB/m_c/were/was} indirectly murdered par r_c dans a fatal chien attaque"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "confiance",
+          "respect"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_murder_anyleader4",
+    "location": [
+      "beach",
+      "forêt",
+      "mountainous",
+      "wetlands",
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [
+      "clan:chaton",
+      "lives_remain",
+      "kit_manipulated"
+    ],
+    "frequency": 4,
+    "event_text": "m_c perdu a vie pendant que saving a chaton drowning. Le chaton semblait wary r_c afterwards, mais non one notices.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "chef"
+      ],
+      "trait": [
+        "ambitious",
+        "bold",
+        "compatissant",
+        "confident",
+        "daring",
+        "fierce",
+        "aimer",
+        "loyal",
+        "responsable",
+        "righteous",
+        "thoughtful",
+        "vengeful"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "skill": [
+        "CLEVER,2",
+        "SPEAKER,2"
+      ],
+      "trait": [
+        "ambitious",
+        "prudent",
+        "calm",
+        "froid",
+        "confident",
+        "daring",
+        "shameless",
+        "sneaky",
+        "strange",
+        "vengeful",
+        "wise"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "sauvé a drowning chaton ce was set haut par r_c"
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_curious_anylead1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "some_lives"
+    ],
+    "frequency": 4,
+    "event_text": "m_c snuck en dehors camp investigate {PRONOUN/m_c/poss} origins. {PRONOUN/m_c/subject/CAP} revenu dans le matin, haggard et haunted.",
+    "m_c": {
+      "age": [
+        "jeune adult"
+      ],
+      "status": [
+        "chef"
+      ],
+      "backstory": [
+        "abandoned1",
+        "abandoned2",
+        "abandoned3"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "est devenu a bit trop curious"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_ockill_anylead10",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "lives_remain"
+    ],
+    "frequency": 4,
+    "event_text": "o_c_n attempted break into le camp m_c est mort défense le nursery. r_c remained hidden beneath {PRONOUN/m_c/poss} corps as clan des Étoiles apporté m_c dos vie",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "chef"
+      ],
+      "trait": [
+        "vengeful",
+        "bloodthirsty",
+        "aimer",
+        "bold",
+        "confident",
+        "daring",
+        "faithful",
+        "fierce",
+        "loyal",
+        "responsable",
+        "righteous"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "newborn",
+        "kitten"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "defended r_c o_c_n guerriers"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_train_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c est mort dans a formation accident.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort dans a formation accident."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_train_any1_murder",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c est mort dans a formation accident.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was murdered par r_c dans a formation accident.\""
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_ockill_anyapp1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was tué par o_c_n guerriers quand {PRONOUN/m_c/subject} accidentally wandered au-dessus le frontière.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "médiateur apprenti",
+        "guérisseur apprenti"
+      ],
+      "trait": [
+        "nervous",
+        "strange",
+        "childish",
+        "troublesome",
+        "lonesome"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was tué par o_c_n guerriers après accidentally trespassing."
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile",
+        "neutral"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_ockill_anyapp2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was tué par o_c_n guerriers après deliberately crossing le frontière.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "trait": [
+        "daring",
+        "bold",
+        "confident",
+        "playful",
+        "fierce",
+        "ambitious",
+        "bloodthirsty",
+        "fierce",
+        "shameless",
+        "troublesome",
+        "vengeful",
+        "strange",
+        "sneaky"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was tué par o_c_n guerriers après deliberately trespassing."
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile",
+        "neutral"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_death_murder_anyapp1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c est mort pendant bataille formation avec r_c. {PRONOUN/r_c/subject/CAP} exclaimed ce il was tout un accident.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult"
+      ],
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "FIGHTER,1"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was tué dans bataille formation avec r_c."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer"
+        ],
+        "amount": -15
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_freeze_leafbarekit1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c disappeared le nursery et was later trouvé mort ne... pas far camp",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "trait": [
+        "daring",
+        "impulsive",
+        "attention-seeker",
+        "troublesome"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c froze death."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_drown_leafbarekit1",
+    "location": [
+      "forêt",
+      "plains",
+      "mountainous",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was playing sur le ice quand il cracked et {PRONOUN/m_c/subject} tombé dans",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "trait": [
+        "daring",
+        "attention-seeker",
+        "impulsive"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c froze death après falling travers ice."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_predator_anykit1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent",
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [
+      "no_body"
+    ],
+    "frequency": 4,
+    "event_text": "m_c wandered loin camp dans le nuit, jamais be seen encore",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was eaten par a predator."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_predator_anykit2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "no_body"
+    ],
+    "frequency": 4,
+    "event_text": "m_c vanished camp après sneaking en dehors Le search parties trouver rien mais sang",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was eaten par a predator."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_rat_anykit1",
+    "location": [
+      "forêt",
+      "plains",
+      "mountainous",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "m_c was trouvé within a peu renard-lengths camp après sneaking en dehors froid et covered dans mordre-marks. Le odeur rat hung heavy dans le air.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was killed par a rat."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_raccoon_anykit",
+    "location": [
+      "forêt",
+      "plains",
+      "mountainous",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "no_body"
+    ],
+    "frequency": 4,
+    "event_text": "m_c boasted propos comment prêt {PRONOUN/m_c/subject} {VERB/m_c/were/was} pour apprenti-ship. {PRONOUN/m_c/subject/CAP} snuck loin prove il et le clan finds seulement sang et raccoon-odeur dans le matin.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was eaten par a raccoon."
+      }
+    ]
+  },
+  {
+    "event_id": "multi_death_massdeath_flood1",
+    "location": [
+      "forêt",
+      "beach",
+      "plains"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles"
+    ],
+    "sub_type": [
+      "mass_death"
+    ],
+    "tags": [],
+    "frequency": 2,
+    "event_text": "multi_cat drown après le camp becomes flooded.",
+    "history": [
+      {
+        "cats": [
+          "multi_cat"
+        ],
+        "reg_death": "m_c drowned quand le camp flooded.",
+        "lead_death": "drowned pendant a camp inondation"
+      }
+    ]
+  },
+  {
+    "event_id": "multi_death_massdeath_fire1",
+    "location": [
+      "forest:camp1_camp2",
+      "plains:camp1_camp3",
+      "beach:camp1_camp3",
+      "mountainous:camp4"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "sub_type": [
+      "mass_death"
+    ],
+    "tags": [],
+    "frequency": 2,
+    "event_text": "multi_cat are tué Après feu rages travers le camp",
+    "history": [
+      {
+        "cats": [
+          "multi_cat"
+        ],
+        "reg_death": "m_c est mort dans a feu ce raged travers camp",
+        "lead_death": "est mort pendant a feu"
+      }
+    ]
+  },
+  {
+    "event_id": "multi_death_massdeath_rogue1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "mass_death"
+    ],
+    "tags": [],
+    "frequency": 2,
+    "event_text": "multi_cat are tué dans un ambush par a groupe rogues.",
+    "m_c": {
+      "status": [
+        "chef",
+        "lieutenant",
+        "apprenti",
+        "guerrier"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "multi_cat"
+        ],
+        "reg_death": "m_c was killed par a rogue ambush.",
+        "lead_death": "est mort a rogue ambush"
+      }
+    ]
+  },
+  {
+    "event_id": "multi_death_massdeath_badger1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "mass_death"
+    ],
+    "tags": [],
+    "frequency": 2,
+    "event_text": "multi_cat are tué dans a blaireau attaque",
+    "m_c": {
+      "status": [
+        "chef",
+        "lieutenant",
+        "apprenti",
+        "guerrier"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "multi_cat"
+        ],
+        "reg_death": "m_c was tué dans a blaireau attaque",
+        "lead_death": "est mort a badger"
+      }
+    ]
+  },
+  {
+    "event_id": "multi_death_massdeath_snow1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "sub_type": [
+      "mass_death"
+    ],
+    "tags": [],
+    "frequency": 2,
+    "event_text": "multi_cat freeze pendant a snowstorm.",
+    "history": [
+      {
+        "cats": [
+          "multi_cat"
+        ],
+        "reg_death": "m_c est mort dans a snowstorm.",
+        "lead_death": "froze dans a snowstorm"
+      }
+    ]
+  },
+  {
+    "event_id": "multi_death_massdeath_heat1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "sub_type": [
+      "mass_death"
+    ],
+    "tags": [],
+    "frequency": 2,
+    "event_text": "multi_cat die après le eau dries haut a sécheresse.",
+    "history": [
+      {
+        "cats": [
+          "multi_cat"
+        ],
+        "reg_death": "m_c est mort a sécheresse.",
+        "lead_death": "est mort pendant a sécheresse"
+      }
+    ]
+  },
+  {
+    "event_id": "multi_death_massdeath_greencough1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "mass_death"
+    ],
+    "tags": [
+      "classic"
+    ],
+    "frequency": 2,
+    "event_text": "multi_cat die a greencough outbreak.",
+    "history": [
+      {
+        "cats": [
+          "multi_cat"
+        ],
+        "reg_death": "m_c est mort greencough.",
+        "lead_death": "est mort greencough"
+      }
+    ]
+  },
+  {
+    "event_id": "multi_death_massdeath_starvation1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "sub_type": [
+      "mass_death"
+    ],
+    "tags": [
+      "classic"
+    ],
+    "frequency": 2,
+    "event_text": "multi_cat starve quand non proie peut be a trouvé",
+    "history": [
+      {
+        "cats": [
+          "multi_cat"
+        ],
+        "reg_death": "m_c starved.",
+        "lead_death": "starved"
+      }
+    ]
+  },
+  {
+    "event_id": "multi_death_massdeath_tainted1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "mass_death"
+    ],
+    "tags": [
+      "classic"
+    ],
+    "frequency": 2,
+    "event_text": "multi_cat manger tainted gibier bon et die.",
+    "history": [
+      {
+        "cats": [
+          "multi_cat"
+        ],
+        "reg_death": "m_c est mort tainted gibier bon.",
+        "lead_death": "est mort tainted gibier bon"
+      }
+    ]
+  },
+  {
+    "event_id": "multi_death_massdeath_twoleg1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "mass_death"
+    ],
+    "tags": [
+      "a perdu"
+    ],
+    "frequency": 2,
+    "event_text": "multi_cat are taken loin par Twolegs.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "adult",
+        "jeune adult",
+        "senior adult"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_death_freshkill_anyfox1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was tué quand a renard suivi gibier bon odeur into camp Ne... pas even le gibier bon pile was parti untouched.",
+    "m_c": {
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was tué par a renard ce snuck into camp",
+        "lead_death": "{VERB/m_c/were/was} tué par a renard ce snuck into camp"
+      }
+    ],
+    "supplies": [
+      {
+        "type": "freshkill",
+        "trigger": [
+          "excess"
+        ],
+        "adjust": "reduce_half"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_freshkill_anyrat1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c trouvé a horde rats lured par le gibier bon pile. r_c aidé {PRONOUN/m_c/object} combat, mais m_c a fait ne... pas survive.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "r_c"
+        ],
+        "injuries": [
+          "rat_bite"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "scar": "{VERB/m_c/were/was} blessé pendant que défense le gibier bon pile rats.",
+        "reg_death": "m_c was tué par rats pendant que défense le gibier bon pile.",
+        "lead_death": "{VERB/m_c/were/was} tué par rats pendant que défense le gibier bon pile"
+      }
+    ],
+    "supplies": [
+      {
+        "type": "freshkill",
+        "trigger": [
+          "excess"
+        ],
+        "adjust": "reduce_eighth"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_warmurder1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre",
+      "murder"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "r_c claimed le haze bataille et sang lust were le reason {PRONOUN/r_c/subject} tué m_c.",
+    "m_c": {
+      "status": [
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "status": [
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "skill": [
+        "FIGHTER,2"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort après r_c tué {PRONOUN/m_c/object} pendant a bataille avec o_c_n.",
+        "lead_death": "est mort après r_c tué {PRONOUN/m_c/object} pendant a bataille avec o_c_n"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": false,
+        "values": [
+          "aimer"
+        ],
+        "amount": -10
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": 0
+    },
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_warmurder2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre",
+      "murder"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "r_c s'est tenu debout dos et watched as le o_c_n lieutenant tué m_c.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort quand le o_c_n lieutenant tué {PRONOUN/m_c/object} dans bataille, r_c allowed {PRONOUN/m_c/poss} death arriver",
+        "lead_death": "est mort quand le o_c_n lieutenant attaqué {PRONOUN/m_c/object} et r_c pris non action"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -1
+    },
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_trapmurder1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [
+      "all_lives",
+      "low_lives"
+    ],
+    "frequency": 4,
+    "event_text": "r_c watched as m_c struggled dans a Twoleg trap, waiting till {PRONOUN/m_c/subject} stopped moving avant leaving le area.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "trait": [
+        "sneaky",
+        "lonesome",
+        "froid",
+        "strict",
+        "prudent",
+        "cunning"
+      ],
+      "skill": [
+        "CLEVER,1",
+        "INSIGHTFUL,2"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort quand r_c lured {PRONOUN/m_c/object} into a Twoleg trap.",
+        "lead_death": "{VERB/m_c/were/was} lured par r_c into a Twoleg trap"
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_angrymurder1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [
+      "all_lives",
+      "low_lives"
+    ],
+    "frequency": 4,
+    "event_text": "r_c hissed {PRONOUN/r_c/poss} grievances into m_c's oreille as {PRONOUN/r_c/subject} tué {PRONOUN/m_c/object}.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "trait": [
+        "vengeful",
+        "arrogant",
+        "rebellious",
+        "troublesome",
+        "fierce"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was murdered par r_c.",
+        "lead_death": "{VERB/m_c/were/was} murdered par r_c"
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_starclanmurder1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder"
+    ],
+    "tags": [
+      "lives_remain"
+    ],
+    "frequency": 4,
+    "event_text": "A warning de clan des Étoiles donné m_c enough connaissance survive r_c's attaque r_c pourrait ne... pas say le même",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "skill": [
+        "OMEN,1",
+        "DREAM,1",
+        "PROPHET,1",
+        "GHOST,2",
+        "STAR,1"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "lead_death": "{VERB/m_c/were/was} murdered par r_c"
+      },
+      {
+        "cats": [
+          "r_c"
+        ],
+        "reg_death": "r_c est mort après launching a échoué assassination attempt sur le clan's chef."
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "misc",
+        "pool": {
+          "sub_type": [
+            "murder_reveal"
+          ]
+        },
+        "moon_delay": [
+          1,
+          24
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "mur_c": "m_c",
+          "r_c": {
+            "age": [
+              "n'importe"
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

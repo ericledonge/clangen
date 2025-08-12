@@ -1,0 +1,32 @@
+{
+  "fr": {
+    "help_tooltip": "Votre clan attrapera une certaine quantité proies chaque saut temps, mais les patrouilles chasse réussies sont la source la plus importante gibier bon. Vous pouvez voir ce qui a été consommé et attrapé dans le Journal ci-dessous ! Le gibier bon ne peut pas être stocké indéfiniment : après quatre lunes, les proies pourriront et seront jetées. Les chats moins de 3 lunes avec un parent (reine) qui s'occupe d'eux n'ont pas besoin nourriture.<br><br>Nourrir le clan est très important par conséquent les chats seront nourris avant tout changement rang. Passez votre souris sur la pile pour voir la quantité actuelle et nécessaire proies pour votre clan !",
+    "feed_all_hungry": "Nourrir tous les affamés",
+    "feed_one": "Nourrir un",
+    "feed_max": "Nourrir au maximum",
+    "nutrition_title": "Aperçu Nutritionnel",
+    "log_title": "Journal la Pile de Gibier bon",
+    "tactic_title": "Tactique d'Alimentation",
+    "cats_tab": "Chats",
+    "log_tab": "Journal",
+    "tactic_tab": "Tactiques",
+    "hungry_tab": "Affamés",
+    "satisfied_tab": "Rassasiés",
+    "nutrition_text": "nutrition : %{nutrition_text}",
+    "cant_work_hunger": "(à cause la faim)",
+    "prey_amount_info": "Jusqu'à %{warrior_amount} guerriers peuvent être nourris avec cette quantité proies.",
+    "prey_amount_none": "La pile gibier bon est vide, le clan a désespérément besoin proies !",
+    "prey_amount_very_low": "La pile gibier bon ne peut même pas nourrir la moitié du clan Des patrouilles chasse devraient être organisées immédiatement.",
+    "prey_amount_low": "Seule la moitié du clan peut être nourrie actuellement. Des patrouilles chasse devraient être organisées.",
+    "prey_amount_average": "Chaque bouche du clan peut être nourrie, mais un peu plus proies ne ferait pas mal.",
+    "prey_amount_high": "La pile gibier bon déborde et le clan peut faire festin !",
+    "prey_amount_very_high": "Le clan des Étoiles a béni le clan avec des proies abondantes et le chef envoie ses remerciements la Toison d'Argent.",
+    "freshkill_pile_tooltip": "<b>Quantité actuelle :</b> %{current_prey_amount}<br><b>Quantité nécessaire :</b> %{needed_amount}",
+    "additional_prey_text": "<b>Ordre statut + quantité nécessaire :</b>",
+    "condition_increase_text": "%{number}. %{status} - %{prey}",
+    "prey_count": {
+      "one": "%{count} pièce",
+      "many": "%{count} pièces"
+    }
+  }
+}

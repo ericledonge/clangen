@@ -1,0 +1,74 @@
+[
+  {
+    "id": "rom_dec_high1",
+    "intensity": "haut",
+    "interactions": [
+      "m_c donné a gift r_c, mais {PRONOUN/r_c/subject} a tourné haut {PRONOUN/r_c/poss} nez le offering.",
+      "m_c a entendu r_c express un ideal {PRONOUN/m_c/subject} cannot agree avec",
+      "m_c a entendu r_c talking badly propos de {PRONOUN/m_c/object}.",
+      "m_c catches r_c staring another chat"
+    ]
+  },
+  {
+    "id": "rom_dec_medium1",
+    "intensity": "medium",
+    "interactions": [
+      "m_c estime aimer r_c n'a pas been paying beaucoup attention à {PRONOUN/m_c/object} lately.",
+      "m_c is upset ce r_c essayé donner {PRONOUN/m_c/object} {PRONOUN/m_c/poss} au moins favorite proie - surely {PRONOUN/r_c/subject} {VERB/r_c/know/knows} quoi {PRONOUN/m_c/subject} {VERB/m_c/like/likes}!",
+      "m_c wishes r_c voudrait stop donner {PRONOUN/m_c/object} gifts, as {PRONOUN/m_c/poss} nid is getting trop plein",
+      "m_c hates le gift r_c a donné {PRONOUN/m_c/object}."
+    ],
+    "relationship_constraint": [
+      "adores"
+    ]
+  },
+  {
+    "id": "rom_dec_medium2",
+    "intensity": "medium",
+    "interactions": [
+      "m_c raconté r_c stop padding après {PRONOUN/m_c/object} aimer a perdu chaton.",
+      "m_c worries ce r_c n'est pas being honest avec leur relationship.",
+      "m_c ne peut pas se tenir debout listening r_c's snoring dans {PRONOUN/r_c/poss} nid.",
+      "m_c essayé flirting avec r_c mais {PRONOUN/r_c/subject} n'ont pas fait have temps pour il et brushed m_c aside."
+    ],
+    "relationship_constraint": [
+      "adores",
+      "dislikes"
+    ]
+  },
+  {
+    "id": "rom_dec_medium3",
+    "intensity": "medium",
+    "interactions": [
+      "m_c is starting have doubts propos de {PRONOUN/m_c/poss} feelings pour r_c.",
+      "m_c a entendu a rumor ce r_c likes someone else.",
+      "m_c worries ce r_c va jamais sentir le même façon {PRONOUN/m_c/subject} {VERB/m_c/do/does}.",
+      "m_c noticed r_c flirting avec someone else.",
+      "m_c a entendu r_c discussing potential compagnons mais {PRONOUN/m_c/poss} nom jamais est venu haut",
+      "m_c thinks {PRONOUN/m_c/poss} rêves pourrait ne... pas venir true avec r_c.",
+      "r_c was seen tossing en dehors a gift m_c a donné {PRONOUN/r_c/object}."
+    ]
+  },
+  {
+    "id": "rom_dec_low3",
+    "intensity": "bas",
+    "interactions": [
+      "m_c estime ignored par r_c.",
+      "m_c n'ont pas fait obtenir le joke r_c was telling.",
+      "m_c et r_c avait a conversation où ils realized ils n'ont pas fait have beaucoup dans common.",
+      "m_c n'ont pas fait realize r_c was flirting avec {PRONOUN/m_c/object}."
+    ]
+  },
+  {
+    "id": "rom_dec_medium4",
+    "intensity": "medium",
+    "interactions": [
+      "m_c avait a disagreement avec r_c au-dessus chatons.",
+      "m_c et r_c avait a disagreement sur comment raise chatons.",
+      "m_c et r_c avait a combat au-dessus si ils voudrait prendre a nouveau compagnon si one eux est mort ou allé missing."
+    ],
+    "relationship_constraint": [
+      "mates"
+    ]
+  }
+]

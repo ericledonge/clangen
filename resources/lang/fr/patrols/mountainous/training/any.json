@@ -1,0 +1,3244 @@
+[
+  {
+    "patrol_id": "mtn_train_session1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "train_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "La patrouille veut hold un(e) formation session pour app1. Ils decide focus sur comment meilleur leap haut un(e) rocky falaise.",
+    "decline_text": "ils/elles decide focus sur patrolling la territoire instead. Formation peut wait pour another jour",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "app1 écoute carefully as p_l explains comment trouver paw tient et prendre advantage le cliff's craggy surface.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "app1 picks haut le instruction quickly et est soon able faire {PRONOUN/app1/poss} façon haut le cliff.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "par le/la end de La patrouille s_c est hopping nimbly crack crag, easily scaling le/la/les falaise walls.",
+        "stat_skill": [
+          "CLIMBER,1"
+        ],
+        "exp": 20,
+        "weight": 20
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 essaie voir le paw tient que p_l pointed en dehors à {PRONOUN/app1/object}, mais le cliff encore seems unscalable dans {PRONOUN/app1/poss} eyes.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "s_c struggles prendre le lesson sérieusement, et finalement le formation session ends tôt avec non real progrès a fait",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "troublesome",
+          "playful"
+        ],
+        "can_have_stat": [
+          "app"
+        ]
+      },
+      {
+        "text": "app1 begins making {PRONOUN/app1/poss} façon haut le cliff, mais a loose paw hold donne façon as soon as {PRONOUN/app1/subject} {VERB/app1/step/steps} sur il Le apprenti tumbles retour bas le cliff, souffrir {PRONOUN/app1/poss} leg dans le process.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "minor_injury"
+            ],
+            "scars": [
+              "RIGHTEAR"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu scarred tumbling éteint a cliff pendant apprenti formation"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_sett1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "mtn_train_sett",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "r_c erre près de un vieux terrier de blaireau dug dans le rocky hillside, seulement freeze. Il y a nouveau/nouvelle odeur ici âcre et aigre.",
+    "decline_text": "sûrement il doit be rien Uneasily, r_c continues sur",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Feeling très seul sur {PRONOUN/r_c/poss} patrouille en solitaire r_c renifle prudemment autour de l'entrée du terrier, mais le odeur change is unmistakable - a nouveau/nouvelle blaireau occupant a a bougé dans. Creeping forward, belly flat dans le terre {PRONOUN/r_c/subject} {VERB/r_c/manage/manages} juste enough un(e) glimpse confirm le blaireau's presence. Heart pounding, r_c sprints au camp warn everyone.",
+        "exp": 30,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "text": "Feeling très seul sur {PRONOUN/r_c/poss} patrouille en solitaire r_c renifle prudemment autour de l'entrée du terrier, mais après quelques instants, réalise que le odeur est relativement faible Un blaireau était ici sans aucun doute mais il ne semble pas avoir élu domicile. ceci/cela va be information importante à rapporter au camp",
+        "exp": 30,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "text": "s_c decides là a be a smarter façon figuring en dehors si a blaireau has a bougé dans - one que doesn't involve sticking {PRONOUN/s_c/poss} tête dans front un(e) predator. {PRONOUN/s_c/subject/CAP} {VERB/s_c/search/searches} le slope autour le sett thoroughly jusqu'à {PRONOUN/s_c/subject} {VERB/s_c/come/comes} upon quelques bon blaireau scat - stinky, horrible, et perfect proof le nouveau/nouvelle occupant le sett.",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "text": "Carefully considering {PRONOUN/r_c/poss} options, r_c decides sur a stakeout, et observe a sûr distance sur le slopes au-dessus de. Quand le blaireau pokes son tête au-dessus de sol crépuscule {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} prepared, et {VERB/r_c/dart/darts} éteint au camp warn everyone avant le predator has blinked le dormir en dehors son eyes.",
+        "exp": 30,
+        "weight": 20,
+        "stat_trait": [
+          "responsable",
+          "thoughtful",
+          "wise",
+          "calm",
+          "prudent",
+          "nervous",
+          "sneaky",
+          "strange"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 15
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Well, le seulement façon savoir is vérification! s_c scrambles dans le den pour a regarder et vient nose nose avec son occupant. It's seulement par le grace de StarClan que {PRONOUN/s_c/subject}{VERB/s_c/'re/'s} able redirect que vitesse et twist autour juste as rapide shedding fur dans clumps comme le blaireau's furious snarling et fizzing suit {PRONOUN/s_c/object} haut le burrow tunnel.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "adventurous",
+          "ambitious",
+          "bloodthirsty",
+          "bold",
+          "confident",
+          "daring",
+          "fierce",
+          "insecure",
+          "playful",
+          "shameless",
+          "troublesome",
+          "vengeful"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "text": "r_c carefully s'approche du/de la burrow figure en dehors si Il y a n'importe quoi nouveau/nouvelle inside. It's si/tellement dark, et il tout sent le même {PRONOUN/r_c/subject/CA{ {VERB/r_c/try/tries} creep juste a petit closer - mais le sol lâche loin steeply beneath {PRONOUN/r_c/poss} paws et {PRONOUN/r_c/subject} {VERB/r_c/lose/loses} {PRONOUN/r_c/poss} footing, skidding correct dans le disturbed blaireau's lethal jaws.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par a badger.",
+          "reg_death": "m_c a perdu leur vie a badger.",
+          "lead_death": "died a badger"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "text": "Pendant que r_c is carefully sniffing le burrow entrance, Il y a a clatter rochers behind {PRONOUN/r_c/object}. It's difficult say who's plus surpris - r_c ou le blaireau. Il chargers pour le sett et r_c bondit en dehors le façon mais son claws catch {PRONOUN/r_c/poss} pelt, et it's a bloodied chat que limps retour dans camp report le whole sorry aventure",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "big_bite_injury"
+            ],
+            "scars": [
+              "ONE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par a badger.",
+          "reg_death": "m_c a perdu leur vie a badger.",
+          "lead_death": "died a badger"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 15
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_sett2",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "mtn_train_sett",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "p_l erre près de un vieux terrier de blaireau dug dans le rocky hillside, seulement freeze. Il y a nouveau/nouvelle odeur ici âcre et aigre.",
+    "decline_text": "sûrement il doit be rien Uneasily, La patrouille continues sur.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Calling le/la/les reste de La patrouille au-dessus le/la/les chats discuss leur suivant bouger si un(e) blaireau un(e) a bougé dans, ils/elles avoir besoin confirm il p_l vient haut avec un(e) plan - pushing loose rochers dans front le/la/les sett's mouth. le/la/les chats va be able reviens demain voir si n'importe quoi un(e) shoved eux/elles en dehors le/la/les façon",
+        "exp": 30,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "La patrouille brainstorms ideas, et le/la/les solution ils/elles hit upon est presque un(e) game - batting pebbles dans le/la/les sett avec as beaucoup force as chaque chat peut muster. p_l gagne le/la/les grand prize, thwacking un(e) pebble bas dans le/la/les sett que causes un(e) explosion outraged fizzing comme le/la/les blaireau inside est grossièrement awakened. Wisely, La patrouille retreats au camp",
+        "exp": 30,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c décide là un(e) be un(e) smarter façon figuring en dehors si un(e) blaireau un(e) a bougé dans, one que doesn't involve sticking {PRONOUN/s_c/poss} tête dans front un(e) predator. {PRONOUN/s_c/subject/CAP} {VERB/s_c/lead/leads} La patrouille sur un(e) search le/la/les pente autour le/la/les sett jusqu'à ils/elles venir upon quelques bon blaireau scat - stinky, horrible, et perfect proof le/la/les nouveau/nouvelle occupant le/la/les sett.",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c",
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Carefully considering leur options, s_c décide set haut un(e) stakeout avec La patrouille. quand le/la/les blaireau pokes son tête au-dessus de le/la/les sol crépuscule ils/elles're prepared, et dans unison everyone turns pour maison le/la/les chats fade dans le/la/les herbe avant le/la/les predator un(e) même blinked le/la/les dormir en dehors son eyes.",
+        "exp": 30,
+        "weight": 20,
+        "stat_trait": [
+          "responsable",
+          "thoughtful",
+          "wise",
+          "calm",
+          "prudent",
+          "nervous",
+          "sneaky",
+          "strange"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c",
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le chats essayer trouver enough rubble barricade le opening le sett, mais la zone is joli bare. Avant ils/elles savoir il ils/elles're fatigué assoiffé et forced return maison avec rien montrer pour il",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Well, le seulement façon savoir is vérification! s_c scrambles dans le den pour a regarder et it's seulement par le grace de StarClan que {PRONOUN/s_c/subject}{VERB/s_c/'re/'s} able redirect que vitesse et twist autour juste as rapide furious fizzing suivi {PRONOUN/s_c/object} haut le burrow tunnel, leaving behind clumps de {PRONOUN/s_c/poss} own fur.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "adventurous",
+          "ambitious",
+          "bloodthirsty",
+          "bold",
+          "confident",
+          "daring",
+          "fierce",
+          "insecure",
+          "playful",
+          "shameless",
+          "troublesome",
+          "vengeful"
+        ]
+      },
+      {
+        "text": "As La patrouille est sniffing autour le/la/les burrow entrance, ils/elles entendre un(e) clatter rochers It's difficult say qui's plus surpris - le/la/les chats ou le/la/les blaireau. là's un(e) confused rush paws et flying fur as La patrouille scatters et le/la/les beast chargers pour le/la/les sett. r_c est battered dans le/la/les process mais everyone obtient maison sûr dans le/la/les end... including le/la/les blaireau.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "big_bite_injury"
+            ],
+            "scars": [
+              "SIDE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "Ce chat was scarred par a badger."
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_stuck1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "mtn_train_stuck",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "r_c est trailing behind La patrouille quand là est un(e) mighty clatter pierres below {PRONOUN/r_c/object}. {PRONOUN/r_c/subject/CAP} {VERB/r_c/look/looks} autour wildly, juste dans temps pour le/la/les monde tip upside-down as le/la/les scree pente beneath {PRONOUN/r_c/object} collapses.",
+    "decline_text": "Thankfully, {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} sur le edge le obstruction, et wriggle {PRONOUN/r_c/poss} façon clear.",
+    "chance_of_success": 20,
+    "success_outcomes": [
+      {
+        "text": "{PRONOUN/r_c/poss/CAP} Clanmates venir running à {PRONOUN/r_c/poss} ychouettes, et r_c est soon freed, shaken mais unharmed. La patrouille settles bas as everyone comforts chaque other.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "p_l",
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l digs travers le loose rochers helping r_c clear eux/elles loin enough pour le other chat scramble libre",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "p_l",
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Sans letting {PRONOUN/s_c/self} panic, s_c carefully assesses le collapsed slope trapping {PRONOUN/s_c/poss} Clanmate. {PRONOUN/s_c/subject/CAP} {VERB/s_c/find/finds} a stable chemin dig {PRONOUN/r_c/object} en dehors au-dessus de, et r_c is recovered, scared mais okay.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Creeping dans as proche as possible s_c purrs r_c, keeping {PRONOUN/r_c/object} calm as La patrouille carefully digs bas à {PRONOUN/r_c/object}. r_c blinks haut à {PRONOUN/s_c/object}, holding sur à {PRONOUN/s_c/poss} presence dans le/la/les scary situation.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "La patrouille works tout jour libre r_c et obtient rien else done.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "As s_c rarely a patience pour other chats {PRONOUN/s_c/subject} {VERB/s_c/tell/tells} r_c harshly que {PRONOUN/s_c/subject} {VERB/s_c/don't/doesn't} have temps pour quelques souris-brain qui un(e) obtenu stuck, making r_c resentful as {PRONOUN/r_c/subject} {VERB/r_c/dig/digs} {PRONOUN/r_c/self} en dehors le loose rochers",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful"
+        ],
+        "can_have_stat": [
+          "not_rc"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Mal et wheezing, r_c entend La patrouille panicking as {PRONOUN/r_c/subject} drift à StarClan.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "m_c carries a scar being trapped sur patrouille",
+          "reg_death": "m_c tragically died après being trapped sur patrouille",
+          "lead_death": "died après being trapped sur patrouille"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "La patrouille finalement manages rescue r_c, mais {PRONOUN/r_c/subject} {VERB/r_c/need/needs} be helped au camp battered et blessé(e).",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "blunt_force_injury"
+            ],
+            "scars": [
+              "LEFTEAR"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c carries a scar being trapped sur patrouille",
+          "reg_death": "m_c tragically died après being trapped sur patrouille",
+          "lead_death": "died après being trapped sur patrouille"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "La patrouille peut't help r_c dans temps et as r_c commence drift éteint à StarClan, le/la/les eyes s_c glint malecampagnolntly. était ceci/cela...? r_c doesn't avoir un(e) chance finish {PRONOUN/r_c/poss} dernier a pensé",
+        "exp": 0,
+        "weight": 10,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful"
+        ],
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "m_c carries a scar being trapped sur patrouille",
+          "reg_death": "m_c tragically died après being trapped sur patrouille",
+          "lead_death": "died après being trapped sur patrouille"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "même though r_c a fait il en dehors {PRONOUN/r_c/subject} {VERB/r_c/swear/swears} someone pushed {PRONOUN/r_c/object}, et {VERB/r_c/blame/blames} s_c. s_c nie il et dit ils/elles devrait obtenir r_c au camp obtenir {PRONOUN/r_c/poss} blessure a regardé à",
+        "exp": 0,
+        "weight": 10,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful"
+        ],
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "blunt_force_injury"
+            ],
+            "scars": [
+              "LEFTEAR"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c carries a scar being trapped sur patrouille",
+          "reg_death": "m_c tragically died après being trapped sur patrouille",
+          "lead_death": "died après being trapped sur patrouille"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mnt_train_stuck2",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "train_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "r_c is trailing behind p_l quand là is a mighty clatter pierres below eux/elles. {PRONOUN/r_c/subject/CAP} {VERB/r_c/look/looks} autour wildly, juste dans temps pour le monde tip upside-down as le scree slope beneath {PRONOUN/r_c/object} collapses.",
+    "decline_text": "Thankfully, {PRONOUN/r_c/subject}{VERB/r_c/'re/'s}on le edge le obstruction et {VERB/r_c/wriggle/wriggles} {PRONOUN/r_c/poss} façon clear.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "p_l vient running à {PRONOUN/r_c/poss} ychouettes, et r_c is soon freed, shaken mais unharmed. Le chats settle bas as ils/elles comfort chaque other.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l digs travers le loose rochers helping r_c clear il loin enough pour le other chat scramble libre",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Sans letting {PRONOUN/s_c/self} panic, s_c carefully assesses le collapsed slope trapping {PRONOUN/s_c/poss} Clanmate. {PRONOUN/s_c/subject/CAP} {VERB/s_c/find/finds} a stable chemin dig {PRONOUN/r_c/object} en dehors au-dessus de, et r_c is recovered, scared mais okay.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Creeping dans as proche as possible s_c purrs r_c, keeping {PRONOUN/r_c/object} calm as {PRONOUN/s_c/subject} carefully {VERB/s_c/dig/digs} bas à {PRONOUN/r_c/object}. r_c blinks haut à {PRONOUN/s_c/object}, holding sur à {PRONOUN/s_c/poss} presence dans le scary situation.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l works tout jour libre r_c et obtient rien else done.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "As s_c rarely a patience pour other chats {PRONOUN/p_l/subject} {VERB/p_l/tell/tells} s_c harshly que {PRONOUN/p_l/subject} {VERB/p_l/don't/doesn't} have temps pour quelques souris-brain qui un(e) obtenu stuck, making s_c resentful as {PRONOUN/s_c/subject} {VERB/s_c/dig/digs} {PRONOUN/s_c/self} en dehors le loose rochers",
+        "exp": 0,
+        "weight": 20,
+        "can_have_stat": [
+          "r_c"
+        ],
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Mal et wheezing, r_c entend p_l panicking as {PRONOUN/r_c/subject} {VERB/r_c/drift/drifts} à StarClan.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "m_c carries a scar being trapped sur patrouille",
+          "reg_death": "m_c tragically died après being trapped sur patrouille",
+          "lead_death": "died après being trapped sur patrouille"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "p_l finalement manages rescue r_c, mais {PRONOUN/r_c/subject} {VERB/r_c/need/needs} be helped au camp battered et injured.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "blunt_force_injury"
+            ],
+            "scars": [
+              "LEFTEAR"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c carries a scar being trapped sur patrouille",
+          "reg_death": "m_c tragically died après being trapped sur patrouille",
+          "lead_death": "died après being trapped sur patrouille"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_stuck3",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "mtn_train_stuck",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "r_c is trailing behind p_l quand là is a mighty clatter pierres below eux/elles. {PRONOUN/r_c/subject/CAP} {VERB/r_c/look/looks} autour wildly, juste dans temps pour le monde tip upside-down as le scree slope beneath {PRONOUN/r_c/object} collapses.",
+    "decline_text": "Thankfully, {PRONOUN/r_c/subject}{VERB/r_c/'re/'s}on le edge le obstruction et {VERB/r_c/wriggle/wriggles} {PRONOUN/r_c/poss} façon clear.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "p_l vient running à {PRONOUN/r_c/poss} ychouettes, et r_c is soon freed, shaken mais unharmed. r_c has jamais noticed comment fort p_l is avant",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l digs travers le loose rochers helping r_c clear il loin enough pour le other chat scramble libre r_c admire comment smart p_l is.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Sans letting {PRONOUN/s_c/self} panic, s_c carefully assesses le collapsed slope trapping {PRONOUN/s_c/poss} Clanmate. {PRONOUN/s_c/subject/CAP} {VERB/s_c/point/points} en dehors a stable chemin dig {PRONOUN/r_c/object} en dehors au-dessus de, et r_c is recovered, scared mais okay, et impressionné par s_c's wits.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Creeping dans as proche as possible s_c purrs r_c, keeping {PRONOUN/r_c/object} calm as {PRONOUN/s_c/subject} carefully {VERB/s_c/dig/digs} bas à {PRONOUN/r_c/object}. r_c blinks haut à {PRONOUN/s_c/object}, holding sur à {PRONOUN/s_c/poss} presence dans le scary situation.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l works tout jour libre r_c et obtient rien else done.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "As s_c rarely a patience pour other chats {PRONOUN/p_l/subject} {VERB/p_l/tell/tells} s_c harshly que {PRONOUN/p_l/subject} {VERB/p_l/don't/doesn't} have temps pour quelques souris-brain qui un(e) obtenu stuck, making s_c resentful as {PRONOUN/s_c/subject} {VERB/s_c/dig/digs} {PRONOUN/s_c/self} en dehors le loose rochers",
+        "exp": 0,
+        "weight": 20,
+        "can_have_stat": [
+          "r_c"
+        ],
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Mal et wheezing, r_c entend p_l panicking as {PRONOUN/r_c/subject} {VERB/r_c/drift/drifts} à StarClan.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "m_c carries a scar being trapped sur patrouille",
+          "reg_death": "m_c tragically died après being trapped sur patrouille",
+          "lead_death": "died après being trapped sur patrouille"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "p_l finalement manages rescue r_c, mais {PRONOUN/r_c/subject} {VERB/r_c/need/needs} be helped au camp battered et injured.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "blunt_force_injury"
+            ],
+            "scars": [
+              "LEFTEAR"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c carries a scar being trapped sur patrouille",
+          "reg_death": "m_c tragically died après being trapped sur patrouille",
+          "lead_death": "died après being trapped sur patrouille"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_stuck4",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "mtn_train_stuck",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "r_c is formation seul en dehors sur le mountainside quand suddenly, Il y a a mighty clatter pierres somewhere below {PRONOUN/r_c/object}. r_c regarde autour wildly - juste dans temps pour le monde tip upside-down as le scree slope beneath {PRONOUN/r_c/object} collapses.",
+    "decline_text": "Thankfully, {PRONOUN/r_c/subject}{VERB/r_c/'re/'s}on le edge le obstruction et {VERB/r_c/wriggle/wriggles} {PRONOUN/r_c/poss} façon clear.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "r_c spends le entire jour carefully working {PRONOUN/r_c/poss} façon libre et obtient rien else done, mais au moins {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} unharmed.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "s_c thinks rapide scrambling sur top one le larger rochers dans le midst le tumble. Il isn't le le plus stable chose push éteint de, mais il donne {PRONOUN/s_c/poss} leap enough momentum obtenir {PRONOUN/s_c/object} clear le collapse. Badly shaken, {PRONOUN/s_c/subject} {VERB/s_c/waste/wastes} non temps heading au camp",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Pinned sous le rochers r_c ychouettes jusqu'à {PRONOUN/r_c/poss} voice is hoarse et {PRONOUN/r_c/poss} throat is sore, et thankfully, a patrouille passes par Après peu hours et frees leur hapless Clanmate.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Mal et wheezing, r_c fait {PRONOUN/r_c/poss} meilleur hang sur et wait pour a patrouille mais {PRONOUN/r_c/subject} {VERB/r_c/succumb/succumbs} à {PRONOUN/r_c/poss} blessures et {VERB/r_c/drift/drifts} à StarClan seul.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "m_c carries a scar being trapped sur patrouille",
+          "reg_death": "m_c tragically died après being trapped sur patrouille",
+          "lead_death": "died après being trapped sur patrouille"
+        }
+      },
+      {
+        "text": "r_c finalement manages pull {PRONOUN/r_c/self} libre mais {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} battered et injured. It's tout {PRONOUN/r_c/subject} peut faire trouver a petit cave un abri dans travers le nuit sur le froid montagne jusqu'à a patrouille finds {PRONOUN/r_c/object} le suivant matin et aide {PRONOUN/r_c/object} le guérisseur/guérisseuse den.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "blunt_force_injury"
+            ],
+            "scars": [
+              "TOETRAP"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c carries a scar being trapped sur patrouille",
+          "reg_death": "m_c tragically died après being trapped sur patrouille",
+          "lead_death": "died après being trapped sur patrouille"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_soloapp1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_train_soloapp",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c sort dans le mountains seul, mais maybe un apprenti shouldn't essayer faire a patrouille en solitaire",
+    "decline_text": "r_c turns au camp décidant que c'est une a mauvais idée",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "À au moins c'est une a bon chance apprendre la territoire r_c tête éteint map en dehors a champ boulders {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} toujours a trouvé confusing.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "r_c clambers au-dessus a rise dans le sol et stumbles across a tiny, perfect, sheltered gully, thick avec bushes et proie odeur.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "Il y a rien worry propos s_c pads avec confiance travers c_n territoire assured de {PRONOUN/s_c/poss} sécurité par le force c_n frontières.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ],
+        "can_have_stat": [
+          "app"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c obtient a perdu dans la territoire et doesn't apprendre n'importe quoi",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "s_c shivers a petit imagining quoi pourrait be en dehors là Non definitely ne... pas {PRONOUN/s_c/subject/CAP} {VERB/s_c/turn/turns} autour et {VERB/s_c/slink/slinks} straight au camp",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "insecure",
+          "lonesome",
+          "nervous"
+        ],
+        "can_have_stat": [
+          "app"
+        ]
+      },
+      {
+        "text": "Le apprenti wanders le long de obliviously et slips, tumbling correct bas travers a gap dans le chemin Bruised et sore, r_c has report le guérisseur/guérisseuse den quand {PRONOUN/r_c/subject} {VERB/r_c/return/returns} camp",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "minor_injury"
+            ],
+            "scars": [
+              "LEFTEAR"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu injured as un apprenti exploring seul."
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_solo2",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_train_solo",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c sort dans le mountains seul, voulant explore et have quelques temps à {PRONOUN/r_c/self}.",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} duties have venir premier",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "r_c tête éteint map en dehors a champ boulders {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} toujours a trouvé confusing. Chasser combattre driving éteint predators - il tout requires knchouetteedge de {PRONOUN/r_c/poss} maison turf. It's toujours worth making sûr {PRONOUN/r_c/poss} mental map is haut date.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "r_c rounds a corner et stumbles across a tiny, perfect, sheltered gully, thick avec bushes et proie odeur.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c rounds a corner et stumbles across a tiny, perfect, sheltered gully, thick avec bushes et proie odeur. Further investigation montre il va be sheltered almost tout vent directions, et s_c purrs. ceci/cela reliable proie source va be important pendant leaf-bare.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ]
+      },
+      {
+        "text": "s_c pads avec confiance travers c_n territoire Il y a a particular peace dans exploring {PRONOUN/s_c/poss} beloved maison ears pricked haut curiously whenever {PRONOUN/s_c/subject} {VERB/s_c/spot/spots} comment le saisons et weather have reshaped il depuis {PRONOUN/s_c/subject} dernier passed ceci/cela façon",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c obtient a perdu dans la territoire Somehow.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "s_c shivers a petit thinking le dangers solo patrouilles Non definitely ne... pas {PRONOUN/s_c/subject/CAP} {VERB/s_c/turn/turns} autour et {VERB/s_c/slink/slinks} straight au camp",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "insecure",
+          "lonesome",
+          "nervous"
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_solo3",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_train_solo",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "deputy": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c sort dans le mountains seul, voulant explore et have quelques temps à {PRONOUN/r_c/self}.",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} duties have venir premier",
+    "chance_of_success": 70,
+    "success_outcomes": [
+      {
+        "text": "r_c tête éteint map en dehors a champ boulders {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} toujours a trouvé confusing. Chasser combattre driving éteint predators - il tout requires knchouetteedge de {PRONOUN/r_c/poss} maison turf. It's toujours worth making sûr {PRONOUN/r_c/poss} mental map is haut date. Il se sent petit aimer plus work though et isn't exactement le peaceful break {PRONOUN/r_c/subject} hoped pour.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "r_c rounds a corner et stumbles across a tiny, perfect, sheltered gully, thick avec bushes et proie odeur. Purring, {PRONOUN/r_c/subject} {VERB/r_c/take/takes} le opportunity pour a moment peace, stretching en dehors dans le shade relax.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c rounds a corner et stumbles across a tiny, perfect, sheltered gully, thick avec bushes et proie odeur. Further investigation montre il va be sheltered almost tout vent directions, et s_c purrs. ceci/cela reliable proie source va be important pendant leaf-bare, et son discovery aide ease one le beaucoup worries sur le lieutenant's mind.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ]
+      },
+      {
+        "text": "s_c pads avec confiance travers c_n territoire Il y a a particular peace dans exploring {PRONOUN/s_c/poss} beloved maison ears pricked haut curiously whenever {PRONOUN/s_c/subject} {VERB/s_c/spot/spots} comment le saisons et weather have reshaped il depuis {PRONOUN/s_c/subject} dernier passed ceci/cela façon",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c obtient a perdu dans la territoire Somehow. {PRONOUN/r_c/poss/CAP} pelt is burning avec honte par le temps {PRONOUN/r_c/subject} enfin {VERB/r_c/return/returns}, sneaking retour à {PRONOUN/r_c/poss} den avoid n'importe embarrassing questions.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "s_c wavers dans {PRONOUN/s_c/poss} decision. {PRONOUN/s_c/subject/CAP} {VERB/s_c/have/has} si/tellement beaucoup work faire si/tellement beaucoup other choses demanding {PRONOUN/s_c/poss} temps Non definitely ne... pas {PRONOUN/s_c/subject/CAP} {VERB/s_c/turn/turns} autour et {VERB/s_c/go/goes} straight au camp",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "insecure",
+          "lonesome",
+          "nervous"
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_solo4",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_train_solo",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "leader": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c sort dans le mountains seul, voulant explore et have quelques temps à {PRONOUN/r_c/self}.",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} duties have venir premier",
+    "chance_of_success": 70,
+    "success_outcomes": [
+      {
+        "text": "r_c tête éteint map en dehors a champ boulders {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} toujours a trouvé confusing. Chasser combattre driving éteint predators - il tout requires knchouetteedge de {PRONOUN/r_c/poss} maison turf. It's toujours worth making sûr {PRONOUN/r_c/poss} mental map is haut date. Il se sent petit aimer plus work though et isn't exactement le peaceful break {PRONOUN/r_c/subject} hoped pour.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "r_c rounds a corner et stumbles across a tiny, perfect, sheltered gully, thick avec bushes et proie odeur. Purring, {PRONOUN/r_c/subject} {VERB/r_c/take/takes} le opportunity pour a moment peace, stretching en dehors dans le shade relax.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c rounds a corner et stumbles across a tiny, perfect, sheltered gully, thick avec bushes et proie odeur. Further investigation montre il va be sheltered almost tout vent directions, et s_c purrs. ceci/cela reliable proie source va be important pendant leaf-bare, et son discovery aide ease one le beaucoup worries sur le chef's mind.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ]
+      },
+      {
+        "text": "s_c pads avec confiance travers c_n territoire Il y a a particular peace dans exploring {PRONOUN/s_c/poss} beloved maison ears pricked haut curiously whenever {PRONOUN/s_c/subject} {VERB/s_c/spot/spots} comment le saisons et weather have reshaped il depuis {PRONOUN/s_c/subject} dernier passed ceci/cela façon",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c obtient a perdu dans la territoire Somehow. {PRONOUN/r_c/poss/CAP} pelt is burning avec honte par le temps {PRONOUN/r_c/subject} enfin {VERB/r_c/return/returns}, sneaking retour à {PRONOUN/r_c/poss} den avoid n'importe embarrassing questions.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "s_c wavers dans {PRONOUN/s_c/poss} decision. {PRONOUN/s_c/subject/CAP} {VERB/s_c/have/has} si/tellement beaucoup work faire si/tellement beaucoup other choses demanding {PRONOUN/s_c/poss} temps Non definitely ne... pas {PRONOUN/s_c/subject/CAP} {VERB/s_c/turn/turns} autour et {VERB/s_c/go/goes} straight au camp",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "insecure",
+          "lonesome",
+          "nervous"
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_stargazing1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "rom_two_apps",
+      "romance"
+    ],
+    "patrol_art": "train_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        2,
+        2
+      ]
+    },
+    "weight": 20,
+    "intro_text": "sur top a rocky outlook, observe au-dessus le rolling surface le foothills below, app1 waits pour app2, le dark nuit cloaking le steep montagne Le tip de {PRONOUN/app1/poss} tail keeps twitching dans excitement.",
+    "decline_text": "Oh non Ils both forgot ce ils were sur ancien nest change devoir ce soir",
+    "chance_of_success": 70,
+    "success_outcomes": [
+      {
+        "text": "app2 bursts en dehors cover, pouncing sur app1 avec claws sheathed et giggling. app1 rolls avec le gentle blow et bats app2 éteint bounding après {PRONOUN/app2/object} avec promises getting {PRONOUN/app2/object} retour sur et sur le chase va, neither intéressé(e) dans winning il comme ils/elles jouer sous le light le plein lune",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "app2 emerges le dark, trotting haut app1 et asking pourquoi {PRONOUN/app1/subject} voulait rencontrer là app1 regarde loin avec a purr, making haut quelques nonsense propos combat formation Instead, both apprentices hang en dehors sous le étoiles awkward et thrilled.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "app2 emerges le thick dark le nuit le étoiles reflected dans {PRONOUN/app2/poss} eyes. Seeing s_c, {PRONOUN/app2/subject} {VERB/app2/trot/trots} haut asking pourquoi s_c voulait rencontrer là Stuttering mais determined, s_c explains que {PRONOUN/s_c/subject} wondered si, possibly, maybe, app2 voudrait aimer hang en dehors juste le two eux/elles? app2 regarde loin avec a purr et mumbles a soft oui le sol suddenly unable faire œil contact.",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ],
+        "can_have_stat": [
+          "app1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 bursts en dehors cover, pouncing sur app2 avec claws sheathed et giggling. app2 rolls avec le blow et kicks app1 éteint mais {PRONOUN/app2/subject} {VERB/app2/scramble/scrambles} à {PRONOUN/app2/poss} feet looking mal et alarmed - a rocky outlook is non lieu pour games que knock tu éteint balance.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "app2 emerges le soft dark. Seeing app1, {PRONOUN/app2/subject} {VERB/app2/trot/trots} haut asking pourquoi app1 voulait rencontrer là app1 stutters en dehors quelques nonsense propos chasser et alors court éteint dans le shadowed slopes le montagne",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_songsgift_storylocked1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "train_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        5
+      ],
+      "normal adult": [
+        1,
+        5
+      ]
+    },
+    "weight": 30,
+    "intro_text": "Pendant que scrambling bas le montagne slope, app1 is suddenly a apporté a halt par p_l's tail swung en dehors dans front de {PRONOUN/app1/poss} chest. Ne... pas a step further - Il y a a mushroom circle, correct dans front de {PRONOUN/app1/object}, et non chat devrait tempt le moss chats unless ils/elles vraiment avoir besoin leur help.",
+    "decline_text": "app1 shrugs et fait as {PRONOUN/app1/subject}{VERB/app1/'re/'s} a dit sans n'importe curiosity.",
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,0"
+    ],
+    "success_outcomes": [
+      {
+        "text": "Alright, cueillir round. p_l est ici dire le/la/les chats sur La patrouille un(e) vieux histoire un(e) ancient, worn-thin tale le/la/les loners qui venir le/la/les call n'importe qui dormir dans un(e) circle mushrooms. ces chats avait metal shards dans leur eyes et moss growing parmi leur fur; ils/elles étaient unnatural loners avec le/la/les pouvoir grant protection - ou vengeance.",
+        "exp": 30,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "It's vieux superstition, p_l explains. Le moss-pelted chats called par ces circles are powerful - mais brutal. si leur summoner has rogue-thoughts, le moss chats va ouvert leur maws, glistening metal teeth prêt prendre vengeance sur chats qui break leur mot et hold cowardice dans leur hearts. Ne... pas que app1 voudrait ever earn leur ire, course.",
+        "exp": 30,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Scoffing, app1 steps straight dans le circle mushroom - ces aren't même poisonous, app1 doesn't savoir quoi p_l is sur propos mais quelque chose propos ceci/cela lieu fait {PRONOUN/app1/poss} pelt prickle et se tenir debout sur end, pour tout {PRONOUN/app1/poss} bravado.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": -5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort"
+            ],
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "{PRONOUN/app1/subject/CAP} {VERB/app1/feel/estime}... watched, as {PRONOUN/app1/subject} {VERB/app1/strut/struts} across le mushroom circle, délibérément proving que p_l's plein renard-dung. It's juste a <i>circle</i>, it's juste a <i>stupid circle</i>. mais app1 won't dormir facile - ceci/cela nuit ou le nights venir",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "constant cauchemars"
+            ],
+            "scars": [],
+            "no_results": false
+          }
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": -5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_sunset1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "gen_train_sunset",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l approaches r_c, asking si {PRONOUN/r_c/subject} wouldn't mind showing p_l leur chasser techniques et perhaps doing quelques formation avec {PRONOUN/p_l/object}?",
+    "decline_text": "r_c declines gently, explaining ce {PRONOUN/r_c/subject} {VERB/r_c/have/has} trop beaucoup work faire",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Le chats aller en dehors together later dans le jour as le mountains catch le dernier le light. r_c va travers {PRONOUN/r_c/poss} tricks, showing p_l comment ils/elles shift {PRONOUN/r_c/poss} balance faire moins noise sur unstable scree slopes, as p_l observe avec eyes que r_c remarque are a bit aussi/trop admiring pour what's juste a petit trick. {PRONOUN/r_c/subject/CAP} {VERB/r_c/smirk/smirks}, showing éteint a petit",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "It's a long mais satisfying formation session, et both chats obtenir le chance test themselves et work sur leur compétences Il ends avec eux/elles both sitting sur a petit outlook, observe le soleil aller bas et catching le dernier son rays sur leur pelts. r_c voit p_l observe {PRONOUN/r_c/object} instead le sunset et sourit.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c is a fantastic hunter, et p_l isn't shy propos telling {PRONOUN/s_c/object} si/tellement. {PRONOUN/s_c/subject/CAP} {VERB/s_c/blush/blushes}, mais {VERB/s_c/work/works} travers il showing p_l comment nearly surf sur grand rochers as {PRONOUN/p_l/subject} {VERB/p_l/bound/bounds} bas slopes, donner {PRONOUN/p_l/object} stable footing dans le middle a semi-controlled petit landslide.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,3"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l marvels le opportunity have s_c's temps à {PRONOUN/p_l/self}. s_c is such a popular chat si/tellement amicalement et fun be around, et yet quand le formation session draws a proche sous le setting soleil s_c regarde surpris be a dit si/tellement.",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c essaie, mais both le chats are trop fatigué Après long day's work et end haut snapping chaque other. It's rien serious, mais both agree prendre quelques temps bon éteint",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "r_c aperçoit p_l looking à {PRONOUN/r_c/object} a petit bit aussi/trop admiringly, et ends le formation session tôt avec a diplomatic et completely fait(e)-up excuse.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_thrush1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "mtn_train_thrush",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Touring travers la territoire p_l aperçoit a grive, et begins quiz app1 sur quoi le meilleur strategy is pour catching il",
+    "decline_text": "Thinking mieux il le chats essayer chasse instead.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "app1 tests le vent {PRONOUN/app1/subject/CAP} correctement {VERB/app1/identify/identifies} que, parce que le vent {PRONOUN/app1/subject}'d avoir besoin approach le grive le side. p_l purrs, complimenting {PRONOUN/app1/object} sur comment beaucoup {PRONOUN/app1/subject}{VERB/app1/'ve/'s} learned.",
+        "exp": 15,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Il y a a wooded vallée juste en dessous de où le grive is foraging - app1 voudrait approach là",
+        "exp": 15,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c s'arrête, suddenly reminded un vieux tale. Le grive below is breaking a snail ouvert sur a rocher Là was a prophétie propos que once, although s_c can't quite remember comment le histoire va...",
+        "exp": 15,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 rolls {PRONOUN/app1/poss} eyes et asks pourquoi {PRONOUN/app1/subject} can't juste essayer catching il avec irritation, p_l replies que {PRONOUN/app1/subject}{VERB/app1/'re/'s} accueillent essayer et le oiseau aperçoit app1 coming immédiatement.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_thrush2",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "mtn_train_thrush",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Touring travers la territoire p_l aperçoit a grive, et begins quiz app1 sur quoi le meilleur strategy is pour catching il",
+    "decline_text": "Thinking mieux il le chats essayer chasse instead.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "app1 tests le vent {PRONOUN/app1/subject/CAP} correctement {VERB/app1/identify/identifies} que, parce que le vent {PRONOUN/app1/subject}'d avoir besoin approach le grive le side. p_l purrs, complimenting {PRONOUN/app1/object} sur comment beaucoup {PRONOUN/app1/subject}{VERB/app1/'ve/'s} learned.",
+        "exp": 15,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Il y a a wooded vallée juste en dessous de où le grive is foraging - app1 voudrait approach là",
+        "exp": 15,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c nods as app1 keeps listing idée après idée après idée Eventually, app1 asks which one was correct - mais que wasn't le point le lesson.",
+        "exp": 15,
+        "weight": 20,
+        "stat_skill": [
+          "TEACHER,1"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 rolls {PRONOUN/app1/poss} eyes et asks pourquoi {PRONOUN/app1/subject} can't juste essayer catching il avec irritation, p_l replies que {PRONOUN/app1/subject}{VERB/app1/'re/'s} accueillent essayer et le oiseau aperçoit app1 coming immédiatement.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_thrush3",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "mtn_train_thrush",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        2,
+        2
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Touring travers la territoire p_l aperçoit a grive, et begins quiz le apprentices sur quoi le meilleur strategy is pour catching il",
+    "decline_text": "Thinking mieux il le chats essayer chasse instead.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "app1 tests le vent {PRONOUN/app1/subject/CAP} correctement {VERB/app1/identify/identifies} que parce que le vent {PRONOUN/app1/subject}'d avoir besoin approach le grive le side, mais app2 counters par pointing en dehors a formidable vantage point pounce de, si le vent wasn't against eux/elles. p_l purrs, complimenting eux/elles both sur comment beaucoup ils/elles've learned.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Il y a a wooded vallée juste en dessous de où le grive is foraging - app1 voudrait approach là app2 argues pour approaching au-dessus de et pouncing sur haut instead. p_l praises eux both pour solid plans attaque",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c s'arrête, suddenly reminded un vieux tale. Le grive below is breaking a snail ouvert sur a rocher Là was a prophétie propos que once, although p_l can't quite remember comment le histoire va...",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 rolls {PRONOUN/app1/poss} eyes et asks pourquoi {PRONOUN/app1/subject} can't juste essayer catching il avec irritation, p_l replies que {PRONOUN/app1/subject}{VERB/app1/'re/'s} accueillent essayer et le oiseau aperçoit app1 coming immédiatement, aussi spoiling app2's chances.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_thrush4",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "mtn_train_thrush",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        2,
+        2
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Touring travers la territoire p_l aperçoit a grive, et begins quiz le apprentices sur quoi le meilleur strategy is pour catching il",
+    "decline_text": "Thinking mieux il le chats essayer chasse instead.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "app1 tests le vent {PRONOUN/app1/subject/CAP} correctement {VERB/app1/identify/identifies} que parce que le vent {PRONOUN/app1/subject}'d avoir besoin approach le grive le side, mais app2 counters par pointing en dehors a formidable vantage point pounce de, si le vent wasn't against eux/elles. p_l purrs, complimenting eux/elles both sur comment beaucoup ils/elles've learned.",
+        "exp": 15,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Il y a a wooded vallée juste en dessous de où le grive is foraging - app1 voudrait approach là app2 argues pour approaching au-dessus de et pouncing sur haut instead. p_l praises eux both pour solid plans attaque",
+        "exp": 15,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c nods as le jeune apprentices list idée après idée après idée Eventually, app1 asks which one was correct - mais que wasn't le point le lesson.",
+        "exp": 15,
+        "weight": 20,
+        "stat_skill": [
+          "TEACHER,1"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 rolls {PRONOUN/app1/poss} eyes et asks pourquoi {PRONOUN/app1/subject} can't juste essayer catching il avec irritation, p_l replies que {PRONOUN/app1/subject}{VERB/app1/'re/'s} accueillent essayer et le oiseau aperçoit app1 coming immédiatement, aussi spoiling app2's chances.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_arguingromance1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "train_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As p_l hops haut sur a fallen log sharpen {PRONOUN/p_l/poss} claws pour a formation session, {PRONOUN/p_l/subject} {VERB/p_l/find/finds} r_c doing le même chose p_l allows {PRONOUN/p_l/self} a sigh avant {PRONOUN/p_l/subject} {VERB/p_l/join/joins} {PRONOUN/r_c/object}. Pendant que Clanmates va faire mieux formation together, r_c juste rubs {PRONOUN/p_l/object} le faux façon",
+    "decline_text": "...It's fine s'entraîner somewhere else, p_l decides. {PRONOUN/p_l/subject/CAP} {VERB/p_l/don't/doesn't} vraiment vouloir interact avec r_c.",
+    "chance_of_success": 60,
+    "relationship_constraint": [
+      "dislikes"
+    ],
+    "success_outcomes": [
+      {
+        "text": "r_c montre {PRONOUN/p_l/object} a stunningly successful bouger {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} been working sur rapidly change directions sur wet rocher et p_l can't let {PRONOUN/p_l/self} regarder mauvais dans comparison, showing éteint {PRONOUN/p_l/poss} bataille backflip avec a smug smirk.",
+        "exp": 15,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "romance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "r_c montre éteint comment far {PRONOUN/r_c/subject} peut pounce, donc p_l montre éteint comment rapide {PRONOUN/p_l/subject} peut courir donc r_c montre éteint comment sharp {PRONOUN/r_c/poss} claws are, donc p_l montre éteint comment shiny {PRONOUN/p_l/poss} pelt is, donc r_c montre éteint comment long {PRONOUN/r_c/poss} legs are, donc p_l montre éteint comment bon {PRONOUN/p_l/poss} scars are - ce va sur tout après-midi",
+        "exp": 15,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "romance"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Both guerriers are stiffly polite avec chaque other, et it's a boring et completely unproductive après-midi though maybe r_c isn't quite le thorn dans {PRONOUN/p_l/poss} paw p_l a pensé {PRONOUN/r_c/subject} {VERB/r_c/were/was}.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_kea1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "train_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As app1 suit p_l sur a formation patrouille apprendre la territoire Il y a a muffled thump behind {PRONOUN/app1/object}. {PRONOUN/app1/subject/CAP} {VERB/app1/whirl/whirls} around, finding a beady black œil et huge beak far aussi/trop proche de à {PRONOUN/app1/object}.",
+    "decline_text": "Thinking mieux il le chats essayer chasse instead.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "app1 bondit backwards, falling dans {PRONOUN/app1/poss} haste et scrambling upright. Alors dans one le weirdest moments de {PRONOUN/app1/poss} jeune vie le green oiseau fait le même chose chattering as il leans sideways tumble a petit façon bas le slope. It's ne... pas cassé p_l grumbles, coming haut se tenir debout par app1. Kea are juste, well, aimer que.",
+        "exp": 15,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l hisses pour app1 retour loin Slchouettey. que's a kea, et pendant que it's been a long temps depuis le clan a perdu anyone one... app1 suddenly remarque le claws le size de {PRONOUN/app1/poss} tête Le kea chirps weirdly, tilting son tête sideways, mais quand le chats don't bouger il seems scoff eux/elles, spreading son wings avec leur shocking orange undersides et flapping retour dans le air.",
+        "exp": 15,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "app1 freezes dans peur mais s_c vient haut suivant à {PRONOUN/app1/object}, et bats a pierre bas le slope. Le oiseau shrieks, startlingly bruyant et waves son wings around. s_c offers il a branch a shrub, dangling il aimer playing avec a chaton dans le nursery, et le kea merrily hops après il Later, app1 apologizes pour being scared, et est shocked quand s_c dit eux/elles que non kea are très dangereux",
+        "exp": 15,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1",
+          "TEACHER,1"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 screeches, et le kea shrieks retour a huge explosion noise et feathers. Later, p_l dit app1 ils/elles're lucky le oiseau was entertained rather que scared ou offended. Entertained?!?",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_crows1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "halloween"
+    ],
+    "patrol_art": "crows_mocking_INTRO",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        1
+      ]
+    },
+    "weight": 20,
+    "chance_of_success": 50,
+    "relationship_constraint": [],
+    "pl_skill_constraint": [],
+    "intro_text": "app1 gathers {PRONOUN/app1/poss} force butt wiggling avec excitement, legs tense, et lance {PRONOUN/app1/self} upward, twisting dans le air dans a massive pounce que sûrement voudrait apporter bas le mightiest proie <i>OoOooo,</i> a voice dit mockingly.",
+    "decline_text": "Quoi was ce StarClan?! app1 is going maison {PRONOUN/app1/subject} {VERB/app1/don't/doesn't} aimer ce",
+    "success_outcomes": [
+      {
+        "text": "Well it's ne... pas aimer ils peut faire mieux app1 crie retour le corbeaus! Humph. Birdbrains.",
+        "exp": 0,
+        "weight": 20
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Qui said que?! Comment dare ils/elles insult c_n's mightiest hunter! app1 ychouettes threats le bushes as {PRONOUN/app1/subject} {VERB/app1/search/searches} pour {PRONOUN/app1/poss} foe. au-dessus de, le corbeaus laugh quietly chaque other.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_mountainlion_storylocked1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_story",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ],
+      "apprentice": [
+        2,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,1"
+    ],
+    "intro_text": "Le formation patrouille gathers autour vieux scat, si/tellement que le apprentices peut apprendre a Sharptooth's ragged odeur. p_l swishes {PRONOUN/p_l/poss} tail - faire le apprentices savoir quoi ceci/cela predator a utilisé be?",
+    "decline_text": "Le apprentices are aussi/trop focused sur en essayant de catch le vieux nearly gone odeur dans leur snouts listen stories - p_l va save ceci/cela one pour another temps",
+    "success_outcomes": [
+      {
+        "text": "Long ago là a vécu a rogue, outcast et hated par tout obsessed avec pouvoir et combattre ils/elles a fait a bargain avec sang et decay, donner haut leur ability speak dans exchange pour formidable killing pouvoir et have jamais regretted le trade.",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_train_ghost",
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Long ago là a vécu - app1 interrupts p_l, en essayant de demander où {PRONOUN/app1/subject} pourrait trouver a Sharptooth combat il que is <i>not</i> le lesson ici et p_l stares bas {PRONOUN/p_l/poss} muzzle, highly disapproving.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  }
+]

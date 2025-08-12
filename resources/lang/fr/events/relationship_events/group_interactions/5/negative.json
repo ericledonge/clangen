@@ -1,0 +1,45 @@
+[
+  {
+    "id": "morning_stretches",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "intensity": "medium",
+    "cat_amount": 5,
+    "interactions": [
+      "m_c, voulant help keep {PRONOUN/m_c/poss} Clanmates dans shape et prêt pour n'importe quoi réveillé r_c1, r_c2, r_c3, et r_c4 haut tôt pour matin s'étire."
+    ],
+    "status_constraint": {
+      "m_c": [
+        "lieutenant",
+        "chef",
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur"
+      ]
+    },
+    "specific_reaction": {
+      "r_c1_to_m_c": {
+        "romance": "increase",
+        "like": "increase",
+        "comfort": "increase",
+        "trust": "increase"
+      },
+      "r_c2_to_m_c": {
+        "like": "decrease"
+      },
+      "r_c3_to_m_c": {
+        "comfort": "increase",
+        "trust": "increase"
+      },
+      "r_c4_to_m_c": {
+        "comfort": "increase",
+        "trust": "increase"
+      }
+    }
+  }
+]

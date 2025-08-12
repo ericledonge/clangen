@@ -1,0 +1,255 @@
+[
+  {
+    "patrol_id": "bch_train_leafbare_icebergmyth_storylocked1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_vision",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ],
+      "apprentice": [
+        2,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,1"
+    ],
+    "intro_text": "A hiver gale hchouettes outside camp - today's apprenti lesson va occur dans le un abri le den. p_l gathers {PRONOUN/p_l/poss} audience proche Sur le longest nuit leaf-bare, si a chat is unlucky, ils/elles pourrait aperçoivent formidable white islands appearing en dehors le sea-mist.",
+    "decline_text": "app1 shivers, et va proche a breach dans le den walls avant le warmth is driven en dehors Myths va have wait.",
+    "success_outcomes": [
+      {
+        "text": "Ceux qui voir il are called, aimer a riptide sucking eux/elles en dehors reach, p_l chuchote. None qui step foot sur le white mist islands are ever seen encore Le groupe shivers avec pleasant peur dans le warmth leur sheltered nests.",
+        "exp": 40,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le winds le gale drown en dehors p_l's voice. Instead, le chats donner haut sur storytelling et cuddle together dans a ball, watertight against le monde",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_leafbare_stormfables_storylorelocked1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_story",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,1",
+      "tradition,1"
+    ],
+    "intro_text": "Le waves crash outside camp un ever present noise a apporté dans sharp focus par leur unusual pouvoir et ferocity. Le vent is blocked par camp walls, mais p_l's Clanmates have leur fur puffed en dehors regardless. maintenant isn't a bon temps partir un abri.",
+    "decline_text": "La patrouille reste dans leur nests instead formation",
+    "success_outcomes": [
+      {
+        "text": "Let nous speak le nursery tales, s_c begins. de Clans founded amid driftwood et loss, le lune donner elle blessing guerriers qui swim sous elle gaze, le magic le sea, currently awful, mais juste as beaucoup awe inspiring. Outside il rages - mais ici dans camp c_n is sûr",
+        "exp": 40,
+        "weight": 20,
+        "art": "bch_train_stormwaves",
+        "stat_skill": [
+          "récit,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "comfort"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "ceci/cela jour va be a jour heroes, s_c chuchote, capturing {PRONOUN/s_c/poss} Clanmates' attention. Heroes né(e), ou a fait ou a trouvé - such choses toujours appear dans c_n's history, a stranger arriving soaked a storm, a nouveau/nouvelle vie a apporté dans le monde as winds hchouette outside, a guerrier rising avoir besoin Le storms mark il",
+        "exp": 40,
+        "weight": 20,
+        "art": "bch_train_stormwaves",
+        "stat_skill": [
+          "tradition,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "respect",
+              "comfort"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Thunder cracks et le vent shifts, throwing ocean spray le waves sur le gathered chats temps retreat drier locations.",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_train_soggykitty_mad_warrior"
+      }
+    ]
+  }
+]

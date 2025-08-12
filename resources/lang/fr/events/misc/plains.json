@@ -1,0 +1,178 @@
+[
+  {
+    "event_id": "pln_misc_war_anyapps1",
+    "location": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [
+      "clan:apprenti"
+    ],
+    "frequency": 4,
+    "event_text": "Le apprentis are apprentissage comment survive dans underground tunnels long-term, dans case a siege.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "apprenti"
+      ]
+    }
+  },
+  {
+    "event_id": "pln_misc_anyprophecymedcatprophet1",
+    "location": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "As le vent howls sur le plaines outside, m_c is tucked haut dans le guérisseur tanière, {PRONOUN/m_c/poss} dormir n'importe quoi mais restful. {PRONOUN/m_c/subject/CAP} {VERB/m_c/keep/keeps} seeing flashes prophecy_list_sight/m_c. {PRONOUN/m_c/subject/CAP} {VERB/m_c/wake/wakes} avec a shiver, wondering quoi {PRONOUN/m_c/poss} rêves mean pour le clan",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guérisseur",
+        "guérisseur apprenti"
+      ],
+      "skill": [
+        "PROPHET,2"
+      ]
+    }
+  },
+  {
+    "event_id": "pln_misc_anyomenmedcatomen1",
+    "location": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Le choses {PRONOUN/m_c/subject} vu aujourd'hui omen_list_sight/m_c... m_c isolates {PRONOUN/m_c/self} dans le shifting long herbe considering quoi le présages foretell.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guérisseur",
+        "guérisseur apprenti"
+      ],
+      "skill": [
+        "OMEN,2"
+      ]
+    }
+  },
+  {
+    "event_id": "pln_misc_blooming_accessory",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "Le acc_plural are juste absolutely blooming ce saison m_c decides keep quelques remind {PRONOUN/m_c/object} such a beau sight.",
+    "new_accessory": [
+      "HEATHER",
+      "GORSE"
+    ],
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    }
+  },
+  {
+    "event_id": "pln_misc_trip_accessory",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "m_c tripped et ended haut avec acc_plural tout au-dessus {PRONOUN/m_c/object}! Oh hey, il actually ne fait pas regarder ce mauvais",
+    "new_accessory": [
+      "CLOVER",
+      "DAISY"
+    ],
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    }
+  },
+  {
+    "event_id": "pln_misc_war_leadercontemplates",
+    "location": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c s'est assis et watched le herbe wave across le plain, wondering quand times voudrait sentir ce gentle encore",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "trait": [
+        "thoughtful",
+        "wise",
+        "righteous",
+        "lonesome",
+        "playful",
+        "childish",
+        "compatissant",
+        "calm",
+        "aimer",
+        "gloomy",
+        "sincere"
+      ]
+    }
+  },
+  {
+    "event_id": "pln_misc_war_bolster1",
+    "location": [
+      "plains_camp2"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c a été working disguise le entrance into le camp tunnels.",
+    "m_c": {}
+  }
+]

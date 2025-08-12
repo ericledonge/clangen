@@ -1,0 +1,27 @@
+[
+  {
+    "id": "gen1",
+    "interactions": [
+      "m_c is welcoming r_c.",
+      "m_c sees r_c arrive dans le clan et {PRONOUN/m_c/subject} {VERB/m_c/offer/offers} montrer {PRONOUN/r_c/object} around.",
+      "m_c asks r_c si {PRONOUN/r_c/subject} pourrait utiliser quelques help getting introduced le other clan members."
+    ]
+  },
+  {
+    "id": "gen2",
+    "interactions": [
+      "m_c offers r_c quelques feathers en tant que accueillent gift ce {PRONOUN/r_c/subject} peut utiliser decorate {PRONOUN/r_c/poss} nouveau nid.",
+      "m_c offers r_c quelques tips pour building a nouveau nid."
+    ]
+  },
+  {
+    "id": "gen_wander1",
+    "new_cat_moons": "over_15",
+    "interactions": [
+      "m_c asks r_c comment il was wander around."
+    ],
+    "background": [
+      "wandering_healer1"
+    ]
+  }
+]

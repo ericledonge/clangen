@@ -1,0 +1,184 @@
+[
+  {
+    "id": "group_3_negative_gossip",
+    "cat_amount": 3,
+    "intensity": "bas",
+    "interactions": [
+      "m_c is gossiping avec r_c1 propos r_c2"
+    ],
+    "relationship_constraint": {
+      "m_c_to_r_c2": [
+        "dislikes"
+      ],
+      "r_c1_to_r_c2": [
+        "dislikes"
+      ]
+    },
+    "specific_reaction": {
+      "m_c_to_r_c1": {
+        "comfort": "increase"
+      },
+      "m_c_to_r_c2": {
+        "like": "decrease"
+      },
+      "r_c1_to_r_c2": {
+        "like": "decrease"
+      },
+      "r_c2_to_m_c": {
+        "like": "decrease"
+      },
+      "r_c2_to_r_c1": {
+        "like": "decrease"
+      }
+    }
+  },
+  {
+    "id": "group_3_negative_argument",
+    "cat_amount": 3,
+    "interactions": [
+      "m_c a commencé a huge argument entre r_c1 et r_c2."
+    ],
+    "trait_constraint": {
+      "m_c": [
+        "troublesome"
+      ]
+    },
+    "general_reaction": {
+      "comfort": "decrease"
+    }
+  },
+  {
+    "id": "group_3_leader_neg1",
+    "cat_amount": 3,
+    "interactions": [
+      "Après having r_c2 challenge {PRONOUN/m_c/object}, m_c commands r_c1 help {PRONOUN/m_c/object} punish r_c2. Everyone ends haut blessé, though m_c estime {PRONOUN/m_c/subject} peut confiance r_c1 plus"
+    ],
+    "get_injuries": {
+      "m_c": {
+        "injury_names": [
+          "claw-wound"
+        ],
+        "scar_text": "m_c a obtenu a scar après r_c2 challenged {PRONOUN/m_c/object}.",
+        "death_text": "est mort après r_c2 challenged {PRONOUN/m_c/object}.",
+        "death_leader_text": "{VERB/m_c/were/was} challenged par r_c2"
+      },
+      "r_c1": {
+        "injury_names": [
+          "claw-wound"
+        ],
+        "scar_text": "A obtenu a scar pendant que punishing r_c2 dans le nom m_c.",
+        "death_text": "est mort après punishing r_c2 dans le nom m_c.",
+        "death_leader_text": "{VERB/r_c1/were/was} punishing r_c2"
+      },
+      "r_c2": {
+        "injury_names": [
+          "claw-wound",
+          "bite-wound"
+        ],
+        "scar_text": "r_c2 challenged m_c, was puni par r_c1 pour ce et a obtenu a scar en tant que reminder de {PRONOUN/r_c2/poss} actions.",
+        "death_text": "{PRONOUN/r_c2/subject/CAP} challenged m_c, {VERB/r_c2/were/was} puni par r_c1, et est mort en tant que result.",
+        "death_leader_text": "challenged m_c et a obtenu punished par r_c1 en tant que result"
+      }
+    },
+    "status_constraint": {
+      "m_c": [
+        "chef"
+      ],
+      "r_c1": [
+        "guerrier",
+        "lieutenant"
+      ],
+      "r_c2": [
+        "guerrier"
+      ]
+    },
+    "trait_constraint": {
+      "m_c": [
+        "bloodthirsty",
+        "vengeful",
+        "fierce"
+      ]
+    },
+    "specific_reaction": {
+      "m_c_to_r_c1": {
+        "like": "increase",
+        "comfort": "increase",
+        "trust": "increase"
+      },
+      "r_c1_to_m_c": {
+        "like": "decrease",
+        "comfort": "decrease",
+        "trust": "increase"
+      },
+      "r_c1_to_r_c2": {
+        "like": "decrease",
+        "comfort": "decrease",
+        "trust": "decrease"
+      },
+      "r_c2_to_r_c1": {
+        "like": "decrease",
+        "comfort": "decrease",
+        "trust": "decrease"
+      },
+      "r_c2_to_m_c": {
+        "like": "decrease",
+        "comfort": "decrease",
+        "trust": "decrease"
+      }
+    }
+  },
+  {
+    "id": "group_3_leader_neg2",
+    "cat_amount": 3,
+    "interactions": [
+      "m_c et r_c1 discuss où ils devrait be marking le frontière. r_c2 overhears, et disagrees avec leur decision, causing m_c et r_c1 sneer à {PRONOUN/r_c2/object} dans distaste."
+    ],
+    "status_constraint": {
+      "m_c": [
+        "chef"
+      ],
+      "r_c1": [
+        "guerrier",
+        "lieutenant"
+      ],
+      "r_c2": [
+        "guerrier"
+      ]
+    },
+    "trait_constraint": {
+      "m_c": [
+        "bloodthirsty",
+        "vengeful",
+        "fierce",
+        "bold"
+      ]
+    },
+    "specific_reaction": {
+      "m_c_to_r_c1": {
+        "like": "decrease",
+        "comfort": "increase",
+        "trust": "increase"
+      },
+      "r_c1_to_m_c": {
+        "like": "increase",
+        "comfort": "decrease",
+        "trust": "increase"
+      },
+      "r_c1_to_r_c2": {
+        "like": "decrease",
+        "comfort": "decrease",
+        "trust": "decrease"
+      },
+      "r_c2_to_r_c1": {
+        "like": "decrease",
+        "comfort": "decrease",
+        "trust": "decrease"
+      },
+      "r_c2_to_m_c": {
+        "like": "decrease",
+        "comfort": "decrease",
+        "trust": "decrease"
+      }
+    }
+  }
+]

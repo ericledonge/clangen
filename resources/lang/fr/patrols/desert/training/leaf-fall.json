@@ -1,0 +1,71 @@
+[
+  {
+    "patrol_id": "dst_train_leaffall_beetlesoloapp1",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "leaf-fall"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "train_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "app1 crouches bas behind quelques herbe searching pour le ideal proie automne à {PRONOUN/app1/poss} deadly claws. dans front le mighty hunter, a brightly colored beetle alights sur a rocher",
+    "decline_text": "A beetle is beneath {PRONOUN/app1/poss} attention.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Ha! app1 pounces, le pathetic bug crunching underneath {PRONOUN/app1/poss} mighty blow, splattering et - ewwwww. Ew, ew ew ew, Il y a bug juice tout au-dessus {PRONOUN/app1/poss} paws, entre {PRONOUN/app1/poss} toes, EWWWWW!",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "Ha! app1 bondit, tail lashing furieusement as le beetle buzzes sous {PRONOUN/app1/poss} forepaws, claws sheathed. {PRONOUN/app1/subject/CAP} {VERB/app1/bat/bats} le bug éteint le rocher et onto le sol pouncing après il jumping et twisting as {PRONOUN/app1/poss} colorful proie flits autour de {PRONOUN/app1/poss} tête dans confused, concussed beetle-behavior, unused being un apprenti(e)'s nouveau/nouvelle favorite toy.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c pounces, flipping le beetle avec soft paws et flopping au-dessus onto {PRONOUN/app1/poss} retour observe le insect scurry one paw le other, si/tellement completely entranced par son color et tiny, perfect legs que {PRONOUN/app1/subject} {VERB/app1/don't/doesn't} remarque {PRONOUN/app1/poss} own compétence catching et keeping le bug.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Pendant que app1 is wiggling {PRONOUN/app1/poss} butt dans le perfect pouncing position, le beetle vole éteint Awwwww.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Slimy, yet satisfying! Curiosity completed, app1 wanders éteint - mais has report le guérisseur/guérisseuse den later, quand {PRONOUN/app1/poss} stomach reminds {PRONOUN/app1/object} pourquoi chats don't manger random bugs.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "stomachache"
+            ],
+            "scars": []
+          }
+        ]
+      }
+    ]
+  }
+]

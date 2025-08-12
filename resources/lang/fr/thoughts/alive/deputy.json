@@ -1,0 +1,382 @@
+[
+  {
+    "id": "gen_deputy",
+    "thoughts": [
+      "Est assigning chats un frontière patrouille",
+      "Est assigning chats un chasse patrouille",
+      "Est se demande quoi il voudrait be aimer be un chef",
+      "Est stressed propos organizing patrouilles",
+      "Wonders qui va donner {PRONOUN/m_c/object} {PRONOUN/m_c/poss} neuf vies",
+      "Se sent overworked",
+      "Est espérer pour un break",
+      "Est assigning chats le aube patrouille",
+      "Ne peut pas believe {PRONOUN/m_c/subject} overslept aujourd'hui",
+      "Est unsure quoi le repos le clan thinks de {PRONOUN/m_c/object} as lieutenant"
+    ]
+  },
+  {
+    "id": "deputy_alive_leader",
+    "thoughts": [
+      "Est doing {PRONOUN/m_c/poss} meilleur honneur {PRONOUN/m_c/poss} clan et {PRONOUN/m_c/poss} chef",
+      "Doit speak avec le chef bientôt propos quelque chose {PRONOUN/m_c/subject} a trouvé pendant que en en dehors sur patrouille"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "deputy_to_alive_apprentice",
+    "thoughts": [
+      "Est assessing l'apprentis"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "ambitious_deputy",
+    "thoughts": [
+      "Est imagining le respect {PRONOUN/m_c/subject}'d commandement as le chef le clan",
+      "Est considering innovative strategies earn plus recognition",
+      "Se sent un burning desire prove {PRONOUN/m_c/self} worthy chefship"
+    ],
+    "main_trait_constraint": [
+      "ambitious"
+    ]
+  },
+  {
+    "id": "ambitious_teacher_deputy_to_leader",
+    "thoughts": [
+      "Est planning un nouveau entraînement curriculum impress le chef"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ],
+    "main_trait_constraint": [
+      "ambitious"
+    ],
+    "main_skill_constraint": [
+      "TEACHER,1"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "bloodthirsty_deputy_to_gen",
+    "thoughts": [
+      "Est fantasizing propos leading le clan dans un victorious combat",
+      "Se sent un thrill imagining le chaos un large-scale combat",
+      "Tells le frontière patrouille ne... pas let n'importe intruders aller libre sans un scar remember eux par"
+    ],
+    "main_trait_constraint": [
+      "bloodthirsty"
+    ]
+  },
+  {
+    "id": "bloodthirsty_deputy_to_leader",
+    "thoughts": [
+      "Pense propos killing le chef et staging il as un accident",
+      "Encourages le chef commencer un war"
+    ],
+    "main_trait_constraint": [
+      "bloodthirsty"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "fierce_deputy",
+    "thoughts": [
+      "Est sternly instructing un patrouille propos le importance force dans défense le clan",
+      "Se sent un rush adrenaline le a pensé un upcoming combat",
+      "Impressed {PRONOUN/m_c/poss} camarades de clan par scaring éteint un intruder"
+    ],
+    "main_trait_constraint": [
+      "fierce"
+    ]
+  },
+  {
+    "id": "insecure_deputy",
+    "thoughts": [
+      "Espère {PRONOUN/m_c/subject}'ll faire un decent chef someday",
+      "Wonders comment {PRONOUN/m_c/subject} est devenu lieutenant dans le premier lieu",
+      "Se sent un pang self-doubt quand un patrouille returns tard",
+      "Questions whether {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} respected ou juste tolerated par le clan",
+      "Worries ce {PRONOUN/m_c/poss} mistakes va lead le clan's downfall"
+    ],
+    "main_trait_constraint": [
+      "insecure"
+    ]
+  },
+  {
+    "id": "insecure_deputy_to_leader",
+    "thoughts": [
+      "Keeps confirming avec le chef ce le patrouilles {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} organizing sound correct"
+    ],
+    "main_trait_constraint": [
+      "insecure"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "nervous_deputy",
+    "thoughts": [
+      "Est fretting sur un récents increase dans renard sightings près le camp",
+      "Se sent un twinge worry propos un approaching storm",
+      "Est overthinking un récents encounter avec un rival clan"
+    ],
+    "main_trait_constraint": [
+      "nervous"
+    ]
+  },
+  {
+    "id": "playful_deputy",
+    "thoughts": [
+      "Est inventing un fun game faire patrouille assignments plus engaging",
+      "Finds joy dans le simple tasks un lieutenant's devoir"
+    ],
+    "main_trait_constraint": [
+      "playful"
+    ]
+  },
+  {
+    "id": "playful_deputy_to_younger",
+    "thoughts": [
+      "Est amused par le antics le younger chats"
+    ],
+    "random_age_constraint": [
+      "kitten",
+      "adolescent"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "rebellious_deputy",
+    "thoughts": [
+      "Est questioning le necessity un outdated tradition"
+    ],
+    "main_trait_constraint": [
+      "rebellious"
+    ]
+  },
+  {
+    "id": "rebellious_deputy_to_leader",
+    "thoughts": [
+      "Se sent un urge challenge le chef's decision pour le betterment le clan",
+      "Decides change patrouille routes sur {PRONOUN/m_c/poss} own, espérer le chef va voir le benefits"
+    ],
+    "main_trait_constraint": [
+      "rebellious"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "strange_deputy",
+    "thoughts": [
+      "Accidentally assigns le même chat three patrouilles",
+      "Insists un chasse patrouille needs seulement apporter en arrière souris",
+      "Goes manque et comes en arrière smelling aimer garlic",
+      "Est making odd noises",
+      "Giggles le a pensé un oiseau en essayant de swim"
+    ],
+    "main_trait_constraint": [
+      "strange"
+    ]
+  },
+  {
+    "id": "wise_deputy",
+    "thoughts": [
+      "Est reflecting sur un past lesson faire un crucial decision",
+      "Ponders comment {PRONOUN/m_c/poss} decisions va impact le clan dans le long term",
+      "Se sent un sense understanding après meditating sur un issue"
+    ],
+    "main_trait_constraint": [
+      "wise"
+    ]
+  },
+  {
+    "id": "wise_deputy_to_apprentice",
+    "thoughts": [
+      "Est partage words sagesse avec un confus apprenti"
+    ],
+    "main_trait_constraint": [
+      "wise"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "clever_deputy",
+    "thoughts": [
+      "Est solving un complex problème ce A été troubling le clan",
+      "Se sent intrigued par un récents challenge et Est strategizing solutions",
+      "Est considering un unique approach organizing le patrouilles"
+    ],
+    "main_skill_constraint": [
+      "CLEVER,1"
+    ]
+  },
+  {
+    "id": "fighter_deputy",
+    "thoughts": [
+      "Est instructing un groupe guerriers dans advanced combat techniques",
+      "Se sent un sense protectiveness towards le clan prêt défendre eux n'importe moment",
+      "Est assessing le clan's physical force et readiness pour potential threats",
+      "Organizes un mock combat keep le clan's compétences sharp"
+    ],
+    "main_skill_constraint": [
+      "FIGHTER,1"
+    ]
+  },
+  {
+    "id": "healer_deputy",
+    "thoughts": [
+      "Helps un camarade de clan obtenir un thorn en en dehors leur patte pendant que en en dehors sur patrouille",
+      "Se sent empathy pour un malade camarade de clan et Est pense ways pour aider",
+      "Est partage connaissance propos basic herbes médicinales avec le clan"
+    ],
+    "main_skill_constraint": [
+      "HEALER,1"
+    ]
+  },
+  {
+    "id": "healer_deputy_to_medcat",
+    "thoughts": [
+      "Takes un patrouille en en dehors cueillir herbes médicinales pour le guérisseur den"
+    ],
+    "main_skill_constraint": [
+      "HEALER,1"
+    ],
+    "random_status_constraint": [
+      "médecine chat"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "hunter_deputy",
+    "thoughts": [
+      "fait sûr non area le territoire Est overchassered",
+      "Se sent un rush anticipation le prospect un successful chasser",
+      "Est en en dehors surveying le territoire pour le meilleur chasse spots send patrouilles demain"
+    ],
+    "main_skill_constraint": [
+      "HUNTER,1"
+    ]
+  },
+  {
+    "id": "story_deputy",
+    "thoughts": [
+      "Est recalling un ancien histoire ce pourrait inspire le clan dans tough times",
+      "Se sent inspired craft un nouveau legend based sur récents events",
+      "Uses le stories ancien pour aider guide {PRONOUN/m_c/self} decisions"
+    ],
+    "main_skill_constraint": [
+      "récit,1"
+    ]
+  },
+  {
+    "id": "story_deputy_to_apprentice",
+    "thoughts": [
+      "Est partage tales le clan's legacy avec wide-eyed apprentis"
+    ],
+    "main_skill_constraint": [
+      "récit,1"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "teacher_deputy",
+    "thoughts": [
+      "Est devising un effective enseignement strategy pour nouveau compétences",
+      "Encourages le older chats partager leur compétences et techniques avec le younger generations"
+    ],
+    "main_skill_constraint": [
+      "TEACHER,1"
+    ]
+  },
+  {
+    "id": "teacher_deputy_to_apprentice",
+    "thoughts": [
+      "Se sent satisfaction regarde un apprenti master un lesson",
+      "Guides un apprenti travers {PRONOUN/m_c/poss} chasse assessment"
+    ],
+    "main_skill_constraint": [
+      "TEACHER,1"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "deputy_dead_deputy",
+    "thoughts": [
+      "Souhaite {PRONOUN/m_c/subject} pourrait speak r_c pour apprendre comment assign patrouilles mieux"
+    ],
+    "random_status_constraint": [
+      "lieutenant"
+    ],
+    "random_living_status": [
+      "starclan"
+    ]
+  },
+  {
+    "id": "former_kittypet_deputy",
+    "thoughts": [
+      "Est fier comment loin de {PRONOUN/m_c/subject} {verb/__PLACEHOLDER_2__/have/has} venir de {PRONOUN/m_c/poss} chat domestique vie",
+      "Est annoyed encore entendre gossip propos de {PRONOUN/m_c/poss} past",
+      "Voudrait jamais wish return à {PRONOUN/m_c/poss} ancien chat domestique vie",
+      "Souhaite autre chats voudrait confiance dans le chef's choix making {PRONOUN/m_c/object} lieutenant",
+      "Wouldn't mind bragging propos de {PRONOUN/m_c/poss} position dans le clan quelques ancien chat domestique amis",
+      "Treats camarades de clan fairly regardless leur pasts"
+    ],
+    "main_backstory_constraint": [
+      "kittypet1",
+      "kittypet2",
+      "kittypet3",
+      "kittypet4",
+      "refugee3",
+      "tragedy_survivor3",
+      "guided1"
+    ],
+    "main_status_constraint": [
+      "lieutenant"
+    ]
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "storage_status": {
+    "empty": [
+      "Les réserves d'herbes sont vides et nues, cela n'augure rien bon.",
+      "m_c s'agite nerveusement, fixant les réserves d'herbes vides.",
+      "m_c ne pourrait même pas soigner une épine dans une patte avec si peu provisions. Les réserves d'herbes ont besoin d'être réapprovisionnées.",
+      "Voir les réserves d'herbes vides fait frissonner légèrement m_c qui hérisse {PRONOUN/m_c/poss} fourrure.",
+      "Sans aucune herbe, m_c se sent impuissant.",
+      "c_n a besoin d'une patrouille cueillette d'herbes <i>hier</i>, les réserves d'herbes sont entièrement vides et m_c a l'impression qu'{PRONOUN/m_c/subject} {VERB/m_c/va/va} vibrer hors de {PRONOUN/m_c/poss} peau."
+    ],
+    "low": [
+      "m_c s'inquiète au sujet des réserves d'herbes, il n'y en a pas assez pour tout le clan",
+      "m_c ne pense pas que l'approvisionnement actuel d'herbes puisse gérer toutes les affections possibles que {PRONOUN/m_c/poss} camarades de clan pourraient affronter.",
+      "m_c dit à {PRONOUN/m_c/poss} camarades de clan d'être prudents cette lune, {PRONOUN/m_c/subject} ne peut pas se permettre gaspiller des herbes pour des blessures inutiles.",
+      "m_c recompte les herbes avec inquiétude ; le clan ne peut pas se permettre gaspiller même les feuilles les plus sèches.",
+      "m_c regarde les réserves d'herbes et se demande si {PRONOUN/m_c/subject} devra demander l'aide des autres Clans",
+      "m_c fouille tout au fond des réserves d'herbes, essayant voir s'il y a des feuilles flétries qui ont été oubliées.",
+      "m_c va parler lead_name pour {PRONOUN/m_c/object} donner une patrouille pleine guerriers. c_n a urgemment besoin plus provisions médicinales.",
+      "L'état des réserves d'herbes fait frémir la fourrure m_c d'inquiétude.",
+      "m_c va devoir prioriser le traitement des blessures d'urgence plutôt que soulager la douleur long terme. Les réserves d'herbes n'ont simplement pas assez provisions.",
+      "Il est rare que m_c ait la chance nettoyer les surfaces des réserves d'herbes. Le faible niveau des provisions inquiète {PRONOUN/m_c/object}, mais {PRONOUN/m_c/subject} {VERB/m_c/est/est} déterminé trouver un côté positif."
+    ],
+    "adequate": [
+      "m_c est satisfait la quantité d'herbes que le clan a stockée.",
+      "Ce n'est pas assez pour une urgence, mais m_c pense que le clan a assez d'herbes pour l'instant.",
+      "Cette réserve d'herbes peut gérer la plupart des problèmes, bien que m_c se demande si elle peut soutenir le clan dans toutes les situations.",
+      "Il y a assez d'herbes pour l'instant, mais m_c envisage d'en cueillir quelques-unes plus... au cas où.",
+      "Bien qu'il y ait largement la lieu pour plus, m_c est assez content la quantité d'herbes que le clan a pour l'instant.",
+      "Bien que l'approvisionnement soit convenable, m_c sait qu'il n'y a pas assez d'herbes pour faire visage une épidémie si elle se produit.",
+      "Les réserves d'herbes ne sont pas critiquement faibles, mais m_c se sentirait plus en sécurité si {PRONOUN/m_c/subject} en avait un peu plus.",
+      "Les réserves d'herbes pourraient être mieux stockées. Ça pourrait être pire cependant, ce n'est pas si mal.",
+      "Hmm. Il est temps d'aller en patrouille cueillette d'herbes, pense m_c. Une patte prévention vaut le poids d'un chat guérison.",
+      "Alors que m_c passe mentalement en revue les tâches du jour, {PRONOUN/m_c/subject} {VERB/m_c/met/met} la cueillette d'herbes sur la liste, bien que ce ne soit pas le plus important",
+      "Peut-être que m_c devrait chercher quelques-unes des herbes les plus rares, juste pour compléter entièrement les provisions c_n."
+    ],
+    "full": [
+      "Il y a plein d'herbes dans la tanière et m_c les regarde avec approbation.",
+      "m_c a bien géré l'approvisionnement d'herbes, il semble qu'il y en ait plein pour toutes sortes d'affections.",
+      "m_c se sent heureux la quantité d'herbes stockées et pense que le clan est bien préparé pour toute urgence.",
+      "m_c regarde les réserves avec satisfaction ; {PRONOUN/m_c/subject} {VERB/m_c/se sent/se sent} confiant qu'{PRONOUN/m_c/subject} peut gérer toute urgence.",
+      "Il n'y a rien comme la satisfaction d'un approvisionnement d'herbes entièrement stocké.",
+      "Honnêtement, m_c ne voit aucune herbe qui manque au clan - leurs provisions sont magnifiques.",
+      "m_c envisage fortement réorganiser les réserves - mais il y a trop d'herbes pour que ce soit pratique en ce moment",
+      "m_c veut toujours aller cueillir, mais c'est si agréable ne sentir aucune pression ce sujet. c_n est merveilleusement stocké d'herbes en ce moment",
+      "Entouré par les provisions d'herbes, assailli tous côtés par leur puanteur herbacée, m_c pétrit le sol avec bonheur."
+    ],
+    "excess": [
+      "Le clan a été béni avec des herbes abondantes et m_c lutte pour trouver des endroits où les stocker toutes.",
+      "Les réserves d'herbes débordent et m_c ressent peu d'inquiétude.",
+      "Le clan n'a rien craindre, m_c a plus qu'assez d'herbes pour chaque problème concevable.",
+      "Avec plus d'herbes que d'endroits pour les stocker, m_c se demande ironiquement s'il est possible d'avoir trop d'une bonne chose.",
+      "Il y a tant d'herbes stockées que la seule inquiétude m_c est trouver l'herbe spécifique qu'{PRONOUN/m_c/subject} {VERB/m_c/cherche/cherche}.",
+      "m_c a du mal faire {PRONOUN/m_c/poss} nid - l'approvisionnement d'herbes déborde littéralement et menace d'envahir la litière m_c.",
+      "Bien sûr, m_c n'a aucune idée où mettre toutes ces herbes supplémentaires, mais c'est un problème rafraîchissant et rassurant avoir.",
+      "Aucun chat ne peut remuer une moustache dans la tanière médecine en ce moment sans se cogner dans les provisions d'herbes. La cueillette d'herbes n'est pas l'un des problèmes c_n.",
+      "Il y a peu choses meilleures pour mettre un sautillement dans les pas m_c que d'avoir un approvisionnement d'herbes si débordant disponible."
+    ]
+  },
+  "no_meds_warning": [
+    "Sans aucun chat assigné la tanière médecine, le clan risque que les blessures progressent vers l'infection et la fièvre.",
+    "Les chats regardent la tanière médecine vide avec inquiétude. Il leur manque un composant crucial du clan",
+    "La mort et la maladie hantent le clan plus souvent sans guérisseurs pour les tenir distance.",
+    "L'absence d'un guérisseur dans la tanière ressort comme une épine dans une patte.",
+    "Ce n'est pas juste - il devrait y avoir une source réconfort et guidance dans cette tanière, pas une absence inquiétante et un silence troublant."
+  ],
+  "single_not_working": [
+    "La queue m_c frétille d'irritation, mais {PRONOUN/m_c/subject} {VERB/m_c/reste/reste} mou d'épuisement. c_n devra se débrouiller sans {PRONOUN/m_c/object} cette lune.",
+    "m_c se repose profondément, recroquevillé en boule serrée. {PRONOUN/m_c/subject/CAP} {VERB/m_c/sait/sait} que le sommeil est la seule chose qui {PRONOUN/m_c/object} remettra sur {PRONOUN/m_c/poss} pattes.",
+    "m_c ne voit pas patients cette lune, {PRONOUN/m_c/subject} {VERB/m_c/est/est} le patient.",
+    "m_c espère juste que personne ne fera quelque chose cervelle-de-souris cette lune. {PRONOUN/m_c/subject/CAP} {VERB/m_c/n'est/n'est} pas en état rafistoler qui que ce soit.",
+    "Espérons que c_n ne regrettera pas les efforts m_c cette lune, parce qu'{PRONOUN/m_c/subject} n'est pas en état travailler."
+  ],
+  "many_not_working": [
+    "Les guérisseurs ne voient pas patients cette lune, ils <i>sont</i> les patients.",
+    "Espérons que rien ne va mal cette lune, étant donné que les guérisseurs sont tous incapables travailler.",
+    "Les guérisseurs font terribles patients, il s'avère. Ajoutez cela la pile raisons pour lesquelles c_n espère qu'ils seront retour sur leurs pattes bientôt.",
+    "Sans guérisseurs opérationnels, c_n est vulnérable."
+  ]
+}

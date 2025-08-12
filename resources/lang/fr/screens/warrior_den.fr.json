@@ -1,0 +1,16 @@
+{
+  "fr": {
+    "help_tooltip": "Cet écran vous permet gérer vos guerriers plus efficacement ! Vous pouvez leur donner un focus spécifique, qui fournira certains avantages (éventuellement aussi des négatifs) votre clan Certains focus ne sont pas disponibles en mode classique. Cliquez sur chaque focus pour voir une description ce qu'ils feront. Les focus qui ciblent d'autres Clans vous permettront choisir quels Clans vous ciblez. Votre focus ne peut être changé que tous les 3 lunes, alors choisissez bien.",
+    "change_focus": "Changer de Focus",
+    "current_focus": "<b>Concentration actuelle :</b> %{name}%{desc}",
+    "focus_last_changed": "<b>Dernier Changement de Focus :</b> %{last_changed}<br>%{next_change}",
+    "next_change": {
+      "zero": "(peut changer nouveau maintenant)",
+      "one": "(prochain changement dans %{moons})",
+      "many": "(prochain changement dans %{moons})"
+    },
+    "involved_clans": "<br><b>Clans Impliqués :</b> %{clans}",
+    "what_to_focus": "Sur quoi vos guerriers devraient-ils se concentrer ?",
+    "selected_info": "<b>Informations sélectionnées :</b> %{info}"
+  }
+}

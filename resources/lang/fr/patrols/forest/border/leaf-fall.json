@@ -1,0 +1,53 @@
+[
+  {
+    "patrol_id": "forest_bord_candy",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "leaf-fall"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "halloween"
+    ],
+    "patrol_art": "tryingcandy_INTRO",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "La patrouille est sur edge après scenting Twolegs dans la zone. p_l prend le/la/les lead, keeping watch pour n'importe Twolegs que peut be sur le/la/les chasse pour chats leur odeur est everywhere, même as le/la/les chats carefully remark la zone. quoi/que's que smell? It's presque aimer pumpkin, mais strange...",
+    "decline_text": "p_l knows mieux que mess avec n'importe quoi que sent aimer Twolegs. {PRONOUN/p_l/subject/CAP} {VERB/p_l/skirt/skirts} autour la zone et {VERB/p_l/continue/continues} La patrouille.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "p_l suit le odeur et nearly treads sur le sticky chose dans le herbe Definitely a weird Twoleg chose {PRONOUN/p_l/subject/CAP} carefully {VERB/p_l/walk/walks} autour il unwilling obtenir le sticky stuff dans {PRONOUN/p_l/poss} fur.",
+        "exp": 5,
+        "weight": 20
+      },
+      {
+        "text": "p_l finds le sticky chose dans le herbe et examine il s_c suddenly appears beside {PRONOUN/p_l/object} et, avant p_l peut dire {PRONOUN/s_c/object} be prudent, s_c bends bas et prend a lick. s_c wrinkles {PRONOUN/s_c/poss} nose et gags, en essayant de spit le disgusting taste en dehors de {PRONOUN/s_c/poss} mouth.",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "childish",
+          "adventurous",
+          "bold",
+          "shameless"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "As p_l creeps closer obtenir a mieux regarder le sound crashing et chattering fills le air. p_l freezes et observe a pack de Twolegs stumble travers le arbres Le chats scatter, leaving behind whatever que weird chose was dans le herbe",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  }
+]

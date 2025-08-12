@@ -1,0 +1,75 @@
+{
+  "claw-wound": [
+    "m_c est mort un claw-plaie."
+  ],
+  "bite-wound": [
+    "m_c est mort un morsure-plaie."
+  ],
+  "cat bite": [
+    "m_c est mort un chat morsure."
+  ],
+  "beak bite": [
+    "m_c est mort un beak morsure."
+  ],
+  "snake bite": [
+    "m_c est mort un snake morsure."
+  ],
+  "rat bite": [
+    "m_c est mort un rat morsure."
+  ],
+  "blood loss": [
+    "m_c est mort sang loss."
+  ],
+  "broken jaw": [
+    "m_c est mort un cassé jaw."
+  ],
+  "broken bone": [
+    "m_c est mort un os cassé."
+  ],
+  "mangled leg": [
+    "m_c est mort un mangled patte."
+  ],
+  "mangled tail": [
+    "m_c est mort un mangled queue."
+  ],
+  "frostbite": [
+    "m_c est mort frostbite."
+  ],
+  "water in their lungs": [
+    "m_c est mort eau dans {PRONOUN/m_c/poss} lungs."
+  ],
+  "burn": [
+    "m_c est mort de {PRONOUN/m_c/poss} burns."
+  ],
+  "severe burn": [
+    "m_c est mort de {PRONOUN/m_c/poss} grave burns."
+  ],
+  "shock": [
+    "m_c est mort shock."
+  ],
+  "shivering": [
+    "m_c a obtenu aussi froid et est mort."
+  ],
+  "dehydrated": [
+    "m_c est mort déshydratation."
+  ],
+  "head damage": [
+    "m_c est mort tête damage."
+  ],
+  "damaged eyes": [
+    "m_c's eyes étaient aussi badly damaged et {PRONOUN/m_c/subject} est mort."
+  ],
+  "quilled by a porcupine": [
+    "m_c est mort de {PRONOUN/m_c/poss} blessures après being quilled par un porcupine."
+  ],
+  "poisoned": [
+    "m_c est mort du poison dans {PRONOUN/m_c/poss} corps"
+  ],
+  "broken back": [
+    "m_c couldn't survive {PRONOUN/m_c/poss} cassé dos."
+  ],
+  "bee sting": [
+    "m_c est mort un bee sting.",
+    "m_c semblait avoir un horrible reaction à {PRONOUN/m_c/poss} bee sting. Chats habituellement don't die un sting, mais il seems ceci temps était différent"
+  ]
+}

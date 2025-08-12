@@ -1,0 +1,2904 @@
+[
+  {
+    "patrol_id": "gen_bord_otherclan_allies1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_otherclan_allies",
+    "min_cats": 1,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "La patrouille rencontre o_c_n, un(e) clan ils/elles consider be alliés le/la/les frontière",
+    "decline_text": "Tu decide ne... pas stop et talk avec leur patrouille",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "La patrouille un(e) a agréable conversation avec eux/elles, remarking sur le/la/les récents weather avant parting continuer patrolling.",
+        "exp": 10,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "La patrouilles slièvre récents clan news avec chaque other: comment proie un(e) été running lately, nouveau/nouvelle apprentices ou chatons et other such information. ils/elles partie sur bon terms, comradery entre le/la/les Clans continuing grow.",
+        "exp": 10,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c s'approche du/de la other patrouille premier calling en dehors a greeting et smoothly beginning a amicalement conversation. Le two patrouilles s'asseoir et chat pour a petit pendant que avant once encore parting patrouille leur respective territories.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c avec excitation trotte haut le other patrouille greeting eux/elles agréablement. ils/elles sembler be sur bon terms avec le other chats sur ceci/cela patrouille et strike haut conversation propos specific happenings dans leur clan asking si si/tellement-et-si/tellement avait chatons ou si a certain apprenti avait been a fait a guerrier yet.",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "charismatic",
+          "thoughtful",
+          "wise",
+          "confident"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Though La patrouille s'arrête chat, le/la/les other patrouille seems standofpoisson et froid Après un(e) stilted attempt conversation, le/la/les two patrouilles partie et aller sur leur façon Il seems as though ton alliance avec o_c_n est weakening.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "La patrouille s'arrête talk avec le/la/les other chats mais s_c est quick begin taunting eux/elles, poking fun le/la/les other clan quand le/la/les two patrouilles partie ways tails sont whipping et voices frontière sur un(e) hiss.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "bloodthirsty",
+          "vengeful",
+          "troublesome",
+          "childish"
+        ],
+        "other_clan_rep": -1
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "Le patrouille rencontre le other avec glares et taunts mais le o_c_n patrouille appears unfazed. Le other patrouille chef rencontre p_l's gaze uniformément et avec confidence. Eventually le patrouille backs bas et partie le area premier feeling a bit embarrassed le lack reaction.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "Despite considering eux alliés ces chats are non amis c_n. Le patrouille glares et hisses leur side le frontière jusqu'à le o_c_n patrouille continues sur leur façon confused et wary.",
+        "exp": 10,
+        "weight": 20,
+        "other_clan_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_otherclan_allies2",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_otherclan_allies",
+    "min_cats": 1,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "La patrouille rencontre o_c_n, un(e) clan ils/elles consider be alliés le/la/les frontière",
+    "decline_text": "Tu decide ne... pas stop et talk avec leur patrouille",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "La patrouille un(e) a agréable conversation avec eux/elles, remarking sur le/la/les récents weather avant parting continuer patrolling.",
+        "exp": 10,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "La patrouilles slièvre récents clan news avec chaque other: comment proie un(e) été running lately, nouveau/nouvelle apprentices ou chatons et other such information. ils/elles partie sur bon terms, comradery entre le/la/les Clans continuing grow.",
+        "exp": 10,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c s'approche du/de la other patrouille premier calling en dehors a greeting et alors remarking sur a récents bataille entre o_c_n et one le other Clans s_c compliments le o_c_n chats sur leur bataille prowess.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c s'approche du/de la other patrouille premier calling en dehors a greeting et alors remarking sur a récents bataille entre o_c_n et one le other Clans s_c compliments le o_c_n chats sur leur bataille prowess.",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "confident",
+          "fierce",
+          "bold",
+          "righteous",
+          "bloodthirsty",
+          "compatissant"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Though La patrouille s'arrête chat, le/la/les other patrouille seems standofpoisson et froid Après un(e) stilted attempt conversation, le/la/les two patrouilles partie et aller sur leur façon Il seems as though ton alliance avec o_c_n est weakening.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "La patrouille s'arrête talk avec le/la/les other chats mais s_c est nervous talk avec o_c_n chats le/la/les other patrouille remarque et prend offense le/la/les lack amicalement demeanor.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "nervous",
+          "insecure"
+        ],
+        "other_clan_rep": -1
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "Le patrouille rencontre le other avec glares et taunts mais le o_c_n patrouille appears unfazed. Le other patrouille chef rencontre p_l's gaze uniformément et avec confidence. Eventually le patrouille backs bas et partie le area premier feeling a bit embarrassed le lack reaction.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "Despite considering eux alliés ces chats are non amis c_n. Le patrouille glares et hisses leur side le frontière jusqu'à le o_c_n patrouille continues sur leur façon confused et wary.",
+        "exp": 10,
+        "weight": 20,
+        "other_clan_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_otherclan_allies3",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser",
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "r_c spies a fat lapin sur le other side le o_c_n frontière A tempting opportunity be sûr mais il peut ne... pas be wise chasse sur leur ally's territoire",
+    "decline_text": "It's ne... pas worth ruining c_n's relationship avec leur allié",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "r_c pounces sans hesitation! {PRONOUN/r_c/subject/CAP} {VERB/r_c/glance/glances} around, lapin hanging leur muzzle, mais il seems là aren't n'importe o_c_n chats nearby. r_c trotte retour au-dessus le frontière leur prize dans tow et transgression unnoticed.",
+        "exp": 10,
+        "weight": 20,
+        "prey": [
+          "medium"
+        ]
+      },
+      {
+        "text": "r_c bondit pour le lapin.... et promptly trips au-dessus a rocher Le lapin hops loin as r_c sheepishly picks {PRONOUN/r_c/self} haut It's probably pour le mieux que {PRONOUN/r_c/subject} weren't able catch le lapin. Trespassing pourrait easily have damaged relations avec o_c_n.",
+        "exp": 10,
+        "weight": 5,
+        "prey": [
+          "medium"
+        ]
+      },
+      {
+        "text": "s_c bondit pour le lapin, making a swift kill juste avant a o_c_n patrouille vient dans view. Le o_c_n chats sembler miffed par ceci/cela trespass, mais ne... pas yet hostile thanks ton alliance. Thankfully s_c smooths choses au-dessus avec le other patrouille par graciously gifting eux/elles le lapin. ils/elles partie ways, fortunately sans damaging le relationship entre Clans",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "prey": [
+          "petit"
+        ]
+      },
+      {
+        "text": "r_c is propos leap pour le lapin quand s_c attrape {PRONOUN/r_c/object} par le scruff et tire {PRONOUN/r_c/object} retour A moment later, r_c voit le groupe o_c_n chats que avait juste venir dans view. Bon chose s_c stopped eux/elles avant ils/elles pourrait blatantly trespass dans plein view le other clan",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "calm",
+          "wise",
+          "sneaky",
+          "responsable"
+        ],
+        "prey": [
+          "petit"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c bondit pour le lapin.... et promptly trips au-dessus a rocher Le lapin hops loin as r_c sheepishly picks {PRONOUN/r_c/self} haut avant noticing le o_c_n chat observe {PRONOUN/r_c/object} le other side le frontière Le other chat knows exactement quoi r_c was dans l'intention faire et turns loin presumably report le incident leur own chef",
+        "exp": 0,
+        "weight": 20,
+        "prey": [
+          "medium"
+        ],
+        "other_clan_rep": -1
+      },
+      {
+        "text": "s_c pounces avec non hesitation! {PRONOUN/s_c/subject/CAP} easily {VERB/s_c/kill/kills} le/la/les lapin avant glancing haut et coming face-à-face avec un(e) o_c_n chat. s_c est promptly chased retour au-dessus le/la/les frontière le/la/les other chat glares, hissing et spitting jusqu'à La patrouille laisse/part la zone.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "daring",
+          "adventurous",
+          "ambitious",
+          "bold",
+          "shameless",
+          "troublesome"
+        ],
+        "prey": [
+          "very_small"
+        ],
+        "other_clan_rep": -1
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "r_c bondit pour le lapin et promptly trips au-dessus a rocher Le lapin hops loin as r_c sheepishly picks {PRONOUN/r_c/self} haut avant noticing le o_c_n chat observe {PRONOUN/r_c/object} le other side le frontière Le other chat rit le pathetic display et turns walk deeper into leur own territoire Ils sembler be unfazed et unimpressed par le triste attempt.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "A tempting opportunity. Et aussi a perfect one. r_c pounces et swiftly tue le lapin intentionnellement leaving evidence leur deed behind. Ce va montrer ceux o_c_n chats juste comment confident c_n is dans leur own pouvoir",
+        "exp": 10,
+        "weight": 20,
+        "other_clan_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_med_borderherb1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_borderherb",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l pads le long de, mouth ouvert slightly as {PRONOUN/p_l/subject} {VERB/p_l/odeur/sent} pour n'importe traces herbes Oh! {PRONOUN/p_l/subject/CAP} peut smell quelques raspberries nearby - mais il seems ce ils/elles're juste au-dessus le frontière",
+    "decline_text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/decide/decides} que trespassing ne vaut pas il dans ceci/cela case.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/pad/pads} au-dessus le frontière et {VERB/p_l/hesitate/hesitates} seulement momentarily avant crossing. {PRONOUN/p_l/subject/CAP} quickly {VERB/p_l/rassembler/gathers} quelques le berries, making sûr partir plenty pour o_c_n's guérisseur/guérisseuse si ils/elles avoir besoin quelques aussi/trop.",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "raspberry"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/pad/pads} le frontière et {VERB/p_l/pause/pauses} pour a heartbeat odeur le air. o_c_n's odeur is très fort mais Il y a quelque chose else... o_c_n's guérisseur/guérisseuse appears que moment ils/elles're walking vers le raspberries quand ils/elles aperçoivent p_l et wave leur tail dans greeting. ils/elles invite p_l cueillir quelques, as Il y a plenty. p_l gratefully accepte.",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "raspberry"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "p_l is propos step au-dessus le frontière quand a hiss s'arrête {PRONOUN/p_l/object} dans {PRONOUN/p_l/poss} traque. A o_c_n guerrier bounds dans view, hérissé. However, quand le/la guerrier realizes qui le other chat is, ils/elles quickly apologize p_l et invite {PRONOUN/p_l/object} cueillir herbes o_c_n is heureux slièvre avec amis",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "MEDIATOR,1"
+        ],
+        "herbs": [
+          "raspberry"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l commence step au-dessus le/la/les frontière mais un(e) hiss s'arrête {PRONOUN/p_l/object} dans {PRONOUN/p_l/poss} traque. un(e) o_c_n patrouille est padding {PRONOUN/p_l/poss} façon Though La patrouille seems calm bas as ils/elles recognize p_l, ils/elles regarder gravely le/la/les guérisseur/guérisseuse et explain que/qui/cela ils peut't spare n'importe herbes - leur guérisseur/guérisseuse sent eux/elles collect le/la/les dernier le/la/les berries. p_l nods et les remercie anyway.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_scent_allies1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_scent_allies",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "As La patrouille est checking le/la/les lignes de frontière, ils/elles remarque que un(e) o_c_n odeur un(e) égaré dans leur territoire. o_c_n est leur allié mais ceci/cela est un(e) bit suspicious.",
+    "decline_text": "p_l decides que il isn't important Après tout o_c_n wouldn't faire n'importe quoi jeopardize le alliance. Maybe un apprenti simply a perdu leur façon",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Après poking autour un(e) bit, La patrouille discovers un(e) o_c_n apprenti wandering nearby, sans espoir a perdu le/la/les apprenti est distraught upon discovering ils/elles're sur le/la/les faux side le/la/les frontière mais p_l seulement chuckles et doucement guides le/la/les jeune chat retour leur own territoire.",
+        "exp": 10,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "La patrouille suit le/la/les odeur deeper dans leur own territoire, finalement stumbling upon le/la/les o_c_n guérisseur/guérisseuse! Il seems là's un(e) herbe shortage et le/la/les guérisseur/guérisseuse était espérer borrow c_n's own réserves treat un(e) badly blessé(e) guerrier/guerrière. p_l hastily escorts le/la chat le/la/les c_n camp",
+        "exp": 10,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "La patrouille suit le/la/les odeur un(e) o_c_n chat prendre refuge haut un(e) arbre le/la chat ychouettes un(e) warning et La patrouille scatters quand ils/elles entendre le/la/les cry. juste dans temps aussi/trop, as un(e) grand dog saute à La patrouille! s_c rallies La patrouille drive le/la/les dog loin thankfully avoiding n'importe blessures le/la/les o_c_n chat est grateful pour le/la/les rescue.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "La patrouille suit le/la/les odeur et trouve un/une blessé(e) o_c_n guerrier/guerrière. Il seems le/la chat avait been caught par un(e) dog et chased dans c_n territoire. le/la/les dog est gone maintenant, mais le/la guerrier/guerrière peut't faire il retour across le/la/les frontière sur leur own. s_c insists que La patrouille escort le/la guerrier/guerrière retour le/la/les o_c_n camp et le/la/les o_c_n chef est grateful pour le/la/les service.",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "calm"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "La patrouille décide follow le/la/les odeur mais seulement end haut walking dans circles. Either le/la/les trespasser est bon concealing leur trail ou La patrouille juste a besoin work sur leur pistage compétences Il doesn't matter maintenant; le/la/les whole jour un(e) été wasted. p_l décide que/qui/cela ils/elles devrait juste return camp et report le/la/les strange odeur.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "s_c peut't contain {PRONOUN/s_c/poss} annoyance le/la/les trespass quand La patrouille trouve un/une a perdu o_c_n apprenti be le/la/les source le/la/les odeur, reprimanding eux/elles heavily. le/la/les apprenti est presque dans tears quand s_c enfin lets eux/elles aller et La patrouille leads eux/elles retour le/la/les frontière line, tension thick dans le/la/les air.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "strict",
+          "vengeful"
+        ],
+        "other_clan_rep": -1
+      },
+      {
+        "text": "La patrouille suit le/la/les odeur un(e) o_c_n chat prendre refuge haut un(e) arbre le/la chat ychouettes un(e) warning, mais ils/elles aren't quick enough et un(e) grand dog suddenly descends upon La patrouille. r_c est killed avant ils peut courir et le/la/les reste de La patrouille scatters dans peur",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "m_c followed le odeur a trespassing chat et was scarred par a dog.",
+          "reg_death": "m_c followed le odeur a trespassing chat et was killed par a dog.",
+          "lead_death": "followed le odeur a trespassing chat et {VERB/m_c/were/was} killed par a dog"
+        },
+        "other_clan_rep": -1
+      },
+      {
+        "text": "La patrouille suit le/la/les odeur un(e) o_c_n chat prendre refuge haut un(e) arbre le/la chat ychouettes un(e) warning et La patrouille scatters quand ils/elles entendre le/la/les cry. juste dans temps aussi/trop, as un(e) grand dog saute à La patrouille, catching r_c mais thankfully seulement injuring {PRONOUN/r_c/object} avant r_c tears {PRONOUN/r_c/self} libre et sprints loin",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "bite-wound",
+              "torn pelt"
+            ],
+            "scars": [
+              "TAILSCAR"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c followed le odeur a trespassing chat et was scarred par a dog.",
+          "reg_death": "m_c followed le odeur a trespassing chat et was killed par a dog.",
+          "lead_death": "followed le odeur a trespassing chat et {VERB/m_c/were/was} killed par a dog"
+        },
+        "other_clan_rep": -1
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "Comment dare ils trespass! Le patrouille bounds après le odeur, espérer trouver le source il eventually finding ce il leads le c_n camp Inside, ils trouver le o_c_n médecine chat conversing avec ton own médecine chat Ils dire le patrouille éteint pour donc hastily jumping conclusions. Le other médecine chat was seulement looking borrow quelques herbes",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "Ce is a trespass ce va ne... pas be tolerated et frankly, devrait be reciprocated. Le patrouille blatantly spreads leur own odeur sur o_c_n's territoire ruining le clearly-marked lignes de frontière.",
+        "exp": 10,
+        "weight": 20,
+        "other_clan_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_scent_allies2",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_scent_allies",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Alors que p_l vérifie les lignes de frontière, {PRONOUN/p_l/subject} {VERB/p_l/remarque/notices} que a o_c_n odeur s'est égarée sur leur territoire o_c_n is leur allié mais c'est une a bit suspicious.",
+    "decline_text": "p_l decides que il isn't important Après tout o_c_n wouldn't faire n'importe quoi jeopardize le alliance. Maybe un apprenti simply a perdu leur façon",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Après poking autour a bit, p_l discovers a o_c_n apprenti wandering nearby, sans espoir a perdu Le apprenti is distraught upon discovering ils/elles're sur le faux side le frontière mais p_l seulement chuckles et gently guides le jeune chat retour leur own territoire",
+        "exp": 10,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "p_l suit le odeur deeper dans leur own territoire finalement stumbling upon le o_c_n guérisseur/guérisseuse! Il seems Il y a un herbe shortage et le guérisseur/guérisseuse was espérer borrow c_n's own réserves treat a badly wounded guerrier p_l hastily escorts le/la chat le c_n camp",
+        "exp": 10,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "p_l suit le odeur et trouve un/une wounded o_c_n guerrier Il seems le/la chat avait been caught par a dog et chased dans c_n territoire Le dog is gone maintenant mais le/la guerrier can't faire il retour across le frontière sur leur own. s_c insists sur escorting le/la guerrier retour le o_c_n camp - le o_c_n chef is grateful pour le service.",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "calm"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l decides follow le odeur mais seulement ends haut walking dans circles. Either le trespasser is bon concealing leur trail ou {PRONOUN/p_l/subject} juste a besoin work sur {PRONOUN/p_l/poss} pistage compétences Il doesn't matter maintenant le whole jour a été wasted. p_l decides que {PRONOUN/p_l/subject} devrait juste return camp et report le strange odeur.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "s_c can't contain {PRONOUN/s_c/poss} annoyance le trespass quand {PRONOUN/s_c/subject} {VERB/s_c/find/finds} a a perdu o_c_n apprenti be le source le odeur, reprimanding eux/elles heavily. Le apprenti is nearly dans tears quand s_c enfin lets eux/elles aller et grumpily leads eux/elles retour le frontière line, tension thick dans le air.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "strict",
+          "vengeful"
+        ],
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c suit le odeur a o_c_n chat prendre refuge haut a arbre le/la chat ychouettes a warning, mais ils/elles aren't quick enough et a grand dog suddenly descends upon r_c. r_c is killed avant ils peut courir",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c",
+          "some_lives"
+        ],
+        "history_text": {
+          "scar": "m_c followed le odeur a trespassing chat et was scarred par a dog.",
+          "reg_death": "m_c followed le odeur a trespassing chat et was killed par a dog.",
+          "lead_death": "followed le odeur a trespassing chat et {VERB/m_c/were/was} killed par a dog"
+        },
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c suit le odeur a o_c_n chat prendre refuge haut a arbre le/la chat ychouettes a warning et r_c sprints pour le même arbre quand ils/elles entendre le cry. juste dans temps aussi/trop, en tant que grand dog saute eux/elles, catching r_c mais thankfully seulement injuring {PRONOUN/r_c/object} avant r_c tears {PRONOUN/r_c/self} libre et scales le arbre",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "bite-wound",
+              "mangled tail"
+            ],
+            "scars": [
+              "TAILSCAR"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c followed le odeur a trespassing chat et was scarred par a dog.",
+          "reg_death": "m_c followed le odeur a trespassing chat et was killed par a dog.",
+          "lead_death": "followed le odeur a trespassing chat et {VERB/m_c/were/was} killed par a dog"
+        },
+        "other_clan_rep": -1
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "Comment dare ils trespass! p_l bounds après le odeur, espérer trouver le source il eventually finding ce il leads le c_n camp Inside, ils trouver le o_c_n médecine chat conversing avec ton own médecine chat Ils dire p_l éteint pour donc hastily jumping conclusions. Le other médecine chat was seulement looking borrow quelques herbes",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "Ce is a trespass ce va ne... pas be tolerated et frankly, devrait be reciprocated. p_l blatantly spreads leur own odeur sur o_c_n's territoire ruining le clearly-marked lignes de frontière.",
+        "exp": 10,
+        "weight": 20,
+        "other_clan_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_bord_solo_allies1",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c sort dans le forêt seul, voulant faire une vérification rapide de la frontière",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} other duties have venir premier",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Il y a a particular aperçoivent où a ruisseau crosses c_n's forêt o_c_n où le spray le stream's petit tumbling rapids wipes la territoire marks particularly quickly. r_c remarks il et tête maison a simple mais necessary mission completed.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "r_c rencontre a o_c_n apprenti sur le faux side le frontière et holding proie {PRONOUN/r_c/subject/CAP} {VERB/r_c/see/sees} le jeune chat éteint avec a stern warning et alors {VERB/r_c/bring/brings} le proie retour c_n camp report le incident le lieutenant.",
+        "exp": 20,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c rencontre a patrouille o_c_n, en dehors sur a similar mission eux/elles, et turns follow le même marking chemin as eux/elles, keen catch haut sur quoi leur allié a été haut à.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "As s_c marks le frontière {PRONOUN/s_c/subject} {VERB/s_c/encounter/rencontre} a o_c_n frontière patrouille Il même includes a jeune apprenti whose eyes aller round et fur fluffs haut encountering a real c_n chat s_c plays le long de, acting très impressionné avec le hardworking apprenti et le apprenti(e)'s mentorer purrs gratefully.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c marks a petit mais {PRONOUN/r_c/subject} {VERB/r_c/reach/reaches} a section où le frontière is muddled et {VERB/r_c/have/has} donner haut et aller maison",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c is having trouble focusing aujourd'hui et a rencontré a mark dans le faux lieu - le le pire possible moment parce que a o_c_n patrouille voit eux/elles doing il {PRONOUN/r_c/subject/CAP} immédiatement {VERB/r_c/apologize/apologizes} le o_c_n patrouille pour le diplomatic incident {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} inadvertently caused.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful"
+        ],
+        "other_clan_rep": -1
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_bord_solo_allies2",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "deputy": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c sort dans le forêt seul, voulant faire une vérification rapide de la frontière",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} other duties have venir premier",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Il y a a particular aperçoivent où a ruisseau crosses c_n's forêt o_c_n où le spray le stream's petit tumbling rapids wipes la territoire marks particularly quickly. r_c remarks il et tête maison a simple mais necessary mission completed.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "r_c rencontre a o_c_n apprenti sur le faux side le frontière et holding proie Unimpressionné, r_c brings eux/elles retour leur frontière as le apprenti essaie melt dans le sol dans honte returning eux/elles a mentorer whose visage va slack avec horror voir c_n's lieutenant.",
+        "exp": 20,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c rencontre un(e) patrouille o_c_n, en dehors sur un(e) similar mission à {PRONOUN/s_c/object}. {PRONOUN/s_c/subject/CAP} {VERB/s_c/strike/strikes} haut un(e) amicalement conversation, keen catch haut sur quoi/que leur allié un(e) été haut à. {PRONOUN/s_c/subject/CAP} {VERB/s_c/send/sends} La patrouille éteint avec several amicalement messages pass sur différent c_n chats et un(e) update c_n's chef",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "As s_c marks le frontière {PRONOUN/s_c/subject} {VERB/s_c/encounter/rencontre} a o_c_n frontière patrouille which includes a jeune apprenti leur eyes aller round et ils/elles tuck leur paws together neatly, sitting joli pour inspection. s_c plays le long de, acting très impressionné avec le hardworking apprenti et le apprenti(e)'s mentorer purrs gratefully le c_n lieutenant's kindness.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c marks a petit mais {PRONOUN/r_c/subject} {VERB/r_c/reach/reaches} a section où le frontière is muddled et {VERB/r_c/have/has} donner haut et aller maison",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c is having trouble focusing aujourd'hui et a rencontré a mark dans le faux lieu - le le pire possible moment parce que a o_c_n patrouille voit {PRONOUN/r_c/object} doing il Le diplomatic incident spirals. Though both alliés are able keep il merely tense et ne... pas violent, there'll be consequences pour ceci/cela.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful"
+        ],
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c rencontre a patrouille o_c_n sur le frontière et salue eux/elles poliment, mais Il y a quelque chose différent ici quelque chose dangereux ils/elles return camp sang soaked travers leur fur et a nouveau/nouvelle peur dans leur heart - is o_c_n encore leur allié",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "SIDE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu injured patrolling sur le frontière"
+        },
+        "other_clan_rep": -1
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_bord_solo_allies3",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "leader": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c sort dans le forêt seul, voulant faire une vérification rapide de la frontière",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} other duties have venir premier",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Il y a a particular aperçoivent où a ruisseau crosses c_n's forêt o_c_n où le spray le stream's petit tumbling rapids wipes la territoire marks particularly quickly. r_c remarks il et tête maison a simple mais necessary mission completed.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "r_c rencontre a o_c_n apprenti sur le faux side le frontière et holding proie Unimpressionné, r_c brings eux/elles retour leur frontière as le apprenti essaie melt dans le sol dans honte returning eux/elles a mentorer qui tucks leur tail et apologizes profusément.",
+        "exp": 20,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c rencontre a patrouille o_c_n, en dehors sur a similar mission à {PRONOUN/s_c/object}. {PRONOUN/s_c/subject/CAP} {VERB/s_c/strike/strikes} haut a amicalement conversation, keen catch haut sur quoi leur allié a été haut à. Le chats partir avec several messages pass sur both sides et a renewed sense goodwill et confiance entre eux/elles.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "As s_c marks le frontière {PRONOUN/s_c/subject} {VERB/s_c/encounter/rencontre} a o_c_n frontière patrouille which includes a jeune apprenti leur eyes aller round et ils/elles hide behind leur mentorer, mais s_c manages coax eux/elles en dehors praising le petit apprenti leur mentorer, qui purrs gratefully le c_n chef's kindness.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c marks a petit mais {PRONOUN/r_c/subject} {VERB/r_c/reach/reaches} a section où le frontière is muddled et {VERB/r_c/have/has} donner haut et aller maison",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c is having trouble focusing aujourd'hui et a rencontré a mark dans le faux lieu - le le pire possible moment parce que a o_c_n patrouille voit {PRONOUN/r_c/object} doing il Le diplomatic incident spirals. Though both alliés are able keep il merely tense et ne... pas violent, there'll be consequences pour ceci/cela.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful"
+        ],
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c rencontre a patrouille o_c_n sur le frontière et salue eux/elles poliment, mais Il y a quelque chose différent ici quelque chose dangereux ils/elles return camp sang soaked travers leur fur et a nouveau/nouvelle peur dans leur heart - is o_c_n encore leur allié",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "SIDE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu injured patrolling sur le frontière"
+        },
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c salue le chef o_c_n le long de le frontières, mais {PRONOUN/r_c/poss} fellow chef {VERB/r_c/seemed/seems} en colère tail lashing. Avant r_c peut obtenir a mot en dehors {PRONOUN/r_c/poss} fellow chef attacks, et prise par surprise, r_c perd a vie",
+        "exp": 0,
+        "weight": 5,
+        "dead_cats": [
+          "r_c"
+        ],
+        "other_clan_rep": -4
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_bord_solo_allies4",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "deputy": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c sort dans le forêt seul, voulant faire une vérification rapide de la frontière",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} other duties have venir premier",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Il y a a particular aperçoivent où a ruisseau crosses c_n's forêt o_c_n où le spray le stream's petit tumbling rapids wipes la territoire marks particularly quickly. r_c remarks il et tête maison a simple mais necessary mission completed.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "r_c tête en dehors clarify a portion le frontière que Il y a been confusion au-dessus recently et rencontre le lieutenant o_c_n en dehors doing le même chose ils/elles commiserate et exchange news avec chaque other, neither allié blaming le other pour le innocent mistakes apprentices.",
+        "exp": 20,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c rencontre a patrouille o_c_n, en dehors sur a similar mission eux/elles, led par leur lieutenant. ils/elles strike haut a amicalement conversation, et finalement le o_c_n guerriers drift loin Le unexpected opportunity turns dans a venting session, both deputies enfin getting le chance lift stress leur shoulders et talk un equal.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "As s_c marks le frontière {PRONOUN/s_c/subject} {VERB/s_c/encounter/rencontre} le o_c_n lieutenant en dehors avec leur nouveau/nouvelle apprenti leur fellow lieutenant encourages leur apprenti quiz s_c, et s_c compliments eux/elles both sur comment le jeune cat's formation is progressing.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c tête en dehors clarify a portion le frontière que Il y a been confusion au-dessus recently et rencontre le lieutenant o_c_n en dehors doing le même chose Both deputies trouver a point où ils can't agree sur le correct frontière chemin et return leur respective camps discuss avec leur leaders.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c is having trouble focusing aujourd'hui et a rencontré a mark dans le faux lieu - le le pire possible moment parce que a o_c_n patrouille voit {PRONOUN/r_c/object} doing il Le diplomatic incident spirals. Though both alliés are able keep il merely tense et ne... pas violent, there'll be consequences pour ceci/cela.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_bord_solo_allies5",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "leader": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c sort dans le forêt seul, voulant faire une vérification rapide de la frontière",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} other duties have venir premier",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Il y a a particular aperçoivent où a ruisseau crosses c_n's forêt o_c_n où le spray le stream's petit tumbling rapids wipes la territoire marks particularly quickly. r_c remarks il et tête maison a simple mais necessary mission completed.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "r_c tête en dehors clarify a portion le frontière que Il y a been confusion au-dessus recently et rencontre le chef o_c_n en dehors doing le même chose ils/elles commiserate et exchange news avec chaque other, neither allié blaming le other pour le innocent mistakes apprentices.",
+        "exp": 20,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c rencontre a patrouille o_c_n, en dehors sur a similar mission s_c avec leur chef ils/elles strike haut a amicalement conversation, et finalement le o_c_n guerriers drift loin Le unexpected opportunity turns dans a venting session, both leaders enfin getting le chance lift stress leur shoulders et talk un equal.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "As s_c marks le frontière {PRONOUN/s_c/subject} {VERB/s_c/encounter/rencontre} le o_c_n chef en dehors avec leur nouveau/nouvelle apprenti leur fellow chef encourages leur apprenti quiz s_c, et s_c compliments eux/elles both sur comment le jeune cat's formation is progressing.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c tête en dehors clarify a portion le frontière que Il y a been confusion au-dessus recently et rencontre le chef o_c_n en dehors doing le même chose Both leaders trouver a point où ils can't agree sur le correct frontière chemin et agree raise il le suivant Cueillette instead.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c is having trouble focusing aujourd'hui et a rencontré a mark dans le faux lieu - le le pire possible moment parce que a o_c_n patrouille voit {PRONOUN/r_c/object} doing il Le diplomatic incident spirals. Though both alliés are able keep il merely tense et ne... pas violent, there'll be consequences pour ceci/cela.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c salue le chef o_c_n le long de le frontières, mais {PRONOUN/r_c/poss} fellow chef {VERB/r_c/seemed/seems} en colère tail lashing. Avant r_c peut obtenir a mot en dehors {PRONOUN/r_c/poss} fellow chef attacks, et prise par surprise, r_c perd a vie",
+        "exp": 0,
+        "weight": 5,
+        "dead_cats": [
+          "r_c"
+        ],
+        "other_clan_rep": -4
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_solo_allies1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c sort seul dans les prairies, voulant faire une vérification rapide de la frontière",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} other duties have venir premier",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Il y a a particular aperçoivent où a herd buffalo have wandered recently le long de le frontière avec o_c_n, churning le herbe dans boue et wiping le frontière markings éteint le map. r_c remarks il et tête maison a simple mais necessary mission completed.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "r_c rencontre a o_c_n apprenti sur le faux side le frontière et holding proie {PRONOUN/r_c/subject/CAP} {VERB/r_c/see/sees} le jeune chat éteint avec a stern warning et alors {VERB/r_c/bring/brings} le proie retour c_n camp report le incident le lieutenant.",
+        "exp": 20,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c rencontre a patrouille o_c_n, en dehors sur a similar mission eux/elles, et turns follow le même marking chemin as eux/elles, keen catch haut sur quoi leur allié a été haut à.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "As s_c marks le frontière {PRONOUN/s_c/subject} {VERB/s_c/encounter/rencontre} a o_c_n frontière patrouille Il même includes a jeune apprenti whose eyes aller round et fur fluffs haut encountering a real c_n chat s_c plays le long de, acting très impressionné avec le hardworking apprenti et le apprenti(e)'s mentorer purrs gratefully.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c marks a petit mais {PRONOUN/r_c/subject} {VERB/r_c/reach/reaches} a section où le frontière is muddled et {VERB/r_c/have/has} donner haut et aller maison",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c is having trouble focusing aujourd'hui et a rencontré a mark dans le faux lieu - le le pire possible moment parce que a o_c_n patrouille voit eux/elles doing il {PRONOUN/r_c/subject/CAP} immédiatement {VERB/r_c/apologize/apologizes} le o_c_n patrouille pour le diplomatic incident {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} inadvertently caused.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful"
+        ],
+        "other_clan_rep": -1
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_solo_allies2",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "deputy": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c sort seul dans les prairies, voulant faire une vérification rapide de la frontière",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} other duties have venir premier",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Il y a a particular aperçoivent où a ruisseau crosses c_n's forêt o_c_n où le spray le stream's petit tumbling rapids wipes la territoire marks particularly quickly. r_c remarks il et tête maison a simple mais necessary mission completed.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "r_c rencontre a o_c_n apprenti sur le faux side le frontière et holding proie Unimpressionné, r_c brings eux/elles retour leur frontière as le apprenti essaie melt dans le sol dans honte returning eux/elles a mentorer whose visage va slack avec horror voir c_n's lieutenant.",
+        "exp": 20,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c rencontre un(e) patrouille o_c_n, en dehors sur un(e) similar mission à {PRONOUN/s_c/object}. {PRONOUN/s_c/subject/CAP} {VERB/s_c/strike/strikes} haut un(e) amicalement conversation, keen catch haut sur quoi/que leur allié un(e) été haut à. {PRONOUN/s_c/subject/CAP} {VERB/s_c/send/sends} La patrouille éteint avec several amicalement messages pass sur différent c_n chats et un(e) update c_n's chef",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "As s_c marks le frontière {PRONOUN/s_c/subject} {VERB/s_c/encounter/rencontre} a o_c_n frontière patrouille which includes a jeune apprenti leur eyes aller round et ils/elles tuck leur paws together neatly, sitting joli pour inspection. s_c plays le long de, acting très impressionné avec le hardworking apprenti et le apprenti(e)'s mentorer purrs gratefully le c_n lieutenant's kindness.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c marks a petit mais {PRONOUN/r_c/subject} {VERB/r_c/reach/reaches} a section où le frontière is muddled et {VERB/r_c/have/has} donner haut et aller maison",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c is having trouble focusing aujourd'hui et a rencontré a mark dans le faux lieu - le le pire possible moment parce que a o_c_n patrouille voit {PRONOUN/r_c/object} doing il Le diplomatic incident spirals. Though both alliés are able keep il merely tense et ne... pas violent, there'll be consequences pour ceci/cela.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful"
+        ],
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c rencontre a patrouille o_c_n sur le frontière et salue eux/elles poliment, mais Il y a quelque chose différent ici quelque chose dangereux ils/elles return camp sang soaked travers leur fur et a nouveau/nouvelle peur dans leur heart - is o_c_n encore leur allié",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "CHEEK"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu injured patrolling sur le frontière"
+        },
+        "other_clan_rep": -1
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_solo_allies3",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "leader": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c sort seul dans les prairies, voulant faire une vérification rapide de la frontière",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} other duties have venir premier",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Il y a a particular aperçoivent où a herd buffalo have wandered recently le long de le frontière avec o_c_n, churning le herbe dans boue et wiping le frontière markings éteint le map. r_c remarks il et tête maison a simple mais necessary mission completed.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "r_c rencontre a o_c_n apprenti sur le faux side le frontière et holding proie Unimpressionné, r_c brings eux/elles retour leur frontière as le apprenti essaie melt dans le sol dans honte returning eux/elles a mentorer qui tucks leur tail et apologizes profusément.",
+        "exp": 20,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c rencontre a patrouille o_c_n, en dehors sur a similar mission à {PRONOUN/s_c/object}. {PRONOUN/s_c/subject/CAP} {VERB/s_c/strike/strikes} haut a amicalement conversation, keen catch haut sur quoi leur allié a été haut à. Le chats partir avec several messages pass sur both sides et a renewed sense goodwill et confiance entre eux/elles.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "As s_c marks le frontière {PRONOUN/s_c/subject} {VERB/s_c/encounter/rencontre} a o_c_n frontière patrouille which includes a jeune apprenti leur eyes aller round et ils/elles hide behind leur mentorer, mais s_c manages coax eux/elles en dehors praising le petit apprenti leur mentorer, qui purrs gratefully le c_n chef's kindness.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c marks a petit mais {PRONOUN/r_c/subject} {VERB/r_c/reach/reaches} a section où le frontière is muddled et {VERB/r_c/have/has} donner haut et aller maison",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c is having trouble focusing aujourd'hui et a rencontré a mark dans le faux lieu - le le pire possible moment parce que a o_c_n patrouille voit {PRONOUN/r_c/object} doing il Le diplomatic incident spirals. Though both alliés are able keep il merely tense et ne... pas violent, there'll be consequences pour ceci/cela.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful"
+        ],
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c rencontre a patrouille o_c_n sur le frontière et salue eux/elles poliment, mais Il y a quelque chose différent ici quelque chose dangereux ils/elles return camp sang soaked travers leur fur et a nouveau/nouvelle peur dans leur heart - is o_c_n encore leur allié",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "CHEEK"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu injured patrolling sur le frontière"
+        },
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c salue le chef o_c_n le long de le frontières, mais {PRONOUN/r_c/poss} fellow chef {VERB/r_c/seemed/seems} en colère tail lashing. Avant r_c peut obtenir a mot en dehors {PRONOUN/r_c/poss} fellow chef attacks, et prise par surprise, r_c perd a vie",
+        "exp": 0,
+        "weight": 5,
+        "dead_cats": [
+          "r_c"
+        ],
+        "other_clan_rep": -4
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_solo_allies4",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "deputy": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c sort seul dans les prairies, voulant faire une vérification rapide de la frontière",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} other duties have venir premier",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Il y a a particular aperçoivent où a herd buffalo have wandered recently le long de le frontière avec o_c_n, churning le herbe dans boue et wiping le frontière markings éteint le map. r_c remarks il et tête maison a simple mais necessary mission completed.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "r_c tête en dehors clarify a portion le frontière que Il y a been confusion au-dessus recently et rencontre le lieutenant o_c_n en dehors doing le même chose ils/elles commiserate et exchange news avec chaque other, neither allié blaming le other pour le innocent mistakes apprentices.",
+        "exp": 20,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c rencontre a patrouille o_c_n, en dehors sur a similar mission eux/elles, led par leur lieutenant. ils/elles strike haut a amicalement conversation, et finalement le o_c_n guerriers drift loin Le unexpected opportunity turns dans a venting session, both deputies enfin getting le chance lift stress leur shoulders et talk un equal.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "As s_c marks le frontière {PRONOUN/s_c/subject} {VERB/s_c/encounter/rencontre} le o_c_n lieutenant en dehors avec leur nouveau/nouvelle apprenti leur fellow lieutenant encourages leur apprenti quiz s_c, et s_c compliments eux/elles both sur comment le jeune cat's formation is progressing.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c tête en dehors clarify a portion le frontière que Il y a been confusion au-dessus recently et rencontre le lieutenant o_c_n en dehors doing le même chose Both deputies trouver a point où ils can't agree sur le correct frontière chemin et return leur respective camps discuss avec leur leaders.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c is having trouble focusing aujourd'hui et a rencontré a mark dans le faux lieu - le le pire possible moment parce que a o_c_n patrouille voit {PRONOUN/r_c/object} doing il Le diplomatic incident spirals. Though both alliés are able keep il merely tense et ne... pas violent, there'll be consequences pour ceci/cela.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_solo_allies5",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "leader": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c sort seul dans les prairies, voulant faire une vérification rapide de la frontière",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} other duties have venir premier",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Il y a a particular aperçoivent où a herd buffalo have wandered recently le long de le frontière avec o_c_n, churning le herbe dans boue et wiping le frontière markings éteint le map. r_c remarks il et tête maison a simple mais necessary mission completed.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "r_c tête en dehors clarify a portion le frontière que Il y a been confusion au-dessus recently et rencontre le chef o_c_n en dehors doing le même chose ils/elles commiserate et exchange news avec chaque other, neither allié blaming le other pour le innocent mistakes apprentices.",
+        "exp": 20,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c rencontre a patrouille o_c_n, en dehors sur a similar mission s_c avec leur chef ils/elles strike haut a amicalement conversation, et finalement le o_c_n guerriers drift loin Le unexpected opportunity turns dans a venting session, both leaders enfin getting le chance lift stress leur shoulders et talk un equal.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "As s_c marks le frontière {PRONOUN/s_c/subject} {VERB/s_c/encounter/rencontre} le o_c_n chef en dehors avec leur nouveau/nouvelle apprenti leur fellow chef encourages leur apprenti quiz s_c, et s_c compliments eux/elles both sur comment le jeune cat's formation is progressing.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c tête en dehors clarify a portion le frontière que Il y a been confusion au-dessus recently et rencontre le chef o_c_n en dehors doing le même chose Both leaders trouver a point où ils can't agree sur le correct frontière chemin et agree raise il le suivant Cueillette instead.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c is having trouble focusing aujourd'hui et a rencontré a mark dans le faux lieu - le le pire possible moment parce que a o_c_n patrouille voit {PRONOUN/r_c/object} doing il Le diplomatic incident spirals. Though both alliés are able keep il merely tense et ne... pas violent, there'll be consequences pour ceci/cela.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c salue le chef o_c_n le long de le frontières, mais {PRONOUN/r_c/poss} fellow chef {VERB/r_c/seemed/seems} en colère tail lashing. Avant r_c peut obtenir a mot en dehors {PRONOUN/r_c/poss} fellow chef attacks, et prise par surprise, r_c perd a vie",
+        "exp": 0,
+        "weight": 5,
+        "dead_cats": [
+          "r_c"
+        ],
+        "other_clan_rep": -4
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_bord_solo_allies1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c sort dans le mountains seul, voulant faire une vérification rapide de la frontière",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} other duties have venir premier",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Il y a a particular aperçoivent où le sol is prone slipping le long de le frontière avec o_c_n, terre falling loin sous le trails - ne... pas dangereux mais wiping le frontière markings éteint le map. r_c remarks il et tête maison a simple mais necessary mission completed.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "r_c rencontre a o_c_n apprenti sur le faux side le frontière et holding proie {PRONOUN/r_c/subject/CAP} {VERB/r_c/see/sees} le jeune chat éteint avec a stern warning et alors {VERB/r_c/bring/brings} le proie retour c_n camp report le incident le lieutenant.",
+        "exp": 20,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c rencontre a patrouille o_c_n, en dehors sur a similar mission eux/elles, et turns follow le même marking chemin as eux/elles, keen catch haut sur quoi leur allié a été haut à.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "As s_c marks le frontière {PRONOUN/s_c/subject} {VERB/s_c/encounter/rencontre} a o_c_n frontière patrouille Il même includes a jeune apprenti whose eyes aller round et fur fluffs haut encountering a real c_n chat s_c plays le long de, acting très impressionné avec le hardworking apprenti et le apprenti(e)'s mentorer purrs gratefully.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c marks a petit mais {PRONOUN/r_c/subject} {VERB/r_c/reach/reaches} a section où le frontière is muddled et {VERB/r_c/have/has} donner haut et aller maison",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c is having trouble focusing aujourd'hui et a rencontré a mark dans le faux lieu - le le pire possible moment parce que a o_c_n patrouille voit eux/elles doing il {PRONOUN/r_c/subject/CAP} immédiatement {VERB/r_c/apologize/apologizes} le o_c_n patrouille pour le diplomatic incident {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} inadvertently caused.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful"
+        ],
+        "other_clan_rep": -1
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_bord_solo_allies2",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "deputy": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c sort dans le mountains seul, voulant faire une vérification rapide de la frontière",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} other duties have venir premier",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Il y a a particular aperçoivent où le sol is prone slipping le long de le frontière avec o_c_n, terre falling loin sous le trails - ne... pas dangereux mais wiping le frontière markings éteint le map. r_c remarks il et tête maison a simple mais necessary mission completed.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "r_c rencontre a o_c_n apprenti sur le faux side le frontière et holding proie Unimpressionné, r_c brings eux/elles retour leur frontière as le apprenti essaie melt dans le sol dans honte returning eux/elles a mentorer whose visage va slack avec horror voir c_n's lieutenant.",
+        "exp": 20,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c rencontre un(e) patrouille o_c_n, en dehors sur un(e) similar mission à {PRONOUN/s_c/object}. {PRONOUN/s_c/subject/CAP} {VERB/s_c/strike/strikes} haut un(e) amicalement conversation, keen catch haut sur quoi/que leur allié un(e) été haut à. {PRONOUN/s_c/subject/CAP} {VERB/s_c/send/sends} La patrouille éteint avec several amicalement messages pass sur différent c_n chats et un(e) update c_n's chef",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "As s_c marks le frontière {PRONOUN/s_c/subject} {VERB/s_c/encounter/rencontre} a o_c_n frontière patrouille which includes a jeune apprenti leur eyes aller round et ils/elles tuck leur paws together neatly, sitting joli pour inspection. s_c plays le long de, acting très impressionné avec le hardworking apprenti et le apprenti(e)'s mentorer purrs gratefully le c_n lieutenant's kindness.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c marks a petit mais {PRONOUN/r_c/subject} {VERB/r_c/reach/reaches} a section où le frontière is muddled et {VERB/r_c/have/has} donner haut et aller maison",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c is having trouble focusing aujourd'hui et a rencontré a mark dans le faux lieu - le le pire possible moment parce que a o_c_n patrouille voit {PRONOUN/r_c/object} doing il Le diplomatic incident spirals. Though both alliés are able keep il merely tense et ne... pas violent, there'll be consequences pour ceci/cela.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful"
+        ],
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c rencontre a patrouille o_c_n sur le frontière et salue eux/elles poliment, mais Il y a quelque chose différent ici quelque chose dangereux ils/elles return camp sang soaked travers leur fur et a nouveau/nouvelle peur dans leur heart - is o_c_n encore leur allié",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "ONE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu injured patrolling sur le frontière"
+        },
+        "other_clan_rep": -1
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_bord_solo_allies3",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "leader": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c sort dans le mountains seul, voulant faire une vérification rapide de la frontière",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} other duties have venir premier",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Il y a a particular aperçoivent où le sol is prone slipping le long de le frontière avec o_c_n, terre falling loin sous le trails - ne... pas dangereux mais wiping le frontière markings éteint le map. r_c remarks il et tête maison a simple mais necessary mission completed.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "r_c rencontre a o_c_n apprenti sur le faux side le frontière et holding proie Unimpressionné, r_c brings eux/elles retour leur frontière as le apprenti essaie melt dans le sol dans honte returning eux/elles a mentorer qui tucks leur tail et apologizes profusément.",
+        "exp": 20,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c rencontre a patrouille o_c_n, en dehors sur a similar mission à {PRONOUN/s_c/object}. {PRONOUN/s_c/subject/CAP} {VERB/s_c/strike/strikes} haut a amicalement conversation, keen catch haut sur quoi leur allié a été haut à. Le chats partir avec several messages pass sur both sides et a renewed sense goodwill et confiance entre eux/elles.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "As s_c marks le frontière {PRONOUN/s_c/subject} {VERB/s_c/encounter/rencontre} a o_c_n frontière patrouille which includes a jeune apprenti leur eyes aller round et ils/elles hide behind leur mentorer, mais s_c manages coax eux/elles en dehors praising le petit apprenti leur mentorer, qui purrs gratefully le c_n chef's kindness.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c marks a petit mais {PRONOUN/r_c/subject} {VERB/r_c/reach/reaches} a section où le frontière is muddled et {VERB/r_c/have/has} donner haut et aller maison",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c is having trouble focusing aujourd'hui et a rencontré a mark dans le faux lieu - le le pire possible moment parce que a o_c_n patrouille voit {PRONOUN/r_c/object} doing il Le diplomatic incident spirals. Though both alliés are able keep il merely tense et ne... pas violent, there'll be consequences pour ceci/cela.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful"
+        ],
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c rencontre a patrouille o_c_n sur le frontière et salue eux/elles poliment, mais Il y a quelque chose différent ici quelque chose dangereux ils/elles return camp sang soaked travers leur fur et a nouveau/nouvelle peur dans leur heart - is o_c_n encore leur allié",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "BRIDGE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu injured patrolling sur le frontière"
+        },
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c salue le chef o_c_n le long de le frontières, mais {PRONOUN/r_c/poss} fellow chef {VERB/r_c/seemed/seems} en colère tail lashing. Avant r_c peut obtenir a mot en dehors {PRONOUN/r_c/poss} fellow chef attacks, et prise par surprise, r_c perd a vie",
+        "exp": 0,
+        "weight": 5,
+        "dead_cats": [
+          "r_c"
+        ],
+        "other_clan_rep": -4
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_bord_solo_allies4",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "deputy": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c sort dans le mountains seul, voulant faire une vérification rapide de la frontière",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} other duties have venir premier",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Il y a a particular aperçoivent où le sol is prone slipping le long de le frontière avec o_c_n, terre falling loin sous le trails - ne... pas dangereux mais wiping le frontière markings éteint le map. r_c remarks il et tête maison a simple mais necessary mission completed.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "r_c tête en dehors clarify a portion le frontière que Il y a been confusion au-dessus recently et rencontre le lieutenant o_c_n en dehors doing le même chose ils/elles commiserate et exchange news avec chaque other, neither allié blaming le other pour le innocent mistakes apprentices.",
+        "exp": 20,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c rencontre a patrouille o_c_n, en dehors sur a similar mission eux/elles, led par leur lieutenant. ils/elles strike haut a amicalement conversation, et finalement le o_c_n guerriers drift loin Le unexpected opportunity turns dans a venting session, both deputies enfin getting le chance lift stress leur shoulders et talk un equal.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "As s_c marks le frontière {PRONOUN/s_c/subject} {VERB/s_c/encounter/rencontre} le o_c_n lieutenant en dehors avec leur nouveau/nouvelle apprenti leur fellow lieutenant encourages leur apprenti quiz s_c, et s_c compliments eux/elles both sur comment le jeune cat's formation is progressing.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c tête en dehors clarify a portion le frontière que Il y a been confusion au-dessus recently et rencontre le lieutenant o_c_n en dehors doing le même chose Both deputies trouver a point où ils can't agree sur le correct frontière chemin et return leur respective camps discuss avec leur leaders.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c is having trouble focusing aujourd'hui et a rencontré a mark dans le faux lieu - le le pire possible moment parce que a o_c_n patrouille voit {PRONOUN/r_c/object} doing il Le diplomatic incident spirals. Though both alliés are able keep il merely tense et ne... pas violent, there'll be consequences pour ceci/cela.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_bord_solo_allies5",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "leader": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c sort dans le mountains seul, voulant faire une vérification rapide de la frontière",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} other duties have venir premier",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Il y a a particular aperçoivent où le sol is prone slipping le long de le frontière avec o_c_n, terre falling loin sous le trails - ne... pas dangereux mais wiping le frontière markings éteint le map. r_c remarks il et tête maison a simple mais necessary mission completed.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "r_c tête en dehors clarify a portion le frontière que Il y a been confusion au-dessus recently et rencontre le chef o_c_n en dehors doing le même chose ils/elles commiserate et exchange news avec chaque other, neither allié blaming le other pour le innocent mistakes apprentices.",
+        "exp": 20,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c rencontre a patrouille o_c_n, en dehors sur a similar mission s_c avec leur chef ils/elles strike haut a amicalement conversation, et finalement le o_c_n guerriers drift loin Le unexpected opportunity turns dans a venting session, both leaders enfin getting le chance lift stress leur shoulders et talk un equal.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "As s_c marks le frontière {PRONOUN/s_c/subject} {VERB/s_c/encounter/rencontre} le o_c_n chef en dehors avec leur nouveau/nouvelle apprenti leur fellow chef encourages leur apprenti quiz s_c, et s_c compliments eux/elles both sur comment le jeune cat's formation is progressing.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c tête en dehors clarify a portion le frontière que Il y a been confusion au-dessus recently et rencontre le chef o_c_n en dehors doing le même chose Both leaders trouver a point où ils can't agree sur le correct frontière chemin et agree raise il le suivant Cueillette instead.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c is having trouble focusing aujourd'hui et a rencontré a mark dans le faux lieu - le le pire possible moment parce que a o_c_n patrouille voit {PRONOUN/r_c/object} doing il Le diplomatic incident spirals. Though both alliés are able keep il merely tense et ne... pas violent, there'll be consequences pour ceci/cela.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c salue le chef o_c_n le long de le frontières, mais {PRONOUN/r_c/poss} fellow chef {VERB/r_c/seemed/seems} en colère tail lashing. Avant r_c peut obtenir a mot en dehors {PRONOUN/r_c/poss} fellow chef attacks, et prise par surprise, r_c perd a vie",
+        "exp": 0,
+        "weight": 5,
+        "dead_cats": [
+          "r_c"
+        ],
+        "other_clan_rep": -4
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_bord_solo_allies1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c tête en dehors onto le beach seul vérification sur le frontière",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} other duties have venir premier",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Le frontière avec o_c_n extends tout le façon le coast, avec tout le pitfalls que venir avec que. Le spray le ocean a once encore wiped loin le frontière markings. r_c re-marks et tête maison un(e) simple mais necessary task completed.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "r_c rencontre a o_c_n apprenti sur le faux side le frontière et holding proie {PRONOUN/r_c/subject/CAP} {VERB/r_c/see/sees} le jeune chat éteint avec a stern warning et alors {VERB/r_c/bring/brings} le proie retour c_n camp report le incident le lieutenant.",
+        "exp": 20,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c rencontre a patrouille o_c_n, en dehors sur a similar mission eux/elles, et turns follow le même marking chemin as eux/elles, keen catch haut sur quoi leur allié a été haut à.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "As s_c marks le frontière {PRONOUN/s_c/subject} {VERB/s_c/encounter/rencontre} a o_c_n frontière patrouille Il même includes a jeune apprenti whose eyes aller round et fur fluffs haut encountering a real c_n chat s_c plays le long de, acting très impressionné avec le hardworking apprenti et le apprenti(e)'s mentorer purrs gratefully.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c marks a petit mais {PRONOUN/r_c/subject} {VERB/r_c/reach/reaches} a section où le frontière is muddled et {VERB/r_c/have/has} donner haut et aller maison",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c is having trouble focusing aujourd'hui et a rencontré a mark dans le faux lieu - le le pire possible moment parce que a o_c_n patrouille voit eux/elles doing il {PRONOUN/r_c/subject/CAP} immédiatement {VERB/r_c/apologize/apologizes} le o_c_n patrouille pour le diplomatic incident {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} inadvertently caused.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful"
+        ],
+        "other_clan_rep": -1
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_bord_solo_allies2",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "deputy": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c tête en dehors onto le beach seul vérification sur le frontière",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} other duties have venir premier",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Le frontière avec o_c_n extends tout le façon le coast, avec tout le pitfalls que venir avec que. Le spray le ocean a once encore wiped loin le frontière markings. r_c re-marks et tête maison un(e) simple mais necessary task completed.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "r_c rencontre a o_c_n apprenti sur le faux side le frontière et holding proie Unimpressionné, r_c brings eux/elles retour leur frontière as le apprenti essaie melt dans le sol dans honte returning eux/elles a mentorer whose visage va slack avec horror voir c_n's lieutenant.",
+        "exp": 20,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c rencontre un(e) patrouille o_c_n, en dehors sur un(e) similar mission à {PRONOUN/s_c/object}. {PRONOUN/s_c/subject/CAP} {VERB/s_c/strike/strikes} haut un(e) amicalement conversation, keen catch haut sur quoi/que leur allié un(e) été haut à. {PRONOUN/s_c/subject/CAP} {VERB/s_c/send/sends} La patrouille éteint avec several amicalement messages pass sur différent c_n chats et un(e) update c_n's chef",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "As s_c marks le frontière {PRONOUN/s_c/subject} {VERB/s_c/encounter/rencontre} a o_c_n frontière patrouille which includes a jeune apprenti leur eyes aller round et ils/elles tuck leur paws together neatly, sitting joli pour inspection. s_c plays le long de, acting très impressionné avec le hardworking apprenti et le apprenti(e)'s mentorer purrs gratefully le c_n lieutenant's kindness.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c marks a petit mais {PRONOUN/r_c/subject} {VERB/r_c/reach/reaches} a section où le frontière is muddled et {VERB/r_c/have/has} donner haut et aller maison",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c is having trouble focusing aujourd'hui et a rencontré a mark dans le faux lieu - le le pire possible moment parce que a o_c_n patrouille voit {PRONOUN/r_c/object} doing il Le diplomatic incident spirals. Though both alliés are able keep il merely tense et ne... pas violent, there'll be consequences pour ceci/cela.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful"
+        ],
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c rencontre a patrouille o_c_n sur le frontière et salue eux/elles poliment, mais Il y a quelque chose différent ici quelque chose dangereux ils/elles return camp sang soaked travers leur fur et a nouveau/nouvelle peur dans leur heart - is o_c_n encore leur allié",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "LEFTEAR"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu injured patrolling sur le frontière"
+        },
+        "other_clan_rep": -1
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_bord_solo_allies3",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "leader": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c tête en dehors onto le beach seul vérification sur le frontière",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} other duties have venir premier",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Le frontière avec o_c_n extends tout le façon le coast, avec tout le pitfalls que venir avec que. Le spray le ocean a once encore wiped loin le frontière markings. r_c re-marks et tête maison un(e) simple mais necessary task completed.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "r_c rencontre a o_c_n apprenti sur le faux side le frontière et holding proie Unimpressionné, r_c brings eux/elles retour leur frontière as le apprenti essaie melt dans le sol dans honte returning eux/elles a mentorer qui tucks leur tail et apologizes profusément.",
+        "exp": 20,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c rencontre a patrouille o_c_n, en dehors sur a similar mission à {PRONOUN/s_c/object}. {PRONOUN/s_c/subject/CAP} {VERB/s_c/strike/strikes} haut a amicalement conversation, keen catch haut sur quoi leur allié a été haut à. Le chats partir avec several messages pass sur both sides et a renewed sense goodwill et confiance entre eux/elles.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "As s_c marks le frontière {PRONOUN/s_c/subject} {VERB/s_c/encounter/rencontre} a o_c_n frontière patrouille which includes a jeune apprenti leur eyes aller round et ils/elles hide behind leur mentorer, mais s_c manages coax eux/elles en dehors praising le petit apprenti leur mentorer, qui purrs gratefully le c_n chef's kindness.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c marks a petit mais {PRONOUN/r_c/subject} {VERB/r_c/reach/reaches} a section où le frontière is muddled et {VERB/r_c/have/has} donner haut et aller maison",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c is having trouble focusing aujourd'hui et a rencontré a mark dans le faux lieu - le le pire possible moment parce que a o_c_n patrouille voit {PRONOUN/r_c/object} doing il Le diplomatic incident spirals. Though both alliés are able keep il merely tense et ne... pas violent, there'll be consequences pour ceci/cela.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful"
+        ],
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c rencontre a patrouille o_c_n sur le frontière et salue eux/elles poliment, mais Il y a quelque chose différent ici quelque chose dangereux ils/elles return camp sang soaked travers leur fur et a nouveau/nouvelle peur dans leur heart - is o_c_n encore leur allié",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "BRIDGE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu injured patrolling sur le frontière"
+        },
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c salue le chef o_c_n le long de le frontières, mais {PRONOUN/r_c/poss} fellow chef {VERB/r_c/seemed/seems} en colère tail lashing. Avant r_c peut obtenir a mot en dehors {PRONOUN/r_c/poss} fellow chef attacks, et prise par surprise, r_c perd a vie",
+        "exp": 0,
+        "weight": 5,
+        "dead_cats": [
+          "r_c"
+        ],
+        "other_clan_rep": -4
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_bord_solo_allies4",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "deputy": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c tête en dehors onto le beach seul vérification sur le frontière",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} other duties have venir premier",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Le frontière avec o_c_n extends tout le façon le coast, avec tout le pitfalls que venir avec que. Le spray le ocean a once encore wiped loin le frontière markings. r_c re-marks et tête maison un(e) simple mais necessary task completed.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "r_c tête en dehors clarify a portion le frontière que Il y a been confusion au-dessus recently et rencontre le lieutenant o_c_n en dehors doing le même chose ils/elles commiserate et exchange news avec chaque other, neither allié blaming le other pour le innocent mistakes apprentices.",
+        "exp": 20,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c rencontre a patrouille o_c_n, en dehors sur a similar mission eux/elles, led par leur lieutenant. ils/elles strike haut a amicalement conversation, et finalement le o_c_n guerriers drift loin Le unexpected opportunity turns dans a venting session, both deputies enfin getting le chance lift stress leur shoulders et talk un equal.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "As s_c marks le frontière {PRONOUN/s_c/subject} {VERB/s_c/encounter/rencontre} le o_c_n lieutenant en dehors avec leur nouveau/nouvelle apprenti leur fellow lieutenant encourages leur apprenti quiz s_c, et s_c compliments eux/elles both sur comment le jeune cat's formation is progressing.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c tête en dehors clarify a portion le frontière que Il y a been confusion au-dessus recently et rencontre le lieutenant o_c_n en dehors doing le même chose Both deputies trouver a point où ils can't agree sur le correct frontière chemin et return leur respective camps discuss avec leur leaders.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c is having trouble focusing aujourd'hui et a rencontré a mark dans le faux lieu - le le pire possible moment parce que a o_c_n patrouille voit {PRONOUN/r_c/object} doing il Le diplomatic incident spirals. Though both alliés are able keep il merely tense et ne... pas violent, there'll be consequences pour ceci/cela.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_bord_solo_ally5",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "leader": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c tête en dehors onto le beach seul vérification sur le frontière",
+    "decline_text": "r_c turns au camp décidant que {PRONOUN/r_c/poss} other duties have venir premier",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Le frontière avec o_c_n extends tout le façon le coast, avec tout le pitfalls que venir avec que. Le spray le ocean a once encore wiped loin le frontière markings. r_c re-marks et tête maison un(e) simple mais necessary task completed.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "r_c tête en dehors clarify a portion le frontière que Il y a been confusion au-dessus recently et rencontre le chef o_c_n en dehors doing le même chose ils/elles commiserate et exchange news avec chaque other, neither allié blaming le other pour le innocent mistakes apprentices.",
+        "exp": 20,
+        "weight": 5,
+        "other_clan_rep": 2
+      },
+      {
+        "text": "s_c rencontre a patrouille o_c_n, en dehors sur a similar mission s_c avec leur chef ils/elles strike haut a amicalement conversation, et finalement le o_c_n guerriers drift loin Le unexpected opportunity turns dans a venting session, both leaders enfin getting le chance lift stress leur shoulders et talk un equal.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "As s_c marks le frontière {PRONOUN/s_c/subject} {VERB/s_c/encounter/rencontre} le o_c_n chef en dehors avec leur nouveau/nouvelle apprenti leur fellow chef encourages leur apprenti quiz s_c, et s_c compliments eux/elles both sur comment le jeune cat's formation is progressing.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c tête en dehors clarify a portion le frontière que Il y a been confusion au-dessus recently et rencontre le chef o_c_n en dehors doing le même chose Both leaders trouver a point où ils can't agree sur le correct frontière chemin et agree raise il le suivant Cueillette instead.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c is having trouble focusing aujourd'hui et a rencontré a mark dans le faux lieu - le le pire possible moment parce que a o_c_n patrouille voit {PRONOUN/r_c/object} doing il Le diplomatic incident spirals. Though both alliés are able keep il merely tense et ne... pas violent, there'll be consequences pour ceci/cela.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "r_c salue le chef o_c_n le long de le frontières, mais {PRONOUN/r_c/poss} fellow chef {VERB/r_c/seemed/seems} en colère tail lashing. Avant r_c peut obtenir a mot en dehors {PRONOUN/r_c/poss} fellow chef attacks, et prise par surprise, r_c perd a vie",
+        "exp": 0,
+        "weight": 5,
+        "dead_cats": [
+          "r_c"
+        ],
+        "other_clan_rep": -4
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_bord_risingclanref_allies_lorelocked1",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_otherclan_allies",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "pl_skill_constraint": [
+      "tradition,1"
+    ],
+    "intro_text": "Le frontière patrouille busy re-marking, rencontre a o_c_n patrouille doing le même Le apprentices both sides perk haut le chance pour a break dans le monotony. Chuckling, p_l offers le chance pour a petit tale - <i>si</i> ils peut tout s'asseoir encore pour il",
+    "decline_text": "le/la/les apprentices peut't s'asseoir encore, mais it's non formidable loss -la patrouilles juste continuer sur avec leur work.",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Once, là was a chat called Scrap. et elle was a petit bit rien non talents, non courage non beauty, elle a pensé herself worthless et stupid. Yet quand elle clan was threatened par invading rogues, elle rose haut Nervous, flighty, scared et petit - le savior elle clan marked avec moth wings tucked behind elle ear.",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": 2,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance",
+              "aimer"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "juste as flighty as Scrap et significantly plus social, le apprentices juste won't s'asseoir bas et shut haut p_l's storytelling compétences are wasted - though le o_c_n chats sembler appreciate le attempt.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": 0
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "Once, là was a chat called Scrap. Possessed peu talents et non courage dans elle own eyes, elle nevertheless rose le occasion quand elle clan avait besoin elle - as voudrait <i>any</i> c_n guerrier p_l warns le o_c_n patrouille",
+        "exp": 10,
+        "weight": 20,
+        "other_clan_rep": -2
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "Once, là was a chat called Scrap. Possessed peu talents et non courage she- Oh, elle was a typical c_n chat alors le o_c_n apprenti rit. p_l glares, breaking into a hiss ce startles le impudent adolescent loin le frontière",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_allies_otherclankits1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 5,
+    "intro_text": "Depuis c_n est sur bon terms avec o_c_n, La patrouille est ease comme ils/elles patrouille le long de le/la/les section frontières, however p_l aperçoit two chatons o_c_n playing proche le/la/les frontière",
+    "decline_text": "It's ne... pas {PRONOUN/p_l/poss} problème que ceux chatons are seul et vulnerable. o_c_n devrait keep a closer œil sur leur chatons",
+    "chance_of_success": 55,
+    "success_outcomes": [
+      {
+        "text": "p_l wouldn't be able forgive {PRONOUN/p_l/self} si quelque chose est arrivé ces/ceux chatons {PRONOUN/p_l/subject/CAP} {VERB/p_l/order/orders} La patrouille other que r_c aller au camp et r_c et p_l aller apporter le/la/les chatons retour o_c_n. avec gratitude, o_c_n les remercie.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "p_l orders La patrouille except r_c au camp p_l et r_c grab le/la/les chatons par leur scruffs despite leur protests, et sur leur voyage o_c_n ils/elles sont greeted par un(e) concerned patrouille que est très heureux et grateful voir le/la/les chatons sûr thanking eux/elles profusément.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "p_l orders La patrouille aller au camp asking que r_c be est parti behind help {PRONOUN/p_l/object}. ils/elles aller haut le/la/les petit chatons convincing eux/elles que/qui/cela ils/elles sont gonna donner eux/elles le/la/les meilleur blaireau ride ever. As ils/elles approach o_c_n's camp avec le/la/les chatons squealing avec joy sur leur retour ils/elles sont greeted avec relief et laughter.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1",
+          "MEDIATOR,1"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ],
+        "other_clan_rep": 2
+      },
+      {
+        "text": "p_l decides apporter r_c avec {PRONOUN/p_l/object} o_c_n et orders le others au camp comme ils/elles approach o_c_n, ils/elles are immédiatement greeted par le chef qui recognizes p_l - knowing {PRONOUN/p_l/object} be a kind et caring chat - et thanks both eux/elles sincerely.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "aimer",
+          "charismatic"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ],
+        "other_clan_rep": 2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "As p_l va step au-dessus le/la/les frontière avec r_c retrieve le/la/les chatons et apporter eux/elles leur clan ils/elles stop comme ils/elles entendre un(e) o_c_n patrouille shouting pour le/la/les chatons p_l est relieved savoir ils/elles va be sûr avec leur own clan et resume {PRONOUN/p_l/poss} patrouille La patrouille doesn't realize que le/la/les o_c_n chats a vu eux/elles cross le/la/les frontière et maintenant regarder upon leur departing backs avec suspicious eyes.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -10
+          }
+        ],
+        "other_clan_rep": -1
+      },
+      {
+        "text": "As p_l crosses le frontière avec r_c grab le chatons par leur scruff, a o_c_n patrouille suddenly appears, looking furious, avec leur claws en dehors et fangs bared! r_c gently lâche le chaton et attempts explain le situation mais is immédiatement et vicieusement killed. p_l races retour au-dessus leur side le frontière juste barely escaping le wrath o_c_n guerriers",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "reg_death": "m_c was slain par o_c_n guerriers",
+          "lead_death": "a perdu a vie par o_c_n guerriers"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -10
+          }
+        ],
+        "other_clan_rep": -3
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "p_l et le patrouille cross le frontière attaque le two chatons quand ils are thwarted par a o_c_n patrouille ce was cherchant le chatons Fox-dung, a bon opportunity weaken o_c_n has failed.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "p_l et le patrouille cross le frontière steal le two chatons quand ils are thwarted par a o_c_n patrouille ce was cherchant le chatons Fox-dung, a bon opportunity weaken o_c_n has failed.",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      },
+      {
+        "text": "p_l halète seeing le two chatons comment a fait ils obtenir donc far camp Ordering le patrouille apporter le chatons au camp p_l doesn't remarque le patrouille exchange glances avant r_c informs p_l ce ceux are o_c_n chatons",
+        "exp": 0,
+        "weight": 20,
+        "other_clan_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "p_l seizes le opportunity weaken o_c_n et orders le patrouille attaque et kill le chatons",
+        "exp": 20,
+        "weight": 20,
+        "other_clan_rep": -2
+      },
+      {
+        "text": "p_l seizes le opportunity weaken o_c_n et orders le patrouille steal le two chatons",
+        "exp": 20,
+        "weight": 10,
+        "can_have_stat": [
+          "p_l"
+        ],
+        "stat_trait": [
+          "bloodthirsty",
+          "froid",
+          "troublesome",
+          "shameless",
+          "arrogant",
+          "ambitious"
+        ],
+        "other_clan_rep": -8,
+        "new_cat": [
+          [
+            "age: kitten",
+            "backstory: otherclan5"
+          ],
+          [
+            "age: kitten",
+            "backstory: otherclan5"
+          ]
+        ]
+      },
+      {
+        "text": "p_l halète seeing le two chatons comment a fait ils obtenir donc far camp Ordering le patrouille apporter le chatons au camp p_l doesn't remarque le patrouille exchange glances avant keeping silent as ils steal le chatons o_c_n.",
+        "exp": 20,
+        "weight": 10,
+        "can_have_stat": [
+          "p_l"
+        ],
+        "stat_trait": [
+          "oblivious"
+        ],
+        "other_clan_rep": -8,
+        "new_cat": [
+          [
+            "age: kitten",
+            "backstory: otherclan5"
+          ],
+          [
+            "age: kitten",
+            "backstory: otherclan5"
+          ]
+        ]
+      }
+    ]
+  }
+]

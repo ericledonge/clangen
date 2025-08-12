@@ -1,0 +1,59 @@
+[
+  {
+    "event_id": "mtn_death_bury_multicamp1",
+    "location": [
+      "mountainous:camp1"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent",
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [
+      "all_lives",
+      "no_body"
+    ],
+    "frequency": 1,
+    "event_text": "m_c was buried vivant quand un avalanche hit le camp",
+    "m_c": {
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was buried vivant dans un avalanche.",
+        "lead_death": "{VERB/m_c/were/was} buried vivant dans un avalanche"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_weasel_death",
+    "location": [
+      "mountainous:camp4"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [],
+    "tags": [
+      "clan:chaton"
+    ],
+    "frequency": 2,
+    "event_text": "m_c snuck en dehors camp et was perdu le strange, angular tunnels, rien parti trouver mais sang et weasel-odeur.",
+    "m_c": {
+      "age": [
+        "kitten"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was eaten par a montagne weasel quand {PRONOUN/m_c/subject} essayé sneak en dehors camp"
+      }
+    ]
+  }
+]

@@ -1,0 +1,175 @@
+[
+  {
+    "event_id": "mtn_misc_war_anyapps1",
+    "location": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [
+      "clan:apprenti"
+    ],
+    "frequency": 4,
+    "event_text": "Le apprentis are apprentissage comment weaponize pierres et boulders dans le mountainous landscape.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "apprenti"
+      ]
+    }
+  },
+  {
+    "event_id": "mtn_misc_anyprophecymedcatprophet1",
+    "location": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "en tant que storm rages across le montagne outside, m_c is tucked haut dans le guérisseur tanière, {PRONOUN/m_c/poss} dormir n'importe quoi mais restful. {PRONOUN/m_c/subject/CAP} {VERB/m_c/keep/keeps} seeing flashes prophecy_list_sight/m_c. {PRONOUN/m_c/subject/CAP} {VERB/m_c/wake/wakes} avec a shiver, wondering quoi {PRONOUN/m_c/poss} rêves mean pour le clan",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guérisseur",
+        "guérisseur apprenti"
+      ],
+      "skill": [
+        "PROPHET,2"
+      ]
+    }
+  },
+  {
+    "event_id": "mtn_misc_anyomenmedcatomen1",
+    "location": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Le choses {PRONOUN/m_c/subject} vu aujourd'hui omen_list_sight/m_c... m_c sits sur un isolated montagne ledge, considering quoi le présages foretell.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guérisseur",
+        "guérisseur apprenti"
+      ],
+      "skill": [
+        "OMEN,2"
+      ]
+    }
+  },
+  {
+    "event_id": "mtn_misc_camptwoleafbaremultilore1",
+    "location": [
+      "mountainous:camp2"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [
+      "clan:chaton"
+    ],
+    "frequency": 4,
+    "event_text": "À travers le long froid nuit, m_c brings le jeune chats le clan avec {PRONOUN/m_c/object} bas le tunnels. {PRONOUN/m_c/poss/CAP} words paint un enchanting picture le ancestors c_n comme {PRONOUN/m_c/subject} {VERB/m_c/point/points} en dehors le red pawprints long mort heroes et villains, telling le clan's triumphs et failures.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guérisseur",
+        "ancien"
+      ],
+      "skill": [
+        "tradition,1"
+      ]
+    }
+  },
+  {
+    "event_id": "mtn_misc_any_patch_accessory",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 1,
+    "event_text": "r_c trouvé a petit patch acc_plural et décidé de gift eux m_c.",
+    "new_accessory": [
+      "POPPY",
+      "ORANGE POPPY",
+      "CYAN POPPY",
+      "WHITE POPPY",
+      "PINK POPPY",
+      "BULB WHITE"
+    ],
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "relationships": [
+        {
+          "cats_to": [
+            "m_c"
+          ],
+          "cats_from": [
+            "r_c"
+          ],
+          "mutual": true,
+          "values": [
+            "comfort",
+            "confiance",
+            "aimer"
+          ],
+          "amount": 5
+        }
+      ]
+    }
+  },
+  {
+    "event_id": "mtn_misc_war_leadercontemplates",
+    "location": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c watched le soleil set au-dessus le peaks, wondering comment le ciel gleamed despite le guerre.",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "trait": [
+        "thoughtful",
+        "wise",
+        "righteous",
+        "lonesome",
+        "playful",
+        "childish",
+        "compatissant",
+        "calm",
+        "aimer",
+        "gloomy",
+        "sincere"
+      ]
+    }
+  }
+]

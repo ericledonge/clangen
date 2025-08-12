@@ -1,0 +1,13 @@
+[
+  {
+    "id": "general_rogue_dead_thoughts",
+    "thoughts": [
+      "Refuses partir {PRONOUN/m_c/poss} territoire",
+      "Pense propos comment {PRONOUN/m_c/subject} defended {PRONOUN/m_c/poss} territoire dans vie et laments ce {PRONOUN/m_c/subject} cannot dans mort",
+      "Growls un nouveau chat entering {PRONOUN/m_c/poss} land"
+    ],
+    "main_status_constraint": [
+      "rogue"
+    ]
+  }
+]

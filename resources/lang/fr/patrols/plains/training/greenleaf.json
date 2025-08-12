@@ -1,0 +1,646 @@
+[
+  {
+    "patrol_id": "pln_train_greenleaf_beetlesoloapp1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "train_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 60,
+    "intro_text": "app1 crouches bas behind quelques herbe searching pour le ideal proie automne à {PRONOUN/app1/poss} deadly claws. dans front le mighty hunter, a brightly colored beetle alights sur a rocher",
+    "decline_text": "A beetle is beneath {PRONOUN/app1/poss} attention.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Ha! app1 pounces, le pathetic bug crunching underneath {PRONOUN/app1/poss} mighty blow, splattering et - ewwwww. Ew, ew ew ew, Il y a bug juice tout au-dessus {PRONOUN/app1/poss} paws, entre {PRONOUN/app1/poss} toes, EWWWWW!",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "Ha! app1 bondit, tail lashing furieusement as le beetle buzzes sous {PRONOUN/app1/poss} forepaws, claws sheathed. {PRONOUN/app1/subject/CAP} {VERB/app1/bat/bats} le bug éteint le rocher et onto le sol pouncing après il jumping et twisting as {PRONOUN/app1/poss} colorful proie flits autour de {PRONOUN/app1/poss} tête dans confused, concussed beetle-behavior, unused being un apprenti(e)'s nouveau/nouvelle favorite toy.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c pounces, flipping le beetle avec soft paws et flopping au-dessus onto {PRONOUN/s_c/poss} retour observe le insect scurry one paw le other, si/tellement completely entranced par son color et tiny, perfect legs que {PRONOUN/s_c/subject} {VERB/s_c/don't/doesn't} remarque {PRONOUN/s_c/poss} own compétence catching et keeping le bug.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Pendant que app1 is wiggling {PRONOUN/app1/poss} butt dans le perfect pouncing position, le beetle vole éteint Awwwww.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Slimy, yet satisfying! Curiosity completed, app1 wanders éteint - mais has report le guérisseur/guérisseuse den later, quand {PRONOUN/app1/poss} stomach reminds {PRONOUN/app1/object} pourquoi chats don't manger random bugs.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "stomachache"
+            ],
+            "scars": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_train_greenleaf_3mates_cloverfield1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "pln_train_newleaf_3mates_cloverfield1",
+    "min_cats": 3,
+    "max_cats": 3,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 60,
+    "intro_text": "p_l voit {PRONOUN/p_l/poss} mates exchanging curious glances as ils/elles tout pad travers le herbe toward p_l's promised surprise. {PRONOUN/p_l/poss/CAP} own tail waves aimer a jaunty reed, twitching dans {PRONOUN/p_l/poss} excitement et scattering dewdrops whenever il hits le herbe",
+    "decline_text": "Le guerriers obtenir intercepted par a chasser patrouille qui avoir besoin extra paws, et le possibility a romantic après-midi evaporates.",
+    "chance_of_success": 60,
+    "relationship_constraint": [
+      "mates_with_pl"
+    ],
+    "success_outcomes": [
+      {
+        "text": "As ils/elles emerge dans le vast clover fields, p_l gathers both de {PRONOUN/p_l/poss} mates proche putting weight dans chaque meow. Holding a four-leaf clover en dehors entre {PRONOUN/p_l/poss} toe beans, p_l declares que pour {PRONOUN/p_l/object}, ces chats ceci/cela bond - ils/elles are both p_l's luck. et p_l's heart is theirs.",
+        "exp": 30,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "Standing dans le middle le champ clovers {PRONOUN/p_l/subject}{VERB/p_l/'ve/'s} a apporté eux/elles à, p_l bunts haut softly against both de {PRONOUN/p_l/poss} mates. Le bond ils/elles tout slièvre is le greatest luck p_l has ou va ever have, {PRONOUN/p_l/subject} {VERB/p_l/purr/purrs}, et {PRONOUN/p_l/subject} voulait declare que ici où le four-leaf clover grandit.",
+        "exp": 30,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "ils/elles emerge dans le vast clover fields, a connu romantic aperçoivent, et p_l bounces avec anticipation. {PRONOUN/p_l/subject/CAP} juste {VERB/p_l/love/loves} {PRONOUN/p_l/poss} mates si/tellement beaucoup - {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} si/tellement <i>ducky</i> have eux/elles! Non non wait, let {PRONOUN/p_l/object} essayer que encore - {PRONOUN/p_l/subject} {VERB/p_l/espoir/hopes} {PRONOUN/p_l/poss} mates jamais <i>leaf</i> {PRONOUN/p_l/object}!",
+        "exp": 30,
+        "weight": 20,
+        "stat_trait": [
+          "childish",
+          "playful",
+          "charismatic",
+          "flamboyant",
+          "bold"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Stuttering, p_l leads {PRONOUN/p_l/poss} mates en dehors dans le clover fields - mais {PRONOUN/p_l/subject} can't correctement piece together le romantic declaration {PRONOUN/p_l/subject} spent si/tellement long crafting. It's okay, r_c murmurs, bunting {PRONOUN/p_l/object}. It's tout okay; ils/elles're tout encore ici together dans le sunshine.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "p_l leads {PRONOUN/p_l/poss} mates dans a champ clover. c'est une... agréable r_c regarde propos dans confusion, apparently waiting pour plus Quoi a fait p_l miss a step?",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "froid",
+          "strict",
+          "arrogant",
+          "grumpy",
+          "lonesome"
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_train_greenleaf_berrybush1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "train_general_intro",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Pendant que en dehors formation r_c stumbles upon a bush red berries.",
+    "decline_text": "r_c decides ne... pas touch le berries.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Unsure mais remembering le/la/les kitten-tales red deathberries, r_c avoids eux/elles, et donne le/la/les reste de La patrouille un(e) head's haut propos le/la/les potentiellement dangereux bush.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Après prudent consideration et consulting avec le other chats r_c recognizes eux/elles comme raspberries et brings le rare berries retour le guérisseur/guérisseuse's den.",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "raspberry"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Astutely, s_c recognizes le cranberries, et carefully mâche éteint a branch laden avec eux/elles ramener au camp - le herbe stocks peut utiliser ceci/cela odd fruit.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "avec confiance cueillette eux/elles et prancing au camp avec La patrouille, r_c est alors/puis informed que redcurrants aren't un(e) useful medicinal herbe",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Pendant que plucking eux/elles le bush, r_c is surpris trouver ils/elles taste joli bon Avant anyone peut stop eux/elles, {PRONOUN/r_c/subject} {VERB/r_c/eat/eats} a peu et sont rushed au camp pour deathberry poisoning.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "poisoned"
+            ],
+            "scars": []
+          }
+        ],
+        "history_text": {
+          "reg_death": "m_c mistook deathberries pour quelque chose edible.",
+          "lead_death": "après manger deathberries"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_train_greenleaf_berrybush2",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "train_general_intro",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que helping cueillette herbes app1 stumbles upon a bush red berries.",
+    "decline_text": "r_c decides ne... pas touch le berries.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Unsure mais remembering le/la/les kitten-tales red deathberries, app1 avoids eux et alerts la patrouille, qui, extrêmement inquiet confirm que/qui/cela ce/cette/ceci un(e) deathberry bush.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "Whatever. Identifying eux is a médecine chat problème app1 plucks le berries et brings eux au camp où il turns en dehors they're called raspberries.",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "raspberry"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "avec confiance cueillette eux/elles et prancing au camp app1 is alors informed que redcurrants aren't a useful medicinal herbe",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Whatever. Identifying eux/elles is a guérisseur/guérisseuse problème app1 plucks le berries, surpris le pleasant taste, et avale a peu {PRONOUN/app1/subject/CAP} {VERB/app1/collapse/collapses} sur le façon au camp et Il y a rien n'importe chat peut faire pour {PRONOUN/app1/object}, having ne... pas identified deathberries avant manger eux/elles.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "app1"
+        ],
+        "history_text": {
+          "reg_death": "m_c mistook deathberries pour quelque chose edible.",
+          "lead_death": "après manger deathberries"
+        }
+      },
+      {
+        "text": "Whatever. Identifying eux/elles is a guérisseur/guérisseuse problème app1 plucks le tasty berries, swallowing a peu et prend le repos au camp où le guérisseur/guérisseuse immédiatement commence work en essayant de save {PRONOUN/app1/object} deathberry poisoning.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "poisoned"
+            ],
+            "scars": []
+          }
+        ],
+        "history_text": {
+          "reg_death": "m_c mistook deathberries pour quelque chose edible.",
+          "lead_death": "après manger deathberries"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_train_greenleaf_lackofshade_storyloreteacherlocked1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "fst_hunt_heat",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        2,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "tradition,1",
+      "TEACHER,1",
+      "récit,1"
+    ],
+    "intro_text": "Ugh. r_c loves le plains, mais le baking chaud soleil isn't son meilleur regarder",
+    "decline_text": "It's trop chaud pour ce - let's tête au camp",
+    "success_outcomes": [
+      {
+        "text": "beaucoup generations ago, il wasn't toujours aimer ceci/cela, p_l murmurs. ceci/cela land a toujours been plains - arbres blessure round le rivers et bushes clung sheltered dips dans le land. Twolegs caused un(e) hideous drought swirling dust que killed éteint le patchy arbres It's leur fault.",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_med_gatheringoakleaves_leaf-fall1",
+        "stat_skill": [
+          "tradition,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "It's ne... pas beaucoup, s_c huffs apologetically, mais hold sur. {PRONOUN/s_c/subject/CAP} {VERB/s_c/font/fait} a petit nest sous a huge clump herbe correct près du/de la stems, et {VERB/s_c/offer/offers} il r_c. Là - le eau within le stems et le partial shade va keep que area bon temps pour a break let themselves bon bas",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_train_vision4",
+        "stat_skill": [
+          "TEACHER,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c essaie distract r_c le heat par telling le histoire de Le Earth-Cat's Ticks, où arbres are le ticks sucking sap-blood le grassy pelt le terre It's a petit disgusting, mais dans a funny façon et il donne r_c quelque chose faire a visage propos que isn't le exhausting heat.",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_train_sunset",
+        "stat_skill": [
+          "récit,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c's correct et même pire Il y a ne... pas a lick shade be avait Le chats tourner retour pour maison mais par le temps ils/elles return camp ils/elles're dehydrated et épuisé",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "multi"
+            ],
+            "injuries": [
+              "dehydrated"
+            ],
+            "scars": []
+          }
+        ],
+        "history_text": {
+          "reg_death": "Le chaud saison verte soleil is plus dangereux que m_c realized, et son heat killed m_c.",
+          "lead_death": "a obtenu dehydrated et couldn't recover"
+        }
+      },
+      {
+        "text": "Ah, mais r_c va miss ceci/cela heat dans leaf-bare, p_l banters retour A chat toujours veut quoi ils/elles don't have; le herbe is toujours greener sur le other side le rivière",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_train_sunset",
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ]
+  }
+]

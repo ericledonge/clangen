@@ -1,0 +1,6143 @@
+[
+  {
+    "patrol_id": "gen_hunt_vision1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "gen_hunt_vision",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 5,
+    "intro_text": "As La patrouille spreads en dehors chasse r_c admet {PRONOUN/r_c/subject} {VERB/r_c/think/thinks} {PRONOUN/r_c/subject} avait un(e) vision de StarClan la nuit dernière",
+    "decline_text": "La patrouille doesn't talk propos le/la/les vision.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "La patrouille parle à {PRONOUN/r_c/object} propos whether il était un(e) real vision as ils/elles chasse",
+        "exp": 10,
+        "weight": 20,
+        "prey": [
+          "medium"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l prend r_c aside, donner {PRONOUN/r_c/object} le plein benefits de {PRONOUN/p_l/poss} seniority et expérience as ils discuss {PRONOUN/r_c/poss} vision.",
+        "exp": 20,
+        "weight": 5,
+        "prey": [
+          "medium"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c chooses chasse avec r_c, le spiritual guerrier gently guiding le conversation. r_c estime deeply privileged et far plus peace après confiding dans {PRONOUN/s_c/object}.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "STAR,1",
+          "SENSE,1",
+          "OMEN,1",
+          "CLAIRVOYANT,1"
+        ],
+        "prey": [
+          "medium"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c nods, et pads beside r_c as ils/elles chasse {PRONOUN/s_c/subject/CAP} don't savoir si il was a vision de StarClan, mais {PRONOUN/s_c/subject} a senti flashes r_c's rêve, dream_list, et s_c isn't going partir r_c seul figure il en dehors {PRONOUN/r_c/self}.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "DREAM,1"
+        ],
+        "prey": [
+          "medium"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c chooses chasse avec r_c, le spiritual guerrier gently guiding le conversation. r_c estime deeply privileged et far plus peace après confiding dans {PRONOUN/p_l/object}.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "faithful"
+        ],
+        "prey": [
+          "medium"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Non one peut faire sense le vision.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ],
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "r_c remarque p_l looking à {PRONOUN/r_c/object} enviously et withdraws le/la/les reste de La patrouille, dismissing le/la/les rêve as unimportant.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ],
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "A fait r_c manger trop beaucoup souris avant dormir s_c inquires. Ce toujours disturbs <i>{PRONOUN/s_c/poss}</i> dormir Once, {PRONOUN/s_c/subject} avait ce crazy rêve où {PRONOUN/s_c/poss} paws avait a tourné dans mushrooms, et quand s_c nibbled sur {PRONOUN/s_c/poss} own paw, {PRONOUN/s_c/subject} a commencé à - non r_c interrupts, {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} joli sûr that's ne... pas quoi est arrivé dans ce case.",
+        "exp": 0,
+        "weight": 10,
+        "stat_trait": [
+          "childish",
+          "playful"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": -10
+          }
+        ],
+        "prey": [
+          "very_small"
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_vision2",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "gen_hunt_vision",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 5,
+    "intro_text": "As {PRONOUN/r_c/subject} {VERB/r_c/head/tête} en dehors chasse r_c pense au rêve {PRONOUN/r_c/subject} avait la nuit dernière was il envoyé par le Clan des Étoiles?",
+    "decline_text": "{PRONOUN/r_c/subject/CAP} {VERB/r_c/push/pushes} il de {PRONOUN/r_c/poss} mind.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Il definitely distracts {PRONOUN/r_c/object} le chasse mais r_c uses le temps par {PRONOUN/r_c/self} mettre {PRONOUN/r_c/poss} pensées dans order. Il was a sign de {PRONOUN/r_c/poss} ancêtres. maintenant {PRONOUN/r_c/subject} {VERB/r_c/need/needs} figure en dehors quoi faire ensuite",
+        "exp": 20,
+        "weight": 10,
+        "prey": [
+          "petit"
+        ]
+      },
+      {
+        "text": "Somehow chasser brings r_c un almost meditative state, et ne... pas seulement {VERB/r_c/are/is} {PRONOUN/r_c/subject} équitablement confident de {PRONOUN/r_c/poss} suivant steps having been given ceci/cela vision, mais {PRONOUN/r_c/subject} aussi {VERB/r_c/bring/brings} retour a bon haul le proie pile.",
+        "exp": 20,
+        "weight": 20,
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_skill": [
+          "HUNTER,3",
+          "CLEVER,1",
+          "INSIGHTFUL,1"
+        ],
+        "prey": [
+          "grand"
+        ]
+      },
+      {
+        "text": "s_c souvent estime aimer StarClan marche avec {PRONOUN/s_c/object}, et c'est une juste another instance sur le chemin {PRONOUN/s_c/subject/CAP} {VERB/s_c/use/uses} le patrouille en solitaire collect {PRONOUN/s_c/poss} pensées et par le temps {PRONOUN/s_c/subject} {VERB/s_c/pad/pads} maison avec a bon catch, {PRONOUN/s_c/subject}{VERB/s_c/'re/'s} prêt pour le suivant step {PRONOUN/s_c/poss} vision hinted à",
+        "exp": 20,
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_skill": [
+          "STAR,1",
+          "CLAIRVOYANT,1",
+          "SENSE,1"
+        ],
+        "weight": 20,
+        "prey": [
+          "grand"
+        ]
+      },
+      {
+        "text": "As {PRONOUN/s_c/subject} {VERB/s_c/hunt/hunts}, s_c's eyes are caught par omen_list/s_c, et {PRONOUN/s_c/poss} rêve snaps dans clarity. Il draws le chasse court mais que's ne... pas important correct maintenant",
+        "exp": 20,
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_skill": [
+          "OMEN,1"
+        ],
+        "weight": 20,
+        "prey": [
+          "petit"
+        ]
+      },
+      {
+        "text": "s_c souvent estime aimer StarClan marche avec {PRONOUN/s_c/object}, et c'est une juste another instance sur le chemin {PRONOUN/s_c/subject/CAP} {VERB/s_c/use/uses} le patrouille en solitaire collect {PRONOUN/s_c/poss} pensées et par le temps {PRONOUN/s_c/subject} {VERB/s_c/pad/pads} maison avec a bon catch, {PRONOUN/s_c/subject}{VERB/s_c/'re/'s} prêt pour le suivant step {PRONOUN/s_c/poss} vision hinted à",
+        "exp": 20,
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_trait": [
+          "faithful"
+        ],
+        "weight": 20,
+        "prey": [
+          "grand"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c can't faire sense le vision.",
+        "exp": 0,
+        "weight": 20,
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "Le clair_list/r_c r_c remembers de {PRONOUN/r_c/poss} rêve doesn't exactement sentir aimer <i>StarClan's</i> type message.",
+        "exp": 0,
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_skill": [
+          "DARK,1"
+        ],
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_sneakprey1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "gen_hunt_sneakprey",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 5,
+    "intro_text": "r_c is tempted manger le proie {PRONOUN/r_c/subject} juste caught.",
+    "decline_text": "r_c decides against breaking le Code du Guerrier.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "{PRONOUN/r_c/subject/CAP} {VERB/r_c/resist/resists} le temptation, going sur faire a couple formidable catches faire sûr le anciens are fed.",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "grand"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Après tout {PRONOUN/r_c/subject} {VERB/r_c/have/has} caught enough sur ceci/cela solo chasse que {PRONOUN/r_c/subject} won't be able carry il tout au camp {PRONOUN/r_c/subject/CAP} {VERB/r_c/stop/stops} pour a quick snack et {VERB/r_c/return/returns} camp laden avec proie pour le gibier pile.",
+        "exp": 20,
+        "weight": 5,
+        "prey": [
+          "huge"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c donne dans à {PRONOUN/r_c/poss} grumbling belly, reasoning que non one va remarque, mais quand {PRONOUN/r_c/subject} {VERB/r_c/arrive/arrives} au camp empty-pawed et avec sang sur {PRONOUN/r_c/poss} lips, {PRONOUN/r_c/subject} {VERB/r_c/feel/estime} le stares le other guerriers sur {PRONOUN/r_c/poss} pelt.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ],
+        "prey": [
+          "very_small"
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_sneakprey2",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "gen_hunt_sneakprey",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 5,
+    "intro_text": "r_c is tempted manger le proie {PRONOUN/r_c/subject} juste caught.",
+    "decline_text": "r_c decides against breaking le Code du Guerrier.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "{PRONOUN/r_c/subject/CAP} {VERB/r_c/resist/resists} le temptation, going sur faire a couple formidable catches faire sûr le anciens are fed.",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "grand"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Après tout {PRONOUN/r_c/subject} {VERB/r_c/have/has} caught enough sur ceci/cela solo chasse que {PRONOUN/r_c/subject} won't be able carry il tout au camp {PRONOUN/r_c/subject/CAP} {VERB/r_c/stop/stops} pour a quick snack et {VERB/r_c/return/returns} camp laden avec proie pour le gibier pile.",
+        "exp": 20,
+        "weight": 5,
+        "prey": [
+          "huge"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c donne dans à {PRONOUN/r_c/poss} grumbling belly, reasoning que non one va remarque, mais quand {PRONOUN/r_c/subject} {VERB/r_c/arrive/arrives} au camp empty-pawed et avec sang sur {PRONOUN/r_c/poss} lips, {PRONOUN/r_c/subject} {VERB/r_c/feel/estime} le stares le guerriers sur {PRONOUN/r_c/poss} pelt. r_c slinks retour le apprentices' den, tail et ears bas",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ],
+        "prey": [
+          "very_small"
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_sneakprey3",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [
+      "clan:lieutenant"
+    ],
+    "patrol_art": "gen_hunt_sneakprey",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ],
+      "deputy": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 5,
+    "intro_text": "r_c is tempted manger le proie {PRONOUN/r_c/subject} juste caught.",
+    "decline_text": "r_c decides against breaking le Code du Guerrier.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "{PRONOUN/r_c/subject/CAP} {VERB/r_c/resist/resists} le temptation, going sur faire a couple formidable catches faire sûr le anciens are fed.",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "grand"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "clan",
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Après tout La patrouille un(e) caught enough sur ceci/cela chasse que {PRONOUN/r_c/subject}'ll avoir trouble carrying il tout au camp {PRONOUN/r_c/subject/CAP} {VERB/r_c/stop/stops} pour un(e) quick snack et {VERB/r_c/return/returns} camp laden avec proie pour le/la/les gibier pile.",
+        "exp": 20,
+        "weight": 5,
+        "prey": [
+          "huge"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "clan",
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c donne dans à {PRONOUN/r_c/poss} grumbling belly, reasoning que non one va remarque, mais quand La patrouille reforms et r_c arrive retour empty-pawed avec sang sur {PRONOUN/r_c/poss} lips, {PRONOUN/r_c/subject} {VERB/r_c/feel/estime} le/la/les suspicious stares le/la/les other guerriers sur {PRONOUN/r_c/poss} pelt.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "clan",
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ],
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "{PRONOUN/r_c/subject/CAP} {VERB/r_c/think/thinks} {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} gotten loin avec {PRONOUN/r_c/poss} clandestine snacking, mais quand r_c arrive au camp another patrouille member tire dep_name aside pour a silencieux mot glaring retour r_c. le lieutenant assigns {PRONOUN/r_c/object} dig a nouveau/nouvelle trench pour le clan's dirtplace, et r_c entend snide remarks quand {PRONOUN/r_c/subject} {VERB/r_c/slink/slinks} dans {PRONOUN/r_c/poss} nest que nuit",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "clan",
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ],
+        "prey": [
+          "very_small"
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_sneakprey4",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [
+      "clan:lieutenant"
+    ],
+    "patrol_art": "gen_hunt_sneakprey",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "deputy": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 5,
+    "intro_text": "app1 is tempted manger le proie {PRONOUN/app1/subject} juste caught.",
+    "decline_text": "app1 decides against breaking le Code du Guerrier.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "{PRONOUN/app1/subject/CAP}{VERB/app1/'re/'s} si/tellement affamé - mais ceci/cela proie is pour le clan ne... pas app1. {PRONOUN/app1/subject/CAP} hold {PRONOUN/app1/poss} tête haut haut et apporter {PRONOUN/app1/poss} petit catch maison le freshkill pile.",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "petit"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "clan",
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Après tout La patrouille un(e) caught enough sur ceci/cela chasse que {PRONOUN/app1/subject}'ll avoir trouble carrying il tout au camp {PRONOUN/app1/subject/CAP} {VERB/app1/stop/stops} pour un(e) quick snack et {VERB/app1/return/returns} camp laden avec proie pour le/la/les gibier pile.",
+        "exp": 20,
+        "weight": 5,
+        "prey": [
+          "grand"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "{PRONOUN/r_c/subject/CAP} {VERB/r_c/think/thinks} {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} gotten loin avec {PRONOUN/r_c/poss} clandestine snacking, mais quand r_c arrive au camp another patrouille member tire dep_name aside pour a silencieux mot glaring retour r_c. le lieutenant assigns {PRONOUN/r_c/object} dig a nouveau/nouvelle trench pour le clan's dirtplace; r_c prickles avec humiliation et terrible sent.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "clan",
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ],
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "app1 obtient loin avec il burying le/la/les evidence. mais {PRONOUN/app1/poss} pelt encore prickles avec culpabilité quand La patrouille apporte si/tellement petit maison",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "clan",
+              "patrouille"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -5
+          }
+        ],
+        "prey": [
+          "very_small"
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_stinkyrat",
+    "biome": [
+      "forêt",
+      "plains",
+      "mountainous",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "gen_hunt_leafbaresnowstorm",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 10,
+    "intro_text": "La patrouille rencontre un(e) grand rat. It's aussi/trop busy digging autour dans un(e) frozen pile foul Twoleg corbeaufood remarque le/la/les approaching patrouille",
+    "decline_text": "p_l décide chercher d'autres proies, leaving La patrouille as desperate pour nourriture as le/la/les rat.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "La patrouille easily attrape le/la distracted rat. p_l meows triomphalement, ceci/cela est un(e) formidable catch pendant leaf-bare.",
+        "exp": 30,
+        "weight": 20,
+        "prey": [
+          "medium"
+        ]
+      },
+      {
+        "text": "r_c lâche dans a hunter's crouch et silently bouge closer faire a propre kill. Strangely, le rat turns r_c et fait a series pained squeaks. p_l orders a retreat après r_c sent le disgusting odeur corbeaufood le rat's breath.",
+        "exp": 30,
+        "weight": 10
+      },
+      {
+        "text": "s_c lâche dans le perfect hunter's crouch et slchouettey creeps closer. {PRONOUN/s_c/subject/CAP} suddenly {VERB/s_c/hiss/hisses} loudly, scaring le rat loin et startling {PRONOUN/s_c/poss} Clanmates. s_c explains crossly que le rat was carrying a foul, sickly-sweet odeur sur son breath. Il voudrait have poisoned n'importe chat que bit il",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,3",
+          "HUNTER,2",
+          "SENSE,1"
+        ]
+      },
+      {
+        "text": "Avant n'importe chat fait un(e) bouger s_c s'arrête La patrouille. {PRONOUN/s_c/subject/CAP} {VERB/s_c/explain/explains} que rogues et loners sont taught un(e) jeune age reste loin rats que touch Twoleg corbeaufood avoid le/la/les deadly sickness ils/elles carry.",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "ROGUE,0",
+          "LONER,0"
+        ]
+      },
+      {
+        "text": "Avant n'importe chat fait un(e) bouger s_c s'arrête La patrouille. {PRONOUN/s_c/subject/CAP} {VERB/s_c/explain/explains} que rats a trouvé dans Twoleg corbeaufood souvent carry un(e) deadly maladie a trouvé dans carrion. It's ne... pas worth le/la/les risk catching, non matter comment affamé le clan est ceci/cela leaf-bare.",
+        "exp": 30,
+        "weight": 20,
+        "stat_trait": [
+          "wise",
+          "thoughtful",
+          "prudent"
+        ]
+      },
+      {
+        "text": "r_c tue le distracted rat easily, mais p_l points en dehors le putrid odeur. c_n pourrait utiliser le proie mais il isn't sûr risk sickness. s_c cocks {PRONOUN/s_c/poss} tête si ils/elles aren't going manger il peut ils/elles au moins nom il Avant p_l peut figure en dehors comment reply que, s_c touches {PRONOUN/s_c/poss} nose le corps le rat. Henceforth, ceci/cela rat va be connu as Stinkyrat, honored pour son stinkiness. Stinkyrat! Stinkyrat!",
+        "exp": 30,
+        "weight": 10,
+        "stat_trait": [
+          "childish",
+          "playful"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "juste as r_c est propos pounce le/la/les rat scurries loin avec un(e) en colère squeak. Both La patrouille et le/la/les rat aller maison avec vide paws.",
+        "exp": 30,
+        "weight": 20
+      },
+      {
+        "text": "Sans thinking, s_c pounces le/la/les rat. La patrouille observe completely stunned as s_c rate le/la rat par several tail lengths et scares il éteint le/la/les disgruntled patrouille tête maison et s_c un(e) explain pourquoi {PRONOUN/s_c/subject} missed un(e) facile catch dans le/la/les middle leaf-bare.",
+        "exp": 30,
+        "weight": 20,
+        "stat_trait": [
+          "oblivious",
+          "arrogant",
+          "confident",
+          "shameless"
+        ]
+      },
+      {
+        "text": "r_c easily attrape le/la distracted rat. p_l meows triomphalement, c'est une a formidable catch pendant leaf-bare. Unfortunately, pendant que carrying le gibier maison r_c's mouth begins sour. {PRONOUN/r_c/subject/CAP} {VERB/r_c/bury/buries} le sickly rat loin camp mais it's aussi/trop tard Au-dessus le suivant peu days r_c tombe violently ill et jamais recovers.",
+        "exp": 30,
+        "weight": 5,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "reg_death": "m_c died après tasting a tainted rat.",
+          "lead_death": "died après tasting a tainted rat"
+        }
+      },
+      {
+        "text": "r_c easily attrape le/la distracted rat. p_l meows triomphalement, c'est une a formidable catch pendant leaf-bare. Unfortunately, pendant que carrying le gibier maison r_c's mouth begins sour. {PRONOUN/r_c/subject/CAP} {VERB/r_c/bury/buries} le sickly rat loin camp mais it's aussi/trop tard Au-dessus le suivant peu days r_c tombe violently ill.",
+        "exp": 30,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "carrionplace maladie",
+              "diarrhea",
+              "poisoned"
+            ]
+          }
+        ],
+        "history_text": {
+          "reg_death": "m_c died après tasting a tainted rat.",
+          "lead_death": "died après tasting a tainted rat"
+        }
+      },
+      {
+        "text": "Sans thinking, s_c recklessly pounces le/la/les rat. La patrouille observe completely stunned as s_c en réalité attrape le/la rat. Pendant que s_c est avec suffisance carrying le/la/les gibier maison s_c's mouth begins sour. {PRONOUN/s_c/subject/CAP} {VERB/s_c/bury/buries} le/la/les sickly rat loin camp mais it's aussi/trop tard Au-dessus le/la/les suivant peu days s_c tombe violently ill et jamais recovers.",
+        "exp": 30,
+        "weight": 20,
+        "stat_trait": [
+          "oblivious",
+          "arrogant",
+          "confident",
+          "shameless"
+        ],
+        "dead_cats": [
+          "s_c"
+        ],
+        "history_text": {
+          "reg_death": "m_c died après tasting a tainted rat.",
+          "lead_death": "died après tasting a tainted rat"
+        }
+      },
+      {
+        "text": "Sans thinking, s_c recklessly pounces le/la/les rat. La patrouille observe completely stunned as s_c en réalité attrape le/la rat. Pendant que s_c est avec suffisance carrying le/la/les gibier maison s_c's mouth begins sour. {PRONOUN/s_c/subject/CAP} {VERB/s_c/bury/buries} le/la/les sickly rat loin camp mais it's aussi/trop tard Au-dessus le/la/les suivant peu days s_c tombe violently ill.",
+        "exp": 30,
+        "weight": 20,
+        "stat_trait": [
+          "oblivious",
+          "arrogant",
+          "confident",
+          "shameless"
+        ],
+        "injury": [
+          {
+            "cats": [
+              "s_c"
+            ],
+            "injuries": [
+              "carrionplace maladie",
+              "diarrhea",
+              "poisoned"
+            ]
+          }
+        ],
+        "history_text": {
+          "reg_death": "m_c died après tasting a tainted rat.",
+          "lead_death": "died après tasting a tainted rat"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_verysmallprey_balancing_solowarriorhunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        1
+      ]
+    },
+    "weight": 1,
+    "intro_text": "p_l a rencontré {PRONOUN/p_l/poss} nose le sol checking pour proie odeur as {PRONOUN/p_l/subject} {VERB/p_l/hunt/hunts}.",
+    "decline_text": "It's ne... pas a formidable jour pour chasser p_l decides, et convoque il éteint avant {PRONOUN/p_l/subject} même {VERB/p_l/start/starts}.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Il y a barely n'importe quoi en dehors là et p_l is strangely fier {PRONOUN/p_l/subject} {VERB/p_l/manage/manages} apporter n'importe quoi au camp tout",
+        "exp": 20,
+        "weight": 10,
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "It's bitterly disappointing, apporter retour si/tellement petit pour le gibier pile, et p_l retreats curl haut dans a ball dans {PRONOUN/p_l/poss} nest.",
+        "exp": 10,
+        "weight": 10,
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "même s_c, pour tout {PRONOUN/s_c/poss} talents, can't apporter retour proie pour le gibier pile si Il y a seulement scraps catch.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "prey": [
+          "very_small"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l misses {PRONOUN/p_l/poss} pounces, et brings rien maison",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "It's ne... pas p_l's lucky jour - le proie juste ne semble pas be running.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Pendant que en dehors dans le chasser grounds, p_l's nose begins courir {PRONOUN/p_l/subject/CAP} essayer ignore il premier mais soon il ruins {PRONOUN/p_l/poss} ability track odeur, et {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} forced au camp tôt",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "running nose"
+            ]
+          }
+        ],
+        "history_text": {
+          "reg_death": "m_c died Après running nose progressed quelque chose pire",
+          "lead_death": "died Après running nose progressed quelque chose pire"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_smallprey_balancing_solowarriorhunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        1
+      ]
+    },
+    "weight": 1,
+    "intro_text": "p_l stretches, digging {PRONOUN/p_l/poss} claws dans le sol as {PRONOUN/p_l/subject} {VERB/p_l/warm/warms} haut Sans needing coordinate a groupe ceci/cela chasser patrouille peut proceed entirely leur own schedule.",
+    "decline_text": "en réalité, p_l veut faire quelque chose avec company. {PRONOUN/p_l/subject/CAP} {VERB/p_l/join/joins} haut avec a bigger patrouille instead going en dehors sur {PRONOUN/p_l/poss} own.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "p_l trouve un/une decent sized carcass scavenge, though {PRONOUN/p_l/subject} {VERB/p_l/have/has} throw loin a significant amount meat au moins {PRONOUN/p_l/subject} apporter corbeau-food au camp",
+        "exp": 20,
+        "weight": 10,
+        "prey": [
+          "petit"
+        ]
+      },
+      {
+        "text": "p_l doesn't manage catch beaucoup - mais {PRONOUN/p_l/poss} chasse brings {PRONOUN/p_l/object} près one c_n's frontières, et {PRONOUN/p_l/subject} {VERB/p_l/stop/stops} faire a petit remarking avant {PRONOUN/p_l/subject} {VERB/p_l/head/tête} maison",
+        "exp": 10,
+        "weight": 10,
+        "prey": [
+          "petit"
+        ]
+      },
+      {
+        "text": "Le proie juste fait <i>not</i> vouloir cooperate aujourd'hui et il prend tout s_c's talents apporter quoi estime aimer ne... pas nearly enough gibier au camp",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "prey": [
+          "petit"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l misses {PRONOUN/p_l/poss} pounces, et brings rien maison",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "It's ne... pas p_l's lucky jour - le proie juste ne semble pas be running.",
+        "exp": 0,
+        "weight": 20,
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "Pendant que en dehors dans le chasser grounds, p_l's nose begins courir {PRONOUN/p_l/subject/CAP} essayer ignore il premier mais soon il ruins {PRONOUN/p_l/poss} ability track odeur, et {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} forced au camp tôt",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "running nose"
+            ]
+          }
+        ],
+        "history_text": {
+          "reg_death": "m_c died Après running nose progressed quelque chose pire",
+          "lead_death": "died Après running nose progressed quelque chose pire"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_mediumprey_balancing_solowarriorhunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        1
+      ]
+    },
+    "weight": 1,
+    "intro_text": "parfois it's agréable aller en dehors seul - Il y a rien distract p_l le chasse",
+    "decline_text": "It's ne... pas a formidable jour pour chasser p_l decides, et convoque il éteint avant {PRONOUN/p_l/subject} même {VERB/p_l/start/starts}.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "A agréable bundle souris va faire splendidly, et p_l estime perfectly heureux avec {PRONOUN/p_l/poss} contributions le gibier pile quand ils/elles trot maison",
+        "exp": 20,
+        "weight": 10,
+        "prey": [
+          "medium"
+        ]
+      },
+      {
+        "text": "It's bon getting focus sur rien mais {PRONOUN/p_l/self} sur a solo chasse que {PRONOUN/p_l/poss} chasse is successful aussi aide p_l's mood, et par le temps {PRONOUN/p_l/subject} {VERB/p_l/pad/pads} maison {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} relaxed et content.",
+        "exp": 20,
+        "weight": 10,
+        "prey": [
+          "medium"
+        ]
+      },
+      {
+        "text": "Mulling au-dessus comment meilleur enseigner le meilleur chasser grounds pour le saison p_l realizes {PRONOUN/p_l/subject} nearly overlooked le perfect aperçoivent. Sûr enough, {PRONOUN/p_l/subject} {VERB/p_l/pick/picks} haut a bon catch pour le gibier pile là",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "TEACHER,0"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "prey": [
+          "medium"
+        ]
+      },
+      {
+        "text": "Maybe non one else is ici montrer éteint à - mais que pounce was <i>encore</i> beau audience appreciation ou ne... pas p_l certainly doesn't penser le proie appreciated il",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "prey": [
+          "medium"
+        ]
+      },
+      {
+        "text": "Le proie essaie prendre a swipe p_l as il va bas mais {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} plus que prepared scrap, et si {PRONOUN/p_l/poss} proie veut aller alors p_l's raring pour a combat",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,0"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "prey": [
+          "medium"
+        ]
+      },
+      {
+        "text": "Le proie prend éteint running, mais il chooses le faux chat race against, et p_l cuts corners skid dans a beau takedown, winning race et meal tout once.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "RUNNER,0"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "prey": [
+          "medium"
+        ]
+      },
+      {
+        "text": "Le effort p_l a rencontré dans escalade haut le outlook pays éteint quand {PRONOUN/p_l/poss} ascent reveals un vieux animal sur son dernier legs. Le end son vie va feed c_n well.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLIMBER,0"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "prey": [
+          "medium"
+        ]
+      },
+      {
+        "text": "Occasionally, eau chasse pour tu ou pour anyone knchouetteedgeable enough en sécurité poisson drowned proie où il washes haut p_l a a en bonne santé respect pour le element, mais certainly won't tourner bas un(e) gift.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SWIMMER,0"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "prey": [
+          "medium"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l misses {PRONOUN/p_l/poss} pounces, et brings rien maison",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "It's ne... pas p_l's lucky jour - le proie juste ne semble pas be running.",
+        "exp": 0,
+        "weight": 20,
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "Pendant que en dehors dans le chasser grounds, p_l's nose begins courir {PRONOUN/p_l/subject/CAP} essayer ignore il premier mais soon il ruins {PRONOUN/p_l/poss} ability track odeur, et {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} forced au camp tôt",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "running nose"
+            ]
+          }
+        ],
+        "history_text": {
+          "reg_death": "m_c died Après running nose progressed quelque chose pire",
+          "lead_death": "died Après running nose progressed quelque chose pire"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_largeprey_balancing_solowarriorhunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        1
+      ]
+    },
+    "weight": 1,
+    "intro_text": "p_l thinks {PRONOUN/p_l/subject}{VERB/p_l/'ve/'s} a trouvé a promising chasser spot focus sur pour {PRONOUN/p_l/poss} patrouille en solitaire",
+    "decline_text": "{PRONOUN/p_l/subject/CAP} decide bouger sur instead.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "{PRONOUN/p_l/poss/CAP} judgment is accurate - ces chasser grounds are excellent, p_l va have apporter {PRONOUN/p_l/poss} Clanmates retour ici another jour",
+        "exp": 25,
+        "weight": 10,
+        "prey": [
+          "grand"
+        ]
+      },
+      {
+        "text": "Forget struggling chasse p_l has a nouveau/nouvelle problème struggling apporter tout au camp encore, {PRONOUN/p_l/subject} {VERB/p_l/are/is}n't going complain propos le problems abundant proie et facile cover pounce de.",
+        "exp": 25,
+        "weight": 10,
+        "prey": [
+          "grand"
+        ]
+      },
+      {
+        "text": "c'est une le vie p_l hums, en essayant de balance le heavy load {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} carrying au camp",
+        "exp": 25,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "prey": [
+          "grand"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l misses {PRONOUN/p_l/poss} pounces, et brings rien maison",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "It's ne... pas p_l's lucky jour - le proie juste ne semble pas be running.",
+        "exp": 0,
+        "weight": 20,
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "A gaggle younger chats courir travers ruining tout avant p_l peut correctement obtenir a commencé",
+        "exp": 0,
+        "weight": 20,
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "Pendant que en dehors dans le chasser grounds, p_l's nose begins courir {PRONOUN/p_l/subject/CAP} essayer ignore il premier mais soon il ruins {PRONOUN/p_l/poss} ability track odeur, et {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} forced au camp tôt",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "running nose"
+            ]
+          }
+        ],
+        "history_text": {
+          "reg_death": "m_c died Après running nose progressed quelque chose pire",
+          "lead_death": "died Après running nose progressed quelque chose pire"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_hugeprey_balancing_solowarriorhunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        1
+      ]
+    },
+    "weight": 1,
+    "intro_text": "p_l's glad aller en dehors sur a solo chasser patrouille - Il y a un ambush spot {PRONOUN/p_l/subject}{VERB/p_l/'ve/'s} been itching essayer en dehors sur {PRONOUN/p_l/poss} own.",
+    "decline_text": "{PRONOUN/p_l/subject/CAP} encounter un herbe cueillette patrouille sur le façon là et obtenir swept haut dans il",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "p_l réussit beyond {PRONOUN/p_l/poss} wildest hopes, rentrant la maison avec proie si/tellement grand {PRONOUN/p_l/subject} {VERB/p_l/have/has} drag rather que carry il",
+        "exp": 25,
+        "weight": 10,
+        "prey": [
+          "huge"
+        ]
+      },
+      {
+        "text": "Il prend a long temps waiting, crouched dans hiding, mais it's tout worth il burst en dehors claws et teeth prêt proie completely unsuspecting.",
+        "exp": 25,
+        "weight": 10,
+        "prey": [
+          "huge"
+        ]
+      },
+      {
+        "text": "avec a hunter's keen attention, p_l waits, letting smaller targets pass whisker proche dans front de {PRONOUN/p_l/object}, waiting pour le perfect proie appear. Quand il fait {PRONOUN/p_l/subject} leap de {PRONOUN/p_l/poss} cover slam il bas le sol triumphant dans victory.",
+        "exp": 25,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "prey": [
+          "huge"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l misses {PRONOUN/p_l/poss} pounces, et brings rien maison",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "It's ne... pas p_l's lucky jour - le proie juste ne semble pas be running.",
+        "exp": 0,
+        "weight": 20,
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "A gaggle younger chats courir travers ruining tout avant p_l peut correctement obtenir a commencé",
+        "exp": 0,
+        "weight": 20,
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "Pendant que en dehors dans le chasser grounds, p_l's nose begins courir {PRONOUN/p_l/subject/CAP} essayer ignore il premier mais soon il ruins {PRONOUN/p_l/poss} ability track odeur, et {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} forced au camp tôt",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "running nose"
+            ]
+          }
+        ],
+        "history_text": {
+          "reg_death": "m_c died Après running nose progressed quelque chose pire",
+          "lead_death": "died Après running nose progressed quelque chose pire"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_verysmallprey_balancing_soloapphunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        1
+      ]
+    },
+    "weight": 1,
+    "intro_text": "app1 has snuck en dehors tard timed avec le dernier flares le sunset, essayer chasse seul.",
+    "decline_text": "It's ne... pas a formidable jour pour chasser app1 decides, et convoque il éteint avant someone figures en dehors {PRONOUN/app1/subject}{VERB/app1/'ve/'s} snuck en dehors camp",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Maybe le light fait il harder pour le proie voir app1 - mais il fait il harder pour app1 voir {PRONOUN/app1/poss} proie aussi/trop. Ne... pas a stellar success.",
+        "exp": 20,
+        "weight": 10,
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "en essayant de chasse Après plein day's guerrier formation isn't {PRONOUN/app1/poss} smartest idée app1 is aussi/trop épuisé apporter beaucoup maison",
+        "exp": 10,
+        "weight": 10,
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "Il doesn't matter comment keen sur chasser app1 is - si le proie isn't là ne... pas même le mightiest hunter dans StarClan peut faire n'importe quoi let seul a rangy adolescent. encore, ne... pas beaucoup is mieux que rien",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "app1"
+        ],
+        "prey": [
+          "very_small"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 is si/tellement busy hiding le remarque a crépuscule frontière patrouille que {PRONOUN/app1/subject} outright {VERB/app1/fail/fails} catch <i>anything</i>.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "app1 obtient si/tellement distracted par le joli sunset que zero chasser obtient done.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "app1 lines haut quoi {PRONOUN/app1/subject} {VERB/app1/think/thinks} is a perfect pounce, launches - et va flying dans a rocher Well. À au moins non one a vu que. {PRONOUN/app1/poss/CAP} ear kind blesse.",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "torn ear",
+              "scrapes"
+            ],
+            "scars": [
+              "RIGHTEAR"
+            ],
+            "no_results": false
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu a bit torn haut sur a solo chasse as un apprenti",
+          "reg_death": "m_c died Après petit blessure progressed quelque chose pire",
+          "lead_death": "died Après petit blessure progressed quelque chose pire"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_smallprey_balancing_soloapphunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        1
+      ]
+    },
+    "weight": 1,
+    "intro_text": "Regarder {PRONOUN/app1/subject}{VERB/app1/'re/'s} si/tellement proche perfecting {PRONOUN/app1/poss} pounce, app1 peut <i>feel</i> il {PRONOUN/app1/subject/CAP} tête en dehors prove si/tellement.",
+    "decline_text": "juste as {PRONOUN/app1/subject}{VERB/app1/'re/'s} propos partir camp someone convoque en dehors et offers slièvre quelque chose le gibier pile avec {PRONOUN/app1/object}. app1 can't refuse, même si {PRONOUN/app1/subject}'d aimer à, et {PRONOUN/app1/poss} clandestine chasse is cancelled.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "et bam, et BAM! Sûr {PRONOUN/app1/subject} pourrait ne... pas be bringing maison a ton proie mais app1 thinks {PRONOUN/app1/subject}{VERB/app1/'ve/'s} vraiment figured en dehors {PRONOUN/app1/poss} flow. BAM!",
+        "exp": 20,
+        "weight": 10,
+        "prey": [
+          "petit"
+        ]
+      },
+      {
+        "text": "en essayant de chasse Après plein day's guerrier formation isn't {PRONOUN/app1/poss} smartest idée app1 is aussi/trop épuisé apporter beaucoup maison",
+        "exp": 10,
+        "weight": 10,
+        "prey": [
+          "petit"
+        ]
+      },
+      {
+        "text": "Il y a quelque chose vraiment spécial propos le clear focus chasser ou, au moins, app1 thinks si/tellement. ceci/cela pourrait ne... pas be le world's greatest haul proie mais {PRONOUN/app1/subject}{VERB/app1/'re/'s} fier le work {PRONOUN/app1/subject}{VERB/app1/'ve/'s} done et le progrès dans {PRONOUN/app1/poss} formation {PRONOUN/app1/subject}{VERB/app1/'re/'s} making.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "app1"
+        ],
+        "prey": [
+          "petit"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Forget pouncing - app1 can't trouver n'importe proie pounce <i>sur</i>.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "{PRONOUN/app1/subject/CAP} {VERB/app1/line/lines} haut le perfect shot, {VERB/app1/go/goes} pour il - et one de {PRONOUN/app1/poss} hindfeet slips en dehors sous {PRONOUN/app1/object}. Fox-dung!",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "app1 lines haut quoi {PRONOUN/app1/subject} {VERB/app1/think/thinks} is a perfect pounce, launches - et va flying dans a rocher Well. À au moins non one a vu que. {PRONOUN/app1/poss/CAP} ear kind blesse.",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "torn ear",
+              "scrapes"
+            ],
+            "scars": [
+              "RIGHTEAR"
+            ],
+            "no_results": false
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu a bit torn haut sur a solo chasse as un apprenti",
+          "reg_death": "m_c died Après petit blessure progressed quelque chose pire",
+          "lead_death": "died Après petit blessure progressed quelque chose pire"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_mediumprey_balancing_soloapphunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        1
+      ]
+    },
+    "weight": 1,
+    "intro_text": "app1 is fatigué being treated aimer {PRONOUN/app1/subject} {VERB/app1/don't/doesn't} savoir n'importe quoi - {PRONOUN/app1/subject} {VERB/app1/stalk/stalks} éteint chasse seul.",
+    "decline_text": "juste as {PRONOUN/app1/subject}{VERB/app1/'re/'s} propos partir camp someone convoque en dehors et offers slièvre quelque chose le gibier pile avec {PRONOUN/app1/object}. app1 can't refuse, même si {PRONOUN/app1/subject}'d aimer à, et {PRONOUN/app1/poss} clandestine chasse is cancelled.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "ceci/cela va sûrement be enough proie prove {PRONOUN/app1/self}. {PRONOUN/app1/subject/CAP}{VERB/app1/'re/'s} ne... pas asking pour {PRONOUN/app1/poss} nom de guerrier tôt - juste be acknchouetteedged pour le compétences {PRONOUN/app1/subject}{VERB/app1/'ve/'s} mettre si/tellement beaucoup effort dans apprentissage",
+        "exp": 20,
+        "weight": 10,
+        "prey": [
+          "medium"
+        ]
+      },
+      {
+        "text": "ceci/cela isn't enough. app1 avale difficile soulève {PRONOUN/app1/poss} tête haut et brings quoi {PRONOUN/app1/subject} {VERB/app1/have/has} au camp squashing bas {PRONOUN/app1/poss} hopes pour a naming cérémonie.",
+        "exp": 10,
+        "weight": 10,
+        "prey": [
+          "medium"
+        ]
+      },
+      {
+        "text": "Sûr {PRONOUN/app1/subject} pourrait ne... pas be le greatest fighter ou le clan's cleverest chat mais chasser Chasser is a <i>breeze</i> pour app1, et {PRONOUN/app1/subject} {VERB/app1/come/comes} au camp avec le proof que.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "app1"
+        ],
+        "prey": [
+          "medium"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Forget pouncing - app1 can't trouver n'importe proie pounce <i>sur</i>.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "{PRONOUN/app1/subject/CAP} {VERB/app1/don't/doesn't} manage a single kill. Instead, app1 pretends {PRONOUN/app1/subject} {VERB/app1/were/was} juste en dehors dans le dirtplace pour a vraiment, <i>vraiment</i> long temps quand {PRONOUN/app1/subject} {VERB/app1/slink/slinks} retour dans camp",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "app1 lines haut quoi {PRONOUN/app1/subject} {VERB/app1/think/thinks} is a perfect pounce, launches - et va flying dans a rocher Well. À au moins non one a vu que. {PRONOUN/app1/poss/CAP} ear kind blesse.",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "torn ear",
+              "scrapes"
+            ],
+            "scars": [
+              "RIGHTEAR"
+            ],
+            "no_results": false
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu a bit torn haut sur a solo chasse as un apprenti",
+          "reg_death": "m_c died Après petit blessure progressed quelque chose pire",
+          "lead_death": "died Après petit blessure progressed quelque chose pire"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_largeprey_balancing_soloapphunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        1
+      ]
+    },
+    "weight": 1,
+    "intro_text": "app1 doesn't vouloir be dans le apprentices' den jusqu'à {PRONOUN/app1/poss} muzzle grays - {PRONOUN/app1/subject} {VERB/app1/need/needs} prove lead_name devrait payer attention à {PRONOUN/app1/object}.",
+    "decline_text": "juste as {PRONOUN/app1/subject}{VERB/app1/'re/'s} propos partir camp someone convoque en dehors et offers slièvre quelque chose le gibier pile avec {PRONOUN/app1/object}. app1 can't refuse, même si {PRONOUN/app1/subject}'d aimer à, et {PRONOUN/app1/poss} clandestine chasse is cancelled.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "app1 knows que a guerrier voudrait have plus expérience plus force plus endurance, plus <i>everything</i>. mais que doesn't matter, app1 has plus heart, et ceci/cela amount success stacking le gibier pile proves il",
+        "exp": 20,
+        "weight": 10,
+        "prey": [
+          "grand"
+        ]
+      },
+      {
+        "text": "Bringing le dernier de {PRONOUN/app1/poss} catch au camp app1 sits fièrement beside le gibier pile, chest fluffed en dehors dans achievement.",
+        "exp": 20,
+        "weight": 10,
+        "prey": [
+          "grand"
+        ]
+      },
+      {
+        "text": "app1 leans sur {PRONOUN/app1/poss} strengths, choosing aller chasser which {PRONOUN/app1/subject} {VERB/app1/know/knows} is one de {PRONOUN/app1/poss} talents. et it's critical c_n aussi/trop, making {PRONOUN/app1/poss} heart swell avec fierté comme {PRONOUN/app1/subject} {VERB/app1/see/sees} another chat blink dans surprise à {PRONOUN/app1/poss} chasser haul.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "app1"
+        ],
+        "prey": [
+          "grand"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Forget pouncing - app1 can't trouver n'importe proie pounce <i>sur</i>.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "{PRONOUN/app1/subject/CAP} {VERB/app1/don't/doesn't} manage a single kill. Instead, app1 pretends {PRONOUN/app1/subject} {VERB/app1/were/was} juste en dehors dans le dirtplace pour a vraiment, <i>vraiment</i> long temps quand {PRONOUN/app1/subject} {VERB/app1/slink/slinks} retour dans camp",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "app1 lines haut quoi {PRONOUN/app1/subject} {VERB/app1/think/thinks} is a perfect pounce, launches - et va flying dans a rocher Well. À au moins non one a vu que. {PRONOUN/app1/poss/CAP} ear kind blesse.",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "torn ear",
+              "scrapes"
+            ],
+            "scars": [
+              "RIGHTEAR"
+            ],
+            "no_results": false
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu a bit torn haut sur a solo chasse as un apprenti",
+          "reg_death": "m_c died Après petit blessure progressed quelque chose pire",
+          "lead_death": "died Après petit blessure progressed quelque chose pire"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_hugeprey_balancing_soloapphunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        1
+      ]
+    },
+    "weight": 1,
+    "intro_text": "app1 nervously creeps en dehors vers c_n's dirtplace, profile bas le sol as {PRONOUN/app1/subject} {VERB/app1/sneak/sneaks} en dehors camp Let's voir quoi a nuit chasse estime aimer",
+    "decline_text": "app1 thinks mieux le plan et retourne à {PRONOUN/app1/poss} nest.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Flashing travers le nuit claws en dehors teeth bared, seul dans le darkness, app1 estime <i>powerful</i>. aussi, {PRONOUN/app1/subject} swear le proie is plus blind que dans daylight.",
+        "exp": 20,
+        "weight": 10,
+        "prey": [
+          "huge"
+        ]
+      },
+      {
+        "text": "It's froid seul par {PRONOUN/app1/self}. mais app1 shakes il éteint et {PRONOUN/app1/subject} {VERB/app1/find/finds} enough nourriture que le clan va have questions, réveil haut avec a gibier pile weirdly fuller que quand ils/elles est allé dormir",
+        "exp": 20,
+        "weight": 10,
+        "prey": [
+          "huge"
+        ]
+      },
+      {
+        "text": "Chasser is toujours excitant(e), toujours fun, mais ceci/cela - le feeling le vent ruffling {PRONOUN/app1/poss} pelt, le façon le animal convoque have tout changed avec le darkness, le thrill ambushing one chose après another, c'est une formidable",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "app1"
+        ],
+        "prey": [
+          "huge"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Forget pouncing - app1 can't trouver n'importe proie pounce <i>sur</i>.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "It's <i>dark</i>. How{VERB/app1/'re/'s} {PRONOUN/app1/subject} supposed chasse aimer ce",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "app1 lines haut quoi {PRONOUN/app1/subject} {VERB/app1/think/thinks} is a perfect pounce, launches - et va flying dans a rocher Well. À au moins non one a vu que. {PRONOUN/app1/poss/CAP} ear kind blesse.",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "torn ear",
+              "scrapes"
+            ],
+            "scars": [
+              "RIGHTEAR"
+            ],
+            "no_results": false
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu a bit torn haut sur a solo chasse as un apprenti",
+          "reg_death": "m_c died Après petit blessure progressed quelque chose pire",
+          "lead_death": "died Après petit blessure progressed quelque chose pire"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_verysmallprey_balancing_smallwarriorhunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 2,
+    "max_cats": 3,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 1,
+    "intro_text": "As ils tête en dehors dans c_n's territoire p_l suggests a haut cover chasser sol perfect pour ambushing.",
+    "decline_text": "Le chats encounter a frontière patrouille ce a besoin plus paws, et volunteer leur temps pour ce instead.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Perfect pour ambushing, p_l said. Perfect pour ambushing chaque other, maybe! Premier r_c ruins p_l's chasse alors p_l trips au-dessus r_c as {PRONOUN/r_c/subject} {VERB/r_c/stalk/stalks}. Ce a fait <i>not</i> aller plan.",
+        "exp": 20,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ],
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "là pourrait be tons cover ici pounce de, mais là's tons lieu pour le/la/les proie hide, aussi/trop. La patrouille doesn't apporter beaucoup maison",
+        "exp": 10,
+        "weight": 10,
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "Regarder s_c pourrait be a talented hunter, mais {PRONOUN/s_c/subject} can't succeed si Il y a non proie dans le premier lieu - ceci/cela chasser aperçoivent juste didn't work en dehors well.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "prey": [
+          "very_small"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "dans setting haut un overly complicated ambush strategy, tout le chats faire is drive loin le proie le local area. et aussi automne au-dessus chaque other a bit.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Le chats perdre track chaque other sous le thick cover et end haut ruining le chasse dans le nom reforming La patrouille.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "p_l va bas difficile sur a misjudged pounce et se dresse haut avec a wince. r_c trotte au-dessus telling p_l prendre il facile et lean sur {PRONOUN/r_c/object} comme {PRONOUN/p_l/subject} {VERB/p_l/limp/limps} maison",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "sprain"
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "confiance",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_smallprey_balancing_smallwarriorhunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 2,
+    "max_cats": 3,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 1,
+    "intro_text": "Le petit chasser patrouille tête en dehors together.",
+    "decline_text": "Le chats encounter a frontière patrouille ce a besoin plus paws, et volunteer leur temps pour ce instead.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "le/la/les odeur trails ici sont très dispersed et faible - La patrouille tue un(e) couple bon pieces proie, mais ne... pas beaucoup. p_l prend note report le/la/les state ceci/cela chasser sol quand ils/elles obtenir au camp",
+        "exp": 20,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "petit"
+        ]
+      },
+      {
+        "text": "Ils don't quite have enough chats set haut un inescapable net, et several times, proie slips loin eux Encore they're ne... pas empty-pawed.",
+        "exp": 10,
+        "weight": 10,
+        "prey": [
+          "petit"
+        ]
+      },
+      {
+        "text": "s_c attrape chaque bit proie La patrouille apporte maison le/la/les other chats aren't heureux avec comment ceci/cela est going regarder comparing themselves s_c.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -5
+          }
+        ],
+        "prey": [
+          "petit"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "s_c essaie montrer éteint et il screws haut le coordination le entire patrouille Wonderful. Formidable travail s_c.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "arrogant",
+          "shameless",
+          "childish",
+          "flamboyant",
+          "competitive",
+          "ambitious"
+        ],
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "parfois, chasse juste aller mauvais It's non one's fault, mais aujourd'hui is one ceux times. Le chats commiserate avec chaque other comme ils/elles walk maison",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "comfort"
+            ],
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "text": "p_l va bas difficile sur a misjudged pounce et se dresse haut avec a wince. r_c trotte au-dessus telling p_l prendre il facile et lean sur {PRONOUN/r_c/object} comme {PRONOUN/p_l/subject} {VERB/p_l/limp/limps} maison",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "sprain"
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "confiance",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_mediumprey_balancing_smallwarriorhunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 2,
+    "max_cats": 3,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 1,
+    "intro_text": "Ce chasser patrouille pourrait be petit mais p_l thinks {PRONOUN/p_l/subject} {VERB/p_l/know/knows} le perfect spot prendre advantage ce",
+    "decline_text": "Le chats encounter a frontière patrouille ce a besoin plus paws, et volunteer leur temps pour ce instead.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "ceci/cela particular chasser sol isn't très productive, si/tellement it's ne... pas habituellement anyone's favorite. mais que means le/la/les proie ici hasn't been chased pour un(e) pendant que et La patrouille est able spread en dehors et trouver un(e) fair amount success.",
+        "exp": 20,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "medium"
+        ]
+      },
+      {
+        "text": "Having a grand patrouille chasser près a frontière pourrait send le faux message leur neighbors. mais le borderlands encore have proie et avec a smaller chasser patrouille Il y a non accidental diplomatic passive-aggressive messaging chasser là",
+        "exp": 30,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "medium"
+        ]
+      },
+      {
+        "text": "Il turns en dehors ne... pas vraiment matter où ils/elles chasse - s_c's chasser compétences carry le/la/les jour Ne... pas que le/la/les other members de La patrouille don't apporter retour leur own perfectly respectable tue aussi/trop.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "medium"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "s_c essaie montrer éteint et il screws haut le coordination le entire patrouille Wonderful. Formidable travail s_c.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "arrogant",
+          "shameless",
+          "childish",
+          "flamboyant",
+          "competitive",
+          "ambitious"
+        ],
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "parfois, chasse juste aller mauvais It's non one's fault, mais aujourd'hui is one ceux times. Le chats commiserate avec chaque other comme ils/elles walk maison",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "comfort"
+            ],
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "text": "p_l va bas difficile sur a misjudged pounce et se dresse haut avec a wince. r_c trotte au-dessus telling p_l prendre il facile et lean sur {PRONOUN/r_c/object} comme {PRONOUN/p_l/subject} {VERB/p_l/limp/limps} maison",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "sprain"
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "confiance",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_largeprey_balancing_smallwarriorhunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 2,
+    "max_cats": 3,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 1,
+    "intro_text": "Avec a smaller chasser party, le chats are going avoir besoin coordinate together well succeed.",
+    "decline_text": "Le chats encounter a frontière patrouille ce a besoin plus paws, et volunteer leur temps pour ce instead.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Everyone turns p_l lead, et p_l se lève le/la/les occasion, donner un(e) clear plan attaque que La patrouille tire éteint flawlessly. Chaque chat peut be fier le/la/les work ils/elles mettre dans aujourd'hui.",
+        "exp": 30,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "grand"
+        ]
+      },
+      {
+        "text": "ceci/cela est quoi/que Clanmates faire - ceci/cela est quoi/que un(e) clan est <i>pour</i>. Nodding chaque other, La patrouille tête en dehors determined retour chaque other haut que's quoi/que ends haut making tout le/la/les difference, et leur chasse va flawlessly.",
+        "exp": 30,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "grand"
+        ]
+      },
+      {
+        "text": "Le chats defer s_c as le expert, et s_c nods, laying en dehors {PRONOUN/s_c/poss} pensées et consulting avec everyone faire sûr chaque chat is comfortable avec le partie ils/elles'll jouer It's a bon utiliser de {PRONOUN/s_c/poss} compétences one que rewards le chats handsomely.",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort"
+            ],
+            "amount": 3
+          }
+        ],
+        "prey": [
+          "grand"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "s_c essaie montrer éteint et il screws haut le coordination le entire patrouille Wonderful. Formidable travail s_c.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "arrogant",
+          "shameless",
+          "childish",
+          "flamboyant",
+          "competitive",
+          "ambitious"
+        ],
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "parfois, chasse juste aller mauvais It's non one's fault, mais aujourd'hui is one ceux times. Le chats commiserate avec chaque other comme ils/elles walk maison",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "comfort"
+            ],
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "text": "p_l va bas difficile sur a misjudged pounce et se dresse haut avec a wince. r_c trotte au-dessus telling p_l prendre il facile et lean sur {PRONOUN/r_c/object} comme {PRONOUN/p_l/subject} {VERB/p_l/limp/limps} maison",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "sprain"
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "confiance",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_hugeprey_balancing_smallwarriorhunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 2,
+    "max_cats": 3,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 1,
+    "intro_text": "Eyes glowing avec le dernier rays le sunset, le petit chasser party sort dans le cueillette crépuscule",
+    "decline_text": "Le chats encounter a frontière patrouille ce a besoin plus paws, et volunteer leur temps pour ce instead.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "It's le/la/les perfect temps jour le/la/les chats melting dans et en dehors leur territoire's shadowy cover as leur successes begin pile haut premier là's seulement un(e) couple pieces proie, alors/puis plus et plus et plus jusqu'à enfin p_l convoque éteint La patrouille: ne... pas parce que le/la/les proie un(e) escaped eux/elles, mais parce que ils/elles're going avoir trouble carrying il tout maison",
+        "exp": 30,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "huge"
+        ]
+      },
+      {
+        "text": "avec leurs diurnal proie fatigué et headed leur homes, leur crepuscular counterparts venir en dehors dans plein force! comme leur nocturnal proie encore blinks loin le/la/les dormir dans leur eyes, La patrouille un(e) a vraiment premium numéro opportunities catch nourriture enough si/tellement que le/la/les entire clan vient comment sur La patrouille's success quand ils/elles return.",
+        "exp": 30,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 1
+          }
+        ],
+        "prey": [
+          "huge"
+        ]
+      },
+      {
+        "text": "s_c knows <i>exactement</i> comment prendre advantage le/la/les growing gloom, donner le/la/les reste de La patrouille un(e) couple ideas que tip le/la/les balance un(e) successful patrouille un(e) astonishingly outstanding one.",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort"
+            ],
+            "amount": 3
+          }
+        ],
+        "prey": [
+          "huge"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "s_c essaie montrer éteint mais il screws haut le coordination le entire patrouille Wonderful. Formidable travail s_c.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "arrogant",
+          "shameless",
+          "childish",
+          "flamboyant",
+          "competitive",
+          "ambitious"
+        ],
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "parfois, chasse juste aller mauvais It's non one's fault, mais aujourd'hui is one ceux times. Le chats console one another as ils/elles walk maison",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "comfort"
+            ],
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "text": "p_l va bas difficile sur a misjudged pounce et se dresse haut avec a wince. r_c trotte au-dessus telling p_l prendre il facile et lean sur {PRONOUN/r_c/object} comme {PRONOUN/p_l/subject} {VERB/p_l/limp/limps} maison",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "sprain"
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "confiance",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_verysmallprey_balancing_largewarriorhunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 1,
+    "intro_text": "A grand chasser patrouille is formed et sent en dehors voir quoi ils peut trouver",
+    "decline_text": "La patrouille peut't agree sur un(e) chasser sol et break haut dans smaller groups instead.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Worryingly, le/la/les réponse est 'très petit La patrouille slièvres uneasy glances as ils prendre quoi/que peu proie they've managed acquire au camp",
+        "exp": 30,
+        "weight": 10,
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "Ils don't apporter retour rien Mais ils don't apporter retour a lot, either. Non one estime n'importe kind accomplishment ou fierté ne... pas avec ce barely qualifying en tant que success, si il fait tout",
+        "exp": 30,
+        "weight": 10,
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "avec si/tellement beaucoup hunters en dehors together, one voudrait penser ils/elles'd manage trouver plus mais non chat peut control le luck le chasse ne... pas même a skilled hunter aimer s_c.",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "prey": [
+          "very_small"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "ils/elles trouver rien en réalité rien ceci/cela isn't juste mauvais luck - c'est une quelque chose spooking le local proie loin ceci/cela area la territoire et il a besoin be reported au camp straight loin",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "même dans le/la/les le pire conditions, là's normalement <i>something</i> chasse mais none le/la/les chats manages même un(e) single kill, et tails sont tucked tristement quand La patrouille pads retour dans camp",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "p_l chooses un(e) completely stupid chasser aperçoivent lead eux/elles tout à, et par le/la/les temps La patrouille donne haut et tête au camp plus que one chat est throwing surly glares dans {PRONOUN/p_l/poss} direction.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_smallprey_balancing_largewarriorhunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 1,
+    "intro_text": "Honestly, il regarde aimer a scat jour essayer chasse si/tellement le chats team haut dans a bigger chasser patrouille espérer que va help.",
+    "decline_text": "La patrouille peut't agree sur un(e) chasser sol et break haut dans smaller groups instead.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Fait il somehow faire le conditions ideal? Non Fait having leur Clanmates là coordinate avec absolutely net eux/elles plus proie que ils/elles'd ont été able faire dans smaller patrouilles Oui",
+        "exp": 30,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "petit"
+        ]
+      },
+      {
+        "text": "Il estime aimer leur teamwork didn't faire beaucoup, avec chaque chat ne... pas bringing maison beaucoup proie. mais collectively, La patrouille encore avait quelques success, et si il pourrait've been mieux well, il pourrait've aussi been beaucoup pire",
+        "exp": 30,
+        "weight": 10,
+        "prey": [
+          "petit"
+        ]
+      },
+      {
+        "text": "Talent can't faire haut pour a dung jour Teamwork can't either. mais together? Il sort-de fait haut pour il s_c voudrait be mieux pleased si {PRONOUN/s_c/subject}'d avait plus success, mais que's vie parfois: ne... pas chaque chasse peut be fruitful.",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "s_c"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "petit"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "ils/elles trouver rien en réalité rien ceci/cela isn't juste mauvais luck - c'est une quelque chose spooking le local proie loin ceci/cela area la territoire et il a besoin be reported au camp straight loin",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "même dans le/la/les le pire conditions, là's normalement <i>something</i> chasse mais none le/la/les chats manages même un(e) single kill, et tails sont tucked tristement quand La patrouille pads retour dans camp",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "p_l chooses un(e) completely stupid chasser aperçoivent lead eux/elles tout à, et par le/la/les temps La patrouille donne haut et tête au camp plus que one chat est throwing surly glares dans {PRONOUN/p_l/poss} direction.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_mediumprey_balancing_largewarriorhunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 1,
+    "intro_text": "Le chats chat as ils tête en dehors chasse",
+    "decline_text": "La patrouille peut't agree sur un(e) chasser sol et break haut dans smaller groups instead.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "It's agréable catching haut avec Clanmates ils/elles pourrait ne... pas voir chaque jour comme ils/elles tout chasse Rien earth-shattering. juste agréable",
+        "exp": 30,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "medium"
+        ]
+      },
+      {
+        "text": "parfois, le nicest chose is have a completely unremarkable chasse",
+        "exp": 30,
+        "weight": 10,
+        "prey": [
+          "medium"
+        ]
+      },
+      {
+        "text": "s_c is complimented sur {PRONOUN/s_c/poss} chasser talents. {PRONOUN/s_c/subject/CAP}{VERB/s_c/'re/'s} humble propos il mais ce doesn't faire il moins true.",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "medium"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "ils/elles trouver rien en réalité rien ceci/cela isn't juste mauvais luck - c'est une quelque chose spooking le local proie loin ceci/cela area la territoire et il a besoin be reported au camp straight loin",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "la zone La patrouille chooses un(e) été le/la/les subject several récents chasse, et ces chasser grounds sont maintenant sparsely populated avec fearful, cautious proie. La patrouille doesn't avoir n'importe success.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "p_l chooses un(e) completely stupid chasser aperçoivent lead eux/elles tout à, et par le/la/les temps La patrouille donne haut et tête au camp plus que one chat est throwing surly glares dans {PRONOUN/p_l/poss} direction.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_largeprey_balancing_largewarriorhunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 1,
+    "intro_text": "Le bigger le chasser party, le bigger le expectations pour quoi ils/elles'll apporter maison le gibier pile.",
+    "decline_text": "La patrouille peut't agree sur un(e) chasser sol et break haut dans smaller groups instead.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "La patrouille va plus que satisfy ces/ceux expectations avec ceci/cela haul proie. ils/elles bump shoulders companionably comme ils/elles pad maison",
+        "exp": 30,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "grand"
+        ]
+      },
+      {
+        "text": "Ils don't disappoint.",
+        "exp": 30,
+        "weight": 10,
+        "prey": [
+          "grand"
+        ]
+      },
+      {
+        "text": "s_c un(e) a bon idée que prend advantage le/la/les numéro chats dans La patrouille: one que nets eux/elles tout un(e) très successful haul proie.",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "grand"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "ils/elles trouver rien en réalité rien ceci/cela isn't juste mauvais luck - c'est une quelque chose spooking le local proie loin ceci/cela area la territoire et il a besoin be reported au camp straight loin",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "la zone La patrouille chooses un(e) été le/la/les subject several récents chasse, et ces chasser grounds sont maintenant sparsely populated avec fearful, cautious proie. La patrouille doesn't avoir n'importe success.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "p_l chooses un(e) completely stupid chasser aperçoivent lead eux/elles tout à, et par le/la/les temps La patrouille donne haut et tête au camp plus que one chat est throwing surly glares dans {PRONOUN/p_l/poss} direction.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_hugeprey_balancing_largewarriorhunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 1,
+    "intro_text": "Il y a a printemps dans leur steps as le chats tête en dehors - aujourd'hui regarde aimer a bon jour pour chasser",
+    "decline_text": "La patrouille peut't agree sur un(e) chasser sol et break haut dans smaller groups instead.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "le/la/les chasser est facile et le/la/les company est bon que printemps est encore juste as present dans leur steps as La patrouille tête au camp - though peut-être le/la/les amount proie ils/elles're tout carrying fait il harder voir",
+        "exp": 30,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "huge"
+        ]
+      },
+      {
+        "text": "Le conditions don't disappoint - it's going be tough carrying tout leur gibier maison mais que's le kind problème le chats are heureux have.",
+        "exp": 30,
+        "weight": 10,
+        "prey": [
+          "huge"
+        ]
+      },
+      {
+        "text": "Ne... pas seulement fait s_c personnellement catch un(e) terrifying amount proie, mais {PRONOUN/s_c/subject} {VERB/s_c/offer/offers} haut support everyone else faire le/la/les même et La patrouille apporte un(e) vraiment awe-inspiring haul maison",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "huge"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "ils/elles trouver rien en réalité rien ceci/cela isn't juste mauvais luck - c'est une quelque chose spooking le local proie loin ceci/cela area la territoire et il a besoin be reported au camp straight loin",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "la zone La patrouille chooses un(e) été le/la/les subject several récents chasse, et ces chasser grounds sont maintenant sparsely populated avec fearful, cautious proie. La patrouille doesn't avoir n'importe success.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "p_l chose un(e) completely stupid chasser aperçoivent lead eux/elles tout à, et par le/la/les temps La patrouille donne haut et tête au camp plus que one chat est throwing surly glares dans {PRONOUN/p_l/poss} direction.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_verysmallprey_balancing_appgrouphunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        2,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 1,
+    "intro_text": "A chasser patrouille de <i>juste apprentices!</i> c'est une going aller formidable",
+    "decline_text": "It's ne... pas a formidable jour pour chasser p_l decides, et convoque il éteint avant ils/elles même commencer",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Il doesn't!",
+        "exp": 20,
+        "weight": 10,
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "Okay, donc maybe <i>someone</i> should've a apporté leur mentorer. Le apprentices argue propos qui should've.",
+        "exp": 10,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -5
+          }
+        ],
+        "prey": [
+          "very_small"
+        ]
+      },
+      {
+        "text": "Le seulement apprenti catch n'importe quoi is s_c. {PRONOUN/s_c/subject/CAP} {VERB/s_c/font/fait} sûr everyone else knows il Extensively.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ],
+        "prey": [
+          "very_small"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "La patrouille tête en dehors finding un(e) excellent chasser sol un(e) chasser sol sur le/la/les faux side le/la/les frontière ils/elles tout rapidement decide que non one caught n'importe quoi - et <i>définitivement</i> ne... pas n'importe quoi sur n'importe other clan's territoire - et swear chaque other secrecy.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "app1 avait non idée {PRONOUN/app1/subject} avait si/tellement beaucoup dans common avec app2, le apprentices exchanging complaints propos formation et gossip. It's a wonderful temps - a wonderful temps où ils/elles completely neglect faire n'importe chasser",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement fait app1 trouver a particularly vicious proie animal qui tears haut {PRONOUN/app1/poss} ear, mais dans le process, {PRONOUN/app1/subject} {VERB/app1/squawk/squawks} avec surprise et {VERB/app1/let/lets} aller Well. si/tellement ends le chasse pour le seulement proie ils/elles've managed trouver Fox-dung.",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "torn ear"
+            ],
+            "scars": [
+              "RIGHTEAR"
+            ],
+            "no_results": false
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu a bit torn haut sur a solo chasse as un apprenti",
+          "reg_death": "m_c died Après petit blessure progressed quelque chose pire",
+          "lead_death": "died Après petit blessure progressed quelque chose pire"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_smallprey_balancing_appgrouphunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        2,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 1,
+    "intro_text": "Maybe ils/elles <i>should</i> apporter le long de one leur mentors, mais ils/elles don't <i>want</i> à. Il y a non reason toujours avoir besoin un adult around, ils/elles aren't <i>kits</i>.",
+    "decline_text": "Another chat aperçoit le groupe apprentices definitely-not-sneaking-out et orders eux au camp",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Le apprentices demonstrate leur independence par independently finding a bon chasser sol independently prendre bas proie et independently getting a perdu sur le façon maison mais ils/elles faire independently obtenir themselves unlost!",
+        "exp": 20,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "petit"
+        ]
+      },
+      {
+        "text": "Okay, donc maybe <i>someone</i> should've a apporté leur mentorer. Le apprentices argue propos qui should've.",
+        "exp": 10,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -5
+          }
+        ],
+        "prey": [
+          "petit"
+        ]
+      },
+      {
+        "text": "Qui a besoin a guerrier dire eux/elles quoi faire quand ils/elles have s_c, qui va dire eux/elles quoi faire juste as extensively et annoyingly. même plus irritatingly, s_c obtient le le plus proie par far.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "petit"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "La patrouille tête en dehors finding un(e) excellent chasser sol un(e) chasser sol sur le/la/les faux side le/la/les frontière ils/elles tout rapidement decide que non one caught n'importe quoi - et <i>définitivement</i> ne... pas n'importe quoi sur n'importe other clan's territoire - et swear chaque other secrecy.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "app1 avait non idée {PRONOUN/app1/subject} avait si/tellement beaucoup dans common avec app2, le apprentices exchanging complaints propos formation et gossip. It's a wonderful temps - a wonderful temps où ils/elles completely neglect faire n'importe chasser",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement fait app1 trouver a particularly vicious proie animal qui tears haut {PRONOUN/app1/poss} ear, mais dans le process, {PRONOUN/app1/subject} {VERB/app1/squawk/squawks} avec surprise et {VERB/app1/let/lets} aller Well. si/tellement ends le chasse pour le seulement proie ils/elles've managed trouver Fox-dung.",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "torn ear"
+            ],
+            "scars": [
+              "RIGHTEAR"
+            ],
+            "no_results": false
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu a bit torn haut sur a solo chasse as un apprenti",
+          "reg_death": "m_c died Après petit blessure progressed quelque chose pire",
+          "lead_death": "died Après petit blessure progressed quelque chose pire"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_mediumprey_balancing_appgrouphunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        2,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 1,
+    "intro_text": "sur a dare, le apprentices sneak en dehors dans le middle le nuit ils/elles're going prove who's le meilleur hunter!",
+    "decline_text": "Another chat aperçoit le groupe apprentices definitely-not-sneaking-out et orders eux au camp",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Le monde prend sur un almost shadowy hue, a apporté vie par le nuit ambience; le once-familiar maintenant a fait novel et thrilling sous le cloak darkness. Le apprentices tear autour c_n territoire poissoning proie unexpected lieu shivering avec fierté leur own daring - et ne... pas noticing le camp guard silently shadowing eux/elles, keeping eux/elles sûr",
+        "exp": 20,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "medium"
+        ]
+      },
+      {
+        "text": "leur competition is forgotten dans le thrill aventure c_n's territoire nuit a strange et foreign land. Le suivant matin le apprentices smirk as ils/elles watch le adults puzzle au-dessus le extra proie dans le gibier pile, a secret slièvred dans smug sourit et lashing tails.",
+        "exp": 20,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "medium"
+        ]
+      },
+      {
+        "text": "s_c gagne le competition, easily. mais {PRONOUN/s_c/subject}{VERB/s_c/'re/'s} magnanimous dans victory, managing ne... pas completely regarder aimer a souris-brain. Maybe que's le plus impressive achievement.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "medium"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le nuit is dark et void proie même pire app1 obtient scared et commence calling en dehors pour {PRONOUN/app1/poss} mentorer. mais ils/elles're aussi/trop far loin camp be a entendu et app1 shuts haut quickly. Quoi should've been a fun, bon aventure a été ruined.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "leur competition is forgotten dans le thrill aventure c_n's territoire nuit a strange et foreign land. Sûr ils/elles don't obtenir n'importe chasser done - mais que ne semble pas matter le adventurous apprentices.",
+        "exp": 20,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement fait app1 trouver a particularly vicious proie animal qui tears haut {PRONOUN/app1/poss} ear, mais squawks avec surprise et lets aller dans le process, causing le critter scamper loin Well. si/tellement ends le chasse pour le seulement proie ils/elles've managed trouver tonight. Fox-dung.",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "torn ear"
+            ],
+            "scars": [
+              "RIGHTEAR"
+            ],
+            "no_results": false
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu a bit torn haut sur a solo chasse as un apprenti",
+          "reg_death": "m_c died Après petit blessure progressed quelque chose pire",
+          "lead_death": "died Après petit blessure progressed quelque chose pire"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_largeprey_balancing_appgrouphunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        2,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 1,
+    "intro_text": "parfois, it's a lot easier work sur leur chasser techniques sans a guerrier around. Ne... pas que Il y a n'importe quoi faux avec le guerriers juste... parfois Il y a moins pressure chasser comme un apprenti(e)-seulement patrouille",
+    "decline_text": "Another chat aperçoit le groupe apprentices definitely-not-sneaking-out et orders eux au camp",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Le lack pressure lets eux/elles essayer choses fail, et essayer encore ne... pas worrying aussi/trop difficile propos le results. et que experimentation nets eux/elles quelques <i>vraiment bon results</i>.",
+        "exp": 20,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "grand"
+        ]
+      },
+      {
+        "text": "ils/elles essayer et essayer et essayer encore sans n'importe success. It's seulement quand ils/elles tout donner haut sur leur independent attempts et combine drive proie en dehors en tant que team que le apprentices voir results - et apprendre un important lesson dans le process.",
+        "exp": 20,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "grand"
+        ]
+      },
+      {
+        "text": "s_c, qui en réalité vraiment likes chasser is ouvert propos offering {PRONOUN/s_c/poss} help.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ],
+        "prey": [
+          "grand"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "mais alors parfois, ils/elles realize it's difficult apprendre si le seulement chats apprendre de <i>aussi</i> don't savoir quoi ils/elles're doing.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Maybe ils/elles don't manage catch n'importe quoi mais juste getting le chance essayer sans n'importe pressure is joli bon sur son own, et seulement un apprenti vraiment understands le struggles another apprenti",
+        "exp": 20,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement fait app1 trouver a particularly vicious proie animal qui tears haut {PRONOUN/app1/poss} ear, mais dans le process, {PRONOUN/app1/subject} {VERB/app1/squawk/squawks} avec surprise et {VERB/app1/let/lets} aller Well. si/tellement ends le chasse pour le seulement proie ils/elles've managed trouver Fox-dung.",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "torn ear"
+            ],
+            "scars": [
+              "RIGHTEAR"
+            ],
+            "no_results": false
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu a bit torn haut sur a solo chasse as un apprenti",
+          "reg_death": "m_c died Après petit blessure progressed quelque chose pire",
+          "lead_death": "died Après petit blessure progressed quelque chose pire"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_hugeprey_balancing_appgrouphunt1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        2,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 1,
+    "intro_text": "A chasser patrouille juste apprentices! c'est une going aller formidable",
+    "decline_text": "Another chat aperçoit le groupe apprentices definitely-not-sneaking-out et orders eux au camp",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Determined, le apprentices work difficile et long coordinating avec chaque other drive proie chaque other's claws. Maybe it'll prendre twice comme long sans a guerrier guide eux - mais they're encore going faire il tout par themselves!",
+        "exp": 20,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "prey": [
+          "huge"
+        ]
+      },
+      {
+        "text": "ils/elles essayer et essayer et essayer encore sans n'importe success. It's seulement quand ils/elles tout donner haut sur leur independent attempts et combine drive proie en dehors en tant que team que le apprentices voir results - et apprendre un important lesson dans le process.",
+        "exp": 20,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ],
+        "prey": [
+          "huge"
+        ]
+      },
+      {
+        "text": "s_c, swearing La patrouille secrecy, leads eux/elles leur absolute favorite chasser aperçoivent, où le/la/les apprentices catch si/tellement beaucoup proie que/qui/cela ils/elles avoir besoin two separate trips carry il tout maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ],
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": 10
+          }
+        ],
+        "prey": [
+          "huge"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "ils/elles realize it's difficult apprendre si le seulement chats apprendre de <i>aussi</i> don't savoir quoi ils/elles're doing.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Maybe ils/elles don't manage catch n'importe quoi mais juste getting le chance essayer sans n'importe pressure is joli bon sur son own, et seulement un apprenti vraiment understands le struggles another apprenti",
+        "exp": 20,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement fait app1 trouver a particularly vicious proie animal qui tears haut {PRONOUN/app1/poss} ear, mais dans le process, {PRONOUN/app1/subject} {VERB/app1/squawk/squawks} avec surprise et {VERB/app1/let/lets} aller Well. si/tellement ends le chasse pour le seulement proie ils/elles've managed trouver Fox-dung.",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "torn ear"
+            ],
+            "scars": [
+              "RIGHTEAR"
+            ],
+            "no_results": false
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu a bit torn haut sur a solo chasse as un apprenti",
+          "reg_death": "m_c died Après petit blessure progressed quelque chose pire",
+          "lead_death": "died Après petit blessure progressed quelque chose pire"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_kittylion",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [
+      "halloween"
+    ],
+    "patrol_art": "kittylion_INTRO",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "app1 huffs dans frustration quand tout sent proie are drowned en dehors par kittypet odeur. {PRONOUN/app1/subject/CAP} {VERB/app1/follow/follows} le odeur discover a... lion? mais are lions ceci/cela petit et pourquoi fait il smell aimer a kittypet?",
+    "decline_text": "One peut jamais be aussi/trop cautious autour strange creatures; qui knows whether il pourrait be deadly? {PRONOUN/app1/subject/CAP} {VERB/app1/are/is} juste un apprenti après tout app1 backs loin le/la cat-sized lion, praying que StarClan understands {PRONOUN/app1/poss} empty-pawed return.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "app1 prudemment salue le petit lion, qui reassures {PRONOUN/app1/object} que il is ne... pas en réalité a lion, mais rather a kittypet dans accessories. Whew! maintenant app1 peut return à {PRONOUN/app1/poss} chasser dans peace, knowing le silly kittypet poses non harm.",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "petit"
+        ],
+        "art": "kittylion_OUTCOME"
+      },
+      {
+        "text": "audacieusement, s_c steps forward interrogate le petit lion, qui explains que il is a kittypet que doit mettre haut avec son Twolegs' insistence sur quelque chose called \"costumes\". Il même offers let s_c essayer son accessory!",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "bold",
+          "confident",
+          "daring",
+          "adventurous",
+          "shameless",
+          "playful"
+        ],
+        "art": "kittylion_OUTCOME"
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Pendant que attempting stalk haut le petit lion, app1 trips et tombe flat sur {PRONOUN/app1/poss} visage Le creature startles et flees directly dans a burrow proie Sullen, app1 trotte maison empty-pawed et plein questions propos quoi {PRONOUN/app1/subject} même encountered.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_jumpscare",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [
+      "halloween"
+    ],
+    "patrol_art": "jumpscare_INTRO",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "La patrouille splits haut chasse mais après un(e) pendant que r_c est nowhere be a trouvé",
+    "decline_text": "p_l tête maison sans r_c, annoyed ce {PRONOUN/r_c/subject} voudrait abandon la patrouille.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "p_l decides continuer sur sans r_c et manages faire a peu bon catches. Although choses are going well, {PRONOUN/p_l/subject} {VERB/p_l/feel/estime} quelque chose observe {PRONOUN/p_l/object}... et getting closer! p_l turns around, prêt strike, seulement trouver r_c sneaking haut sur {PRONOUN/p_l/object}! Le pair chats have a bon laugh au-dessus le failed prank et carry le proie au camp together.",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "medium"
+        ]
+      },
+      {
+        "text": "Après making quelques bon catches, p_l picks haut sur r_c's odeur. Whiskers twitching avec mischief, p_l decides donner r_c a bon scare et lâche dans a sneaking crouch. p_l creeps closer et closer jusqu'à r_c is dans range, mais suddenly r_c turns autour avec a startled hiss! Both r_c et p_l jump avec fright, fur puffed en dehors et claws prêt Il prend a moment mais both chats have a bon laugh le scare ils/elles a donné chaque other, et promise ne... pas dire n'importe chat propos comment easily startled ils/elles were.",
+        "exp": 5,
+        "weight": 20,
+        "prey": [
+          "medium"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l decides continuer sur sans r_c et manages faire a peu catches. Although choses are going well, {PRONOUN/p_l/subject} {VERB/p_l/feel/estime} quelque chose is observe {PRONOUN/p_l/object}... et getting closer! p_l lets en dehors a terrified screech as quelque chose bondit en dehors le shadows et knocks {PRONOUN/p_l/object} au-dessus p_l hops haut prêt strike, seulement venir face-à-face avec {PRONOUN/p_l/poss} attacker... r_c, purring avec laughter!",
+        "exp": 0,
+        "weight": 20,
+        "prey": [
+          "petit"
+        ]
+      },
+      {
+        "text": "p_l tête éteint sans r_c et manages faire un(e) peu attrape... quand quelque chose nips {PRONOUN/p_l/poss} paw! Unable catch un(e) odeur whatever il était, p_l assumes il be quelques kind prank et furieusement cherche r_c. Upon finding {PRONOUN/r_c/object}, p_l begins complain mais r_c cuts {PRONOUN/p_l/object} éteint accusing p_l nipping {PRONOUN/r_c/poss} paw instead! Both chats automne silent avec unease quand ils/elles realize quelque chose else était le/la/les culprit, probablement observe eux/elles both le/la/les shadows... La patrouille rapidement tête au camp",
+        "exp": 0,
+        "weight": 5,
+        "prey": [
+          "petit"
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_scary_ghost1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [
+      "halloween"
+    ],
+    "patrol_art": "scaryghost_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        0,
+        6
+      ],
+      "healer cats": [
+        -1,
+        -1
+      ],
+      "normal adult": [
+        0,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As La patrouille suit un(e) trail dans un(e) darkly-shadowed partie la territoire, nuit shadows begin jouer avec leur vision. était que movement haut ahead? r_c aperçoit le/la/les undisguisable silhouette un(e) chat ahead. Malicious eyes et bristled fur rencontrer La patrouille as ils/elles walk amongst le/la/les shadows. le/la/les stranger's fur est translucent... et il bouge comme though a fait un(e) strange dark mist.",
+    "decline_text": "r_c's tail bristles avec peur un(e) froid shiver creeping le long de {PRONOUN/r_c/poss} retour ceci/cela est définitivement ne... pas un(e) normal chat, et {PRONOUN/r_c/subject} rapidement {VERB/r_c/turn/turns} La patrouille au camp",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "La patrouille confronte le/la/les strange chat - ils/elles sont évidemment un(e) intruder sur c_n territoire, et ils/elles don't regarder aimer le/la/les amicalement type. le/la/les dark silhouette seems flicker dans et en dehors view as La patrouille court toward il graduellement reappearing further et further loin La patrouille s'arrête, observe le/la/les stranger dans le/la/les distance. Glowing, haunted eyes gaze retour le/la/les shadows. La patrouille retourne maison mesmerized par le/la/les strangeness quoi/que ils/elles juste witnessed.",
+        "exp": 10,
+        "weight": 20
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "La patrouille confronte le/la/les strange chat - ils/elles sont évidemment un(e) intruder sur c_n territoire, et ils/elles don't regarder aimer le/la/les amicalement type. le/la/les strange chat shrieks, un(e) awful, blood-curdling scream que fait r_c's fur se tenir debout sur end. Overcome par terror, La patrouille flees au camp",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "shock",
+              "non_lethal"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_duo_dislike",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "normal adult": [
+        2,
+        2
+      ]
+    },
+    "relationship_constraint": [
+      "dislikes"
+    ],
+    "weight": 40,
+    "intro_text": "Chasser devrait be un facile task, mais avec p_l et r_c persistently rubbing chaque other le faux façon one eux/elles is bound snap et return camp",
+    "decline_text": "Là is non façon le duo were ever going avec succès chasse together. Ils chaque return camp trouver other duties.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Impressively, le pair manage stop bickering long enough pour r_c faire un impressive catch. Perhaps même plus shockingly, though, p_l congratulates {PRONOUN/r_c/object}, et le two en réalité work together pour le reste de La patrouille.",
+        "exp": 10,
+        "weight": 20,
+        "prey": [
+          "medium"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "However beaucoup s_c dislikes r_c, feeding le/la/les clan est plus important Ils manage obtenir travers la patrouille sans n'importe major disputes - et catch un(e) decent amount proie, trop/aussi.",
+        "exp": 10,
+        "weight": 40,
+        "prey": [
+          "medium"
+        ],
+        "stat_trait": [
+          "calm",
+          "compatissant",
+          "faithful",
+          "loyal",
+          "righteous",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "s_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Spotting a lapin, le bickering duo glance chaque other, realising ils/elles'll avoir besoin work together catch il Feeding le clan vient avant rivalries. Putting leur differences aside, r_c poursuit le lapin pendant que p_l obtient dans position, catching le lapin quand r_c drives il dans {PRONOUN/r_c/poss} paws.",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "medium"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ],
+        "art": "gen_hunt_rabbit"
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le pair manage keep le chasser patrouille relatively sur track, jusqu'à s_c bursts dans laughter après p_l slips et tombe pendant a catch. Furious et <i>très</i> proche clawing s_c's obnoxious visage éteint p_l storms éteint au camp",
+        "exp": 0,
+        "weight": 20,
+        "prey": [
+          "very_small"
+        ],
+        "stat_trait": [
+          "childish",
+          "oblivious",
+          "strange",
+          "troublesome"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "s_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "{PRONOUN/p_l/poss} nerves déjà frayed, il seulement prend one plus snide comment r_c pour p_l explode, snarling dans r_c's visage le premier insult que vient mind. Le two abruptly partie ways, leur chasser forgotten.",
+        "exp": 0,
+        "weight": 20,
+        "prey": [
+          "very_small"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "Déjà sur edge le constant bickering, quand r_c fait a particularly hurtful remark, s_c retaliates, {PRONOUN/s_c/poss} claws scratching r_c's cheek. Le pair silently return camp - chaque chat seething - et refuse dire n'importe chat quoi est arrivé",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "bloodthirsty",
+          "fierce",
+          "vengeful"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "s_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -15
+          }
+        ],
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "torn pelt"
+            ],
+            "scars": [
+              "CHEEK"
+            ],
+            "no_results": false
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred quand a Clanmate lashed en dehors à {PRONOUN/m_c/object} pendant que ils were bickering sur patrouille",
+          "reg_death": "m_c died Après petit blessure progressed quelque chose pire",
+          "lead_death": "died Après petit blessure progressed quelque chose pire"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_group_competition",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "gen_speaking_cat_w1",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        2,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Noticing comment bored La patrouille seems, r_c brightly suggests un(e) chasser competition add un(e) bit amicalement rivalry le/la/les outing.",
+    "decline_text": "le/la/les reste de La patrouille dismisses le/la/les idée Eventually, ils/elles donner haut sur chasser as un(e) groupe et tête éteint perform other tasks.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Intrigued, La patrouille agrees le/la/les competition, everyone splitting haut et catching as beaucoup proie as ils peut trouver Il fait pour un(e) fun après-midi et chaque chat ramène un(e) impressive haul.",
+        "exp": 10,
+        "prey": [
+          "grand"
+        ],
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ],
+        "art": "hunt_general_intro"
+      },
+      {
+        "text": "Pendant que chaque chat ramène impressive catches, s_c's massive haul vraiment partie chaque chat gaping. It's ne... pas exactement difficile decide le winner.",
+        "exp": 10,
+        "prey": [
+          "grand"
+        ],
+        "stat_skill": [
+          "HUNTER,2"
+        ],
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ],
+        "art": "hunt_general_intro"
+      },
+      {
+        "text": "Chaque chat seems un(e) petit hesitant, jusqu'à s_c agrees que it's un(e) formidable idée encouraging le/la/les other guerriers rejoindre dans. Donner s_c un(e) grateful regarder r_c organises le/la/les competition, et La patrouille avoir un(e) fun - et productive - après-midi",
+        "exp": 10,
+        "prey": [
+          "grand"
+        ],
+        "stat_trait": [
+          "charismatic"
+        ],
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "s_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ],
+        "art": "hunt_general_intro"
+      },
+      {
+        "text": "Le competition va formidable avec chaque chat enjoying le amicalement rivalry... jusqu'à two chats prendre que rivalry a petit aussi/trop far, getting dans un argument sur quoi proie is worth plus Luckily, s_c is là smooth choses au-dessus coming haut avec a compromise que both chats grudgingly admit is fair.",
+        "exp": 10,
+        "prey": [
+          "grand"
+        ],
+        "stat_skill": [
+          "MEDIATOR,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ],
+        "weight": 20,
+        "art": "hunt_general_intro"
+      },
+      {
+        "text": "un(e) amicalement competition est juste quoi/que La patrouille avait besoin chaque chat enjoying le/la/les opportunity show-off leur compétences Well, except s_c, qui était prendre le/la/les entire competition <i>très</i> sérieusement. Luckily, le/la/les other guerriers étaient kind - et smart - enough juste donner {PRONOUN/s_c/object} le/la/les win.",
+        "exp": 10,
+        "prey": [
+          "grand"
+        ],
+        "stat_trait": [
+          "competitive"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ],
+        "weight": 20,
+        "art": "hunt_general_intro"
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "s_c rolls {PRONOUN/s_c/poss} eyes, callously dismissing le/la/les idée as un(e) game pour immature apprentices. Cheeks burning, r_c ducks {PRONOUN/r_c/poss} tête continuing la patrouille dans silence.",
+        "exp": 5,
+        "prey": [
+          "petit"
+        ],
+        "weight": 20,
+        "stat_trait": [
+          "arrogant",
+          "bloodthirsty",
+          "froid",
+          "grumpy",
+          "strict"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Realising La patrouille's reluctance, r_c hastily dismisses le/la/les idée et ils/elles continuer le/la/les chasse dans awkward silence.",
+        "exp": 5,
+        "prey": [
+          "petit"
+        ],
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Though La patrouille est initially ouvert le/la/les idée ils/elles rapidement devolve dans un(e) argument sur comment proie devrait be scored, whether teams étaient autorisé(e), et other details r_c vraiment hadn't a pensé étaient que important qui savait guerriers pourrait obtenir si/tellement competitive?",
+        "exp": 5,
+        "prey": [
+          "very_small"
+        ],
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Le competition is going formidable chaque chat enjoying leur respective chasse, jusqu'à s_c obtient juste a <i>little</i> aussi/trop excité chasing a lapin travers la territoire blundering dans everyone else's chasse et scaring loin tout nearby proie Thanks a lot, s_c.",
+        "exp": 5,
+        "prey": [
+          "very_small"
+        ],
+        "stat_trait": [
+          "childish",
+          "oblivious",
+          "troublesome"
+        ],
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "values": [
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Le <i>point</i> le competition, un irritated r_c explains s_c, was have a fun après-midi chasser et showing éteint ton catches. Il was <i>not</i> sabotage chaque other cat's chasse dans order win! Well, s_c grumbles, non chat a fait ceux rules clear à {PRONOUN/s_c/object}.",
+        "exp": 5,
+        "prey": [
+          "very_small"
+        ],
+        "stat_trait": [
+          "competitive",
+          "sneaky",
+          "cunning"
+        ],
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "values": [
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_romanticduo",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "cat_running_two",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "warrior": [
+        2,
+        2
+      ],
+      "apprentice": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 30,
+    "intro_text": "p_l et r_c set en dehors chasse together.",
+    "decline_text": "Ils are called au camp attend other duties.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Working en tant que team, ils/elles shut bas chaque possible escape route pour leur proie et dispatch il easily. p_l compliments r_c's chasser style, et {PRONOUN/r_c/subject} {VERB/r_c/return/returns} le compliment avec a gracious smile.",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "medium"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "confiance",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ],
+        "art": "gen_happy_cat"
+      },
+      {
+        "text": "p_l is amazed par comment intuitively s_c peut anticipate {PRONOUN/p_l/poss} movements et comment natural il estime work en tant que team avec {PRONOUN/s_c/object}. Après très successful chasse p_l et s_c exchange admiring regarde, a pleasant tension hanging dans le air.",
+        "exp": 20,
+        "weight": 50,
+        "stat_skill": [
+          "SENSE,1",
+          "CLAIRVOYANT,1",
+          "CLEVER,1"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "prey": [
+          "grand"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "confiance",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ],
+        "art": "gen_flower_date_warrior_warrior"
+      },
+      {
+        "text": "p_l et s_c corner a grand proie animal, mais le vent change et leur proie perks haut le dernier moment Sans hesitation, s_c bolts forward et slams a paw bas sur il p_l is amazed par {PRONOUN/s_c/poss} lightning-fast reflexes et retourne au camp a petit chaud autour le ears.",
+        "exp": 20,
+        "weight": 30,
+        "prey": [
+          "grand"
+        ],
+        "stat_skill": [
+          "HUNTER,1",
+          "RUNNER,1"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "romance",
+              "aimer"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "respect",
+              "confiance",
+              "romance",
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ],
+        "art": "gen_happy_cat"
+      },
+      {
+        "text": "p_l et s_c work difficile et soon have a sizeable haul. s_c winks p_l, commenting que le two eux/elles have a lot chemistry - quand il vient chasser course. p_l se sent petit chaud sous {PRONOUN/p_l/poss} fur.",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "grand"
+        ],
+        "stat_trait": [
+          "charismatic",
+          "aimer",
+          "confident"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ],
+        "art": "gen_romanticstroll"
+      },
+      {
+        "text": "Après successful chasse together, p_l comments que le two eux/elles faire a formidable team, {PRONOUN/p_l/poss} whiskers twitching flirtatiously. s_c shrugs et attributes leur success le favorable direction le vent",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "medium"
+        ],
+        "stat_trait": [
+          "oblivious",
+          "gloomy"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ],
+        "art": "gen_train_speakingromance1"
+      },
+      {
+        "text": "p_l et r_c work together apporter retour un impressive haul proie p_l comments ce ils/elles devrait chasse together plus souvent - juste le two eux/elles. r_c fait a visage",
+        "exp": 20,
+        "weight": 10,
+        "prey": [
+          "huge"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": -8
+          }
+        ],
+        "art": "gen_cat_looking_up2"
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l et r_c faire leur meilleur mais le proie juste isn't là aujourd'hui ils/elles reassure chaque other as ils/elles return camp",
+        "exp": 0,
+        "weight": 20,
+        "prey": [
+          "very_small"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "comfort"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -5
+          }
+        ],
+        "art": "gen_mates_headbump"
+      },
+      {
+        "text": "p_l et r_c can't sembler trouver a rhythm together et return camp empty-pawed, feeling a petit annoyed avec chaque other.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "comfort",
+              "respect",
+              "aimer",
+              "romance"
+            ],
+            "amount": -5
+          }
+        ],
+        "art": "fst_hunt_heat"
+      },
+      {
+        "text": "Après disastrous failed chasse et one aussi/trop beaucoup snide comments, p_l et r_c break en dehors dans un argument. p_l storms au camp resolving ignore r_c pour le repos le jour jusqu'à both leur tempers have cooled.",
+        "exp": 0,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "comfort",
+              "respect",
+              "aimer",
+              "romance"
+            ],
+            "amount": -10
+          }
+        ],
+        "art": "gen_train_argueWW"
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_hunt_mates",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [],
+    "patrol_art": "fst_hunt_fun3",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "chance_of_success": 50,
+    "relationship_constraint": [
+      "mates"
+    ],
+    "intro_text": "p_l et r_c are delighted aller en dehors chasse together. Rien aimer a petit quality temps pendant que aussi helping le clan",
+    "decline_text": "Unfortunately, ils are soon called au camp attend other duties. Perhaps another jour",
+    "success_outcomes": [
+      {
+        "text": "Together, p_l et r_c corner et pick éteint leur proie jusqu'à ils/elles have a heap apporter retour ils/elles return camp avec tails twined et gibier hanging leur jaws.",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "medium"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "confiance",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ],
+        "art": "gen_bump_heads_warriors"
+      },
+      {
+        "text": "p_l toujours apprécie chasser avec {PRONOUN/p_l/poss} mate et seeing {PRONOUN/s_c/poss} compétence dans action. Unsurprisingly, ils/elles have faire two trips account pour tout s_c's tue.",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "grand"
+        ],
+        "stat_skill": [
+          "HUNTER,2"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "confiance",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ],
+        "art": "gen_bump_heads_warriors"
+      },
+      {
+        "text": "quelques leur Clanmates pourrait ne... pas understand pourquoi p_l loves s_c si/tellement beaucoup, mais quand ils/elles're seul aimer ceci/cela, s_c's dry wit toujours obtient p_l purring. Il doesn't mal que leur chasse is successful, aussi/trop.",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "medium"
+        ],
+        "stat_trait": [
+          "froid",
+          "gloomy",
+          "lonesome",
+          "strange"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "confiance",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ],
+        "art": "gen_bump_heads_warriors"
+      },
+      {
+        "text": "As {PRONOUN/s_c/subject} toujours {VERB/s_c/do/does}, s_c turns le chasse dans a game. p_l is heureux jouer le long de, et ils/elles return camp avec a hefty piece proie chaque",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "grand"
+        ],
+        "stat_trait": [
+          "competitive",
+          "playful",
+          "childish"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "confiance",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ],
+        "art": "gen_bump_heads_warriors"
+      },
+      {
+        "text": "p_l toujours estime sûr seul avec s_c, knowing {PRONOUN/p_l/poss} mate's combattre abilities. Il doesn't mal ce {PRONOUN/s_c/subject}{VERB/s_c/'re/'s} rather muscular tout ce practice... s_c aperçoit p_l admiring {PRONOUN/s_c/object} instead chasser et teases {PRONOUN/p_l/object}.",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "petit"
+        ],
+        "stat_skill": [
+          "FIGHTER,1"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "confiance",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ],
+        "art": "gen_bump_heads_warriors"
+      },
+      {
+        "text": "s_c suggests a bit poissoning, et p_l playfully groans. Pourquoi fait going en dehors avec s_c mean {PRONOUN/p_l/subject} toujours {VERB/p_l/get/gets} {PRONOUN/p_l/poss} paws wet? encore, s_c is undeniably effective chasser dans le eau",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "medium"
+        ],
+        "stat_skill": [
+          "SWIMMER,1"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "confiance",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ],
+        "art": "gen_train_soggykitty_happy_warrior"
+      },
+      {
+        "text": "s_c suggests chasser oiseaus, et p_l playfully groans. Pourquoi fait going en dehors avec s_c mean {PRONOUN/p_l/subject} toujours {VERB/p_l/end/ends} haut stuck dans a arbre encore, s_c is undeniably effective chasser parmi le treetops.",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "medium"
+        ],
+        "stat_skill": [
+          "CLIMBER,1"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "confiance",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ],
+        "art": "gen_train_speakingromance1"
+      },
+      {
+        "text": "Pendant le chasse p_l brings {PRONOUN/p_l/poss} mate a petit morsel {PRONOUN/p_l/subject} juste caught. s_c is pleased have a petit mid-chasse snack, et p_l teases {PRONOUN/s_c/object} propos de {PRONOUN/s_c/poss} grchouetteing stomach.",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "petit"
+        ],
+        "stat_trait": [
+          "troublesome",
+          "lonesome",
+          "fierce",
+          "confident",
+          "compatissant",
+          "compatissant",
+          "confident",
+          "aimer",
+          "oblivious",
+          "bold",
+          "daring",
+          "shameless",
+          "adventurous",
+          "arrogant",
+          "ambitious",
+          "flamboyant",
+          "bloodthirsty",
+          "calm",
+          "charismatic",
+          "childish",
+          "froid",
+          "cunning",
+          "gloomy",
+          "rebellious",
+          "responsable",
+          "sneaky",
+          "strange",
+          "thoughtful",
+          "vengeful",
+          "wise"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "confiance",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ],
+        "art": "gen_romanticstroll"
+      },
+      {
+        "text": "Pendant que ils/elles chasse s_c subtly brings haut le subject chatons - <i>leur</i> chatons p_l purrs et indulges s_c dans a conversation propos leur futur.",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "medium"
+        ],
+        "stat_skill": [
+          "KIT,1"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "confiance",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ],
+        "art": "gen_train_sunset"
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l et r_c faire leur meilleur mais le proie juste isn't là aujourd'hui ils/elles reassure chaque other as ils/elles return camp",
+        "exp": 0,
+        "weight": 20,
+        "prey": [
+          "very_small"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "comfort"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -5
+          }
+        ],
+        "art": "gen_mates_headbump"
+      },
+      {
+        "text": "Non matter où ils/elles regarder la territoire is utterly devoid proie sent. Privately, r_c thinks p_l pourrait have done a mieux travail leading ceci/cela patrouille mais {PRONOUN/r_c/subject} {VERB/r_c/don't/doesn't} slièvre que feedback avec {PRONOUN/r_c/poss} mate.",
+        "exp": 0,
+        "weight": 10,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -10
+          }
+        ],
+        "art": "gen_cat_looking_up3"
+      },
+      {
+        "text": "s_c suggests poissoning, mais p_l shoots bas le idée malade getting {PRONOUN/p_l/poss} paws wet pour {PRONOUN/s_c/poss} sake. s_c se sent petit mal",
+        "exp": 0,
+        "weight": 20,
+        "stat_skill": [
+          "SWIMMER,1"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "prey": [
+          "very_small"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "comfort",
+              "confiance",
+              "aimer",
+              "romance"
+            ],
+            "amount": -5
+          }
+        ],
+        "art": "gen_train_argueWW"
+      },
+      {
+        "text": "s_c suggests chasser oiseaus, mais p_l shoots bas le idée malade balancing sur precarious branches pour {PRONOUN/s_c/poss} sake. s_c se sent petit mal",
+        "exp": 0,
+        "weight": 20,
+        "prey": [
+          "very_small"
+        ],
+        "stat_skill": [
+          "CLIMBER,1"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "comfort",
+              "confiance",
+              "aimer",
+              "romance"
+            ],
+            "amount": -5
+          }
+        ],
+        "art": "gen_train_argueWW"
+      },
+      {
+        "text": "As ils/elles chasse s_c gently corrects p_l's chasser crouch, et p_l prend offense. {PRONOUN/p_l/subject/CAP} {VERB/p_l/are/is} s_c's mate, ne... pas a wet-eared apprenti et {VERB/p_l/need/needs} non advice sur comment chasse",
+        "exp": 0,
+        "weight": 20,
+        "stat_skill": [
+          "TEACHER,1",
+          "HUNTER,1"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "prey": [
+          "very_small"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "comfort",
+              "confiance",
+              "aimer",
+              "romance"
+            ],
+            "amount": -8
+          }
+        ],
+        "art": "gen_train_argueWW"
+      },
+      {
+        "text": "p_l et s_c stalk a distracted oiseau cueillette haut detritus dans son beak. juste avant {PRONOUN/s_c/subject} {VERB/s_c/pounce/pounces}, s_c pauses et flicks {PRONOUN/s_c/poss} tail a branch overhead où another oiseau nests. Le premier oiseau vole haut join son mate et add leur nest, et p_l et s_c watch, leur chasse forgotten. p_l purrs s_c's sappy nature et twines {PRONOUN/p_l/poss} tail avec {PRONOUN/s_c/inposs}.",
+        "stat_trait": [
+          "aimer",
+          "compatissant",
+          "childish"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "exp": 0,
+        "weight": 30,
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "comfort",
+              "confiance",
+              "aimer",
+              "romance"
+            ],
+            "amount": 10
+          }
+        ],
+        "art": "fst_train_newleafmatesonadates_70locked1"
+      },
+      {
+        "text": "Pendant le chasse p_l brings {PRONOUN/p_l/poss} mate a petit morsel {PRONOUN/p_l/subject} juste caught. s_c isn't heureux voir p_l break le Code du Guerrier si/tellement casually et refuse le offer froidement. Le repos le chasse is tense.",
+        "exp": 0,
+        "weight": 20,
+        "prey": [
+          "very_small"
+        ],
+        "stat_trait": [
+          "strict",
+          "righteous",
+          "faithful",
+          "loyal",
+          "sincere",
+          "nervous",
+          "insecure",
+          "grumpy"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "s_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "confiance",
+              "respect"
+            ],
+            "amount": -5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "s_c"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -5
+          }
+        ],
+        "art": "gen_cat_looking_up1"
+      },
+      {
+        "text": "Pendant le chasse p_l brings {PRONOUN/p_l/poss} mate a petit morsel {PRONOUN/p_l/subject} juste caught. s_c prend offense à {PRONOUN/s_c/poss} mate's implication que {PRONOUN/s_c/subject} can't chasse pour {PRONOUN/s_c/self} et rejette le offer. Le repos le chasse is tense.",
+        "exp": 0,
+        "weight": 20,
+        "prey": [
+          "very_small"
+        ],
+        "stat_trait": [
+          "strict",
+          "righteous",
+          "faithful",
+          "loyal",
+          "sincere",
+          "nervous",
+          "insecure",
+          "grumpy"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "s_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "confiance"
+            ],
+            "amount": -5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "s_c"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort"
+            ],
+            "amount": -10
+          }
+        ],
+        "art": "gen_cat_looking_up1"
+      },
+      {
+        "text": "p_l expects chasser avec s_c be facile - après tout {PRONOUN/p_l/poss} mate has one le sharpest museau museau dans le clan However, il seems s_c is aussi/trop captivated par p_l's odeur catch beaucoup proie sent...",
+        "exp": 0,
+        "weight": 30,
+        "prey": [
+          "very_small"
+        ],
+        "stat_skill": [
+          "SENSE,1"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "s_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "art": "gen_train_sunny3"
+      }
+    ]
+  }
+]

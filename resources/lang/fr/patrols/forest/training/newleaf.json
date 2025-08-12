@@ -1,0 +1,463 @@
+[
+  {
+    "patrol_id": "fst_train_newleafromanticstroll_20locked1",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "gen_flower_date_warrior_warrior",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l thinks r_c is, well, vraiment, juste - uh, juste swell, et {PRONOUN/p_l/subject} {VERB/p_l/think/thinks} r_c pourrait aimer {PRONOUN/p_l/object} aussi/trop. {PRONOUN/p_l/subject/CAP}{VERB/p_l/'ve/'s} been building haut {PRONOUN/p_l/poss} confidence, et {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} going demander r_c spend quelques temps together, juste le two eux/elles, ceci/cela après-midi",
+    "decline_text": "Unfortunately, r_c is sent sur un après-midi frontière patrouille avant p_l peut say n'importe quoi",
+    "chance_of_success": 60,
+    "relationship_constraint": [
+      "fancies",
+      "not_mates"
+    ],
+    "success_outcomes": [
+      {
+        "text": "r_c agrees le walk, tail-tip twitching avec excitement. It's a feeling p_l openly mirrors, ears forward, pelt prickling avec anxiety dans le meilleur façon comme ils/elles pad travers le forêt together, le call courting oiseaus a somewhat embarrassingly apt background music leur date.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Tout p_l's bravoure is rewarded quand r_c dit oui Le pair tête en dehors pour leur romantic stroll, le fleurs nouvelle saison completely outshone par leur purring potential partner dans leur eyes.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c a toujours avait a skilled tongue, mais it's rarely ever un(e) senti ceci/cela important choose {PRONOUN/s_c/poss} words carefully. It's tout worth il entendre r_c's oui leur stroll together is awkward avec le nouveau/nouvelle tension acknchouetteedged romance, mais neither chat voudrait change il pour le monde",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1",
+          "MEDIATOR,1",
+          "INSIGHTFUL,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l awkwardly stutters {PRONOUN/p_l/poss} façon travers asking r_c en dehors - et {PRONOUN/r_c/subject} {VERB/r_c/say/says} non It's gentle, mais it's a non Tail tucked, p_l slinks éteint be seul.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_train_newleafmatesonadates_70locked1",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "fst_train_newleafmatesonadates_70locked1",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l trotte haut plein a disproportionate amount excitement pour le bland, overcast après-midi tail tip twitching. Fait r_c vouloir venir en dehors avec {PRONOUN/p_l/object}? {PRONOUN/p_l/subject/CAP} {VERB/p_l/lean/leans} dans proche de - Il y a a spécial aperçoivent {PRONOUN/p_l/subject}{VERB/p_l/'ve/'s} been meaning montrer {PRONOUN/r_c/object}.",
+    "decline_text": "Unfortunately, r_c is sent sur un après-midi frontière patrouille avant either chat peut tête en dehors camp",
+    "chance_of_success": 80,
+    "relationship_constraint": [
+      "adores",
+      "mates"
+    ],
+    "success_outcomes": [
+      {
+        "text": "c'est une p_l's absolute favorite aperçoivent dans la territoire dans nouvelle saison {PRONOUN/p_l/subject} {VERB/p_l/explain/explains}, brushing le long de r_c's side as le two chats pad whisker-close. It's juste le perfect lieu vent bas a beau bubbling, calm ruisseau et {PRONOUN/p_l/subject} a pensé it'd be bon pour r_c prendre quelques temps juste breathe, juste relax, juste obtenir be {PRONOUN/r_c/self}. Tout le plus spécial pour being là together.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Oui le lieu is magical - a beau bubbling, calm ruisseau et le nuages clear et le light sparkles le long de il making le forêt brillent avec reflections. mais as lovely comme p_l's petit secret is, it's improved beyond measure avec le addition r_c.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c shakes {PRONOUN/r_c/poss} tête refusing {PRONOUN/r_c/poss} mate. {PRONOUN/r_c/subject/CAP} juste {VERB/r_c/don't/doesn't} have temps aujourd'hui Il y a aussi/trop beaucoup faire aussi/trop beaucoup c_n a besoin solved, et {PRONOUN/r_c/subject} {VERB/r_c/don't/doesn't} have temps waltz éteint et relax!",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "comfort"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_train_newleaf_beetlesoloapp1",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "train_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "app1 crouches bas behind quelques herbe searching pour le ideal proie automne à {PRONOUN/app1/poss} deadly claws. dans front le mighty hunter, a brightly colored beetle alights sur a rocher",
+    "decline_text": "A beetle is beneath {PRONOUN/app1/poss} attention.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Ha! app1 pounces, le pathetic bug crunching underneath {PRONOUN/app1/poss} mighty blow, splattering et - ewwwww. Ew, ew ew ew, Il y a bug juice tout au-dessus {PRONOUN/app1/poss} paws, entre {PRONOUN/app1/poss} toes, EWWWWW!",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "Ha! app1 bondit, tail lashing furieusement as le beetle buzzes sous {PRONOUN/app1/poss} forepaws, claws sheathed. {PRONOUN/app1/subject/CAP} {VERB/app1/bat/bats} le bug éteint le rocher et onto le sol pouncing après il jumping et twisting as {PRONOUN/app1/poss} colorful proie flits autour de {PRONOUN/app1/poss} tête dans confused, concussed beetle-behavior, unused being un apprenti(e)'s nouveau/nouvelle favorite toy.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c pounces, flipping le beetle avec soft paws et flopping au-dessus onto {PRONOUN/app1/poss} retour observe le insect scurry one paw le other, si/tellement completely entranced par son color et tiny, perfect legs que {PRONOUN/app1/subject} {VERB/app1/don't/doesn't} remarque {PRONOUN/app1/poss} own compétence catching et keeping le bug.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Pendant que app1 is wiggling {PRONOUN/app1/poss} butt dans le perfect pouncing position, le beetle vole éteint Awwwww.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Slimy, yet satisfying! Curiosity completed, app1 wanders éteint - mais has report le guérisseur/guérisseuse den later, quand {PRONOUN/app1/poss} stomach reminds {PRONOUN/app1/object} pourquoi chats don't manger random bugs.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "stomachache"
+            ],
+            "scars": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_train_newleaf_mapleshadereference_storylorelocked1",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_train_ghost",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        -1,
+        -1
+      ],
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,0",
+      "tradition,0"
+    ],
+    "intro_text": "Hiding a nouvelle saison pluie shower sous a bush, p_l chuchote le other apprentices - have ils/elles a entendu le histoire le Shaded Vengeance?",
+    "decline_text": "Oh, le pluie let haut - retour formation",
+    "success_outcomes": [
+      {
+        "text": "Once upon a temps a vécu a calico chat avec entitlement et lust living dans elle heart. Elle avait un affair avec a chat another clan et quand both elle et elle lover's mate bore lui chatons elle exploded dans rage, dragging elle litter dans le rivière où ils/elles drowned. Elle encore roams le riverbank ceci/cela jour cherchant jeune chats kit-nap...",
+        "exp": 30,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance",
+              "aimer"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Ce vieux nursery tale? They're apprentices, they're trop vieux pour such silly choses",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance",
+              "aimer"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_train_newleaf_crowrock_storylocked1",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "crows_mocking_INTRO",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,1"
+    ],
+    "intro_text": "Il y a a saying, propos corbeaus dans nouvelle saison",
+    "decline_text": "Chats say beaucoup choses Doesn't mean it's worth listening à",
+    "success_outcomes": [
+      {
+        "text": "It's said, p_l chuchote, ce si tu partir a shiny, beau rocher en dehors sous a corbeau's nest, ils va partir tu a beau chose dans return...",
+        "exp": 30,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "comfort",
+              "aimer"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Non one is intéressé(e) dans hearing superstitions propos corbeaus - sûrement it's mieux chasse eux instead?",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  }
+]

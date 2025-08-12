@@ -1,0 +1,95 @@
+[
+  {
+    "patrol_id": "wtlnd_train_leafbare_serpentmyth_storylocked1",
+    "biome": [
+      "wetlands"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_vision",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ],
+      "apprentice": [
+        2,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,1"
+    ],
+    "intro_text": "p_l prend le apprentices en dehors crépuscule setting le atmosphere pour a fun histoire",
+    "decline_text": "ils/elles're stopped - chores autour camp demand leur attention. ceci/cela va have wait pour another nuit",
+    "success_outcomes": [
+      {
+        "text": "Sur le brightest nuit leaf-bare, sous a piercing blue lune a formidable serpent va rise le center le swamp, son fangs dripping poison et son scaled pelt thicker que a monster. Le apprentices shiver as p_l construit le image. Il va rear haut higher que le tallest arbre - non twice as haut - et <i>bite</i> le lune swallowing il whole!",
+        "exp": 40,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le apprentices are inattentive et twitchy. p_l lets eux/elles aller avant {PRONOUN/p_l/subject} vraiment {VERB/p_l/start/starts} le histoire {PRONOUN/p_l/subject/CAP}{VERB/p_l/'re/'s} ne... pas going waste {PRONOUN/p_l/poss} histoire sur un unappreciative audience.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect",
+              "aimer"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  }
+]

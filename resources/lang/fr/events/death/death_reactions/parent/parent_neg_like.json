@@ -1,0 +1,148 @@
+{
+  "general": {
+    "body": [
+      "As r_c stares bas m_c's corps {PRONOUN/r_c/subject} {VERB/r_c/feel/estime} rien m_c was a disappointment.",
+      "r_c sits respectfully, mais ne fait pas contribute a histoire m_c's vigil. {PRONOUN/r_c/subject/CAP} {VERB/r_c/know/knows} {PRONOUN/r_c/subject} devrait sentir plus propos le death de {PRONOUN/r_c/poss} chaton, mais {PRONOUN/r_c/subject} {VERB/r_c/don't/doesn't}.",
+      "It's triste, le vigil. Plus donc parce que r_c knows {PRONOUN/r_c/subject} devrait care, mais {PRONOUN/r_c/subject} {VERB/r_c/don't/doesn't} have n'importe grief pour m_c.",
+      "r_c keeps haut appearances, smoothing le fourrure de {PRONOUN/r_c/poss} mort chaton et sitting vigil, mais {PRONOUN/r_c/subject} {VERB/r_c/don't/doesn't} care ce m_c is mort {PRONOUN/r_c/subject/CAP} {VERB/r_c/don't/doesn't} savoir si {PRONOUN/r_c/subject} ever aimé {PRONOUN/m_c/object}, ne... pas aimer {PRONOUN/r_c/subject} {VERB/r_c/were/was} supposed à",
+      "r_c ne fait pas savoir si {PRONOUN/r_c/subject} peut be blamed pour le slight relief {PRONOUN/r_c/subject} {VERB/r_c/feel/estime}. m_c is mort et gone, et ce seems overall un improvement. {PRONOUN/r_c/subject/CAP} {VERB/r_c/regret/regrets} ever bringing such a chaton into le monde"
+    ],
+    "no_body": [
+      "r_c sits respectfully, mais ne fait pas contribute a histoire m_c's vigil. {PRONOUN/r_c/subject/CAP} {VERB/r_c/know/knows} {PRONOUN/r_c/subject} devrait sentir plus propos le death de {PRONOUN/r_c/poss} chaton, mais {PRONOUN/r_c/subject} {VERB/r_c/don't/doesn't}.",
+      "It's triste, le vigil. Plus donc parce que r_c knows {PRONOUN/r_c/subject} devrait care, mais {PRONOUN/r_c/subject} {VERB/r_c/don't/doesn't} have n'importe grief pour m_c.",
+      "r_c ne fait pas savoir si {PRONOUN/r_c/subject} peut be blamed pour le slight relief {PRONOUN/r_c/subject} {VERB/r_c/feel/estime}. m_c is mort et gone, et ce seems overall un improvement. {PRONOUN/r_c/subject/CAP} {VERB/r_c/regret/regrets} ever bringing such a chaton into le monde"
+    ]
+  },
+  "adventurous": {
+    "body": [],
+    "no_body": []
+  },
+  "altruistic": {
+    "body": [],
+    "no_body": []
+  },
+  "ambitious": {
+    "body": [],
+    "no_body": []
+  },
+  "bloodthirsty": {
+    "body": [],
+    "no_body": []
+  },
+  "bold": {
+    "body": [],
+    "no_body": []
+  },
+  "calm": {
+    "body": [],
+    "no_body": []
+  },
+  "careful": {
+    "body": [],
+    "no_body": []
+  },
+  "charismatic": {
+    "body": [],
+    "no_body": []
+  },
+  "childish": {
+    "body": [],
+    "no_body": []
+  },
+  "cold": {
+    "body": [],
+    "no_body": []
+  },
+  "compassionate": {
+    "body": [],
+    "no_body": []
+  },
+  "confident": {
+    "body": [],
+    "no_body": []
+  },
+  "daring": {
+    "body": [],
+    "no_body": []
+  },
+  "empathetic": {
+    "body": [],
+    "no_body": []
+  },
+  "faithful": {
+    "body": [],
+    "no_body": []
+  },
+  "fierce": {
+    "body": [],
+    "no_body": []
+  },
+  "insecure": {
+    "body": [],
+    "no_body": []
+  },
+  "lonesome": {
+    "body": [],
+    "no_body": []
+  },
+  "loving": {
+    "body": [],
+    "no_body": []
+  },
+  "loyal": {
+    "body": [],
+    "no_body": []
+  },
+  "nervous": {
+    "body": [],
+    "no_body": []
+  },
+  "patient": {
+    "body": [],
+    "no_body": []
+  },
+  "playful": {
+    "body": [],
+    "no_body": []
+  },
+  "responsible": {
+    "body": [],
+    "no_body": []
+  },
+  "righteous": {
+    "body": [],
+    "no_body": []
+  },
+  "shameless": {
+    "body": [],
+    "no_body": []
+  },
+  "sneaky": {
+    "body": [],
+    "no_body": []
+  },
+  "strange": {
+    "body": [],
+    "no_body": []
+  },
+  "strict": {
+    "body": [],
+    "no_body": []
+  },
+  "thoughtful": {
+    "body": [],
+    "no_body": []
+  },
+  "troublesome": {
+    "body": [],
+    "no_body": []
+  },
+  "vengeful": {
+    "body": [],
+    "no_body": []
+  },
+  "wise": {
+    "body": [],
+    "no_body": []
+  }
+}

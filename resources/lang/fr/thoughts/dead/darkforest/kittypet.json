@@ -1,0 +1,14 @@
+[
+  {
+    "id": "general_kittypet_dead_thoughts",
+    "thoughts": [
+      "Wonders comment {PRONOUN/m_c/subject} ended haut ici",
+      "Traipses travers le muck avec un disgusted regarder sur {PRONOUN/m_c/poss} visage",
+      "Growls le shadows",
+      "Wonders si {PRONOUN/m_c/poss} housefolk sont okay"
+    ],
+    "main_status_constraint": [
+      "kittypet"
+    ]
+  }
+]

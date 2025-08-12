@@ -1,0 +1,83 @@
+{
+  "comment": "utiliser lead_name, med_name, et dep_name insert le nom a chat avec ce rank",
+  "event": "War",
+  "trigger_events": [
+    "La guerre contre o_c_n a commencé.",
+    "Les tensions croissantes ont finalement atteint un point rupture, une guerre contre o_c_n a été déclarée.",
+    "c_n déclare la guerre contre o_c_n.",
+    "Après nombreuses lunes tensions entre o_c_n et c_n, une guerre formelle est déclarée.",
+    "Une atmosphère lourde tension plane sur la frontière d'o_c_n, jusqu'à ce que lead_name déclare finalement la guerre contre o_c_n.",
+    "Une guerre formelle contre o_c_n a été déclarée, marquant un tournant majeur dans les relations entre les deux Clans",
+    "c_n lance une attaque représailles contre o_c_n, cherchant justice pour un acte d'agression passé, résultant en une guerre acharnée entre les deux Clans",
+    "Alimenté par un ressentiment qui couve, o_c_n initie une guerre contre c_n, déterminé récupérer son territoire disputé.",
+    "Au milieu tensions croissantes, c_n lance une attaque préventive contre o_c_n, craignant une menace imminente pour l'existence son clan"
+  ],
+  "progress_events": {
+    "comment": [
+      "a category est choisi(e) randomly affect le war once chaque lune.",
+      "mais là are plenty plus complex/dans-depth lune events ce aussi affect le war."
+    ],
+    "rel_up": [
+      "Des rumeurs circulent selon lesquelles o_c_n souhaite que la guerre se termine.",
+      "c_n et o_c_n se lassent tous deux la guerre, souhaitant qu'elle prenne fin.",
+      "L'épuisement mutuel pousse c_n et o_c_n envisager mettre fin la guerre.",
+      "Ni c_n ni o_c_n ne souhaitent perdre des chats dans cette guerre ; ils semblent considérer la paix.",
+      "Des murmures paix entre c_n et o_c_n ont imprégné la dernière Assemblée.",
+      "Les autres chefs de clan ont poussé c_n et o_c_n faire la paix lors la dernière Assemblée.",
+      "Cherchant la paix, c_n et o_c_n réfléchissent mettre fin leur guerre.",
+      "Malgré les décisions guerre des deux Clans les chats aspirent une paix partagée.",
+      "Au milieu du conflit, une étincelle compréhension scintille entre les chats c_n et o_c_n, laissant entrevoir une voie possible vers la paix.",
+      "Au sein la tourmente, l'empathie fleurit entre les chefs c_n et o_c_n, allumant l'espoir d'une réconciliation au-delà du champ bataille.",
+      "Parmi les Clans un désir paix émerge, comblant les divisions et nourrissant un espoir partagé d'harmonie.",
+      "L'espoir commence enfin unir les membres des Clans c_n et o_c_n, favorisant une vision commune la paix."
+    ],
+    "neutral": [
+      "La guerre continuer faire rage entre c_n et o_c_n.",
+      "La guerre contre o_c_n se poursuit.",
+      "Les guerriers c_n planifient nouvelles stratégies combat pour la guerre contre o_c_n.",
+      "c_n souhaite que la guerre avec o_c_n prenne fin.",
+      "Les chats c_n renforcent les murs du camp en prévision des attaques d'o_c_n.",
+      "Les guerriers c_n évaluent leurs stratégies combat pour les prochaines batailles contre o_c_n.",
+      "La guerre avec o_c_n perturbe la vie quotidienne c_n, les forçant s'adapter nouvelles routines et situations vie afin mieux se défendre.",
+      "De nos jours, pour s'adapter au nouvel environnement guerre, c_n a envoyé des patrouilles nocturnes supplémentaires la frontière d'o_c_n.",
+      "Les chats des deux Clans o_c_n et c_n, ne savent plus quand ni comment anticiper les batailles, tout est devenu un chaos incontrôlable.",
+      "c_n et o_c_n ont tenté d'avoir une négociation calme sur le conflit lors la dernière Assemblée, mais cela n'a mené nulle partie juste une perte temps.",
+      "La tension continuer peser lourdement sur les deux Clans en guerre ; o_c_n et c_n.",
+      "Les patrouilles c_n commencent bouillir d'hostilité et d'anticipation lors des patrouilles la frontière d'o_c_n.",
+      "o_c_n a récemment mené une attaque surprise pour revendiquer le territoire c_n, mais en vain.",
+      "lead_name ne sait plus quoi penser toute cette situation guerre avec o_c_n, alors qu'elle se développe encore davantage.",
+      "La guerre ne montre aucun signe d'arrêt, l'hostilité entre c_n et o_c_n reste forte."
+    ],
+    "rel_down": [
+      "o_c_n a pris une partie du territoire c_n.",
+      "c_n a pris une partie du territoire d'o_c_n.",
+      "Les négociations guerre avec o_c_n se sont mal passées lors la dernière Assemblée.",
+      "La tension entre c_n et o_c_n est palpable, même les plus petites actions pouvant potentiellement mener la violence.",
+      "L'environnement hostile entre c_n et o_c_n continuer croître.",
+      "Toute tentative paix n'a semblé qu'empirer toute la situation guerre entre c_n et o_c_n.",
+      "Les chats d'o_c_n et c_n sont toujours avides bataille, sans montrer aucun désir paix entre eux.",
+      "lead_name commence remarquer quel point les batailles entre o_c_n et c_n ont été extrêmement agressives récemment.",
+      "Des regards hostiles et agressifs sont échangés lors la plupart des interactions patrouille entre c_n et o_c_n.",
+      "Les attaques surprises d'o_c_n contre c_n ont considérablement augmenté dernièrement.",
+      "Les attaques surprises c_n contre o_c_n ont considérablement augmenté dernièrement.",
+      "Même petites étincelles désaccord entre o_c_n et c_n peuvent déclencher une énorme bataille.",
+      "Les chats c_n ne peuvent s'empêcher sortir instinctivement leurs griffes en rencontrant un chat d'o_c_n."
+    ]
+  },
+  "conclusion_events": [
+    "La guerre avec o_c_n a finalement pris fin.",
+    "Les chats d'o_c_n et c_n acceptent enfin les termes paix.",
+    "Une trêve est déclarée et la guerre entre o_c_n et c_n prend fin.",
+    "Avec les nombreuses blessures que les deux camps ont subies, o_c_n et c_n ont trouvé un terrain d'entente et ont mis fin la guerre.",
+    "La poussière s'est finalement posée sur la guerre entre o_c_n et c_n.",
+    "Les chefs d'o_c_n et c_n décident que pour le bien-être des deux Clans la guerre doit prendre fin maintenant.",
+    "Après beaucoup d'effusion sang chez les chats d'o_c_n et c_n, les deux Clans sont parvenus des termes paix.",
+    "Les batailles entre o_c_n et c_n ont cessé, la guerre prenant enfin fin.",
+    "o_c_n et c_n ont eu un passé long et complexe, mais il est temps que leurs batailles prennent fin.",
+    "De nombreuses batailles ont été livrées entre o_c_n et c_n, mais il est temps qu'elles cessent maintenant.",
+    "Les chats d'o_c_n et c_n ont réalisé que la guerre n'est pas la meilleure solution, décidant d'y mettre fin maintenant.",
+    "Les cris guerre perçants d'o_c_n et c_n se sont transformés en miaulements fatigués et sans vie... Et les chats sont heureux alors que la guerre se termine enfin.",
+    "Les chefs d'o_c_n et c_n sont parvenus un accord concernant la guerre, décidant qu'il serait mieux pour tous les chats qu'elle soit formellement réglée ici.",
+    "Se souvenant tout le sang versé dans la guerre, o_c_n et c_n ont décidé de la régler définitivement, une fois pour toutes."
+  ]
+}

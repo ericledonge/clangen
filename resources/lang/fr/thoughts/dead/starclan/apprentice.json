@@ -1,0 +1,30 @@
+[
+  {
+    "id": "gen_dead_war_app",
+    "thoughts": [
+      "Est triste {PRONOUN/m_c/subject} jamais a obtenu {PRONOUN/m_c/poss} nom de guerrier",
+      "patrouilles clan des Étoiles's territoire",
+      "Imagines quoi {PRONOUN/m_c/poss} guerrier cérémonie voudrait ont been aimer",
+      "Practices {PRONOUN/m_c/poss} combat moves dans le starry fields",
+      "Wonders quoi {PRONOUN/m_c/poss} nom de guerrier would've been",
+      "Est glad ce anciens don't obtenir ticks dans clan des Étoiles",
+      "Wonders si le eau ever freezes dans clan des Étoiles",
+      "Sneaks proche le frontière le Forêt Sombre mais dares ne... pas aller dans"
+    ],
+    "random_living_status": [
+      "living",
+      "starclan"
+    ]
+  },
+  {
+    "id": "dead_app_to_dead_other",
+    "thoughts": [
+      "Laughs avec r_c",
+      "Stalks travers clan des Étoiles's forests avec r_c",
+      "Encourages r_c dip {PRONOUN/r_c/poss} pattes dans le bon eau"
+    ],
+    "random_living_status": [
+      "starclan"
+    ]
+  }
+]

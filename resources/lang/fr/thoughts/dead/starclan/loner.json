@@ -1,0 +1,14 @@
+[
+  {
+    "id": "general_loner_dead_thoughts",
+    "thoughts": [
+      "Wonders comment {PRONOUN/m_c/subject} ended haut ici",
+      "admire {PRONOUN/m_c/poss} starry fur",
+      "Chassers pour star-speckled gibier",
+      "apprécie le chaud soleil against {PRONOUN/m_c/poss} en arrière"
+    ],
+    "main_status_constraint": [
+      "loner"
+    ]
+  }
+]

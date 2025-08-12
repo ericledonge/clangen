@@ -1,0 +1,221 @@
+{
+  "claw-wound": [
+    "m_c un un guéri de {PRONOUN/m_c/poss} claw-plaie.",
+    "m_c's claw-plaie un un guéri.",
+    "m_c's plaie un un guéri well."
+  ],
+  "bite-wound": [
+    "m_c un un guéri de {PRONOUN/m_c/poss} morsure-plaie.",
+    "m_c's morsure-plaie un un guéri.",
+    "m_c un un guéri well de {PRONOUN/m_c/poss} morsure-plaie."
+  ],
+  "cat bite": [
+    "m_c un un guéri de {PRONOUN/m_c/poss} chat morsure.",
+    "m_c's chat morsure un un guéri.",
+    "m_c un un guéri well de {PRONOUN/m_c/poss} chat morsure."
+  ],
+  "beak bite": [
+    "m_c un un guéri de {PRONOUN/m_c/poss} beak morsure.",
+    "m_c's beak morsure un un guéri.",
+    "m_c un un guéri well de {PRONOUN/m_c/poss} beak morsure."
+  ],
+  "snake bite": [
+    "le snake morsure m_c a obtenu un un guéri.",
+    "m_c's snake morsure un un guéri.",
+    "m_c un un guéri du snake morsure {PRONOUN/m_c/subject} a obtenu"
+  ],
+  "rat bite": [
+    "m_c un un guéri de {PRONOUN/m_c/poss} rat morsure.",
+    "le rat morsure m_c avait a attrapé un un guéri.",
+    "m_c's rat morsure un un guéri."
+  ],
+  "tick bites": [
+    "le tick bites m_c était suffering ont un guéri.",
+    "m_c's tick bites ne sont plus bothering {PRONOUN/m_c/object}.",
+    "m_c's tick bites ont un guéri en haut."
+  ],
+  "blood loss": [
+    "m_c s'est rétabli du sang loss {PRONOUN/m_c/subject} un souffert.",
+    "m_c n'a plus suffering sang loss.",
+    "m_c un a fait un plein rétablissement du sang loss {PRONOUN/m_c/subject} un souffert."
+  ],
+  "broken jaw": [
+    "m_c's cassé jaw un un guéri.",
+    "m_c un un guéri well du cassé jaw {PRONOUN/m_c/subject} un souffert.",
+    "m_c's jaw n'a plus bothers {PRONOUN/m_c/object}: il semble ont un guéri son break."
+  ],
+  "broken bone": [
+    "m_c's os cassé un un guéri.",
+    "m_c est heureux trouver {PRONOUN/m_c/poss} corps douleur-free: il seems {PRONOUN/m_c/poss} os cassé un finalement un guéri.",
+    "m_c un un guéri de {PRONOUN/m_c/poss} os cassé."
+  ],
+  "mangled leg": [
+    "m_c un un guéri de {PRONOUN/m_c/poss} mangled patte.",
+    "m_c's mangled patte un un guéri en haut.",
+    "m_c's mangled patte est looking beaucoup meilleur et semble ont un guéri well.",
+    "m_c's patte semble be beaucoup meilleur.",
+    "m_c's patte un un guéri."
+  ],
+  "dislocated joint": [
+    "m_c's dislocated joint a été popped dos into lieu et est feeling beaucoup meilleur.",
+    "m_c s'est rétabli de {PRONOUN/m_c/poss} dislocated joint."
+  ],
+  "joint pain": [
+    "le joint douleur m_c était experiencing un abated.",
+    "m_c n'a plus suffering joint douleur.",
+    "m_c's joint douleur a disparu.",
+    "m_c's joint douleur est feeling beaucoup meilleur.",
+    "m_c s'est rétabli de {PRONOUN/m_c/poss} joint douleur et est heureux être moving around douleur-free."
+  ],
+  "sprain": [
+    "m_c's entorse un un guéri.",
+    "m_c's entorse est feeling beaucoup meilleur.",
+    "m_c peut walk et bouger sans douleur - {PRONOUN/m_c/poss} entorse a dû un guéri.",
+    "m_c s'est rétabli de {PRONOUN/m_c/poss} entorse."
+  ],
+  "mangled tail": [
+    "m_c's queue un un guéri well.",
+    "m_c's mangled queue semble be fully un guéri.",
+    "m_c s'est rétabli de {PRONOUN/m_c/poss} mangled queue.",
+    "m_c's queue est feeling beaucoup meilleur."
+  ],
+  "bruises": [
+    "m_c's bruises ont un guéri.",
+    "m_c est feeling beaucoup meilleur - {PRONOUN/m_c/poss} bruises sont gone.",
+    "m_c's bruises sont gone.",
+    "m_c's bruises ont disappeared.",
+    "m_c n'a plus bruised."
+  ],
+  "cracked pads": [
+    "m_c's pads ont un guéri.",
+    "m_c peut walk sans douleur - {PRONOUN/m_c/poss} cracked pads ont un guéri.",
+    "m_c's cracked pads sont feeling meilleur.",
+    "m_c's pads ne sont plus cracked.",
+    "m_c's cracked pads ont un guéri."
+  ],
+  "sore": [
+    "m_c n'a plus sore.",
+    "m_c's soreness un abated.",
+    "m_c ressent beaucoup meilleur: {PRONOUN/m_c/poss} soreness a disparu.",
+    "m_c's soreness a disparu."
+  ],
+  "phantom pain": [
+    "m_c's phantom douleur un abated.",
+    "m_c's phantom douleur a disparu.",
+    "m_c's missing limb n'a plus hurts.",
+    "m_c ressent beaucoup meilleur: {PRONOUN/m_c/poss} missing limb n'a plus causing {PRONOUN/m_c/object} douleur.",
+    "m_c est relieved trouver {PRONOUN/m_c/poss} phantom douleur gone."
+  ],
+  "scrapes": [
+    "m_c's scrapes ont un guéri.",
+    "m_c's scrapes sont tous meilleur.",
+    "m_c's scrapes sont gone.",
+    "m_c n'a plus tous scraped en haut.",
+    "m_c un un guéri tous {PRONOUN/m_c/poss} scrapes."
+  ],
+  "small cut": [
+    "m_c's petit coupure un un guéri en haut nicely.",
+    "m_c's petit coupure n'a plus bothering {PRONOUN/m_c/object}."
+  ],
+  "torn pelt": [
+    "m_c's pelt est looking beaucoup meilleur.",
+    "m_c's pelt n'a plus torn.",
+    "m_c's pelt s'est rétabli being donc torn.",
+    "m_c's torn pelt un un guéri.",
+    "m_c grooms {PRONOUN/m_c/poss} pelt, heureux trouver le tears et blessures dans il gone."
+  ],
+  "torn ear": [
+    "m_c's oreille est feeling beaucoup meilleur.",
+    "m_c's torn oreille un un guéri.",
+    "m_c's oreille n'a plus torn."
+  ],
+  "frostbite": [
+    "m_c's frostbite a disparu.",
+    "m_c un managed obtenir rid de {PRONOUN/m_c/poss} frostbite.",
+    "m_c s'est rétabli de {PRONOUN/m_c/poss} frostbite.",
+    "m_c n'a plus frostbitten."
+  ],
+  "recovering from birth": [
+    "m_c s'est rétabli birthing {PRONOUN/m_c/poss} litter.",
+    "m_c finalement ressent dos normal après le strain birthing un litter.",
+    "m_c un un guéri du strain delivering {PRONOUN/m_c/poss} litter."
+  ],
+  "water in their lungs": [
+    "m_c's lungs finalement sentir dos normal.",
+    "m_c est breathing normally encore le eau dans {PRONOUN/m_c/poss} lungs a disparu.",
+    "m_c s'est rétabli du eau dans {PRONOUN/m_c/poss} lungs.",
+    "là's n'a plus eau dans m_c's lungs: {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} dos breathing normally.",
+    "m_c's breathing un returned normal - {PRONOUN/m_c/poss} lungs ne sont plus filled avec eau"
+  ],
+  "burn": [
+    "m_c's brûlure un un guéri.",
+    "m_c un un guéri de {PRONOUN/m_c/poss} brûlure.",
+    "m_c n'a plus suffering un brûlure.",
+    "m_c s'est rétabli du brûlure {PRONOUN/m_c/subject} un souffert."
+  ],
+  "severe burn": [
+    "m_c était lucky - {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} s'est rétabli du grave brûlure {PRONOUN/m_c/subject} a obtenu",
+    "m_c un un guéri de {PRONOUN/m_c/poss} grave brûlure.",
+    "m_c's grave brûlure un finalement un guéri."
+  ],
+  "shock": [
+    "m_c n'a plus suffering shock.",
+    "m_c ressent beaucoup meilleur et n'a plus suffering shock.",
+    "m_c's shock a disparu.",
+    "m_c n'a plus dans shock.",
+    "m_c finalement ressent plus aimer {PRONOUN/m_c/self} - {PRONOUN/m_c/poss} shock a disparu."
+  ],
+  "lingering shock": [
+    "Il a pris un peu pendant que, mais m_c finalement ressent normal encore",
+    "m_c un finalement processed le shock de {PRONOUN/m_c/poss} ordeal.",
+    "m_c ressent beaucoup meilleur ceci lune le vieux memories de {PRONOUN/m_c/poss} douleur fading."
+  ],
+  "shivering": [
+    "m_c un finalement warmed en haut et n'a plus shivering.",
+    "m_c a pensé le chill dans {PRONOUN/m_c/poss} bones aurait jamais partir mais thankfully {PRONOUN/m_c/subject} {VERB/m_c/feel/estime} chaud once encore",
+    "m_c's shivers ont est mort en bas.",
+    "m_c n'a plus shivering."
+  ],
+  "dehydrated": [
+    "m_c s'est rétabli du déshydratation {PRONOUN/m_c/subject} {VERB/m_c/were/was} suffering.",
+    "après un lot eau et repos m_c finalement ressent meilleur.",
+    "m_c n'a plus dehydrated."
+  ],
+  "head damage": [
+    "m_c un un guéri de {PRONOUN/m_c/poss} tête damage.",
+    "m_c's tête damage un un guéri.",
+    "m_c's tête finalement ressent meilleur.",
+    "m_c's tête n'a plus painful."
+  ],
+  "damaged eyes": [
+    "m_c's eyes ont un guéri.",
+    "m_c's eyes ne sont plus damaged.",
+    "m_c's eyes ont s'est rétabli de {PRONOUN/m_c/poss} blessure."
+  ],
+  "quilled by a porcupine": [
+    "le porcupine quills stuck dans m_c's pelt ont finalement venir en en dehors.",
+    "m_c s'est rétabli du blessures {PRONOUN/m_c/subject} a obtenu du porcupine.",
+    "le barbed quills étaient non fun remove, mais au moins m_c est feeling meilleur maintenant."
+  ],
+  "poisoned": [
+    "m_c a obtenu très lucky et un managed récupérer du poison",
+    "malgré le lethality du poison qui coursed travers {PRONOUN/m_c/object}, m_c un managed rester vivant",
+    "m_c s'est rétabli du poison",
+    "m_c n'a plus poisoned."
+  ],
+  "broken back": [
+    "m_c's cassé dos un un guéri. {PRONOUN/m_c/subject/CAP}{VERB/m_c/'ve/'s} a fait un plein rétablissement against tous odds.",
+    "m_c est ecstatic être walking around freely encore {PRONOUN/m_c/poss} cassé dos finalement un guéri."
+  ],
+  "bee sting": [
+    "m_c's bee sting est feeling tous meilleur."
+  ],
+  "headache": [
+    "m_c's mal tête a disparu.",
+    "m_c ressent relieved au lack douleur dans {PRONOUN/m_c/poss} tête. {PRONOUN/m_c/poss/CAP} mal tête semble ont finalement gone loin"
+  ],
+  "severe headache": [
+    "m_c's mal tête a disparu.",
+    "m_c breathes un petit sigh relief. finalement, le deep throbbing dans {PRONOUN/m_c/poss} tête un subsided."
+  ]
+}

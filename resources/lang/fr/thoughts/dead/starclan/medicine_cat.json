@@ -1,0 +1,16 @@
+[
+  {
+    "id": "dead_med_cat_to_alive_med_app",
+    "thoughts": [
+      "Walks dans le rêves r_c, partage information pour aider le clan",
+      "Espère r_c Sait comment fier {PRONOUN/m_c/subject} {VERB/m_c/are/is} de {PRONOUN/r_c/object}",
+      "Souhaite {PRONOUN/m_c/subject} pourrait point r_c où le elusive herbes médicinales are"
+    ],
+    "random_status_constraint": [
+      "médecine chat apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  }
+]

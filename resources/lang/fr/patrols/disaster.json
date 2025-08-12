@@ -1,0 +1,3872 @@
+[
+  {
+    "patrol_id": "fst_bord_flashflood1",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon, et p_l wonders si ils/elles devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "le/la/les chats obtenir wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c fait un(e) prudent judgment, et La patrouille keeps going, mais ils/elles faire sûr reste sur le/la/les haut sol as le/la/les pluie pours bas autour eux/elles.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le/la/les risk - s_c convainc la patrouille tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière sweeps tout le chats dans La patrouille loin",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "Ce chat was drowned par floodwaters.",
+          "lead_death": "drowned dans floodwaters"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_bord_flashflood2",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon, et p_l wonders si ils/elles devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "le/la/les chats obtenir wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c fait un(e) prudent judgment, et La patrouille keeps going, mais ils/elles faire sûr reste sur le/la/les haut sol as le/la/les pluie pours bas autour eux/elles.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le/la/les risk - s_c convainc la patrouille tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière sweeps tout le chats dans La patrouille loin",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "Ce chat was drowned par floodwaters.",
+          "lead_death": "drowned dans floodwaters"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_bord_flashflood3",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "leaf-fall"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon, et p_l wonders si ils/elles devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "le/la/les chats obtenir wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c fait un(e) prudent judgment, et La patrouille keeps going, mais ils/elles faire sûr reste sur le/la/les haut sol as le/la/les pluie pours bas autour eux/elles.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le/la/les risk - s_c convainc la patrouille tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière sweeps tout le chats dans La patrouille loin",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "Ce chat was drowned par floodwaters.",
+          "lead_death": "drowned dans floodwaters"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_bord_flashflood4",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon et r_c wonders si {PRONOUN/r_c/subject} devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "r_c obtient wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c fait a prudent judgment et keeps going, mais {PRONOUN/s_c/subject} {VERB/s_c/font/fait} sûr reste sur le haut sol as le pluie pours bas autour de {PRONOUN/s_c/object}.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le risk - s_c tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière sweeps r_c loin",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "m_c was drowned par floodwaters.",
+          "lead_death": "drowned dans floodwaters"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_bord_flashflood5",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon et r_c wonders si {PRONOUN/r_c/subject} devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "r_c obtient wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c fait a prudent judgment et keeps going, mais {PRONOUN/s_c/subject} {VERB/s_c/font/fait} sûr reste sur le haut sol as le pluie pours bas autour de {PRONOUN/s_c/object}.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le risk - s_c tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière sweeps r_c loin",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "m_c was drowned par floodwaters.",
+          "lead_death": "drowned dans floodwaters"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_bord_flashflood6",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "leaf-fall"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon et r_c wonders si {PRONOUN/r_c/subject} devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "r_c obtient wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c fait a prudent judgment et keeps going, mais {PRONOUN/s_c/subject} {VERB/s_c/font/fait} sûr reste sur le haut sol as le pluie pours bas autour de {PRONOUN/s_c/object}.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le risk - s_c tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière sweeps r_c loin",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "m_c was drowned par floodwaters.",
+          "lead_death": "drowned dans floodwaters"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_abandontwolegdis1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_abandontwolegdis",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "La patrouille entend quelques odd noises coming un(e) abandoned Twoleg nest en dehors sur le/la/les plains.",
+    "decline_text": "La patrouille décide ne... pas investigate.",
+    "chance_of_success": 70,
+    "success_outcomes": [
+      {
+        "text": "It's juste un(e) odd solitaire singing à {PRONOUN/n_c:0/self}. La patrouille salue {PRONOUN/n_c:0/object}, et as le/la solitaire isn't inside c_n territoire, it's un(e) polite interaction sans n'importe hostility.",
+        "exp": 30,
+        "weight": 20,
+        "new_cat": [
+          [
+            "loner",
+            "réunion"
+          ]
+        ]
+      },
+      {
+        "text": "La patrouille marche dans un(e) ambush par un(e) groupe rogues. It's seulement par le/la/les grace de StarClan que s_c est là, combattre avec le/la/les courage de LionClan, le/la/les force de TigerClan, et le/la/les dexterity de LeopardClan. Shaken mais non plus que bruised, La patrouille manages retreat sécurité.",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,3"
+        ],
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion",
+            "mort"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:3"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ]
+      },
+      {
+        "text": "s_c signals pour La patrouille stop. Carefully et silencieusement,{PRONOUN/s_c/subject} {VERB/s_c/explain/explains} {PRONOUN/s_c/poss} concerns propos le/la/les unknown situation. et peut-être {PRONOUN/s_c/subject}{VERB/s_c/'re/'s} being aussi/trop cautious - mais alors/puis p_l picks haut sur le/la/les odeur strange chats autour le/la/les Twoleg den. Forewarned, La patrouille retreats sécurité.",
+        "exp": 30,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "La patrouille marche dans un(e) ambush par un(e) groupe rogues. Everyone est slaughtered.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "Ce chat died being ambushed par rogues.",
+          "lead_death": "{VERB/m_c/were/was} ambushed par rogues"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_abandontwolegdis2",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_abandontwolegdis",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "r_c entend quelques odd noises coming un abandoned Twoleg nest en dehors sur le plains.",
+    "decline_text": "La patrouille décide ne... pas investigate.",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "It's juste un odd loner singing à {PRONOUN/n_c:0/self}. r_c salue {PRONOUN/n_c:0/object}, et as le/la loner isn't inside c_n territoire it's a polite interaction sans n'importe hostility.",
+        "exp": 30,
+        "weight": 20,
+        "new_cat": [
+          [
+            "loner",
+            "réunion"
+          ]
+        ]
+      },
+      {
+        "text": "It's juste un odd loner singing à {PRONOUN/n_c:0/self}. Quand {PRONOUN/n_c:0/subject} {VERB/n_c:0/see/sees} r_c, {PRONOUN/n_c:0/subject} {VERB/n_c:0/invite/invites} {PRONOUN/r_c/object} sing aussi/trop. {PRONOUN/r_c/subject/CAP} poliment {VERB/r_c/decline/declines} et continues sur {PRONOUN/r_c/poss} patrouille en solitaire",
+        "exp": 30,
+        "weight": 5,
+        "new_cat": [
+          [
+            "loner",
+            "réunion"
+          ]
+        ]
+      },
+      {
+        "text": "s_c marche dans un ambush par a groupe rogues. It's seulement par le grace de StarClan que s_c has le combattre compétence et confidence escape, running pour {PRONOUN/s_c/poss} vie",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,3"
+        ],
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:3"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ]
+      },
+      {
+        "text": "s_c has a mauvais feeling propos ceci/cela. et maybe {PRONOUN/s_c/subject}{VERB/s_c/'re/'s} being aussi/trop cautious - mais alors {PRONOUN/s_c/subject} {VERB/s_c/pick/picks} haut sur le odeur strange chats autour le Twoleg den. Forewarned, s_c retreats sécurité.",
+        "exp": 30,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c marche dans un ambush par a groupe rogues et est slaughtered.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c",
+          "some_lives"
+        ],
+        "history_text": {
+          "reg_death": "m_c died dans a rogue ambush pendant que sur a patrouille en solitaire",
+          "lead_death": "{VERB/m_c/were/was} ambushed par rogues pendant que sur a patrouille en solitaire"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_flashflood1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon, et p_l wonders si ils/elles devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "le/la/les chats obtenir wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c fait un(e) prudent judgment, et La patrouille keeps going, mais ils/elles faire sûr reste far le/la/les riverbanks as le/la/les pluie begins pour autour eux/elles.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le/la/les risk - s_c convainc la patrouille tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière sweeps tout le chats dans La patrouille loin",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "Ce chat was drowned par floodwaters.",
+          "lead_death": "drowned par floodwaters"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_flashflood2",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon, et p_l wonders si ils/elles devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "le/la/les chats obtenir wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c fait un(e) prudent judgment, et La patrouille keeps going, mais ils/elles faire sûr reste sur le/la/les haut sol as le/la/les pluie pours bas autour eux/elles.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le/la/les risk - s_c convainc la patrouille tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière sweeps tout le chats dans La patrouille loin",
+        "exp": 0,
+        "weight": 10,
+        "lost_cats": [
+          "patrouille"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_flashflood3",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-fall"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon, et p_l wonders si ils/elles devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "le/la/les chats obtenir wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c fait un(e) prudent judgment, et La patrouille keeps going, mais ils/elles faire sûr reste sur le/la/les haut sol as le/la/les pluie pours bas autour eux/elles.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le/la/les risk - s_c convainc la patrouille tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière sweeps tout le chats dans La patrouille loin",
+        "exp": 0,
+        "weight": 10,
+        "lost_cats": [
+          "patrouille"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_flashflood4",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon et r_c wonders si {PRONOUN/r_c/subject} devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "r_c obtient wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c fait a prudent judgment et keeps going, mais {PRONOUN/s_c/subject} {VERB/s_c/font/fait} sûr reste sur le haut sol as le pluie pours bas autour eux/elles.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le risk - s_c tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière sweeps r_c loin",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "m_c was drowned par floodwaters.",
+          "lead_death": "drowned par floodwaters"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_flashflood5",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon et r_c wonders si {PRONOUN/r_c/subject} devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "r_c obtient wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c fait a prudent judgment et keeps going, mais {PRONOUN/s_c/subject} {VERB/s_c/font/fait} sûr reste sur le haut sol as le pluie pours bas autour de {PRONOUN/s_c/object}.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le risk - s_c tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière sweeps r_c loin",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "m_c was drowned par floodwaters.",
+          "lead_death": "drowned par floodwaters"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_flashflood6",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-fall"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon et r_c wonders si {PRONOUN/r_c/subject} devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "r_c obtient wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c fait a prudent judgment et keeps going, mais {PRONOUN/s_c/subject} {VERB/s_c/font/fait} sûr reste sur le haut sol as le pluie pours bas autour de {PRONOUN/s_c/object}.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le risk - s_c tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière sweeps r_c loin",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "m_c was drowned par floodwaters.",
+          "lead_death": "drowned par floodwaters"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_bord_flashflood1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon, et p_l wonders si ils/elles devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "le/la/les chats obtenir wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c fait un(e) prudent judgment, et La patrouille keeps going. ils/elles stick le/la/les ridges, avoiding le/la/les montagne valleys as le/la/les pluie begins pour autour eux/elles.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le/la/les risk - s_c convainc la patrouille tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière sweeps tout le chats dans La patrouille loin",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "Ce chat was drowned par floodwaters.",
+          "lead_death": "drowned par floodwaters"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_bord_flashflood2",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon, et p_l wonders si ils/elles devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "le/la/les chats obtenir wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c fait un(e) prudent judgment, et La patrouille keeps going. ils/elles stick le/la/les ridges, avoiding le/la/les montagne valleys as le/la/les pluie begins pour autour eux/elles.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le/la/les risk - s_c convainc la patrouille tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière sweeps tout le chats dans La patrouille loin",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "Ce chat was drowned par floodwaters.",
+          "lead_death": "drowned par floodwaters"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_bord_flashflood3",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "leaf-fall"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon, et p_l wonders si ils/elles devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "le/la/les chats obtenir wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c fait un(e) prudent judgment, et La patrouille keeps going. ils/elles stick le/la/les ridges, avoiding le/la/les montagne valleys as le/la/les pluie begins pour autour eux/elles.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le/la/les risk - s_c convainc la patrouille tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière sweeps tout le chats dans La patrouille loin",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "Ce chat was drowned par floodwaters.",
+          "lead_death": "drowned par floodwaters"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_bord_flashflood4",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon et r_c wonders si {PRONOUN/r_c/subject} devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "r_c obtient wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c fait a prudent judgment et keeps going, mais {PRONOUN/s_c/subject} {VERB/s_c/font/fait} sûr reste sur le ridges et avoid le montagne valleys as le pluie pours bas autour de {PRONOUN/s_c/object}.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le risk - s_c tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière sweeps r_c loin",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "m_c was drowned par floodwaters.",
+          "lead_death": "drowned par floodwaters"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_bord_flashflood5",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon et r_c wonders si {PRONOUN/r_c/subject} devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "r_c obtient wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c fait a prudent judgment et keeps going, mais {PRONOUN/s_c/subject} {VERB/s_c/font/fait} sûr reste sur le ridges et avoid le montagne valleys as le pluie pours bas autour eux/elles.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le risk - s_c tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière sweeps r_c loin",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "m_c was drowned par floodwaters.",
+          "lead_death": "drowned par floodwaters"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_bord_flashflood6",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "leaf-fall"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon et r_c wonders si {PRONOUN/r_c/subject} devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "r_c obtient wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c fait a prudent judgment et keeps going, mais {PRONOUN/s_c/subject} {VERB/s_c/font/fait} sûr reste sur le ridges et avoid le montagne valleys as le pluie pours bas autour eux/elles.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le risk - s_c tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière sweeps r_c loin",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "m_c was drowned par floodwaters.",
+          "lead_death": "drowned par floodwaters"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_bord_abandontwolegdis1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_abandontwolegdis",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "La patrouille entend quelques odd noises coming un(e) abandoned Twoleg nest en dehors sur le/la/les cliffs au-dessus de le/la/les plage.",
+    "decline_text": "La patrouille décide ne... pas investigate.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "It's juste un(e) odd solitaire singing à {PRONOUN/n_c:0/self}. La patrouille salue {PRONOUN/n_c:0/object}, et as le/la solitaire isn't inside c_n territoire, it's un(e) polite interaction sans n'importe hostility.",
+        "exp": 30,
+        "weight": 20,
+        "new_cat": [
+          [
+            "loner",
+            "réunion"
+          ]
+        ]
+      },
+      {
+        "text": "It's juste un(e) odd solitaire singing à {PRONOUN/n_c:0/self}. quand {PRONOUN/n_c:0/subject} {VERB/n_c:0/see/sees} La patrouille, {PRONOUN/n_c:0/subject} {VERB/n_c:0/invite/invites} eux/elles sing, aussi/trop. La patrouille poliment declines mais compliments le/la solitaire's songs.",
+        "exp": 30,
+        "weight": 5,
+        "new_cat": [
+          [
+            "loner",
+            "réunion"
+          ]
+        ]
+      },
+      {
+        "text": "La patrouille marche dans un(e) ambush par un(e) groupe rogues. It's seulement par le/la/les grace de StarClan que s_c est là, combattre avec le/la/les courage de LionClan, le/la/les force de TigerClan, et le/la/les dexterity de LeopardClan. Shaken mais non plus que bruised, La patrouille manages retreat sécurité.",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,3"
+        ]
+      },
+      {
+        "text": "s_c signals pour La patrouille stop. Carefully et silencieusement,{PRONOUN/s_c/subject} {VERB/s_c/explain/explains} {PRONOUN/s_c/poss} concerns propos le/la/les unknown situation. et peut-être {PRONOUN/s_c/subject}{VERB/s_c/'re/'s} being aussi/trop cautious - mais alors/puis p_l picks haut sur le/la/les odeur strange chats autour le/la/les Twoleg den. Forewarned, La patrouille retreats sécurité.",
+        "exp": 30,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "La patrouille marche dans un(e) ambush par un(e) groupe rogues. Everyone est slaughtered.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "Ce chat died being ambushed par rogues.",
+          "lead_death": "{VERB/m_c/were/was} ambushed par rogues"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_bord_abandontwolegdis2",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_abandontwolegdis",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "r_c entend quelques odd noises coming un abandoned Twoleg nest en dehors sur le cliffs au-dessus de le beach.",
+    "decline_text": "La patrouille décide ne... pas investigate.",
+    "chance_of_success": 10,
+    "success_outcomes": [
+      {
+        "text": "It's juste un odd loner singing à {PRONOUN/n_c:0/self}. r_c salue {PRONOUN/n_c:0/object}, et as le/la loner isn't inside c_n territoire it's a polite interaction sans n'importe hostility.",
+        "exp": 30,
+        "weight": 20,
+        "new_cat": [
+          [
+            "loner",
+            "réunion"
+          ]
+        ]
+      },
+      {
+        "text": "It's juste un odd loner singing à {PRONOUN/n_c:0/self}. Quand {PRONOUN/n_c:0/subject} {VERB/n_c:0/see/sees} r_c, {PRONOUN/n_c:0/subject} {VERB/n_c:0/invite/invites} {PRONOUN/r_c/object} sing aussi/trop. {PRONOUN/r_c/subject/CAP} poliment {VERB/r_c/decline/declines} mais {VERB/r_c/compliment/compliments} le/la loner's songs.",
+        "exp": 30,
+        "weight": 5,
+        "new_cat": [
+          [
+            "loner",
+            "réunion"
+          ]
+        ]
+      },
+      {
+        "text": "s_c marche dans un ambush par a groupe rogues. It's seulement par le grace de StarClan que s_c has le combattre compétence et confidence escape, running pour {PRONOUN/s_c/poss} vie",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,3"
+        ],
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:3"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ]
+      },
+      {
+        "text": "s_c has a mauvais feeling propos ceci/cela. et maybe {PRONOUN/s_c/subject}{VERB/s_c/'re/'s} being aussi/trop cautious - mais alors {PRONOUN/s_c/subject} {VERB/s_c/pick/picks} haut sur le odeur strange chats autour le Twoleg den. Forewarned, s_c retreats sécurité.",
+        "exp": 30,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c marche dans un ambush par a groupe rogues et est slaughtered.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c",
+          "some_lives"
+        ],
+        "history_text": {
+          "reg_death": "m_c died dans a rogue ambush pendant que sur a patrouille en solitaire",
+          "lead_death": "{VERB/m_c/were/was} ambushed par rogues pendant que sur a patrouille en solitaire"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_bord_flashflooddis1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon, et p_l wonders si ils/elles devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "le/la/les chats obtenir wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c fait un(e) prudent judgment, et La patrouille keeps going. ils/elles stick le/la/les clifftops, avoiding le/la/les bas beaches as le/la/les pluie begins pour autour eux/elles.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le/la/les risk - s_c convainc la patrouille tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière sweeps tout le chats dans La patrouille loin",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "Ce chat was drowned par floodwaters.",
+          "lead_death": "drowned par floodwaters"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_bord_flashflooddis2",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon et r_c wonders si {PRONOUN/r_c/subject} devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "r_c obtient wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c fait a prudent judgment et keeps going, mais {PRONOUN/s_c/subject} {VERB/s_c/stick/sticks} le clifftops, avoiding le bas beaches as le pluie pours bas autour de {PRONOUN/s_c/object}.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le risk - s_c tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière sweeps r_c loin",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "m_c was drowned par floodwaters.",
+          "lead_death": "drowned par floodwaters"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_bord_flashflooddis3",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "As La patrouille crosses un(e) plage, shivering avec le/la/les froid {PRONOUN/r_c/subject} {VERB/r_c/hear/hears} un(e) creaking, rushing sound, aimer un(e) wave - mais en dehors sync avec le/la/les ocean.",
+    "decline_text": "La patrouille scrambles retour le/la/les façon ils/elles est venu fluffed haut et panting.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Le chats leap forward, dashing le other side le beach et haut onto le rochers ils/elles faire il dans temps watch le beach obtenir a perdu sous a tide eau inland.",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "grand"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c crie obtenir retour La patrouille scrambles retour le/la/les façon ils/elles est venu et observe le/la/les plage disappear sous un(e) flood eau Il laisse/part behind un(e) changed landscape, tons debris - et un(e) grand mort(e) sheep. Ton chats pounce sur le/la/les opportunity scavenge.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,3"
+        ],
+        "prey": [
+          "grand"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c shrieks le/la/les strange sound, paws digging dans le/la/les sable as {PRONOUN/s_c/subject} {VERB/s_c/turn/turns} et {VERB/s_c/run/runs} pour maison le/la/les reste de La patrouille ychouette à {PRONOUN/s_c/object} stop, running après {PRONOUN/s_c/object}, mais s_c est proven correct quand le/la/les plage disappears sous un(e) flood eau inland. {PRONOUN/s_c/subject/CAP}{VERB/s_c/'ve/'s} saved eux/elles tout",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ],
+        "prey": [
+          "grand"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le chats are dans le middle le beach quand le flood hits eux/elles, freezing eau rushing inland, sweeping eux/elles straight en dehors sea die dans le froid ocean.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "Ce chat was swept en dehors sea par a flood.",
+          "lead_death": "{VERB/m_c/were/was} swept en dehors sea par a flood"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "wtlnd_bord_flashflooddis1",
+    "biome": [
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon, et p_l wonders si ils/elles devrait continuer",
+    "decline_text": "La patrouille décide tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "le/la/les chats obtenir wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c fait un(e) prudent judgment, et La patrouille keeps going. ils/elles stick solid sol parfois routing themselves travers le/la/les arbres as le/la/les pluie begins pour autour eux/elles.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le/la/les risk - s_c convainc la patrouille tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière dans le swamp sweeps tout le chats dans La patrouille loin",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "Ce chat was drowned par floodwaters."
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "wtlnd_bord_flashflooddis2",
+    "biome": [
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Là are dark nuages sur le horizon et r_c wonders si {PRONOUN/p_l/subject} devrait continuer",
+    "decline_text": "p_l decides tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's joli gray haut là le promised pluie jamais vient.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "r_c obtient wet dans le/la/les pluie mais La patrouille est otherwise successful.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c fait a prudent judgment et keeps going. {PRONOUN/s_c/subject/CAP} {VERB/s_c/stick/sticks} solid sol parfois routing {PRONOUN/s_c/self} travers le arbres as le pluie begins pour autour de {PRONOUN/s_c/object}.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ]
+      },
+      {
+        "text": "It's ne... pas worth le risk - s_c tête pour maison",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là is a downpour, et a sudden flood le overflowing rivière dans le swamp sweeps r_c loin",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "m_c was drowned par floodwaters."
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "wtlnd_bord_flashflooddis3",
+    "biome": [
+      "wetlands"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "gen_bord_flashflood",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "As La patrouille crosses un(e) muddy bog, shivering avec le/la/les froid {PRONOUN/r_c/subject} {VERB/r_c/hear/hears} un(e) creaking, rushing sound, aimer un(e) wave - mais le/la/les swamp shouldn't avoir n'importe waves.",
+    "decline_text": "La patrouille scrambles retour le/la/les façon ils/elles est venu fluffed haut et panting.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Le chats leap forward, dashing le other side le bog et haut dans le arbres ils/elles faire il dans temps watch le swamp obtenir a perdu sous a tide eau inland.",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "grand"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c crie obtenir retour La patrouille scrambles retour le/la/les façon ils/elles est venu et observe le/la/les swamp disappear sous un(e) flood eau Il laisse/part behind un(e) changed landscape, tons debris - et un(e) grand mort(e) sheep. Ton chats pounce sur le/la/les opportunity scavenge.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,3"
+        ],
+        "prey": [
+          "grand"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c shrieks le/la/les strange sound, paws digging dans le/la/les boue as {PRONOUN/s_c/subject} {VERB/s_c/turn/turns} et {VERB/s_c/run/runs} pour maison le/la/les reste de La patrouille ychouette à {PRONOUN/s_c/object} stop, running après {PRONOUN/s_c/object}, mais s_c est proven correct quand le/la/les swamp disappears sous un(e) flood eau inland. {PRONOUN/s_c/subject/CAP}{VERB/s_c/'ve/'s} saved eux/elles tout",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ],
+        "prey": [
+          "grand"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le chats are dans le middle le bog quand le flood hits eux/elles, freezing eau rushing past, sweeping eux/elles straight en dehors dans le churning rivière sous son ice.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "reg_death": "Ce chat was killed par a flood."
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_bord_roguedis1",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 2,
+    "max_cats": 3,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "As La patrouille est marking le/la/les lignes de frontière, un(e) gang rogues burst le/la/les bushes! un(e) ambush!",
+    "decline_text": "La patrouille turns tail et races loin le/la/les frontières sont est parti ouvert pour le/la/les rogues muddy.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "La patrouille descends dans bataille sans un(e) deuxième a pensé finalement driving le/la/les rogues loin",
+        "exp": 20,
+        "weight": 20,
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:3"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ]
+      },
+      {
+        "text": "s_c immédiatement bondit protect {PRONOUN/s_c/poss} Clanmates. {PRONOUN/s_c/poss/CAP} ferocity dans bataille terrifies le rogues. Realizing ce ils/elles've sorely underestimated le clan chats le rogues tourner tail et courir",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,3"
+        ],
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion",
+            "mort"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:3"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ]
+      },
+      {
+        "text": "s_c revels dans le bataille leaping dans le fray avec {PRONOUN/s_c/poss} teeth bared et claws unsheathed. Le rogues are quickly driven loin par La patrouille.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "bloodthirsty",
+          "fierce",
+          "vengeful"
+        ],
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion",
+            "mort"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:3"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "le/la/les rogues greatly outnumber La patrouille et avoir non trouble defeating eux/elles. le/la/les tombé(e) guerriers bodies sont recovered le/la/les suivant jour covered dans bataille blessures et froid",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "scar": "Ce chat was badly scarred quand rogues ambushed leur patrouille",
+          "reg_death": "Ce chat was killed quand rogues ambushed {PRONOUN/m_c/poss} patrouille",
+          "lead_death": "{VERB/m_c/were/was} killed dans a rogue ambush"
+        }
+      },
+      {
+        "text": "prise par surprise, La patrouille scatters et perd cohesion. le/la/les rogues sont quick prendre advantage le/la/les confusion, et finalement La patrouille retreats, r_c badly blessé(e).",
+        "exp": 0,
+        "weight": 10,
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:3"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ],
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "THROAT"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was badly scarred quand rogues ambushed leur patrouille",
+          "reg_death": "m_c was killed quand rogues ambushed {PRONOUN/m_c/poss} patrouille",
+          "lead_death": "{VERB/m_c/were/was} killed dans a rogue ambush"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_bord_roguedis1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 2,
+    "max_cats": 3,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "As La patrouille est marking le/la/les lignes de frontière, un(e) gang rogues bondit en dehors behind un(e) tumble rochers un(e) ambush!",
+    "decline_text": "La patrouille turns tail et races loin le/la/les frontières sont est parti ouvert pour le/la/les rogues muddy.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "La patrouille descends dans bataille sans un(e) deuxième a pensé easily driving le/la/les rogues loin as ils/elles utiliser leur knchouetteedge le/la/les rocky terrain leur advantage.",
+        "exp": 30,
+        "weight": 20,
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:3"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ]
+      },
+      {
+        "text": "s_c immédiatement bondit protect {PRONOUN/s_c/poss} Clanmates. {PRONOUN/s_c/poss/CAP} ferocity dans bataille terrifies le rogues. Realizing ce ils/elles've sorely underestimated le clan chats le rogues tourner tail et courir",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,3"
+        ],
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion",
+            "mort"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:3"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ]
+      },
+      {
+        "text": "s_c revels dans le bataille leaping dans le fray avec {PRONOUN/s_c/poss} teeth bared et claws unsheathed. Le rogues are quickly driven loin par La patrouille.",
+        "exp": 30,
+        "weight": 20,
+        "stat_trait": [
+          "bloodthirsty",
+          "fierce",
+          "vengeful"
+        ],
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion",
+            "mort"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:3"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "le/la/les rogues greatly outnumber La patrouille et avoir non trouble defeating eux/elles. le/la/les tombé(e) guerriers bodies sont recovered le/la/les suivant jour covered dans bataille blessures et froid",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "scar": "m_c was badly scarred quand rogues ambushed {PRONOUN/m_c/poss} patrouille",
+          "reg_death": "Ce chat was killed quand rogues ambushed {PRONOUN/m_c/poss} patrouille",
+          "lead_death": "{VERB/m_c/were/was} killed dans a rogue ambush"
+        }
+      },
+      {
+        "text": "prise par surprise, La patrouille scatters et perd cohesion. le/la/les rogues sont quick prendre advantage le/la/les confusion, et finalement La patrouille retreats, r_c badly blessé(e).",
+        "exp": 0,
+        "weight": 10,
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:3"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ],
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "TWO"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was badly scarred quand rogues ambushed {PRONOUN/m_c/poss} patrouille",
+          "reg_death": "Ce chat was killed quand rogues ambushed {PRONOUN/m_c/poss} patrouille",
+          "lead_death": "{VERB/m_c/were/was} killed dans a rogue ambush"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_roguedis1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 2,
+    "max_cats": 3,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "As La patrouille est marking le/la/les lignes de frontière, un(e) gang rogues burst le/la/les long herbe un(e) ambush!",
+    "decline_text": "La patrouille turns tail et races loin le/la/les frontières sont est parti ouvert pour le/la/les rogues muddy.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "La patrouille descends dans bataille sans un(e) deuxième a pensé finalement driving le/la/les rogues loin",
+        "exp": 30,
+        "weight": 20,
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:3"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ]
+      },
+      {
+        "text": "s_c immédiatement bondit protect {PRONOUN/s_c/poss} Clanmates. {PRONOUN/s_c/poss/CAP} ferocity dans bataille terrifies le rogues. Realizing ce ils/elles've sorely underestimated le clan chats le rogues tourner tail et courir",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,3"
+        ],
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion",
+            "mort"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:3"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ]
+      },
+      {
+        "text": "s_c revels dans le bataille leaping dans le fray avec {PRONOUN/s_c/poss} teeth bared et claws unsheathed. Le rogues are quickly driven loin par La patrouille.",
+        "exp": 30,
+        "weight": 20,
+        "stat_trait": [
+          "bloodthirsty",
+          "fierce",
+          "vengeful"
+        ],
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion",
+            "mort"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:3"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "le/la/les rogues greatly outnumber La patrouille et avoir non trouble defeating eux/elles. le/la/les tombé(e) guerriers bodies sont recovered le/la/les suivant jour covered dans bataille blessures et froid",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "scar": "m_c was badly scarred quand rogues ambushed {PRONOUN/m_c/poss} patrouille",
+          "reg_death": "Ce chat was killed quand rogues ambushed {PRONOUN/m_c/poss} patrouille",
+          "lead_death": "{VERB/m_c/were/was} killed dans a rogue ambush"
+        }
+      },
+      {
+        "text": "prise par surprise, La patrouille scatters et perd cohesion. le/la/les rogues sont quick prendre advantage le/la/les confusion, et finalement La patrouille retreats, r_c badly blessé(e).",
+        "exp": 0,
+        "weight": 10,
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:3"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ],
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "ONE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was badly scarred quand rogues ambushed {PRONOUN/m_c/poss} patrouille",
+          "reg_death": "m_c was killed quand rogues ambushed {PRONOUN/m_c/poss} patrouille",
+          "lead_death": "{VERB/m_c/were/was} killed dans a rogue ambush"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_bord_roguedis1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "disaster"
+    ],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 2,
+    "max_cats": 3,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "As La patrouille est marking le/la/les lignes de frontière, un(e) gang rogues burst le/la/les plage herbe un(e) ambush!",
+    "decline_text": "La patrouille turns tail et races loin le/la/les frontières sont est parti ouvert pour le/la/les rogues muddy.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "La patrouille descends dans bataille sans un(e) deuxième a pensé finalement driving le/la/les rogues loin",
+        "exp": 30,
+        "weight": 20,
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:3"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ]
+      },
+      {
+        "text": "s_c immédiatement bondit protect {PRONOUN/s_c/poss} Clanmates. {PRONOUN/s_c/poss/CAP} ferocity dans bataille terrifies le rogues. Realizing ce ils/elles've sorely underestimated le clan chats le rogues tourner tail et courir",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,3"
+        ],
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion",
+            "mort"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:3"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ]
+      },
+      {
+        "text": "s_c revels dans le bataille leaping dans le fray avec {PRONOUN/s_c/poss} teeth bared et claws unsheathed. Le rogues are quickly driven loin par La patrouille.",
+        "exp": 30,
+        "weight": 20,
+        "stat_trait": [
+          "bloodthirsty",
+          "fierce",
+          "vengeful"
+        ],
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion",
+            "mort"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:3"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "le/la/les rogues greatly outnumber La patrouille et avoir non trouble defeating eux/elles. le/la/les tombé(e) guerriers bodies sont a trouvé le/la/les suivant jour covered dans bataille blessures et froid",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "scar": "m_c was badly scarred quand rogues ambushed {PRONOUN/m_c/poss} patrouille",
+          "reg_death": "Ce chat was killed quand rogues ambushed {PRONOUN/m_c/poss} patrouille",
+          "lead_death": "{VERB/m_c/were/was} killed dans a rogue ambush"
+        }
+      },
+      {
+        "text": "prise par surprise, La patrouille scatters et perd cohesion. le/la/les rogues sont quick prendre advantage le/la/les confusion et r_c est badly blessé(e), forcing La patrouille retreat.",
+        "exp": 0,
+        "weight": 10,
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:3"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ],
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "THREE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was badly scarred quand rogues ambushed {PRONOUN/m_c/poss} patrouille",
+          "reg_death": "m_c was killed quand rogues ambushed {PRONOUN/m_c/poss} patrouille",
+          "lead_death": "{VERB/m_c/were/was} killed dans a rogue ambush"
+        }
+      }
+    ]
+  }
+]

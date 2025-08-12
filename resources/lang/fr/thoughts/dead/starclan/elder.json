@@ -1,0 +1,26 @@
+[
+  {
+    "id": "gen_dead_elder",
+    "thoughts": [
+      "Regarde c_n proudly",
+      "Est having quelques well-deserved repos",
+      "Est telling le même histoire whoever Est autour listen",
+      "Regarde c_n avec affection",
+      "Est laughing c_n mishaps",
+      "Espère c_n won't forget {PRONOUN/m_c/object}",
+      "Est reminiscing propos le days gone par",
+      "Est amazed comment easily {PRONOUN/m_c/subject} peut bouger maintenant",
+      "a accepted {PRONOUN/m_c/subject} un(e) vécu un bon vie"
+    ]
+  },
+  {
+    "id": "dead_elder_to_dead_other",
+    "thoughts": [
+      "Est donner r_c unsolicited advice",
+      "Est telling r_c propos de {PRONOUN/m_c/poss} glory days"
+    ],
+    "random_living_status": [
+      "starclan"
+    ]
+  }
+]

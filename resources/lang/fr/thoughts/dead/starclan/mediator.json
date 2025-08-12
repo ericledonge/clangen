@@ -1,0 +1,56 @@
+[
+  {
+    "id": "gen_dead_mediator",
+    "thoughts": [
+      "Est fier de {PRONOUN/m_c/poss} work as c_n's médiateur, et espère que {PRONOUN/m_c/subject} {VERB/m_c/leave/leaves} derrière un legacy peace",
+      "Est un bit exasperated upon regarde c_n's arguments",
+      "Souhaite {PRONOUN/m_c/subject} pourrait help r_c solve {PRONOUN/r_c/poss} conflicts",
+      "Est eagerly écoute gossip surrounding autre clan",
+      "Veut solve le disagreements entre c_n et le surrounding Clans",
+      "Est theorizing avec autre clan des Étoiles chats sur comment resolve le problems dans le Clans"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "childish_mediator",
+    "thoughts": [
+      "Est bored et en essayant de utiliser {PRONOUN/m_c/poss} compétences create drama dans clan des Étoiles",
+      "Est getting reprimanded par autre clan des Étoiles chat pour walking dans r_c ses rêves meddle avec {PRONOUN/r_c/poss} relationships",
+      "Est secretly entertained as {PRONOUN/m_c/subject} {VERB/m_c/help/helps} resolve quelques conflicts avec autre clan des Étoiles chats"
+    ],
+    "main_trait_constraint": [
+      "childish"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "troublesome_mediator",
+    "thoughts": [
+      "Se sent bored et Est en essayant de utiliser {PRONOUN/m_c/poss} compétences create drama dans clan des Étoiles",
+      "Est getting reprimanded par autre clan des Étoiles chat pour walking dans r_c ses rêves meddle avec {PRONOUN/r_c/poss} relationships",
+      "Est attempting stir haut chaos entre autre Clans",
+      "Est en essayant de bite {PRONOUN/m_c/poss} tongue pendant que éloquence avec autre clan des Étoiles chats"
+    ],
+    "main_trait_constraint": [
+      "troublesome"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "compassionate_mediator",
+    "thoughts": [
+      "A été pense carefully propos comment avoid pitting le Clans against chaque other",
+      "Worries ce le newest prophétie Est going cause mayhem",
+      "Wonders pourquoi everyone Ne peut pas juste obtenir le long de"
+    ],
+    "main_trait_constraint": [
+      "compatissant"
+    ]
+  }
+]

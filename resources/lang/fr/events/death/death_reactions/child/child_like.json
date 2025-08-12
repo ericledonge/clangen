@@ -1,0 +1,193 @@
+{
+  "general": {
+    "body": [
+      "r_c wails quand {PRONOUN/r_c/subject} {VERB/r_c/see/sees} le corps de {PRONOUN/r_c/poss} parent, m_c, lying encore et froid.",
+      "r_c estime numb avec grief quand {PRONOUN/r_c/subject} {VERB/r_c/hear/hears} what's est arrivé m_c. {PRONOUN/r_c/subject/CAP} peut hardly imagine a monde sans {PRONOUN/r_c/poss} parent's amour et support.",
+      "m_c's corps lays dans le clairière et r_c nuzzles haut beside {PRONOUN/m_c/object}, wishing seulement sentir le warmth de {PRONOUN/r_c/poss} parent's presence.",
+      "As le clan sits vigil pour m_c, r_c wants howl. Comment {VERB/r_c/are/is} {PRONOUN/r_c/subject} supposed aller travers vie sans m_c guiding {PRONOUN/r_c/object}?",
+      "r_c gently lèche m_c's fourrure propre as m_c once a fait pour {PRONOUN/r_c/object} dans le nursery, et blinks dos tears.",
+      "r_c, voice hoarse avec grief, tells stories m_c's care et sagesse comme le clan sits vigil pour {PRONOUN/m_c/object}, making sûr c_n honors {PRONOUN/r_c/poss} parent."
+    ],
+    "no_body": [
+      "r_c estime numb avec grief quand {PRONOUN/r_c/subject} {VERB/r_c/hear/hears} what's est arrivé m_c. {PRONOUN/r_c/subject/CAP} peut hardly imagine a monde sans {PRONOUN/r_c/poss} parent's amour et support.",
+      "As le clan sits vigil pour m_c, r_c wants howl. Comment {VERB/r_c/are/is} {PRONOUN/r_c/subject} supposed aller travers vie sans m_c guiding {PRONOUN/r_c/object}?",
+      "r_c, voice hoarse avec grief, tells stories m_c's care et sagesse comme le clan sits vigil pour {PRONOUN/m_c/object}, making sûr c_n honors {PRONOUN/r_c/poss} parent."
+    ]
+  },
+  "adventurous": {
+    "body": [],
+    "no_body": []
+  },
+  "ambitious": {
+    "body": [],
+    "no_body": []
+  },
+  "bloodthirsty": {
+    "body": [],
+    "no_body": []
+  },
+  "bold": {
+    "body": [],
+    "no_body": []
+  },
+  "calm": {
+    "body": [],
+    "no_body": []
+  },
+  "careful": {
+    "body": [],
+    "no_body": []
+  },
+  "charismatic": {
+    "body": [],
+    "no_body": []
+  },
+  "childish": {
+    "body": [],
+    "no_body": []
+  },
+  "cold": {
+    "body": [],
+    "no_body": []
+  },
+  "compassionate": {
+    "body": [],
+    "no_body": []
+  },
+  "confident": {
+    "body": [],
+    "no_body": []
+  },
+  "daring": {
+    "body": [],
+    "no_body": []
+  },
+  "empathetic": {
+    "body": [],
+    "no_body": []
+  },
+  "faithful": {
+    "body": [],
+    "no_body": []
+  },
+  "fierce": {
+    "body": [],
+    "no_body": []
+  },
+  "insecure": {
+    "body": [],
+    "no_body": []
+  },
+  "lonesome": {
+    "body": [],
+    "no_body": []
+  },
+  "loving": {
+    "body": [],
+    "no_body": []
+  },
+  "loyal": {
+    "body": [],
+    "no_body": []
+  },
+  "nervous": {
+    "body": [],
+    "no_body": []
+  },
+  "patient": {
+    "body": [],
+    "no_body": []
+  },
+  "playful": {
+    "body": [],
+    "no_body": []
+  },
+  "responsible": {
+    "body": [],
+    "no_body": []
+  },
+  "righteous": {
+    "body": [],
+    "no_body": []
+  },
+  "shameless": {
+    "body": [],
+    "no_body": []
+  },
+  "sneaky": {
+    "body": [],
+    "no_body": []
+  },
+  "strange": {
+    "body": [],
+    "no_body": []
+  },
+  "strict": {
+    "body": [],
+    "no_body": []
+  },
+  "thoughtful": {
+    "body": [],
+    "no_body": []
+  },
+  "troublesome": {
+    "body": [],
+    "no_body": []
+  },
+  "vengeful": {
+    "body": [],
+    "no_body": []
+  },
+  "wise": {
+    "body": [],
+    "no_body": []
+  },
+  "attention-seeker": {
+    "body": [],
+    "no_body": []
+  },
+  "bossy": {
+    "body": [],
+    "no_body": []
+  },
+  "bouncy": {
+    "body": [],
+    "no_body": []
+  },
+  "bullying": {
+    "body": [],
+    "no_body": []
+  },
+  "charming": {
+    "body": [],
+    "no_body": []
+  },
+  "daydreamer": {
+    "body": [],
+    "no_body": []
+  },
+  "impulsive": {
+    "body": [],
+    "no_body": []
+  },
+  "inquisitive": {
+    "body": [],
+    "no_body": []
+  },
+  "noisy": {
+    "body": [],
+    "no_body": []
+  },
+  "polite": {
+    "body": [],
+    "no_body": []
+  },
+  "quiet": {
+    "body": [],
+    "no_body": []
+  },
+  "sweet": {
+    "body": [],
+    "no_body": []
+  }
+}

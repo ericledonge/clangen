@@ -1,0 +1,170 @@
+[
+  {
+    "event_id": "dst_new_cat_loner1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "Le désert is a deadly lieu pour a lone wanderer. n_c:0 readily accepts m_c's offer join c_n.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "loner"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "comfort",
+          "aimer"
+        ],
+        "amount": 5
+      }
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "dst_new_cat_loner2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c finds a wandering loner pendant que sur patrouille. Though c_n peut ne... pas be fond outsiders, non chat peut deny nouveau sang is difficile venir par et inevitably eu besoin. n_c:0 is allowed join le clan",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "chef",
+        "lieutenant",
+        "guérisseur",
+        "guerrier"
+      ]
+    },
+    "new_cat": [
+      [
+        "loner"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "dst_new_cat_loner3",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c finds a wandering loner pendant que sur patrouille. Nouveau sang is difficile venir par dans le désert, et n_c:0 is readily accepté into le clan",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "chef",
+        "lieutenant",
+        "guérisseur",
+        "guerrier"
+      ]
+    },
+    "new_cat": [
+      [
+        "loner"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "neutral",
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "dst_new_cat_abandoned_litter",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c finds un abandoned litter pendant que sur patrouille et rushes eux dos camp Such jeune chats were lucky have survived sous le chaud désert soleil",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "chef",
+        "lieutenant",
+        "guérisseur",
+        "guerrier"
+      ]
+    },
+    "new_cat": [
+      [
+        "age:has_kits",
+        "réunion",
+        "loner",
+        "can_birth"
+      ],
+      [
+        "new_name",
+        "parent:0",
+        "backstory:abandoned1",
+        "litter"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "neutral",
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  }
+]

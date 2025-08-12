@@ -1,0 +1,20 @@
+[
+  {
+    "id": "general_death_dark_forest_thoughts",
+    "thoughts": [
+      "Est startled trouver {PRONOUN/m_c/self} wading dans le muck un shadowed forêt",
+      "Regarde {PRONOUN/m_c/poss} sa propre veillée",
+      "Veut consoler un camarade de clan qui pleure sur {PRONOUN/m_c/object}"
+    ]
+  },
+  {
+    "id": "star_death_dark_forest",
+    "thoughts": [
+      "Est shocked trouver {PRONOUN/m_c/self} ici et ne... pas clan des Étoiles",
+      "Juste Ne peut pas believe {PRONOUN/m_c/subject} ended haut dans le Forêt Sombre. Was clan des Étoiles ne... pas regarde sur c_n?"
+    ],
+    "main_skill_constraint": [
+      "STAR,1"
+    ]
+  }
+]

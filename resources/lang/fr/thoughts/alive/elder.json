@@ -1,0 +1,1859 @@
+[
+  {
+    "id": "gen_elder",
+    "thoughts": [
+      "Est snoring dans {PRONOUN/m_c/poss} dormir",
+      "Est se sent rather chipper aujourd'hui",
+      "Est snoring loudly dans {PRONOUN/m_c/poss} dormir",
+      "Est assisting avec camp cleanup",
+      "Est enjoying le chaud soleil dans le camp clearing",
+      "Est se sent restless aujourd'hui",
+      "Pense propos going sur un petit jaunt outside camp"
+    ]
+  },
+  {
+    "id": "gen_senior_elder",
+    "thoughts": [
+      "Est complaining propos de {PRONOUN/m_c/poss} nest being trop rough",
+      "Est complaining propos de {PRONOUN/m_c/poss} aching joints",
+      "Est telling stories propos quand {PRONOUN/m_c/subject} {VERB/m_c/were/was} jeune",
+      "Est complaining propos thorns dans {PRONOUN/m_c/poss} nest",
+      "Pense comment trop beaucoup chats die jeune",
+      "Est complaining propos being froid",
+      "Est reconnaissant {PRONOUN/m_c/subject} {VERB/m_c/have/has} a vécu donc long",
+      "Est partage {PRONOUN/m_c/poss} sagesse",
+      "Est being pestered par fleas",
+      "Est predicting rainy weather based sur {PRONOUN/m_c/poss} aching bones",
+      "Espère {PRONOUN/m_c/poss} legacy va continuer sur après {PRONOUN/m_c/poss} mort",
+      "Est dans quite le mood aujourd'hui",
+      "Se sent trop stiff partir {PRONOUN/m_c/poss} nest aujourd'hui...",
+      "A été dormir un lot plus as tard",
+      "A été enjoying {PRONOUN/m_c/poss} ancien age",
+      "A obtenu a perdu outside camp pour un bit aujourd'hui",
+      "Doesn't aimer comment times ont changed depuis {PRONOUN/m_c/subject} {VERB/m_c/were/was} jeune",
+      "Est se sent rather cross aujourd'hui",
+      "Pense ce times ont changed pour le mieux depuis {PRONOUN/m_c/subject} {VERB/m_c/were/was} jeune",
+      "Est recalling quelque chose non autre chat remembers anymore",
+      "Est grumbling propos le weather",
+      "Se sent {PRONOUN/m_c/poss} bones creak as {PRONOUN/m_c/subject} {VERB/m_c/walk/walks}"
+    ],
+    "main_age_constraint": [
+      "senior"
+    ]
+  },
+  {
+    "id": "adventurous_elder",
+    "thoughts": [
+      "Souhaite {PRONOUN/m_c/subject} {VERB/m_c/were/was} jeune enough spend le whole jour exploring",
+      "Pense wistfully tous le adventures {PRONOUN/m_c/subject} a utilisé aller sur",
+      "Est se sent cooped haut dans camp"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "adventurous"
+    ]
+  },
+  {
+    "id": "adventurous_elder_to_apprentices",
+    "thoughts": [
+      "Tells un groupe awe-struck apprentis tous le exciting adventures {PRONOUN/m_c/subject} avait outside clan territoire",
+      "Reminds un apprenti ce là Est donc donc beaucoup plus que vie dans le frontières",
+      "Informs un apprenti tous le meilleur landmarks outside c_n territoire"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "adventurous"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ]
+  },
+  {
+    "id": "ambitious_elder",
+    "thoughts": [
+      "Wonders si anciens peut encore devenir chef",
+      "Pense anciens devrait be allowed patrouille",
+      "Se sent content avec having reached such un highly-respected role"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "ambitious"
+    ]
+  },
+  {
+    "id": "ambitious_elder_to_leader",
+    "thoughts": [
+      "Est eager donner advice le chef"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "ambitious"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ]
+  },
+  {
+    "id": "arrogant_elder",
+    "thoughts": [
+      "Yells anychat dans earshot apporter {PRONOUN/m_c/object} bon moss",
+      "Est telling stories - seulement propos de {PRONOUN/m_c/self}, course"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "arrogant"
+    ]
+  },
+  {
+    "id": "arrogant_elder_to_younger_cats",
+    "thoughts": [
+      "Est bossing le younger chats autour"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "arrogant"
+    ],
+    "random_age_constraint": [
+      "kitten",
+      "adolescent",
+      "jeune adult"
+    ]
+  },
+  {
+    "id": "arrogant_elder_to_leader",
+    "thoughts": [
+      "Gives unsolicited advice le chef"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "arrogant"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ]
+  },
+  {
+    "id": "bloodthirsty_elder",
+    "thoughts": [
+      "Hates comment powerless {PRONOUN/m_c/subject} {VERB/m_c/feel/estime} as un ancien",
+      "Manque going sur frontière patrouille",
+      "Insists ce anciens peut combat dans combats"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "bloodthirsty"
+    ]
+  },
+  {
+    "id": "bloodthirsty_elder_to_apprentice",
+    "thoughts": [
+      "Snarls un apprenti quand ils apporter thorns dans le den",
+      "Snaps un apprenti hurry haut avec cleaning l'ancien's den",
+      "Lectures un apprenti sur ne... pas holding en arrière dans combat"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "bloodthirsty"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ]
+  },
+  {
+    "id": "bold_elder",
+    "thoughts": [
+      "Boldly gives {PRONOUN/m_c/poss} advice un clan réunion",
+      "Insists sur going le suivant Cueillette",
+      "Declares ce {PRONOUN/m_c/subject} va combat alongside le guerriers dans combat"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "bold"
+    ]
+  },
+  {
+    "id": "calm_elder",
+    "thoughts": [
+      "Est enjoying le peaceful vie un ancien",
+      "Est un soothing presence dans le clan"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "calm"
+    ]
+  },
+  {
+    "id": "careful_elder",
+    "thoughts": [
+      "Reminds un patrouille ne... pas be reckless",
+      "Checks l'ancien's den Est en sécurité pour le fifth temps aujourd'hui"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "prudent"
+    ]
+  },
+  {
+    "id": "careful_elder_to_apprentice",
+    "thoughts": [
+      "Demande un apprenti triple-vérification there's non thorns dans {PRONOUN/m_c/poss} bedding",
+      "Est telling cautionary tales apprentis"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "prudent"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ]
+  },
+  {
+    "id": "charismatic_elder",
+    "thoughts": [
+      "Has everychat engaged dans un extravagant histoire",
+      "Hasn't a perdu n'importe de {PRONOUN/m_c/poss} charm"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "charismatic"
+    ]
+  },
+  {
+    "id": "childish_elder",
+    "thoughts": [
+      "Whines propos de {PRONOUN/m_c/poss} nest being trop rough",
+      "Est heureux {PRONOUN/m_c/subject} {VERB/m_c/don't/doesn't} ont patrouille anymore",
+      "Bats un balle mousse autour l'ancien's den"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "childish"
+    ]
+  },
+  {
+    "id": "cold_elder",
+    "thoughts": [
+      "Hates comment beaucoup {PRONOUN/m_c/subject} {VERB/m_c/have/has} rely sur others",
+      "Flatly refuses dire un histoire quand un camarade de clan Demande"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "froid"
+    ]
+  },
+  {
+    "id": "compassionate_elder",
+    "thoughts": [
+      "Insists le guerriers manger avant {PRONOUN/m_c/object}",
+      "Propose advice chats qui avoir besoin il"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "compatissant"
+    ]
+  },
+  {
+    "id": "compassionate_elder_to_apprentice",
+    "thoughts": [
+      "Helps un apprenti propre en en dehors l'ancien's den"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "compatissant"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ]
+  },
+  {
+    "id": "competitive_elder",
+    "thoughts": [
+      "Défie un camarade de clan un game balle mousse",
+      "Manque le 'friendly' chasse competitions {PRONOUN/m_c/subject} a utilisé compete dans",
+      "Est coming haut avec nouveau competitions pour anciens"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "competitive"
+    ]
+  },
+  {
+    "id": "confident_elder",
+    "thoughts": [
+      "Est fier tous {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} achieved",
+      "Propose advice à {PRONOUN/m_c/poss} camarades de clan",
+      "Brags propos tous {PRONOUN/m_c/poss} past achievements",
+      "Tells <i>another</i> histoire propos de {PRONOUN/m_c/self}"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "confident"
+    ]
+  },
+  {
+    "id": "cunning_elder",
+    "thoughts": [
+      "Persuades un camarade de clan apporter {PRONOUN/m_c/object} gibier bon, though {PRONOUN/m_c/subject} pourrait ont a obtenu il {PRONOUN/m_c/self}",
+      "Toujours ends haut avec le nicest piece gibier, sans anychat realising"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "cunning"
+    ]
+  },
+  {
+    "id": "cunning_elder_to_apprentices",
+    "thoughts": [
+      "Convinces un apprenti ce ils obtenir given un easier guerrier assessment si ils help l'anciens",
+      "Persuades un apprenti propre en en dehors l'ancien's den"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "cunning"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ]
+  },
+  {
+    "id": "daring_elder",
+    "thoughts": [
+      "Est stubbornly refusing le guérisseur's herbes médicinales, claiming {PRONOUN/m_c/subject} {VERB/m_c/don't/doesn't} avoir besoin eux",
+      "Est telling exciting tales de {PRONOUN/m_c/poss} youth",
+      "Insists {PRONOUN/m_c/subject} peut race juste as well as le guerriers"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "daring"
+    ]
+  },
+  {
+    "id": "faithful_elder",
+    "thoughts": [
+      "Est glad {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} served c_n pour donc long",
+      "Est fier ont stuck par {PRONOUN/m_c/poss} own beliefs tous {PRONOUN/m_c/poss} vie",
+      "Reminds {PRONOUN/m_c/poss} camarades de clan follow leur hearts"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "faithful"
+    ]
+  },
+  {
+    "id": "fierce_elder",
+    "thoughts": [
+      "Pense {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} encore jeune enough prendre un renard",
+      "Pense {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} encore jeune enough prendre un dog",
+      "Est telling stories epic combats",
+      "Manque going sur frontière patrouille",
+      "Souhaite anciens pourrait combat dans combats"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "fierce"
+    ]
+  },
+  {
+    "id": "flamboyant_elder",
+    "thoughts": [
+      "Est telling extravagant tales de {PRONOUN/m_c/poss} adventures",
+      "Decorates l'ancien's den avec le le plus colorful fleurs"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "flamboyant"
+    ]
+  },
+  {
+    "id": "rebellious_elder",
+    "thoughts": [
+      "Pense ce le clan a utilisé be courir mieux et isn't afraid say il",
+      "Est telling stories ce portray chefship dans a... moins que flattering light",
+      "Takes plein advantage de {PRONOUN/m_c/poss} status as ancien"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "rebellious"
+    ]
+  },
+  {
+    "id": "rebellious_elder_to_apprentice",
+    "thoughts": [
+      "Reminds r_c ce chefs aren't toujours correct",
+      "Advises r_c toujours faire quoi <i>{PRONOUN/r_c/subject}</i> {VERB/r_c/think/thinks} Est correct"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "rebellious"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ]
+  },
+  {
+    "id": "rebellious_elder_to_leader",
+    "thoughts": [
+      "Est donner even plus unsolicited advice le chef",
+      "Est <i>always</i> autour offer quelques advice r_c"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "rebellious"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ]
+  },
+  {
+    "id": "gloomy_elder",
+    "thoughts": [
+      "Wonders si {PRONOUN/m_c/subject} pourrait ont achieved plus",
+      "Finds il harder et harder obtenir en en dehors de {PRONOUN/m_c/poss} nest",
+      "Se sent surprisingly peaceful dans l'ancien's den"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "gloomy"
+    ]
+  },
+  {
+    "id": "grumpy_elder",
+    "thoughts": [
+      "Snarls quand un chat suggests {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} trop ancien faire quelque chose",
+      "Hisses ce {PRONOUN/m_c/poss} nest un thorns dans il",
+      "Refuses dire un histoire quand a demandé",
+      "Grouchily agrees dire un histoire juste ce once"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "grumpy"
+    ]
+  },
+  {
+    "id": "insecure_elder",
+    "thoughts": [
+      "Doesn't penser {PRONOUN/m_c/subject} achieved tous {PRONOUN/m_c/subject} devrait have...",
+      "Wonders si c_n thinks {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} un waste space maintenant"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "insecure"
+    ]
+  },
+  {
+    "id": "insecure_elder_to_apprentices",
+    "thoughts": [
+      "Espère l'apprentis don't trouver {PRONOUN/m_c/object} trop boring",
+      "Se sent coupable regarde un apprenti propre {PRONOUN/m_c/poss} bedding"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "insecure"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ]
+  },
+  {
+    "id": "lonesome_elder",
+    "thoughts": [
+      "Goes sur yet autre walk, seul, juste outside camp",
+      "Sits seul dans l'ancien's den",
+      "Est surpris quand autre chat Demande {PRONOUN/m_c/object} pour un histoire",
+      "Est se sent trapped inside camp"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "lonesome"
+    ]
+  },
+  {
+    "id": "loving_elder",
+    "thoughts": [
+      "Insists autre chats manger avant {PRONOUN/m_c/object}",
+      "Smiles as {PRONOUN/m_c/subject} {VERB/m_c/reminisce/reminisces} propos le past"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "aimer"
+    ]
+  },
+  {
+    "id": "loving_elder_to_apprentice",
+    "thoughts": [
+      "Purrs de façon rassurante as un apprenti whines propos leur jour"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "aimer"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ]
+  },
+  {
+    "id": "loyal_elder",
+    "thoughts": [
+      "Est fier be un c_n ancien",
+      "Sait {PRONOUN/m_c/subject} {VERB/m_c/have/has} served c_n well",
+      "Se sent deep fierté dans {PRONOUN/m_c/poss} status dans le clan"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "loyal"
+    ]
+  },
+  {
+    "id": "loyal_elder_to_younger_cats",
+    "thoughts": [
+      "Est lecturing younger chats sur le Code du Guerrier",
+      "Est lecturing younger chats sur le importance loyauté le clan"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "loyal"
+    ],
+    "random_age_constraint": [
+      "kitten",
+      "adolescent",
+      "jeune adult"
+    ]
+  },
+  {
+    "id": "nervous_elder",
+    "thoughts": [
+      "Worries ce {PRONOUN/m_c/subject} voudrait be defenseless dans combat",
+      "Frets ce un renard pourrait break dans l'ancien's den"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "nervous"
+    ]
+  },
+  {
+    "id": "oblivious_elder",
+    "thoughts": [
+      "Tells un long <i>long</i> histoire ce non chat Est intéressé dans",
+      "Doesn't sembler remarque autre chat roll leur eyes as {PRONOUN/m_c/subject} {VERB/m_c/complain/complains} propos de {PRONOUN/m_c/poss} aching joints. Encore"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "oblivious"
+    ]
+  },
+  {
+    "id": "playful_elder",
+    "thoughts": [
+      "Cheers everychat haut avec un funny histoire",
+      "Est toujours un cheerful presence autour camp"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "playful"
+    ]
+  },
+  {
+    "id": "playful_elder_to_kits",
+    "thoughts": [
+      "Bats un balle mousse autour pour chatons chase",
+      "Entertains chatons avec funny stories"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "playful"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ]
+  },
+  {
+    "id": "responsible_elder",
+    "thoughts": [
+      "fait sûr donner bon advice chats qui avoir besoin il",
+      "Volunteers guard camp even though {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} un ancien"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "responsable"
+    ]
+  },
+  {
+    "id": "responsible_elder_to_younger_cats",
+    "thoughts": [
+      "Lectures younger chats sur le importance responsabilité",
+      "Reminds younger chats prendre responsabilité pour leur actions"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "responsable"
+    ],
+    "random_age_constraint": [
+      "kitten",
+      "adolescent",
+      "jeune adult"
+    ]
+  },
+  {
+    "id": "righteous_elder",
+    "thoughts": [
+      "Gives unsolicited advice cause de {PRONOUN/m_c/poss} sa propre morale",
+      "Advises {PRONOUN/m_c/poss} camarades de clan stick quoi ils believe Est correct"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "righteous"
+    ]
+  },
+  {
+    "id": "shameless_elder",
+    "thoughts": [
+      "Takes le meilleur piece gibier le gibier bon pile",
+      "Est prendre plein advantage de {PRONOUN/m_c/poss} status as un ancien",
+      "Spends tous jour dans {PRONOUN/m_c/poss} nest"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "shameless"
+    ]
+  },
+  {
+    "id": "sincere_elder",
+    "thoughts": [
+      "Pense difficile propos comment meilleur advise chaque chat",
+      "Gives r_c {PRONOUN/m_c/poss} honest advice",
+      "Propose stories de {PRONOUN/m_c/poss} past failures reassure un camarade de clan"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "sincere"
+    ]
+  },
+  {
+    "id": "sincere_elder_to_medicine_cat",
+    "thoughts": [
+      "Est reconnaissant tous le guérisseur fait pour aider {PRONOUN/m_c/object}, et fait sûr ils savoir il"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "sincere"
+    ],
+    "random_status_constraint": [
+      "médecine chat"
+    ]
+  },
+  {
+    "id": "sneaky_elder",
+    "thoughts": [
+      "Toujours seems trouver en en dehors chaque chat's secret",
+      "Finds <i>another</i> secret exit près l'ancien's den",
+      "Jamais seems be dans l'ancien's den..."
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "sneaky"
+    ]
+  },
+  {
+    "id": "strange_elder",
+    "thoughts": [
+      "Tells stories... mais non chat peut quite dire si they're true",
+      "Insists sur seulement having moss un certain arbre"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "strange"
+    ]
+  },
+  {
+    "id": "strict_elder",
+    "thoughts": [
+      "Gives le sternest lectures n'importe c_n chat!",
+      "Isn't afraid berate rule-breakers",
+      "Est sûr {PRONOUN/m_c/subject} didn't break le rules ce beaucoup quand <i>{PRONOUN/m_c/subject}</i> était younger"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "strict"
+    ]
+  },
+  {
+    "id": "thoughtful_elder",
+    "thoughts": [
+      "Pense pour un long temps propos comment meilleur offer advice",
+      "Spends le soir planning en en dehors un histoire",
+      "A pris le temps propre en en dehors {PRONOUN/m_c/poss} own bedding aujourd'hui, donc autre chats don't ont à"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "thoughtful"
+    ]
+  },
+  {
+    "id": "thoughtful_elder_to_leader",
+    "thoughts": [
+      "Est planning comment meilleur present un issue le chef"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "thoughtful"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ]
+  },
+  {
+    "id": "troublesome_elder",
+    "thoughts": [
+      "Keeps moving le nests dans le guerriers den pendant que they're en en dehors patrouilleling... juste annoy everyone",
+      "Est finding ancien vie <i>sooooo</i> boring"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "troublesome"
+    ]
+  },
+  {
+    "id": "vengeful_elder",
+    "thoughts": [
+      "Wonders si {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} le seulement chat qui remembers un past wrongdoing",
+      "Est encore glaring un certain chat après ils a apporté {PRONOUN/m_c/object} bedding avec thorns dans il"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "vengeful"
+    ]
+  },
+  {
+    "id": "wise_elder",
+    "thoughts": [
+      "Est being a demandé pour advice pour le fifth temps aujourd'hui",
+      "Est plus que heureux grant advice chats qui demander pour il",
+      "Pense en arrière un temps non autre chat remembers pendant que solving un problème"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "wise"
+    ]
+  },
+  {
+    "id": "teacher_elder",
+    "thoughts": [
+      "Est heureux {PRONOUN/m_c/subject} peut pass sur {PRONOUN/m_c/poss} connaissance dans un nouveau façon"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_skill_constraint": [
+      "TEACHER,1"
+    ]
+  },
+  {
+    "id": "story_elder",
+    "thoughts": [
+      "Tells le meilleur stories",
+      "Has plenty libre temps craft nouveau tales",
+      "Est enjoying {PRONOUN/m_c/poss} nouveau role de clan storyteller"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_skill_constraint": [
+      "récit,1"
+    ]
+  },
+  {
+    "id": "lore_elder",
+    "thoughts": [
+      "Est passing sur stories ancien le suivant generation",
+      "Seems savoir tout propos c_n's history!"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_skill_constraint": [
+      "tradition,1"
+    ]
+  },
+  {
+    "id": "camp_elder",
+    "thoughts": [
+      "Encore apprécie helping en en dehors autour camp",
+      "Est enseignement {PRONOUN/m_c/poss} camarades de clan le art building un waterproof den!",
+      "Helps le guerriers reinforce le camp walls"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_skill_constraint": [
+      "CAMP,1"
+    ]
+  },
+  {
+    "id": "camp_elder_to_apprentice",
+    "thoughts": [
+      "Teaches un apprenti comment build le comfiest nests",
+      "Regarde un apprenti essayer et construct {PRONOUN/m_c/poss} nest, knowing {PRONOUN/m_c/subject} pourrait faire un loin mieux travail"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_skill_constraint": [
+      "CAMP,1"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ]
+  },
+  {
+    "id": "kitsitter_elder",
+    "thoughts": [
+      "Spends le jour collecting trinkets autour camp pour chatons pour jouer avec",
+      "Helps reinforce le nursery"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_skill_constraint": [
+      "KIT,1"
+    ]
+  },
+  {
+    "id": "kitsitter_elder_to_kits",
+    "thoughts": [
+      "Propose watch sur le chatons toute la journée",
+      "Comes haut avec nouveau games pour le chatons pour jouer",
+      "Keeps tous le chatons entertained avec exciting stories"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_skill_constraint": [
+      "KIT,1"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ]
+  },
+  {
+    "id": "scared_elder_mean_leader",
+    "thoughts": [
+      "Est effrayé ce r_c pourrait exile tous l'anciens",
+      "Panics après hearing r_c suggest exiling tous l'anciens"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "nervous",
+      "insecure"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ],
+    "random_trait_constraint": [
+      "bloodthirsty",
+      "froid"
+    ]
+  },
+  {
+    "id": "brave_elder_mean_leader",
+    "thoughts": [
+      "Confronts r_c après {PRONOUN/r_c/subject} {VERB/r_c/suggest/suggests} exiling tous l'anciens",
+      "Est furious après hearing r_c suggest exiling tous l'anciens"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "main_trait_constraint": [
+      "bold",
+      "confident",
+      "daring",
+      "fierce",
+      "righteous"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ],
+    "random_trait_constraint": [
+      "bloodthirsty",
+      "froid"
+    ]
+  },
+  {
+    "id": "elder_to_alive_younger_cats",
+    "thoughts": [
+      "Est donner advice le younger chats",
+      "Est telling scary stories le younger chats",
+      "Est partage sagesse avec le younger chats ce Est... moins que helpful",
+      "Est recounting daring expeditions pour le younger chats",
+      "Est telling un rather tall tale n'importe chat qui va listen"
+    ],
+    "main_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "random_age_constraint": [
+      "kitten",
+      "adolescent",
+      "jeune adult"
+    ]
+  },
+  {
+    "id": "elder_to_alive_apprentice",
+    "thoughts": [
+      "Est requesting un apprenti's help avec {PRONOUN/m_c/poss} ticks",
+      "Est asking apprentis pour aider vérification {PRONOUN/m_c/object} pour ticks"
+    ],
+    "main_age_constraint": [
+      "senior"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ]
+  },
+  {
+    "id": "elder_alive_leader",
+    "thoughts": [
+      "Est donner le clan chef attitude"
+    ],
+    "main_age_constraint": [
+      "senior"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ]
+  },
+  {
+    "id": "elder_gen_to_dead_gen",
+    "thoughts": [
+      "Est telling stories propos r_c",
+      "Souhaite ce r_c étaient encore vivant",
+      "A trouvé un trinket ce a utilisé belong r_c",
+      "Est forgetting qui r_c was",
+      "Est pense fondly r_c",
+      "Parfois Se sent aimer r_c Est encore correct là suivant à {PRONOUN/m_c/object}"
+    ],
+    "random_living_status": [
+      "starclan"
+    ]
+  },
+  {
+    "id": "elder_alive_to_dead_mate",
+    "thoughts": [
+      "Wonders quand {PRONOUN/m_c/subject}'ll join r_c dans clan des Étoiles",
+      "Almost Ne peut pas believe ce r_c était le premier aller",
+      "Avait un rêve propos r_c la nuit dernière",
+      "Purrs softly pendant que pense propos r_c",
+      "Longs partager tongues avec r_c once plus"
+    ],
+    "main_age_constraint": [
+      "senior"
+    ],
+    "random_living_status": [
+      "starclan"
+    ],
+    "relationship_constraint": [
+      "mates"
+    ]
+  },
+  {
+    "id": "elder_to_newborn",
+    "thoughts": [
+      "Pense tous le stories {PRONOUN/m_c/subject} va partager avec r_c",
+      "Espère vivre voir r_c a fait un guerrier",
+      "Se sent content knowing c_n's legacy va continuer travers r_c",
+      "Se sent sentimental le arrival un nouveau litter"
+    ],
+    "main_age_constraint": [
+      "senior"
+    ],
+    "random_age_constraint": [
+      "newborn"
+    ]
+  },
+  {
+    "id": "gen_retired_disabled_thoughts",
+    "thoughts": [
+      "Veut everyone stop pitying {PRONOUN/m_c/object}, {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} fine!",
+      "Est glad {PRONOUN/m_c/subject} retired",
+      "Sait {PRONOUN/m_c/subject} {VERB/m_c/are/is} helping le clan plus maintenant",
+      "Se sent aimer {PRONOUN/m_c/subject} {VERB/m_c/are/is} manque en en dehors sur adventures",
+      "Se sent seul dans {PRONOUN/m_c/poss} struggles",
+      "Est becoming plus confident dans {PRONOUN/m_c/poss} position dans le clan",
+      "Est enjoying {PRONOUN/m_c/poss} retirement sous le soleil"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "n'importe"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ]
+  },
+  {
+    "id": "gen_retired_disabled_to_med_thoughts",
+    "thoughts": [
+      "Wonders si le guérisseur needs n'importe help aujourd'hui",
+      "Propose pour aider r_c sort herbes médicinales",
+      "Wonders si {PRONOUN/m_c/subject} could've been un guérisseur avec r_c instead retiring",
+      "A apporté r_c quelques gibier bon"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "n'importe"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "médecine chat"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "gen_retired_disabled_to_kit_thoughts",
+    "thoughts": [
+      "Plays avec le chatons comme un form exercise",
+      "Propose watch le chatons",
+      "Est busy telling r_c un histoire",
+      "Sait exactly comment keep le chatons busy"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "n'importe"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "paralyzed_gen_retired_to_alive_med",
+    "thoughts": [
+      "Est doing exercises avec le instructions r_c",
+      "Chats avec r_c pendant que doing {PRONOUN/m_c/poss} exercises"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "paralyzed"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "médecine chat apprenti",
+      "médecine chat"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "paralyzed_gen_retired_shameless",
+    "thoughts": [
+      "fait haut un excuse donc {PRONOUN/m_c/subject} {VERB/m_c/don't/doesn't} ont exercise aujourd'hui"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "paralyzed"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "main_trait_constraint": [
+      "shameless"
+    ]
+  },
+  {
+    "id": "paralyzed_gen_retired_insecure",
+    "thoughts": [
+      "Practices {PRONOUN/m_c/poss} exercises dans secret cause embarrassment"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "paralyzed"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "main_trait_constraint": [
+      "insecure"
+    ]
+  },
+  {
+    "id": "paralyzed_adolescent_retired_to_alive_gen",
+    "thoughts": [
+      "Wonders si anciens sentir le même façon propos aching joints",
+      "Sneaks en en dehors camp pour quelques seul temps",
+      "Est being snappy propos de {PRONOUN/m_c/poss} exercises",
+      "Enjoyed un walk autour le camp avec r_c!",
+      "Est le reigning balle mousse champion, et everyone Sait il"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "paralyzed"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "main_age_constraint": [
+      "adolescent"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "paralyzed_adolescent_retired_to_alive_adult",
+    "thoughts": [
+      "Helps le adults autour camp avec un grand smile sur {PRONOUN/m_c/poss} visage"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "paralyzed"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "main_age_constraint": [
+      "adolescent"
+    ],
+    "random_age_constraint": [
+      "jeune adult",
+      "adult",
+      "senior adult",
+      "senior"
+    ]
+  },
+  {
+    "id": "paralyzed_adolescent_retired_to_alive_med",
+    "thoughts": [
+      "Est bored par r_c's concerns propos de {PRONOUN/m_c/poss} lungs"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "paralyzed"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "main_age_constraint": [
+      "adolescent"
+    ],
+    "random_status_constraint": [
+      "médecine chat apprenti",
+      "médecine chat"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "blind_gen_retired_to_alive_notkit",
+    "thoughts": [
+      "Explored le territoire avec r_c aujourd'hui"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "blind"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_age_constraint": [
+      "adolescent",
+      "jeune adult",
+      "adult",
+      "senior adult",
+      "senior"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "blind_adolescent_retired_to_alive_apprentice",
+    "thoughts": [
+      "Sadly listens as l'apprentis partager stories leur feats",
+      "Joins dans as l'apprentis partager stories leur feats",
+      "Demande r_c describe quoi {PRONOUN/r_c/subject} a vu sur patrouille aujourd'hui"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "blind"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "main_age_constraint": [
+      "adolescent"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "médecine chat apprenti",
+      "mediator apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "blind_adolescent_retired_to_alive_med",
+    "thoughts": [
+      "Écoute as r_c tells {PRONOUN/m_c/object} quoi herbes médicinales smell pour"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "blind"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "main_age_constraint": [
+      "adolescent"
+    ],
+    "random_status_constraint": [
+      "médecine chat apprenti",
+      "médecine chat"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "one_bad_eye_adolescent_retired_to_alive_gen",
+    "thoughts": [
+      "Brags le clan ce {PRONOUN/m_c/subject} would've been le meilleur chef"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "one mauvais œil"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "main_age_constraint": [
+      "adolescent"
+    ]
+  },
+  {
+    "id": "wasting_disease_gen_retired_to_alive_med",
+    "thoughts": [
+      "Thanks r_c pour {PRONOUN/r_c/poss} patience",
+      "Se sent confined le guérisseur den"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "wasting maladie"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "médecine chat apprenti",
+      "médecine chat"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "wasting_disease_adolescent_retired_to_alive_adult",
+    "thoughts": [
+      "Souhaite le older chats voudrait stop en essayant de obtenir {PRONOUN/m_c/object} pour manger plus"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "wasting maladie"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "main_age_constraint": [
+      "adolescent"
+    ],
+    "random_age_constraint": [
+      "jeune adult",
+      "adult",
+      "senior adult",
+      "senior"
+    ]
+  },
+  {
+    "id": "wasting_disease_adolescent_retired_to_alive_apprentice",
+    "thoughts": [
+      "Enviously watches l'apprentis talk propos entraînement"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "wasting maladie"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "main_age_constraint": [
+      "adolescent"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "médecine chat apprenti",
+      "mediator apprenti"
+    ]
+  },
+  {
+    "id": "deaf_gen_retired_to_alive_gen",
+    "thoughts": [
+      "Idly Se sent le thumps de {PRONOUN/m_c/poss} camarades de clan pawsteps sur le sol",
+      "Has learned sentir vibrations travers le sol",
+      "Est enseignement r_c queue signals",
+      "Essaie read r_c's posture",
+      "Demande r_c describe quoi {PRONOUN/r_c/subject} peut entendre",
+      "Souhaite {PRONOUN/m_c/subject} pourrait entendre r_c's voice"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "deaf"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "n'importe"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "deaf_adolescent_retired_to_alive_apprentice",
+    "thoughts": [
+      "Enviously watches l'apprentis talk propos entraînement"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "deaf"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "main_age_constraint": [
+      "adolescent"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "médecine chat apprenti",
+      "mediator apprenti"
+    ]
+  },
+  {
+    "id": "missing_leg/tail_gen_retired_to_alive_gen",
+    "thoughts": [
+      "Est entraînement {PRONOUN/m_c/poss} balance avec r_c",
+      "Est heading le guérisseur den parce que {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} starting sentir phantom douleur"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "a perdu a leg",
+        "a perdu leur tail",
+        "né sans a leg",
+        "né sans a tail"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "n'importe"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "lost_leg/tail_gen_retired_to_alive_kit",
+    "thoughts": [
+      "Tells le histoire comment {PRONOUN/m_c/subject} a perdu {PRONOUN/m_c/poss} limb un intéressé groupe chatons",
+      "Est playing le long de as r_c tells le legend comment {PRONOUN/m_c/subject} a perdu {PRONOUN/m_c/poss} limb"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "a perdu a leg",
+        "a perdu leur tail",
+        "né sans a leg",
+        "né sans a tail"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "lost_leg/tail_gen_retired_to_alive_app",
+    "thoughts": [
+      "Explains quoi 'phantom douleur Est un curieux apprenti"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "a perdu a leg",
+        "a perdu leur tail"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ]
+  },
+  {
+    "id": "missing_leg_gen_retired_to_alive_gen",
+    "thoughts": [
+      "Ironically giggles après hearing r_c's dramatic response stubbing {PRONOUN/r_c/poss} patte",
+      "Est excité non longer ont step sur sharp pierres",
+      "Manages faire un once-difficult jump avec ease",
+      "Boasts propos being le champion balancing sur one leg"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "a perdu a leg",
+        "né sans a leg"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "n'importe"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "born_without_leg_gen_retired_to_alive_born_without_leg_kit",
+    "thoughts": [
+      "Est helping r_c prendre {PRONOUN/r_c/poss} premier steps sans un leg"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "né sans a leg"
+      ],
+      "r_c": [
+        "né sans a leg"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "missing_leg_gen_retired_to_alive_born_without_leg_newborn",
+    "thoughts": [
+      "Notices ce r_c Est manque un leg, juste aimer {PRONOUN/m_c/object}"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "né sans a leg",
+        "a perdu a leg"
+      ],
+      "r_c": [
+        "né sans a leg"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "newborn"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "missing_tail_gen_retired_to_alive_gen",
+    "thoughts": [
+      "Est entraînement {PRONOUN/m_c/poss} balance avec r_c"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "a perdu leur tail",
+        "né sans a tail"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "n'importe"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "missing_tail_gen_retired_to_alive_kit",
+    "thoughts": [
+      "Est being grumped par un chaton parce que {PRONOUN/m_c/subject} {VERB/m_c/have/has} non queue chomp sur",
+      "Est being a demandé comment {PRONOUN/m_c/subject} peut balance par un chaton"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "a perdu leur tail",
+        "né sans a tail"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ]
+  },
+  {
+    "id": "missing_tail_gen_retired_to_alive_missing_tail_kit",
+    "thoughts": [
+      "Bonds avec r_c propos eux les deux manque un queue",
+      "Est comforting r_c après un cruel joke était a fait propos de {PRONOUN/r_c/poss} queue"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "a perdu leur tail",
+        "né sans a tail"
+      ],
+      "r_c": [
+        "a perdu leur tail",
+        "né sans a tail"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "missing_tail_gen_retired_to_alive_missing_tail_app",
+    "thoughts": [
+      "Eagerly shows r_c le meilleur techniques keep upright",
+      "Est pawing r_c sur le tête après un cruel joke propos de {PRONOUN/m_c/poss} queue"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "a perdu leur tail",
+        "né sans a tail"
+      ],
+      "r_c": [
+        "a perdu leur tail",
+        "né sans a tail"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "lost_tail_gen_retired_to_alive_kit",
+    "thoughts": [
+      "Gently explains {PRONOUN/m_c/poss} scars r_c",
+      "Overdramatizes comment {PRONOUN/m_c/subject} a perdu {PRONOUN/m_c/poss} queue r_c",
+      "Est patiently answering curieux chatons' questions sur comment {PRONOUN/m_c/subject} a perdu {PRONOUN/m_c/poss} queue"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "a perdu leur tail"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "missing_tail_gen_retired_to_alive_app",
+    "thoughts": [
+      "Happily s'entraîners l'apprentis sur nouveau balancing techniques",
+      "Est showing l'apprentis comment obtenir dans le chasse crouch sans un queue"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "a perdu leur tail",
+        "né sans a tail"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ]
+  },
+  {
+    "id": "persistent_headaches_gen_retired_to_alive_gen",
+    "thoughts": [
+      "Est glad {PRONOUN/m_c/poss} tête hurts moins aujourd'hui",
+      "Essaie ne... pas worsen {PRONOUN/m_c/poss} headache"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "persistent headaches"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "n'importe"
+    ]
+  },
+  {
+    "id": "persistent_headaches_gen_retired_to_alive_med",
+    "thoughts": [
+      "Est bored r_c's nagging propos prendre {PRONOUN/m_c/poss} herbes médicinales"
+    ],
+    "perm_conditions": {
+      "m_c": [
+        "persistent headaches"
+      ]
+    },
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "médecine chat",
+      "médecine chat apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  }
+]

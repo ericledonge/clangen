@@ -1,0 +1,5109 @@
+[
+  {
+    "event_id": "dst_injury_bruises_kitten1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Pendant que batting a shiny skitter-pebble around m_c misjudged a bondir et smashed {PRONOUN/m_c/poss} tiny petit snout into il",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "trait": [
+        "unruly",
+        "impulsive",
+        "fearless"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_heat_anykitten2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-verte",
+      "Saison-des-nouvelles-feuilles",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "frequency": 2,
+    "event_text": "Naive le dangers le soleil m_c falls asleep pendant que sunbathing. Though {PRONOUN/m_c/subject} {VERB/m_c/are/is} retrieved promptly, le jeune are vulerable le désert heat.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "trait": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "hot_injury"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_bruises_kitten3",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c play-combattu a bit trop difficile et a obtenu a petit bruised haut panting dans excitement et dehydration.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "trait": [
+        "unruly",
+        "bouncy",
+        "bullying",
+        "impulsive",
+        "noisy",
+        "attention-seeker"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "dehydrated"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_scrapes_kitten1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "chatons are absolute thorn magnets. m_c complains loudly propos de {PRONOUN/m_c/poss} nouveau scrapes.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "trait": [
+        "unruly",
+        "impulsive",
+        "fearless",
+        "noisy",
+        "attention-seeker",
+        "skittish"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_scrapes_kitten2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Ne... pas chaque rocher wall is suited pour sliding bas et maintenant m_c is ne... pas seulement a petit scraped haut mais aussi <i>very</i> sale",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "trait": [
+        "impulsive",
+        "fearless",
+        "bouncy",
+        "bossy",
+        "unruly",
+        "attention-seeker"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_crackedpads_kitten3",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Ne... pas one faire a fuss ou mettre {PRONOUN/m_c/self} forward, m_c n'a pas voulu bother anyone. Mais {PRONOUN/m_c/poss} dry pads are starting obtenir painful as ils crack, et léchant eux is making il pire",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "trait": [
+        "silencieux",
+        "shy",
+        "daydreamer",
+        "skittish",
+        "self-conscious",
+        "polite"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cracked pads"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_sprain_anykitten1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Le dust pile is dans exactly le faux lieu et m_c skids au-dessus dans a pile flailing chaton limbs. Standing dos haut {PRONOUN/m_c/subject} {VERB/m_c/squawk/squawks} dans douleur",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sprain"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_cold_anykit1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "frequency": 2,
+    "event_text": "Le Saison-des-feuilles-nues rains are dangereux le unprepared et jeune m_c is trouvé, chilled et wet le bone, après getting perdu sur a minuit aventure",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cold_injury"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_hot_anykit1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "frequency": 2,
+    "event_text": "Saison-verte is a harsh saison pour kithood. m_c was outside pour juste a petit trop long et quand {PRONOUN/m_c/subject} {VERB/m_c/return/returns} le nursery, {PRONOUN/m_c/poss} petit corps is dangerously chaud.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "hot_injury"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_bruisessore_anymultiage1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "frequency": 4,
+    "event_text": "Avec le sol a fait slippery par le récents rains, eau n'est pas le seulement chose falling. m_c slips au-dessus et though {PRONOUN/m_c/poss} limp has mostly disappeared par le temps {PRONOUN/m_c/subject} {VERB/m_c/get/gets} à {PRONOUN/m_c/poss} nid, le smear boue mars {PRONOUN/m_c/poss} dignity.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises",
+          "sore"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_dehydrated_nonleafbare_anymultiage1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent",
+      "Saison-des-nouvelles-feuilles"
+    ],
+    "frequency": 3,
+    "event_text": "m_c pushes {PRONOUN/m_c/self} a petit trop difficile et ends haut dehydrated pour {PRONOUN/m_c/poss} troubles.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "dehydrated"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_dehydrated_greenleaf_anymultiage1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "frequency": 3,
+    "event_text": "Sunstroke traque c_n dans Saison-verte, lurking bondir sur anyone unwary ou unwise. Ce lune il strikes m_c.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "hot_injury"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_bruisessore_clankits1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan:chaton"
+    ],
+    "frequency": 4,
+    "event_text": "m_c n'est pas as jeune as {PRONOUN/m_c/subject} a utilisé be, et {PRONOUN/m_c/subject} {VERB/m_c/decline/declines} donner another blaireau ride, prêt nap éteint le heureux soreness ce comes avec being le chatons' favorite chew toy le moment",
+    "m_c": {
+      "age": [
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "chaton,1"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises",
+          "sore"
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "cats_to": [
+          "r_c"
+        ],
+        "cats_from": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "confiance",
+          "comfort"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_sore_camp_clankits1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan:chaton"
+    ],
+    "frequency": 4,
+    "event_text": "m_c holds a cheerful conversation avec r_c travers le wall comme {PRONOUN/m_c/subject} {VERB/m_c/weave/weaves} nouveau thorns into le nursery wall. It's ne... pas le le plus fun travail dans le monde toujours leaving m_c sore et fatigué le end le jour despite {PRONOUN/m_c/poss} compétence mais le company fait le temps pass easily.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "camp,1"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sore"
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "cats_to": [
+          "r_c"
+        ],
+        "cats_from": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "confiance",
+          "comfort"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_jointpain_anysenioradultsenior1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "frequency": 4,
+    "event_text": "m_c hopes le douleur dans {PRONOUN/m_c/poss} joints foretells le rains ce devrait be coming. Otherwise, ce is juste douleur pour non reason.",
+    "m_c": {
+      "age": [
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "joint douleur"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_jointpain_anysenioradultsenior_leafbare",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "frequency": 4,
+    "event_text": "Avec pluie a venir joint douleur pour m_c. Étoiles damn il ce is pourquoi chats were un(e) fait pour ensoleillé spots et clear skies. Ugh!",
+    "m_c": {
+      "age": [
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "joint douleur"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_jointpain_anysenioradultsenior2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c must've landed faux Après jump ou quelque chose - {PRONOUN/m_c/poss} bones are reminding {PRONOUN/m_c/object} de {PRONOUN/m_c/poss} age. Painfully.",
+    "m_c": {
+      "age": [
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "joint douleur"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_jointpain_anysenioradultsenior3",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c spreads {PRONOUN/m_c/poss} limbs en dehors dans le soleil letting le désert heat apporter relief à {PRONOUN/m_c/poss} vieux aching joints.",
+    "m_c": {
+      "age": [
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "joint douleur"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_jointpain_anymultiage1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Living dans le désert means heavy construction materials. m_c is parti aching Après jour hauling rochers around camp pour various purposes.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "camp,1"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "joint douleur"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_headache_anymultiage2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "frequency": 3,
+    "event_text": "Le Saison-verte soleil is beating bas overhead, searingly chaud et bright. m_c comes bas avec un awful headache après trop beaucoup temps spent outside.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "guerrier",
+        "apprenti"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "severe headache"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "dehydrated"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_seeinghorrors_anymultiage1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "Ce looks aimer being sunstruck, aimer m_c a stared le midi soleil trop long Mais m_c jamais un(e) fait ce Visions prophecy_list_sight/m_c are le dernier chose {PRONOUN/m_c/subject} {VERB/m_c/remember/remembers} seeing.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "OMEN,3",
+        "PROPHET,3",
+        "CLAIRVOYANT,3",
+        "DREAM,3"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "damaged eyes"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was cursed die prophétie.",
+        "lead_death": "est mort a prophétie"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_flame_anymultiage1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent",
+      "Saison-des-nouvelles-feuilles"
+    ],
+    "tags": [
+      "clan:chaton"
+    ],
+    "frequency": 1,
+    "event_text": "A piece stray Twoleg trash ignites dans le dry heat le soleil threatening le nursery. m_c leads le efforts rescue le chatons, et va happily trade {PRONOUN/m_c/poss} singed coat et le acrid smell burned fourrure pour le sécurité le jeune ones.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "burn"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "dehydrated"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sore"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort blessures taken pendant que défense le nursery feu.",
+        "lead_death": "est mort blessures taken pendant que défense le nursery feu"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_flame_anymultiage2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "tags": [
+      "clan:chaton"
+    ],
+    "frequency": 1,
+    "event_text": "A piece stray Twoleg trash ignites dans le dry heat le soleil threatening le nursery. m_c leads le efforts rescue le chatons, et va happily trade {PRONOUN/m_c/poss} singed coat et le acrid smell burned fourrure pour le sécurité le jeune ones.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "burn"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "dehydrated"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sore"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort blessures taken pendant que défense le nursery feu.",
+        "lead_death": "est mort blessures taken pendant que défense le nursery feu"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_agesunburn_anysenioradultsenior1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "frequency": 3,
+    "event_text": "Le dry saison entre le dernier rains et le beginning le suivant is toujours a vulnerable temps pour le elderly, mais m_c n'ont pas fait penser {PRONOUN/m_c/subject} {VERB/m_c/were/was} <i>that</i> vieux yet.",
+    "m_c": {
+      "age": [
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "dehydrated"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_agesunburn_anysenioradultsenior2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "frequency": 3,
+    "event_text": "m_c a été en essayant de keep {PRONOUN/m_c/poss} fluids haut mais staying en bonne santé dans le oppressive heat de Saison-verte was definitely easier dans {PRONOUN/m_c/poss} prime. Sunstroke is le result.",
+    "m_c": {
+      "age": [
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "hot_injury"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_agesunburn_anysenioradultsenior3",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-verte",
+      "Saison-des-feuilles-qui-tombent",
+      "Saison-des-nouvelles-feuilles"
+    ],
+    "tags": [
+      "clan:apprenti"
+    ],
+    "frequency": 3,
+    "event_text": "m_c thanks r_c pour le eau squeezing le precious liquid gently en dehors le soaked moss le apprenti has apporté. {PRONOUN/m_c/subject/CAP} {VERB/m_c/don't/doesn't} vouloir {PRONOUN/m_c/poss} dehydration obtenir n'importe pire",
+    "m_c": {
+      "age": [
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "n'importe"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "apprenti"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "dehydrated"
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "aimer"
+        ],
+        "amount": 10
+      },
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect",
+          "comfort"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_agesunburn_anysenioradultsenior4",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "frequency": 3,
+    "event_text": "Sur one le hottest days le année r_c spends tout {PRONOUN/r_c/poss} energy making sûr ce le older members c_n keep boire Seulement m_c gets touched par sunstroke, et it's seulement a mild case dehydration.",
+    "m_c": {
+      "age": [
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "r_c": {
+      "skill": [
+        "HEALER,2"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "dehydrated"
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "respect"
+        ],
+        "amount": 10
+      },
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "comfort"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_scorpionsting_anymultitraitmultiage2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c wakes tôt one matin et spots a scorpion crawling haut le dormir r_c's dos! {PRONOUN/m_c/subject/CAP} aidé r_c escape, mais a obtenu stung {PRONOUN/m_c/self} dans le process.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "guerrier"
+      ],
+      "trait": [
+        "calm",
+        "compatissant",
+        "aimer",
+        "prudent",
+        "sincere",
+        "bold",
+        "fierce",
+        "bloodthirsty",
+        "vengeful"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "guerrier"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "petit cut"
+        ],
+        "scar": [
+          "QUILLSIDE"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "poisoned"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred saving r_c a scorpion.",
+        "reg_death": "m_c est mort a scorpion's sting.",
+        "lead_death": "est mort a scorpion's sting"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect",
+          "confiance",
+          "comfort",
+          "aimer"
+        ],
+        "amount": 20
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_duststorm_anymultiagestatustrait1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c were attrapé par a duststorm pendant que éteint adventuring dans le far reaches c_n's territoire pour a dare. Ils both inhaled façon trop beaucoup sable pour comfort.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "trait": [
+        "adventurous",
+        "bold",
+        "daring",
+        "fierce",
+        "troublesome",
+        "competitive",
+        "flamboyant",
+        "playful",
+        "childish"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "trait": [
+        "adventurous",
+        "bold",
+        "daring",
+        "fierce",
+        "troublesome",
+        "competitive",
+        "flamboyant",
+        "playful",
+        "childish"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "eau dans leur lungs"
+        ]
+      },
+      {
+        "cats": [
+          "r_c"
+        ],
+        "injuries": [
+          "eau dans leur lungs"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort complications après inhaling dust a sandstorm.",
+        "lead_death": "est mort après inhaling dust a sandstorm"
+      },
+      {
+        "cats": [
+          "r_c"
+        ],
+        "reg_death": "m_c est mort complications après inhaling dust a sandstorm.",
+        "lead_death": "est mort après inhaling dust a sandstorm"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "comfort"
+        ],
+        "amount": 20
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_war_clawwound_anymultitraitmultistatus2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "A skirmish avec a o_c_n patrouille au-dessus a eau source hidden deep within a rocky refuge feuilles m_c nursing a grand slash across {PRONOUN/m_c/poss} side.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound"
+        ],
+        "scars": [
+          "SIDE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred dans a combat against o_c_n.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures Après bataille avec o_c_n.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures Après bataille avec o_c_n"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "dst_injury_war_catbite_anymultitraitmultistatus1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "A frontière skirmish avec o_c_n erupted near a shallow watering hole. m_c was parti limping Après vicious mordre.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "chat bite"
+        ],
+        "scars": [
+          "SIDE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred dans a combat against o_c_n.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures Après bataille avec o_c_n.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures Après bataille avec o_c_n"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "dst_injury_catbite_anyotherclanhostileany1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Le désert Clans are donc distant chaque other ce il takes real effort commencer a skirmish. Real effort m_c is apparently heureux provide, although {PRONOUN/m_c/poss} mordre blessures et torn haut pelt pourrait be son own lesson sur le sagesse de {PRONOUN/m_c/poss} choices.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "adult",
+        "jeune adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "trait": [
+        "troublesome",
+        "fierce",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "playful",
+        "ambitious",
+        "confident",
+        "adventurous",
+        "shameless",
+        "vengeful",
+        "arrogant",
+        "competitive",
+        "flamboyant",
+        "rebellious"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "chat bite"
+        ],
+        "scars": [
+          "LEGBITE"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn ear"
+        ],
+        "scars": [
+          "RIGHTEAR"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn pelt"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred starting a combat avec o_c_n.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après starting a bataille avec o_c_n.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures après starting a bataille avec o_c_n"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "dst_injury_clawwound_anyclankitsmultistatus1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [
+      "clan:chaton"
+    ],
+    "frequency": 4,
+    "event_text": "m_c is le seulement chat around quand o_c_n launches a surprise kitnapping attempt. {PRONOUN/m_c/subject/CAP} {VERB/m_c/block/blocks} le nursery entrance et {VERB/m_c/take/takes} a battering pour il mais {PRONOUN/m_c/subject} {VERB/m_c/hold/holds} le o_c_n chats éteint jusqu'à help arrives.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "ancien",
+        "médiateur apprenti",
+        "médiateur",
+        "guérisseur apprenti",
+        "guérisseur"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound"
+        ],
+        "scars": [
+          "HINDLEG"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sore"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "mangled tail"
+        ],
+        "scars": [
+          "TAILSCAR"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred défense le nursery against o_c_n.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures défense le nursery o_c_n.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures après défense le nursery o_c_n"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect"
+        ],
+        "amount": 15
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "dst_multi_injury_anysprain2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent",
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte"
+    ],
+    "frequency": 4,
+    "event_text": "m_c slips sur le dusty sol spraining {PRONOUN/m_c/poss} paw.",
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sprain"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "multi_injury_multikitsunstroke1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent",
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte"
+    ],
+    "frequency": 4,
+    "event_text": "m_c sneaked en dehors camp et was later trouvé wandering dans le plein midi soleil confus et disoriented.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "trait": [
+        "unruly",
+        "impulsive",
+        "know-it-all",
+        "fearless"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "hot_injury"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort après {PRONOUN/m_c/subject} sneaked en dehors camp et a obtenu sunstroke."
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_anykithawk1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Le cry a red-tailed faucon echoes au-dessus de camp et m_c freezes dans peur r_c barrels dans et knocks m_c aside harshly, hurlant et sifflant aimer a demon. Le oiseau is effrayé éteint pour maintenant et m_c is parti winded et blessé par r_c's ferocity dans protecting {PRONOUN/m_c/object}, mais au moins {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} vivant",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "dislocated joint"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": false,
+        "values": [
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 15
+      },
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_hawk1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "A faucon swoops bas sur m_c, intending sur making {PRONOUN/m_c/object} dinner. {PRONOUN/m_c/subject/CAP} {VERB/m_c/show/shows} ce chats ne sont pas proie, mais le oiseau encore gets a nasty mordre dans",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "beak bite"
+        ],
+        "scars": [
+          "BEAKSIDE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred pendant que persuading a faucon ce chats faire mauvais proie.",
+        "reg_death": "Le blessures a faucon attaque eventually tué m_c.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures Après faucon attaque"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_leafbarefalling1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "frequency": 4,
+    "event_text": "Le pluie a a fait le haut trails sur le rochers slippery et precarious. Though everyone est en train d'être cautious, m_c slips et takes un(e) nasty automne",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "blunt_force_injury"
+        ],
+        "scars": [
+          "SNOUT"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c slipped a haut rocky piste pendant le Saison-des-feuilles-nues rains et encore carries le marks ce automne sur {PRONOUN/m_c/poss} pelt.",
+        "reg_death": "Slipping éteint a haut rocky trail killed m_c.",
+        "lead_death": "avait a mauvais automne éteint a haut rocky piste"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_kitten_eagle1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "A huge golden aigle targets m_c pendant que {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} seul. m_c sinks {PRONOUN/m_c/poss} chaton dents into le raptor's foot as difficile as {PRONOUN/m_c/subject} peut et le aigle drops {PRONOUN/m_c/object} beaucoup renard-lengths au-dessus de le sol Tout le clan peut faire is pray pour {PRONOUN/m_c/poss} recovery.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "blunt_force_injury"
+        ],
+        "scars": [
+          "SNOUT"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn pelt"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "Ne... pas beaucoup chats peut claim ils combattu un aigle en tant que chaton, mais m_c's scars are proof il",
+        "reg_death": "Though {PRONOUN/m_c/subject} échappé un aigle attaque le consequences encore pris m_c's vie"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_anythorns1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Thorns are a fait vie dans le désert. Ce lune, m_c's bearing leur prickly planty predations.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "petit cut",
+          "torn pelt",
+          "torn ear"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_anyrainyfall",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "frequency": 4,
+    "event_text": "Le rains bounce éteint le hard-baked sol leaving puddles et slippery boue literally everywhere. Pendant que le eau is accueillent, le lack traction is ne... pas et m_c grumbles quand {PRONOUN/m_c/subject} {VERB/m_c/end/ends} haut going arse au-dessus queue a misstep.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises",
+          "sprain",
+          "sore"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_kittenrainyfall",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "frequency": 4,
+    "event_text": "Tout le monde is eau et m_c squeaks avec tout le nobility et dignity ce is {PRONOUN/m_c/poss} due, once encore tripped par le dreadful slipperiness.",
+    "m_c": {
+      "age": [
+        "kitten"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises",
+          "sprain",
+          "sore"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_showoff1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "escalade le highest rocher dans le territoire was ne... pas dans fait a bon idée m_c ne fait pas savoir what's pire - ce {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} maintenant confined le médecine tanière, ou ce everyone {PRONOUN/m_c/subject} {VERB/m_c/were/was} en essayant de montrer éteint à <i>vu</i> {PRONOUN/m_c/object} automne",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "trait": [
+        "adventurous",
+        "flamboyant",
+        "bold",
+        "childish",
+        "confident",
+        "daring",
+        "playful",
+        "competitive"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "blunt_force_injury"
+        ],
+        "scars": [
+          "MANLEG"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sore"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c n'est pas fier tout de {PRONOUN/m_c/poss} scars - one, pour example, is falling éteint le highest rocher dans le territoire pendant que en essayant de montrer éteint as un apprenti.",
+        "reg_death": "Le consequences showing éteint pris m_c's vie quand {PRONOUN/m_c/subject} tombé le highest rocher dans le territoire."
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_cliffbreak1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c tombé a cliff et somehow survived, though ne... pas sans breaking {PRONOUN/m_c/poss} patte.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cassé bone"
+        ],
+        "scars": [
+          "MANLEG"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred quand {PRONOUN/m_c/subject} tombé éteint a cliff.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après falling éteint a cliff.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures après falling éteint a cliff"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_sprain_anymultiage6",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "frequency": 4,
+    "event_text": "Le sol inside le camp a a tourné into un(e) muddy mess le pluie m_c sprains {PRONOUN/m_c/poss} patte pendant que en essayant de walk travers le muck.",
+    "m_c": {},
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sprain"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_headache_sandcat_speakermediatorsense1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "À le frontière, a tiny not-cat-but-cat respects le boundary lines, turning loin peacefully. m_c convoque a farewell questioningly, et il replies:<br><i> Sable upon sable le dunes have piled,<br> Bones beneath paix awhiled,<br>Bones au-dessus de le heat va bleach,<br>le/la/les fragile beating vie va leech,<br>Pad nuit, deny le jour,<br>le/la/les eau va montrer le way.</i>",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "skill": [
+        "SENSE,4",
+        "SPEAKER,4",
+        "médiateur,4",
+        "PROPHET,4"
+      ],
+      "trait": [
+        "charismatic",
+        "compatissant",
+        "daring",
+        "faithful",
+        "lonesome",
+        "aimer",
+        "strange",
+        "sincere"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "headache"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_soredingo1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "suivi le sound barking, m_c finds r_c pinned dans a burrow pendant que a dingo digs le entrance. m_c charges dans distracting le chien pour long enough donner r_c le chance courir maison though le dingo gives m_c enough a courir around ce tout {PRONOUN/m_c/poss} limbs ache par le temps {PRONOUN/m_c/subject} {VERB/m_c/collapse/collapses} into {PRONOUN/m_c/poss} nid sunset.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "skill": [
+        "FIGHTER,2",
+        "RUNNER,3"
+      ],
+      "trait": [
+        "compatissant",
+        "aimer",
+        "responsable",
+        "loyal",
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sore"
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_coyote1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "A coyote tries manger r_c, mais m_c is là score le canine's nez bloody et drive il éteint Le direction il chooses courir dans n'est pas ideal though, as il bowls m_c au-dessus dans son haste escape, slamming {PRONOUN/m_c/object} bodily into a nearby rocher.",
+    "m_c": {
+      "status": [
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "compatissant",
+        "aimer",
+        "responsable",
+        "loyal",
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful",
+        "grumpy",
+        "righteous"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "joint douleur"
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_thorn_anymultiagestatustrait1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c misjudged le distance a jump et landed dans a patch thorns. Ouch!",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bold",
+        "daring",
+        "fierce",
+        "troublesome"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "petit cut",
+          "torn pelt"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_dehydrated_anymultiagestatustrait1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c overdid il pendant {PRONOUN/m_c/poss} dernier sparring session et a obtenu dehydrated.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bold",
+        "daring",
+        "fierce",
+        "troublesome"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "dehydrated"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_bitewound_anymultiagestatustraitnotfighterothercat1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c sauvé r_c death Après coyote attaque using {PRONOUN/m_c/poss} talents avec premier aid keep r_c bleeding en dehors",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "skill": [
+        "HEALER,2"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "r_c"
+        ],
+        "injuries": [
+          "big_bite_injury"
+        ],
+        "scars": [
+          "LEGBITE"
+        ]
+      },
+      {
+        "cats": [
+          "r_c"
+        ],
+        "injuries": [
+          "sang loss"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "r_c"
+        ],
+        "scar": "m_c was scarred par a coyote, mais {PRONOUN/m_c/poss} vie was sauvé.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures Après coyote attaque",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures Après coyote attaque"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 10
+      },
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "respect"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_cactuscoyote1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c tricked a coyote into a cluster cacti, et though {PRONOUN/m_c/subject} a obtenu {PRONOUN/m_c/poss} own pelt torn haut quelque chose fierce, le coyote was driven éteint c_n lands.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "CLEVER,2",
+        "INSIGHTFUL,2",
+        "FIGHTER,2"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn ear"
+        ],
+        "scars": [
+          "RIGHTEAR"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn pelt"
+        ],
+        "scars": [
+          "SNOUT"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "petit cut"
+        ],
+        "scars": [
+          "SNOUT"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred as le result tricking a coyote into a cacti cluster.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après tricking a coyote into a cacti cluster.",
+        "lead_death": "est mort après tricking a coyote into a cacti cluster"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "respect"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_dingolackfighter1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "A dingo tries prendre r_c pour lunch. m_c rushes dans save {PRONOUN/m_c/poss} Clanmate, et though both chats venir en dehors il blessé, they're able drive éteint le feral canine.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,3"
+      ],
+      "trait": [
+        "compatissant",
+        "aimer",
+        "responsable",
+        "loyal",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "big_bite_injury"
+        ],
+        "scars": [
+          "MANTAIL"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn ear"
+        ]
+      },
+      {
+        "cats": [
+          "r_c"
+        ],
+        "injuries": [
+          "big_bite_injury"
+        ],
+        "scars": [
+          "MANTAIL"
+        ]
+      },
+      {
+        "cats": [
+          "r_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      },
+      {
+        "cats": [
+          "r_c"
+        ],
+        "injuries": [
+          "torn ear"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a dingo pendant que rescuing r_c.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après saving r_c a dingo.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures après saving r_c a dingo"
+      },
+      {
+        "cats": [
+          "r_c"
+        ],
+        "scar": "m_c was scarred par a dingo.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures Après dingo attaque",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures Après dingo attaque"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_clawwound_anymultiagestatustraitnotfighter1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Le burrowing owls vraiment a obtenu haut sur le faux side le nid ce matin, et m_c has le beak mordre montrer pour il",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "beak bite"
+        ],
+        "scars": [
+          "BEAKLOWER"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a burrowing owl.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après combattre a burrowing hibou.",
+        "lead_death": "est mort après combattre a burrowing owl"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_clawwound_anymultiagestatustraitnotfighterothercat1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "A red-tailed faucon tries swoop bas sur r_c, seulement pour m_c intercept il prendre a griffe le flank.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "compatissant",
+        "aimer",
+        "righteous",
+        "responsable",
+        "loyal",
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound"
+        ],
+        "scars": [
+          "TWO"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a faucon pendant que rescuing r_c.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après saving r_c a faucon.",
+        "lead_death": "est mort après protecting r_c a faucon"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_clawwoundcatbite_anymultiagenotfighterothercatmultitrait3",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Après spotting a coyote dans le territoire, r_c charges il avec m_c à {PRONOUN/r_c/poss} side. m_c pays a sang price pour driving éteint le chien, mais r_c maintains il was worth il",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "lieutenant",
+        "chef"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "daring",
+        "strict",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound",
+          "big_bite_injury"
+        ],
+        "scars": [
+          "BELLY",
+          "CATBITE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred driving éteint a coyote avec r_c.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après driving éteint a coyote avec r_c."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_dehyrated_war_anyapprentice2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "Frequent patrouilles sur le o_c_n frontière parti m_c dehydrated et faible.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "dehydrated"
+        ],
+        "scars": []
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "",
+        "reg_death": "m_c est devenu dehydrated pendant Saison-verte patrouilles et est mort.",
+        "lead_death": "est devenu trop dehydrated pendant Saison-verte patrouilles"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_sore_war1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "Formation pour guerre dans such a harsh landscape est parti m_c épuisé",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sore"
+        ],
+        "scars": []
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_mangledtail_war_anyapprenticehostile1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [
+      "clan:guérisseur"
+    ],
+    "frequency": 4,
+    "event_text": "It's difficile pour frontière patrouilles actually encounter chaque other dans le désert. Donc o_c_n deliberately waits pour a c_n patrouille, chaque trading escalating insults jusqu'à le situation explodes into violence. med_name patches haut m_c et r_c afterwards, as le camp seethes avec anger.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "mangled leg"
+        ],
+        "scars": [
+          "MANLEG"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred Après combat avec o_c_n chats",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après combattre avec o_c_n chats"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "dst_injury_bruises_anyapprentice2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c says {PRONOUN/m_c/poss} bruises are bataille formation m_c is lying, they're actually a misjudged bondir.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "trait": [
+        "ambitious",
+        "arrogant",
+        "charismatic",
+        "competitive",
+        "cunning",
+        "fierce",
+        "insecure",
+        "grumpy",
+        "shameless",
+        "sneaky"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_bruises_anyapprentice1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c discovers it's <i>possible</i> climb cacti. It's ne... pas a bon idée non mais sûr it's <i>possible</i>.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "trait": [
+        "adventurous",
+        "competitive",
+        "daring",
+        "playful",
+        "rebellious",
+        "strange",
+        "troublesome"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "petit cut"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "petit cut"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn pelt"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn ear"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c personnellement découvert ce cacti escalade is ill-advised, as proven par le scars sur {PRONOUN/m_c/poss} coat."
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_crackedpadsapp1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Eager pour extra pistage expérience m_c spends hours en dehors sur le sands studying footprints, long enough partir {PRONOUN/m_c/poss} pads cracked tout le extra walking. Worth il",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "trait": [
+        "adventurous",
+        "calm",
+        "froid",
+        "cunning",
+        "responsable",
+        "righteous",
+        "sincere",
+        "thoughtful",
+        "wise"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cracked pads"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_scrapes_anyapprenticemultitrait1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "{PRONOUN/m_c/poss/CAP} nerves kick dans et m_c screws haut pendant bataille formation resulting dans a painful scrape.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "trait": [
+        "childish",
+        "nervous",
+        "prudent",
+        "insecure"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_soreapp_clankits",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan:chaton"
+    ],
+    "frequency": 4,
+    "event_text": "m_c plays avec a chaton après formation instead se reposer It's kind de {PRONOUN/m_c/object}, mais le lack downtime feuilles {PRONOUN/m_c/object} sore et aching.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "trait": [
+        "charismatic",
+        "childish",
+        "compatissant",
+        "flamboyant",
+        "aimer",
+        "loyal",
+        "playful",
+        "sincere"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sore"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_damagedeyes_anyapprentice2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c snuck en dehors camp one nuit pour a dare, mais familiar paths loom risky dans le shadows le nuit, et {PRONOUN/m_c/subject} {VERB/m_c/stumble/stumbles} muzzle premier into thorns.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "trait": [
+        "adventurous",
+        "arrogant",
+        "bold",
+        "childish",
+        "competitive",
+        "daring",
+        "insecure",
+        "playful",
+        "rebellious",
+        "sneaky",
+        "troublesome"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "damaged eyes"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c's yeux were scarred haut par stumbling into thorns nuit en tant que adventurous apprenti.",
+        "reg_death": "m_c est mort après {PRONOUN/m_c/poss} yeux were damaged par thorns.",
+        "lead_death": "après {PRONOUN/m_c/poss} yeux were damaged par thorns"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_showoffapp1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Determined prove {PRONOUN/m_c/poss} resilience, m_c pushes trop difficile en essayant de keep haut avec le guerriers et comes bas avec a touch sunstroke.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "trait": [
+        "ambitious",
+        "arrogant",
+        "childish",
+        "competitive",
+        "confident",
+        "fierce",
+        "flamboyant",
+        "loyal",
+        "oblivious",
+        "righteous",
+        "sincere"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "hot_injury"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort après pushing {PRONOUN/m_c/poss} limits trop far dans le chaud soleil",
+        "lead_death": "pushing {PRONOUN/m_c/poss} limits trop far dans le chaud soleil"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_redbelliedblacksnake1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Bitten par a red bellied black serpent, m_c shakes éteint le effects le venom, cleaning le blessure carefully.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "snake bite"
+        ],
+        "scars": [
+          "SNAKE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a snake bite.",
+        "reg_death": "m_c est mort après {PRONOUN/m_c/subject} {VERB/m_c/were/was} bitten par a serpent.",
+        "lead_death": "après {PRONOUN/m_c/subject} {VERB/m_c/were/was} bitten par a serpent"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_bruises_anymultisage2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c smacked into a rocher Ow.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_dislocatedjoint_anymultiage2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c gets bitten par a serpent, mais non one vu quoi kind, making {PRONOUN/m_c/poss} prognosis très uncertain.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "snake bite"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "poisoned"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "A serpent mordre un unknown species parti a momentum sur m_c's coat.",
+        "reg_death": "Le mordre un unknown species serpent pris m_c's vie",
+        "lead_death": "a mordre un unknown species serpent"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_spikyspinifex1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Le spiky spinifex has earned son nom ce lune, sharp feuille blades cutting into le velvet m_c's nez et raising bloody lines sur {PRONOUN/m_c/poss} pelt.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "petit cut"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn pelt"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "Spiky spinifex is well nommé, et has parti petit scars cutting across m_c's pelt.",
+        "reg_death": "Infected cuts, even petit ones, peut be deadly.",
+        "lead_death": "un infected cut est allé mauvais"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_spikyspinifex2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "frequency": 4,
+    "event_text": "Le spiky spinifex hummocks, coated dans exuded resin, spontaneously combust. Le feu ne fait pas spread far, hemmed dans par ouvert sol sur either side, mais m_c et r_c are burned pendant que dragging branches en dehors son sentier.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "bold",
+        "prudent",
+        "confident",
+        "daring",
+        "fierce",
+        "aimer",
+        "loyal",
+        "nervous",
+        "responsable",
+        "righteous",
+        "sincere",
+        "thoughtful",
+        "wise"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "bold",
+        "prudent",
+        "confident",
+        "daring",
+        "fierce",
+        "aimer",
+        "loyal",
+        "nervous",
+        "responsable",
+        "righteous",
+        "sincere",
+        "thoughtful",
+        "wise"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "burn",
+          "severe burn"
+        ]
+      },
+      {
+        "cats": [
+          "r_c"
+        ],
+        "injuries": [
+          "burn",
+          "severe burn"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "Spiky spinifex a commencé a feu ce burned m_c.",
+        "reg_death": "Infected burns peut be deadly.",
+        "lead_death": "un infected burn est allé mauvais"
+      },
+      {
+        "cats": [
+          "r_c"
+        ],
+        "scar": "Spiky spinifex a commencé a feu ce burned m_c.",
+        "reg_death": "Infected burns peut be deadly.",
+        "lead_death": "un infected burn est allé mauvais"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "respect"
+        ],
+        "amount": 10
+      },
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "respect"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_camel1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "A camel trod sur m_c's queue as il plodded past m_c's hiding lieu",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "mangled tail"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "Le heavy hooves a roaming camel broke m_c's queue.",
+        "reg_death": "A camel trampled m_c, killing {PRONOUN/m_c/object}.",
+        "lead_death": "a camel trampling {PRONOUN/m_c/object}"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_thorn_anymultiagestatustrait2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c misstepped et slipped into a thorn buisson, mostly harming {PRONOUN/m_c/poss} dignity, mais aussi griffant haut {PRONOUN/m_c/poss} pelt.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn pelt"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "Le thorn bushes have marked m_c's pelt, consequence un undignified automne"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_deepsand1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c avait wade travers quelques deep loose sable putting strain sur {PRONOUN/m_c/poss} joints et muscles.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sore"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "joint douleur"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_dislocatedjoint_anymultiage3",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c mettre a patte faux running amongst le rochers et {PRONOUN/m_c/poss} momentum wrenched {PRONOUN/m_c/poss} épaule en dehors lieu",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "dislocated joint"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_crackedpads_any2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c gets sable jammed correct haut dans le crevice entre one patte pad et another, et lèche le patte raw en essayant de fix le irritation.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "not_trait": [
+        "prudent",
+        "cunning",
+        "flamboyant",
+        "thoughtful",
+        "wise"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cracked pads"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_notcampskill1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was appelé dans help repair quelques le dens, mais {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} ne... pas bon il et end haut spaining {PRONOUN/m_c/poss} muscles moving quelque chose dans a stupid façon",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "not_skill": [
+        "camp,2"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sprain"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sore"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_cacticactieverywhere1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Oh star's damn il m_c wandered trop proche a cactus.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn pelt"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "Cacti have parti scars sur m_c's pelt."
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_newcatthirsty1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c finds un outsider near le frontière, panting dans le heat le jour. {PRONOUN/m_c/subject/CAP} {VERB/m_c/send/sends} le dehydrated n_c:0 onwards, mais ne... pas avant partage one c_n's eau sources avec {PRONOUN/n_c:0/object}.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ]
+    },
+    "new_cat": [
+      [
+        "rogue",
+        "réunion",
+        "exists"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "aimer"
+        ],
+        "amount": 30
+      }
+    ],
+    "injury": [
+      {
+        "cats": [
+          "n_c:0"
+        ],
+        "injuries": [
+          "dehydrated"
+        ]
+      }
+    ],
+    "outsider": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 3
+    }
+  },
+  {
+    "event_id": "dst_injury_mangledtail_anynotskillfighter2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c is almost tué par a roving dingo, et it's seulement r_c pistage compétences ce allow c_n trouver m_c's refuge avant le sang loss is trop formidable",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "HUNTER,2",
+        "SENSE,2"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "big_bite_injury"
+        ],
+        "scars": [
+          "MANTAIL"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cassé retour"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "A roving dingo essayé kill m_c, et {PRONOUN/m_c/subject} encore {VERB/m_c/carry/carries} le scars.",
+        "reg_death": "A roving dingo essayé kill m_c, et le blessures eventually pris {PRONOUN/m_c/poss} vie",
+        "lead_death": "a roving dingo essayé kill m_c et le blessures eventually pris {PRONOUN/m_c/poss} vie"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 15
+      },
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "respect"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_mangledtail_anynotskillfighter1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c's queue was badly blessé quand {PRONOUN/m_c/subject} {VERB/m_c/were/was} almost attrapé par a horned hibou.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "mangled tail"
+        ],
+        "scars": [
+          "MANTAIL"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a formidable horn hibou's ambush.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après {PRONOUN/m_c/subject} {VERB/m_c/were/was} blessé par a formidable horn hibou's ambush.",
+        "lead_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après being blessé par a formidable horn hibou's ambush"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_thorydevil1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Unbelievably, thorny devils are devilishly thorn-covered. m_c spikes {PRONOUN/m_c/self} sur le lézard's spines.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "petit cut"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par le spines a thorny devil."
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_termites_anymultiage1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "A settler flight termites tries set haut near camp m_c et r_c both automne victim a numéro painful mord as ils obtenir rid le pest infestation.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "tick bites"
+        ]
+      },
+      {
+        "cats": [
+          "r_c"
+        ],
+        "injuries": [
+          "tick bites"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "Termite mord are surprisingly painful, m_c voudrait savoir voir",
+        "reg_death": "m_c est mort complications termite mord.",
+        "lead_death": "est mort complications termite mord"
+      },
+      {
+        "cats": [
+          "r_c"
+        ],
+        "scar": "Termite mord are surprisingly painful, m_c voudrait savoir voir",
+        "reg_death": "m_c est mort complications termite mord.",
+        "lead_death": "est mort complications termite mord"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_scorchedpads_any1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "frequency": 4,
+    "event_text": "Le Saison-verte soleil beats bas soaked haut par le rochers ce m_c pads sur et heating eux jusqu'à ils scorch m_c's patte pads painfully.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cracked pads"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_waspsting_multiany3",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c loses un argument avec a wasp. Fait anyone ever <i>win</i> un argument avec a wasp?",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bee sting"
+        ],
+        "scars": [
+          "BRIDGE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c, unbelievably, was scarred quand {PRONOUN/m_c/subject} essayé manger a wasp.",
+        "reg_death": "m_c est mort complications caused par a wasp sting.",
+        "lead_death": "est mort complications caused par a wasp sting"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_o_c_n_sunstroke_anymultistatus2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c delivers a message o_c_n's chef, mais o_c_n ne fait pas let {PRONOUN/m_c/object} boire avant {PRONOUN/m_c/poss} return voyage {PRONOUN/m_c/subject/CAP} {VERB/m_c/arrive/arrives} maison avec sunstroke.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "apprenti",
+        "lieutenant",
+        "chef",
+        "guerrier",
+        "guérisseur",
+        "guérisseur apprenti"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "hot_injury"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort sunstroke après o_c_n refusé {PRONOUN/m_c/object} eau",
+        "lead_death": "sunstroke après o_c_n refused {PRONOUN/m_c/object} eau"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile",
+        "neutral"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "dst_injury_tornear_anymultistatus1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Pendant que sniffing le marks parti par o_c_n sur le deserted désert frontière, m_c tears {PRONOUN/m_c/poss} oreille sur a thornbush.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "apprenti",
+        "guerrier",
+        "chef",
+        "lieutenant",
+        "guérisseur",
+        "guérisseur apprenti"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn ear"
+        ],
+        "scars": [
+          "RIGHTEAR"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c's oreille was torn par a thorn buisson sur le frontière.",
+        "reg_death": "m_c est mort après un oreille blessure a tourné mauvais",
+        "lead_death": "après un oreille blessure a tourné mauvais"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile",
+        "neutral"
+      ],
+      "changed": 0
+    }
+  },
+  {
+    "event_id": "dst_injury_meerkatmob_anyany1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "A groupe meerkats mobs m_c, darting dans et en dehors combat avec {PRONOUN/m_c/object} dans le même façon ce meerkats mob snakes.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "médiateur",
+        "médiateur apprenti",
+        "guérisseur",
+        "guérisseur apprenti"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "small_bite_injury"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn ear"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "petit cut"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "A mob meerkats attacked m_c, leaving scars.",
+        "reg_death": "Pendant que le mob meekats n'ont pas fait directly kill m_c, le blessures ils parti sur {PRONOUN/m_c/object} eventually a fait",
+        "lead_death": "ne pouvait pas survive {PRONOUN/m_c/poss} blessures après {PRONOUN/m_c/subject} {VERB/m_c/were/was} attaqué par a mob meerkets"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_camelspider_multiany2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c a developed a lasting peur arthropods après being bitten par un(e) camel spider.",
+    "m_c": {
+      "age": [
+        "kitten"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bee sting"
+        ],
+        "scars": [
+          "QUILLCHUNK"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c, unbelievably, was scarred par le mordre a camel spider.",
+        "reg_death": "m_c est mort complications caused par le mordre a camel spider."
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_funnelwebspider_multiany1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Though le clan tries guard against eux a funnel web spider is découvert have set haut a maison dans c_n's camp quand il announces son presence par mordant m_c.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "petit cut"
+        ],
+        "scars": [
+          "BRIDGE"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "poisoned"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "A funnel web spider set haut a maison near m_c's nid, et parti m_c avec a scar.",
+        "reg_death": "m_c est mort complications caused par a funnel web spider bite.",
+        "lead_death": "est mort complications caused par a funnel web spider bite"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_badsnake_anytraits1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "A copperhead serpent takes a chunk en dehors m_c, sending {PRONOUN/m_c/object} le médecine tanière.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "snake bite"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "poisoned"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "A copperhead serpent scarred m_c's pelt, though {PRONOUN/m_c/subject} overcame le venom.",
+        "reg_death": "Le venom a copperhead serpent tué m_c.",
+        "lead_death": "le venom a copperhead serpent"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_slightbadsnake_notcautioustraits1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c, somewhat foolishly, pounced sur a bandy-bandy après mistaking il pour a Clanmate's queue. Ils pourrait be fairly docile, mais ce was trop beaucoup un insult pour n'importe serpent, et m_c is promptly bitten pour il",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "not_trait": [
+        "calm",
+        "prudent",
+        "gloomy",
+        "grumpy",
+        "nervous",
+        "strict",
+        "thoughtful",
+        "wise"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "snake bite"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "shock"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "headache"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred après bondissant sur a Clanmate's queue seulement discover il was a bandy-bandy serpent.",
+        "reg_death": "m_c est mort après bondissant sur a Clanmate's queue seulement discover il was a bandy-bandy serpent.",
+        "lead_death": "pounced sur a Clanmate's queue seulement discover il was a bandy-bandy serpent"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_harmlesssnake_anyany1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c steps sur a serpent. Neither eux are heureux propos il mais au moins shovel-nosed coral snakes ne sont pas dangerously venomous. Encore sharp-toothed, though.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "snake bite"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred après stepping sur un unfortunate shovel-nosed coral serpent.",
+        "reg_death": "m_c est mort après stepping sur un unfortunate shovel-nosed coral snake.",
+        "lead_death": "stepped sur un unfortunate shovel-nosed coral snake"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_mangledleg_anymultistatusnotcareful1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "Pendant que patrolling le o_c_n frontières m_c is driven into a cactus corral par un o_c_n patrouille. {PRONOUN/m_c/subject/CAP} {VERB/m_c/have/has} hundreds tiny punctures ripped into {PRONOUN/m_c/poss} pelt as {PRONOUN/m_c/subject} {VERB/m_c/rip/rips} {PRONOUN/m_c/self} libre",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "apprenti",
+        "guerrier",
+        "guérisseur",
+        "guérisseur apprenti",
+        "chef",
+        "lieutenant"
+      ],
+      "not_trait": [
+        "prudent",
+        "nervous",
+        "cunning"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn pelt"
+        ],
+        "scars": [
+          "QUILLSIDE"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "petit cut"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "petit cut"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "petit cut"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "petit cut"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn ear"
+        ]
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred après falling into a o_c_n trap.",
+        "reg_death": "m_c est mort après falling into a o_c_n trap.",
+        "lead_death": "est mort après falling into a o_c_n trap"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -2
+    }
+  },
+  {
+    "event_id": "dst_injury_war_clawwound_anymultitraitmultistatus1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c faire a raid into o_c_n territoire - avec such huge frontières non désert clan peut watch tout Mais sur unfamiliar sol et dans le heat le jour, le two ambitious c_n guerriers trouver seulement sunstroke.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "chef",
+        "lieutenant"
+      ],
+      "trait": [
+        "fierce",
+        "bloodthirsty",
+        "charismatic",
+        "bold",
+        "daring",
+        "ambitious",
+        "confident",
+        "adventurous",
+        "vengeful",
+        "competitive",
+        "rebellious",
+        "flamboyant"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "chef",
+        "lieutenant"
+      ],
+      "trait": [
+        "fierce",
+        "bloodthirsty",
+        "charismatic",
+        "bold",
+        "daring",
+        "ambitious",
+        "confident",
+        "adventurous",
+        "vengeful",
+        "competitive",
+        "rebellious",
+        "flamboyant"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "injuries": [
+          "hot_injury"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort sunstroke après raiding dans unfamiliar sol",
+        "lead_death": "a obtenu sunstroke après raiding dans unfamiliar sol"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "respect"
+        ],
+        "amount": 15
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -2
+    }
+  },
+  {
+    "event_id": "dst_injury_freshkill_anyant1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Oh, <i>gross</i>, le plein gibier bon pile has attracted ants! m_c et r_c both obtenir covered dans indignant, mordant soldier ants pendant que en essayant de rescue as beaucoup c_n's nourriture réserves as possible",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "injuries": [
+          "tick bites"
+        ]
+      },
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "injuries": [
+          "sore"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "scar": "m_c was blessé pendant que défense le gibier bon pile ants.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après défense le gibier bon pile ants.",
+        "lead_death": "{VERB/m_c/were/was} tué par ants pendant que défense le gibier bon pile"
+      }
+    ],
+    "supplies": [
+      {
+        "type": "freshkill",
+        "trigger": [
+          "excess"
+        ],
+        "adjust": "reduce_eighth"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_injury_freshkill_meerkat",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "A gang meerkats guerre-dances into camp attracted par le gibier bon pile. m_c is le guerrier sur guard devoir et hurle loudly pour help, bearing le brunt le violence le raid.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "guerrier"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "battle_injury"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was blessé pendant que défense le gibier bon pile meerkats.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après défense le gibier bon pile meerkats.",
+        "lead_death": "{VERB/m_c/were/was} tué par meerkats pendant que défense le gibier bon pile"
+      }
+    ],
+    "supplies": [
+      {
+        "type": "freshkill",
+        "trigger": [
+          "excess"
+        ],
+        "adjust": "reduce_eighth"
+      }
+    ]
+  }
+]

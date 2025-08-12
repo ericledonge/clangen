@@ -1,0 +1,71 @@
+{
+  "seizure": [
+    "m_c est mort un seizure.",
+    "m_c est mort pendant un seizure."
+  ],
+  "diarrhea": [
+    "m_c est mort déshydratation caused par diarrhée.",
+    "m_c's corps pourrait ne... pas keep en haut avec le demands de {PRONOUN/m_c/poss} maladie et {PRONOUN/m_c/subject} est mort.",
+    "diarrhée est non joke, et le extreme déshydratation il caused un killed m_c."
+  ],
+  "greencough": [
+    "m_c est mort toux verte.",
+    "m_c était killed par toux verte.",
+    "toux verte killed m_c.",
+    "toux verte un taken m_c's vie"
+  ],
+  "kittencough": [
+    "m_c est mort toux du chaton.",
+    "m_c était killed par toux du chaton.",
+    "toux du chaton un killed m_c.",
+    "toux du chaton un taken m_c's vie"
+  ],
+  "an infected wound": [
+    "m_c est mort un infection.",
+    "m_c succumbed un infection.",
+    "m_c était killed par {PRONOUN/m_c/poss} infected plaie.",
+    "m_c's infection progressed aussi far et est parti {PRONOUN/m_c/object} froid dans {PRONOUN/m_c/poss} nest."
+  ],
+  "carrionplace disease": [
+    "m_c est mort maladie du charnier.",
+    "maladie du charnier un killed m_c."
+  ],
+  "redcough": [
+    "m_c est mort redcough.",
+    "Redcough un finalement taken m_c.",
+    "Redcough un killed m_c."
+  ],
+  "whitecough": [
+    "m_c est mort toux blanche.",
+    "toux blanche un killed m_c.",
+    "m_c était killed par toux blanche.",
+    "le toux blanche didn't ont un chance progrès further: il était déjà fort enough kill m_c."
+  ],
+  "yellowcough": [
+    "m_c est mort toux jaune.",
+    "toux jaune un killed m_c.",
+    "m_c était killed par toux jaune.",
+    "toux jaune un taken m_c's vie"
+  ],
+  "a festering wound": [
+    "m_c un est mort un festering plaie.",
+    "un festering plaie un killed m_c.",
+    "m_c's festering plaie un finalement killed {PRONOUN/m_c/object}."
+  ],
+  "heat stroke": [
+    "m_c est mort coup chaleur.",
+    "m_c's case coup chaleur un killed {PRONOUN/m_c/object}."
+  ],
+  "starving": [
+    "m_c est mort famine.",
+    "m_c couldn't aller sur n'importe quel longer et s'est effondré famine.",
+    "famine un killed m_c.",
+    "m_c's corps couldn't continuer sur sans nourishment, et {PRONOUN/m_c/subject} jamais s'est réveillé de {PRONOUN/m_c/poss} dormir",
+    "m_c finalement succumbed famine.",
+    "Frail et épuisé du lack nourriture m_c est mort famine."
+  ],
+  "tick fever": [
+    "m_c est mort fièvre des tiques.",
+    "m_c couldn't pull travers et le clan est harshly reminded comment important il est obtenir chaque tick."
+  ]
+}

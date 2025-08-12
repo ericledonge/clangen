@@ -1,0 +1,50 @@
+[
+  {
+    "id": "exiled_df_dead_thoughts",
+    "thoughts": [
+      "Pense le disapproving glares de {PRONOUN/m_c/poss} ex-camarades de clan pendant que {PRONOUN/m_c/subject} {VERB/m_c/train/trains}",
+      "Va jamais forget le looks scorn sur {PRONOUN/m_c/poss} camarades de clan faces",
+      "Resents le clan ce exilé {PRONOUN/m_c/object}"
+    ]
+  },
+  {
+    "id": "exiled_df_evil",
+    "thoughts": [
+      "Est imagining le arbre {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} clawing à Est one de {PRONOUN/m_c/poss} ex-camarades de clan",
+      "S'entraîners extra difficile waiting pour un opportunity obtenir {PRONOUN/m_c/poss} revenge",
+      "Sait {PRONOUN/m_c/subject} {VERB/m_c/were/was} correct faire quoi {PRONOUN/m_c/subject} a fait",
+      "Veut faire {PRONOUN/m_c/poss} ancien chef payer pour exiling {PRONOUN/m_c/object}",
+      "Regarde {PRONOUN/m_c/poss} ancien clan avec scorn, espérer pour un opportunity obtenir en arrière eux",
+      "Est cursing {PRONOUN/m_c/poss} ancien clan"
+    ],
+    "main_trait_constraint": [
+      "bloodthirsty",
+      "faithful",
+      "vengeful",
+      "froid",
+      "strict",
+      "fierce",
+      "arrogant",
+      "ambitious"
+    ]
+  },
+  {
+    "id": "exiled_df_kind",
+    "thoughts": [
+      "Truly believes {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} misunderstood",
+      "Wonders si quoi {PRONOUN/m_c/subject} a fait était truly correct",
+      "Est begging clan des Étoiles pour forgiveness",
+      "Souhaite {PRONOUN/m_c/subject} pourrait apologize c_n pour tout {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} done",
+      "Est deeply regretting quoi {PRONOUN/m_c/subject} a fait obtenir exilé et end haut ici"
+    ],
+    "main_trait_constraint": [
+      "compatissant",
+      "faithful",
+      "aimer",
+      "thoughtful",
+      "nervous",
+      "wise",
+      "sincere"
+    ]
+  }
+]

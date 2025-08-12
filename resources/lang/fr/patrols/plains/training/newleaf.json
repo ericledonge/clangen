@@ -1,0 +1,328 @@
+[
+  {
+    "patrol_id": "pln_train_newleaf_beetlesoloapp1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "train_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "app1 crouches bas behind quelques herbe searching pour le ideal proie automne à {PRONOUN/app1/poss} deadly claws. dans front le mighty hunter, a brightly colored beetle alights sur a rocher",
+    "decline_text": "A beetle is beneath {PRONOUN/app1/poss} attention.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Ha! app1 pounces, le pathetic bug crunching underneath {PRONOUN/app1/poss} mighty blow, splattering et - ewwwww. Ew, ew ew ew, Il y a bug juice tout au-dessus {PRONOUN/app1/poss} paws, entre {PRONOUN/app1/poss} toes, EWWWWW!",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "Ha! app1 bondit, tail lashing furieusement as le beetle buzzes sous {PRONOUN/app1/poss} forepaws, claws sheathed. {PRONOUN/app1/subject/CAP} {VERB/app1/bat/bats} le bug éteint le rocher et onto le sol pouncing après il jumping et twisting as {PRONOUN/app1/poss} colorful proie flits autour de {PRONOUN/app1/poss} tête dans confused, concussed beetle-behavior, unused being un apprenti(e)'s nouveau/nouvelle favorite toy.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c pounces, flipping le beetle avec soft paws et flopping au-dessus onto {PRONOUN/app1/poss} retour observe le insect scurry one paw le other, si/tellement completely entranced par son color et tiny, perfect legs que {PRONOUN/app1/subject} {VERB/app1/don't/doesn't} remarque {PRONOUN/app1/poss} own compétence catching et keeping le bug.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Pendant que app1 is wiggling {PRONOUN/app1/poss} butt dans le perfect pouncing position, le beetle vole éteint Awwwww.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Slimy, yet satisfying! Curiosity completed, app1 wanders éteint - mais has report le guérisseur/guérisseuse den later, quand {PRONOUN/app1/poss} stomach reminds {PRONOUN/app1/object} pourquoi chats don't manger random bugs.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "stomachache"
+            ],
+            "scars": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_train_newleaf_3mates_cloverfield1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "pln_train_newleaf_3mates_cloverfield1",
+    "min_cats": 3,
+    "max_cats": 3,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 60,
+    "intro_text": "p_l voit {PRONOUN/p_l/poss} mates exchanging curious glances as ils/elles tout pad travers le herbe vers p_l's promised surprise. {PRONOUN/p_l/poss/CAP} own tail waves aimer a jaunty reed, twitching a petit dans {PRONOUN/p_l/poss} excitement et scattering dewdrops whenever il hits le herbe",
+    "decline_text": "Le guerriers obtenir intercepted par a chasser patrouille qui avoir besoin extra paws, et le possibility a romantic après-midi evaporates.",
+    "chance_of_success": 60,
+    "relationship_constraint": [
+      "mates_with_pl"
+    ],
+    "success_outcomes": [
+      {
+        "text": "As ils/elles emerge dans le vast clover fields, p_l gathers both de {PRONOUN/p_l/poss} mates proche putting weight dans chaque meow. Holding a four-leaf clover en dehors entre {PRONOUN/p_l/poss} toe beans, p_l declares que pour {PRONOUN/p_l/object}, ces chats ceci/cela bond - ils/elles are both p_l's luck. et p_l's heart is theirs.",
+        "exp": 30,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "Standing dans le middle le champ clovers {PRONOUN/p_l/subject}{VERB/p_l/'ve/'s} a apporté eux/elles à, p_l bunts haut softly against both de {PRONOUN/p_l/subject} mates. Le bond ils/elles tout slièvre is le greatest luck p_l has ou va ever have, {PRONOUN/p_l/subject} {VERB/p_l/purr/purrs}, et {PRONOUN/p_l/subject} voulait declare que ici où le four-leaf clover grandit.",
+        "exp": 30,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "ils/elles emerge dans le vast clover fields, a connu romantic aperçoivent, et p_l bounces avec anticipation. {PRONOUN/p_l/subject/CAP} juste {VERB/p_l/love/loves} {PRONOUN/p_l/poss} mates si/tellement beaucoup - {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} si/tellement <i>ducky</i> have eux/elles! Non non wait, let {PRONOUN/p_l/object} essayer que encore - {PRONOUN/p_l/subject} espoir {PRONOUN/p_l/poss} mates jamais <i>leaf</i> {PRONOUN/p_l/object}!",
+        "exp": 30,
+        "weight": 20,
+        "stat_trait": [
+          "childish",
+          "playful",
+          "charismatic",
+          "flamboyant",
+          "bold"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Stuttering, p_l leads {PRONOUN/p_l/poss} mates en dehors dans le clover fields - mais {PRONOUN/p_l/subject} can't correctement piece together le romantic declaration {PRONOUN/p_l/subject} spent si/tellement long crafting. It's okay, r_c murmurs, bunting {PRONOUN/p_l/object}. It's tout okay; ils/elles're tout encore ici together dans le sunshine.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "p_l leads {PRONOUN/p_l/poss} mates dans a champ clover. c'est une... agréable r_c regarde propos dans confusion, apparently waiting pour plus Quoi a fait p_l miss a step?",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "froid",
+          "strict",
+          "arrogant",
+          "grumpy",
+          "lonesome"
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_train_newleaf_circleoflife_storylorelocked1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_herbsmeadow",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "tradition,1",
+      "récit,1"
+    ],
+    "intro_text": "As le formation patrouille pads en dehors p_l donne dans le impulse dig {PRONOUN/p_l/poss} claws dans le soil, feeling le sprouting herbe tearing sous {PRONOUN/p_l/poss} pads. Il y a quelque chose spécial propos ceci/cela temps année",
+    "decline_text": "Encore that's non excuse goof éteint temps focus sur {PRONOUN/p_l/poss} work.",
+    "success_outcomes": [
+      {
+        "text": "c'est une le cycle, le fundamental truth underlying c_n. Le herbe sprouts dans nouvelle saison as le snows retreat, grandit heavy et flush avec vie dans saison verte droops avec seeds dans leaf-fall, et est buried et withered dans leaf-bare. Le très foundation leur vit relies sur il",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_bord_story",
+        "stat_skill": [
+          "tradition,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Tout La patrouille voit exists together dans un(e) delicate balance, s_c explains. un(e) guerrier/guerrière doit respect tout vie le/la/les crawling ant le/la/les leaping lapin. oui, même though guerriers chasse et manger eux/elles. One jour as chaque member c_n meurt, leur bodies va devenir le/la/les terre et le/la/les terre va feed le/la/les herbe et le/la/les lapins manger le/la/les herbe Chaque creature est connected dans le/la/les formidable cycle.",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_bord_story",
+        "stat_skill": [
+          "récit,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l spends aussi/trop long admiring le/la/les scenery et obtient est parti behind par le/la/les reste de La patrouille. {PRONOUN/p_l/subject/CAP} {VERB/p_l/catch/catches} haut huffing et puffing, et non chat est aussi/trop pleased avec {PRONOUN/p_l/poss} lack attention.",
+        "exp": 0,
+        "weight": 20,
+        "art": "running_warrior2",
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "fr": {
+    "allow_romantic": "Autoriser romantique",
+    "allow_romantic_tooltip": "Autoriser les effets sur l'attirance romantique, si possible",
+    "mediate": "Médier",
+    "sabotage": "Sabotage",
+    "cat_feelings": "~~Sentiments de %{nom}~~",
+    "cant_work": "Ce médiateur ne peut pas travailler cette lune.",
+    "already_worked": "Ce médiateur a déjà travaillé cette lune.",
+    "pair_already_mediated": "Ce couple a déjà été médié cette lune.",
+    "sabotage_failed": "Sabotage Échoué !",
+    "mediate_failed": "Médiation Échouée !",
+    "romance": "Intérêt romantique",
+    "like": "Affection",
+    "respect": "Respect",
+    "comfort": "Confort",
+    "trust": "Confiance",
+    "output_increase": "%{trait} augmenté.",
+    "output_decrease": "%{trait} diminué.",
+    "output_sabotage_failed": "Sabotage Échoué !",
+    "output_mediate_failed": "Médiation Échouée !"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "fr": {
+    "WHITE": {
+      "one": "pâle",
+      "many": "pâle"
+    },
+    "FULLWHITE": "blanc",
+    "PALEGREY": {
+      "one": "gris",
+      "many": "gris pâle"
+    },
+    "SILVER": {
+      "one": "argenté",
+      "many": "argenté"
+    },
+    "GREY": {
+      "one": "gris",
+      "many": "gris"
+    },
+    "DARKGREY": {
+      "one": "gris",
+      "many": "gris foncé"
+    },
+    "GHOST": {
+      "one": "noir",
+      "many": "noir"
+    },
+    "BLACK": {
+      "one": "noir",
+      "many": "noir"
+    },
+    "CREAM": {
+      "one": "crème",
+      "many": "crème"
+    },
+    "PALEGINGER": {
+      "one": "roux",
+      "many": "roux pâle"
+    },
+    "GOLDEN": {
+      "one": "doré",
+      "many": "doré"
+    },
+    "GINGER": {
+      "one": "roux",
+      "many": "roux"
+    },
+    "DARKGINGER": {
+      "one": "roux",
+      "many": "roux foncé"
+    },
+    "SIENNA": {
+      "one": "roux",
+      "many": "roux foncé"
+    },
+    "LIGHTBROWN": {
+      "one": "brun",
+      "many": "brun clair"
+    },
+    "LILAC": {
+      "one": "brun",
+      "many": "brun clair"
+    },
+    "BROWN": {
+      "one": "brun",
+      "many": "brun"
+    },
+    "GOLDEN-BROWN": {
+      "one": "brun",
+      "many": "brun doré"
+    },
+    "DARKBROWN": {
+      "one": "brun",
+      "many": "brun foncé"
+    },
+    "CHOCOLATE": {
+      "one": "brun",
+      "many": "brun foncé"
+    },
+    "SingleColour": "couleur unie",
+    "SingleColour_long": "%{color}",
+    "TwoColour": "deux couleurs",
+    "TwoColour_long": "%{color}",
+    "Tabby": "tiqueté",
+    "Tabby_long": "%{color} tiqueté",
+    "Speckled": "moucheté",
+    "Speckled_long": "%{color} moucheté",
+    "Bengal": "bengal",
+    "Bengal_long": "%{color} aux taches inhabituelles",
+    "Marbled": "marbré",
+    "Marbled_long": "%{color} tiqueté",
+    "Ticked": "tiqueté",
+    "Ticked_long": "%{color} tiqueté",
+    "Smoke": "fumé",
+    "Smoke_long": "%{color} fumé",
+    "Mackerel": "maquereau",
+    "Mackerel_long": "%{color} tiqueté",
+    "Classic": "classique",
+    "Classic_long": "%{color} tiqueté",
+    "Agouti": "agouti",
+    "Agouti_long": "%{color} tiqueté",
+    "Singlestripe": "rayure unique",
+    "Singlestripe_long": "%{color} rayé sur le dos",
+    "Rosette": "Rosette",
+    "Rosette_long": "%{color} aux taches inhabituelles",
+    "Sokoke": "Sokoke",
+    "Sokoke_long": "%{color} tiqueté",
+    "Masked": "Masqué",
+    "Masked_long": "%{color} tiqueté masqué",
+    "Calico": "calico",
+    "Calico_tabby": "calico tiqueté",
+    "Tortie": "écaille tortue",
+    "Tortie_tabby": "écaille tortue tiquetée",
+    "mottled": "tacheté",
+    "mottled_long": "%{color} tacheté",
+    "point": "%{color} pointes",
+    "NOTAIL": "sans queue",
+    "HALFTAIL": "demi-queue",
+    "NOPAW": "trois pattes",
+    "NOLEFTEAR": "oreille manquante",
+    "NORIGHTEAR": "oreille manquante",
+    "NOEAR": "sans oreilles",
+    "vitiligo": "vitiligo",
+    "long_furred": "à poils longs",
+    "scarred": "balafré",
+    "fur_short": "court",
+    "fur_medium": "moyen",
+    "fur_long": "long"
+  }
+}

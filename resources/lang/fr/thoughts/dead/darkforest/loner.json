@@ -1,0 +1,15 @@
+[
+  {
+    "id": "general_loner_dead_thoughts",
+    "thoughts": [
+      "Se sent un sharp pang faim",
+      "Wonders comment {PRONOUN/m_c/subject} ended haut ici",
+      "Winces as le boue sucks à {PRONOUN/m_c/poss} pattes",
+      "Est looking fruitlessly pour gibier",
+      "Yowls angrily"
+    ],
+    "main_status_constraint": [
+      "loner"
+    ]
+  }
+]

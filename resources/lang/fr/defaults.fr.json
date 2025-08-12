@@ -1,0 +1,32 @@
+{
+  "fr": {
+    "thought": "Prrrp ! Vous ne devriez pas voir ceci ! Signalez cela comme un bug.",
+    "rickroll": "Je ne vais jamais abandonner r_c, jamais le laisser tomber, jamais courir partout et l'abandonner.",
+    "interaction": "Ceci est une interaction par défaut ! ID: %{id} avec les chats (m_c), (r_c)",
+    "ceremony_honor": "travail acharné",
+    "focus_text": "Ceci ne devrait pas apparaître ; signalez cela comme un bug (fonction focus).",
+    "illness_get_event": "m_c a contracté %{illness}.",
+    "illness_death_event": "m_c a été tué{PRONOUN/m_c/ending} par sa maladie.",
+    "illness_death_history": "m_c est mort{PRONOUN/m_c/ending} d'une maladie.",
+    "illness_death_history_leader": "mort{PRONOUN/m_c/ending} d'une maladie",
+    "injury_death_event": "m_c a été tué{PRONOUN/m_c/ending} par ses blessures.",
+    "injury_death_history": "m_c est mort{PRONOUN/m_c/ending} d'une blessure.",
+    "injury_death_history_leader": "mort{PRONOUN/m_c/ending} d'une blessure",
+    "injury_healed_event": "La blessure %{injury} m_c a guéri.",
+    "permanent_condition_from_injury_event": "Après que la blessure %{injury} m_c ait guéri, {PRONOUN/m_c/subject} a maintenant %{condition}.",
+    "complications_death_event": "m_c est mort{PRONOUN/m_c/ending} complications causées par %{condition}.",
+    "complications_death_event_leader": "m_c a perdu une vie cause de %{condition}.",
+    "complications_death_history": "m_c est mort{PRONOUN/m_c/ending} complications causées par %{condition}.",
+    "complications_death_history_leader": "mort{PRONOUN/m_c/ending} complications causées par %{condition}",
+    "warn_no_leader": "c_n n'a pas chef !",
+    "warn_no_deputy": "c_n n'a pas lieutenant !",
+    "deputy_event": "m_c devient lieutenant.",
+    "warn_low_freshkill": "c_n n'a pas assez proies pour la prochaine lune !",
+    "warn_low_medcats": "c_n n'a pas assez guérisseurs en bonne santé ! Les chats resteront malades ou blessés plus longtemps et auront plus chances mourir.",
+    "warn_no_medcats": "c_n n'a pas guérisseur !",
+    "event_dead_outsider": "Le fantôme m_c erre maintenant.",
+    "event_met_outsider": "Le clan a rencontré m_c.",
+    "patrol_regular_death": "m_c est mort{PRONOUN/m_c/ending} en patrouille.",
+    "relationship_log": "Ces chats ont récemment interagi."
+  }
+}

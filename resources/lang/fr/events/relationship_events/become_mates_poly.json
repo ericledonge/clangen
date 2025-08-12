@@ -1,0 +1,53 @@
+{
+  "high_romantic": {
+    "m_c_mates": [
+      "Après talk avec [m_c_mates], m_c confessed {PRONOUN/m_c/poss} feelings r_c, et ils have devenir compagnons.",
+      "Après talk avec {PRONOUN/m_c/poss} (m_c_mate/compagnons), m_c confessed {PRONOUN/m_c/poss} feelings r_c, et ils have devenir compagnons."
+    ],
+    "r_c_mates": [
+      "m_c demandé r_c en dehors après {PRONOUN/r_c/subject} talked avec [r_c_mates]. m_c et r_c have devenir compagnons.",
+      "m_c demandé r_c en dehors après r_c talked avec {PRONOUN/r_c/poss} (r_c_mate/compagnons). m_c et r_c have devenir compagnons."
+    ],
+    "both_mates": [
+      "m_c et r_c talked avec leur compagnons, et happily announced ce m_c et r_c are maintenant compagnons."
+    ]
+  },
+  "low_romantic": {
+    "m_c_mates": [
+      "Après m_c talked propos de {PRONOUN/m_c/poss} feelings pour r_c avec [m_c_mates], m_c et r_c have devenir compagnons.",
+      "Après m_c talked propos de {PRONOUN/m_c/poss} feelings pour r_c avec {PRONOUN/m_c/poss} (m_c_mate/compagnons), m_c et r_c have devenir compagnons."
+    ],
+    "r_c_mates": [
+      "Après r_c talked avec [r_c_mates] propos de {PRONOUN/r_c/poss} feelings pour m_c, m_c et r_c have devenir compagnons.",
+      "Après r_c talked avec {PRONOUN/r_c/poss} (r_c_mate/compagnons) propos de {PRONOUN/r_c/poss} feelings pour m_c, m_c et r_c have devenir compagnons."
+    ],
+    "both_mates": [
+      "m_c et r_c talked avec leur compagnons, et announced ce ils are maintenant compagnons."
+    ]
+  },
+  "platonic_to_romantic": {
+    "m_c_mates": [
+      "m_c talked avec [m_c_mates], ce {PRONOUN/m_c/subject} {VERB/m_c/see/sees} r_c dans a différent light, et m_c et r_c have devenir compagnons.",
+      "m_c talked avec {PRONOUN/m_c/poss} (m_c_mate/compagnons), ce {PRONOUN/m_c/subject} {VERB/m_c/see/sees} r_c dans a différent light, et m_c et r_c have devenir compagnons."
+    ],
+    "r_c_mates": [
+      "m_c et r_c voir chaque other dans a différent light; après r_c talked avec [r_c_mates], m_c et r_c have devenir compagnons.",
+      "m_c et r_c voir chaque other dans a différent light; après r_c talked avec {PRONOUN/r_c/poss} (r_c_mate/compagnons), ils have devenir compagnons."
+    ],
+    "both_mates": [
+      "m_c et r_c talked avec leur compagnons, et announced ce ils are maintenant compagnons."
+    ]
+  },
+  "rejected": {
+    "m_c_mates": [
+      "Après talk avec [m_c_mates], m_c confessed {PRONOUN/m_c/poss} feelings r_c, mais was rejeté.",
+      "Après talk avec {PRONOUN/m_c/poss} (m_c_mate/compagnons), m_c confessed {PRONOUN/m_c/poss} feelings r_c, mais was rejeté."
+    ],
+    "r_c_mates": [
+      "m_c confessed {PRONOUN/m_c/poss} feelings r_c, mais was rejeté."
+    ],
+    "both_mates": [
+      "m_c confessed {PRONOUN/m_c/poss} feelings r_c, mais was rejeté."
+    ]
+  }
+}

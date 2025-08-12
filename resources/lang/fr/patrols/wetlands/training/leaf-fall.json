@@ -1,0 +1,119 @@
+[
+  {
+    "patrol_id": "wtlnd_train_leaffall_eclipsemyth_storylocked1",
+    "biome": [
+      "wetlands"
+    ],
+    "season": [
+      "leaf-fall"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_train_ghost",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,1"
+    ],
+    "intro_text": "Cueillir round, cueillir round. p_l sits dans le center le groupe et lâche {PRONOUN/p_l/poss} voice bas bas en tant que hush tombe. Aujourd'hui {PRONOUN/p_l/subject}'ll dire le histoire de StarClan's Formidable Anger.",
+    "decline_text": "A leaf-fall pluie shower chooses que moment break - thematic, perhaps, mais wet. Le chats decide capter le histoire quelques other temps",
+    "success_outcomes": [
+      {
+        "text": "À premier peu mais le médecine chats noticed comment harsh ceci/cela leaf-fall was: le snows tôt le proie scarce. mais tout chats noticed sur le jour StarClan hissed - le formidable soleil itself est allé dark sous leur anger. Tout a payé heed le présages alors et le Clans a tourné retour à StarClan, begging pour vie et soleil return. ils/elles learned a lesson ne... pas soon forgotten.",
+        "exp": 40,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c refuse believe leur ancêtres ever blotted en dehors le soleil - ne... pas ce ils/elles couldn't, mais ce ils/elles wouldn't ever mal le Clans leur own beloved descendants.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "si StarClan hissed eux/elles, ils/elles should've hissed retour s_c argues. leur ancêtres are rien sans eux/elles!",
+        "exp": 0,
+        "weight": 20,
+        "can_have_stat": [
+          "r_c"
+        ],
+        "stat_trait": [
+          "rebellious"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance",
+              "aimer"
+            ],
+            "amount": -5
+          },
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  }
+]

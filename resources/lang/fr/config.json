@@ -1,0 +1,68 @@
+{
+  "lang": "fr",
+  "pronouns": {
+    "sets": {
+      "-&-sets comment-&-": "Ces are a utilisé determine quoi pronouns a chat is assigned quand ils are generated ou ce language is swapped pour le premier temps Ce allows languages avec pronoun sets ce don't match English 1:1 display correctly.",
+      "nonbinary": "0",
+      "male": "1",
+      "trans male": "1",
+      "female": "2",
+      "trans female": "2",
+      "default": "0",
+      "plural default": "0",
+      "plural male": "0",
+      "plural female": "0",
+      "plural nonbinary": "0",
+      "-&-default_comment-&-": "Default is le fallback/'what-happens-if-nothing-matches' pronoun set. Aussi le ils eux default' value."
+    },
+    "conju_count": 2,
+    "gender_count": 3,
+    "plural_rules": {
+      "order": {
+        "1": "plural male",
+        "2": "plural female",
+        "0": "plural nonbinary"
+      }
+    },
+    "adj_default": 1,
+    "adj_default_comment": "Ce determines which section un ADJ label is a utilisé si le matching chat is ne... pas supplied (e.g., en tant que general utiliser le mot Example: ADJ/XXX/potato/potatoes/potat avec un adj_default de 1 voudrait return 'potato'."
+  },
+  "description": {
+    "ruleset": {
+      "scarred": "",
+      "fur_length": "",
+      "pattern": [
+        "color"
+      ],
+      "cat": "",
+      "vitiligo": "",
+      "amputation": ""
+    },
+    "groups": [
+      {
+        "values": [
+          0,
+          1
+        ],
+        "format": ",",
+        "post_value": ","
+      },
+      {
+        "values": [
+          2,
+          3
+        ],
+        "format": ""
+      },
+      {
+        "values": [
+          4,
+          5
+        ],
+        "format": "list",
+        "pre_value": ", avec"
+      }
+    ]
+  },
+  "oxford_comma": true
+}

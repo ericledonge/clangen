@@ -1,0 +1,3350 @@
+[
+  {
+    "patrol_id": "dst_med_soloripples1",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l voit weird ripples sur le eau le underground printemps pendant que collecting bon eau",
+    "decline_text": "p_l is dans a hurry et fait ne... pas stop regarder le ripples.",
+    "chance_of_success": 45,
+    "pl_skill_constraint": [
+      "PROPHET,1"
+    ],
+    "success_outcomes": [
+      {
+        "text": "As p_l regarde dans le eau le underground printemps {PRONOUN/p_l/subject} {VERB/p_l/are/is} greeted par un intense vision. {PRONOUN/p_l/subject/CAP} {VERB/p_l/drop/drops} quoi {PRONOUN/p_l/subject} {VERB/p_l/are/is} doing et race retour le camp dire et consult avec {PRONOUN/p_l/poss} chef",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/are/is} greeted avec le vision a chat {PRONOUN/p_l/subject} avait failed save looking content et heureux dans StarClan, saying que {PRONOUN/p_l/subject} {VERB/p_l/were/was} ne... pas fault pour leur death. {PRONOUN/p_l/subject/CAP} {VERB/p_l/feel/estime} unburdened et peace après receiving que vision.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/gaze/gazes} dans le eau le underground printemps seulement voir le weird ripples were caused par a petit poisson flopping around. p_l estime disappointed parce que {PRONOUN/p_l/subject} vraiment pourrait have a utilisé quelques guidance de StarClan.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_app_herblocation1",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l decides it's a bon opportunity montrer app1 où le le plus commonly avait besoin herbes are dans la territoire both au-dessus de et underground loin le chaud soleil",
+    "decline_text": "As {PRONOUN/p_l/subject} {VERB/p_l/see/sees} app1's absent minded gaze, {PRONOUN/p_l/subject} {VERB/p_l/change/changes} {PRONOUN/p_l/poss} mind. Maybe another jour quand app1 is plus focused et moins liable obtenir a heatstroke quand ils/elles aller montrer {PRONOUN/app1/object} le herbes aboveground",
+    "chance_of_success": 65,
+    "success_outcomes": [
+      {
+        "text": "app1 is focused et attentive. p_l is confident que suivant temps là is un emergency, app1 va be able trouver ceux herbes both sous et au-dessus de sol sans {PRONOUN/p_l/object} si avait besoin",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "As p_l is explaining pourquoi et où le herbes are growing, app1 lets en dehors a shout. p_l's surprise, {PRONOUN/app1/subject} {VERB/app1/have/has} a trouvé a previously unknown patch un uncommon herbe Stunned et filled avec fierté que {PRONOUN/app1/subject} a trouvé et recognized le herbe p_l promises {PRONOUN/app1/object} le premier pick gibier.",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 is constantly distracted et running ahead beaucoup le frustration p_l. Evidently non nouveau/nouvelle knchouetteedge va be learned que jour",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_app_herblocation2",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "app1 a été sent en dehors dans le desert essayer trouver quelques specific herbes seul.",
+    "decline_text": "Nervous et avec le chaud soleil pounding sur {PRONOUN/app1/poss} retour {PRONOUN/app1/subject} {VERB/app1/decide/decides} aller au camp et essayer encore another jour {PRONOUN/app1/poss} tail dragging behind {PRONOUN/app1/object}.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "app1 is focused et determined prove {PRONOUN/app1/poss} independence. {PRONOUN/app1/subject/CAP} {VERB/app1/find/finds} le herbes easily, et apporter eux/elles au camp avec {PRONOUN/app1/poss} tête held haut haut non sweat, non stress, non fuss.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "random_herbs"
+        ]
+      },
+      {
+        "text": "app1 va a connu herbe patch - mais le plant a died! {PRONOUN/app1/subject/CAP} {VERB/app1/don't/doesn't} donner haut chasser autour dans la zone jusqu'à {PRONOUN/app1/subject} trouver un(e) smaller overlooked patch que encore has partie sur il",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "random_herbs"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 va a connu herbe patch - mais le plant has died! {PRONOUN/app1/subject/CAP} donner haut et return camp feeling terrible.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_medcat_emergency1",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        -1,
+        -1
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l, fueled par desperation et unable partir le clan parce que le heat saison verte withering c_n, ingests a piece sacred cacti espérer trigger a vision.",
+    "decline_text": "À que exact moment a chat marche dans le guérisseur/guérisseuse den cherchant p_l. {PRONOUN/p_l/subject/CAP} {VERB/p_l/put/puts} le piece cacti retour having wait pour a mieux temps",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Guided par le visions et rêve envoyé par le Clan des Étoiles, images le suffering saison verte et le espoir pour nouveau/nouvelle vie flash avant {PRONOUN/p_l/poss} eyes. p_l awakes relieved et determined. {PRONOUN/p_l/subject/CAP} {VERB/p_l/know/knows} maintenant quoi actions {PRONOUN/p_l/subject} devrait prendre save c_n",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "fort connection à StarClan",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "STAR,2",
+          "CLAIRVOYANT,2",
+          "PROPHET,3",
+          "DREAM,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "faithful",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "faithful",
+          "strange",
+          "thoughtful",
+          "wise"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l se réveille haut confused et unable remember si {PRONOUN/p_l/subject} have communicated avec StarClan. Le seulement a pensé bouncing autour dans {PRONOUN/p_l/poss} tête pour quelques reason is le mot quenchy. Frustrated, p_l réalise que StarClan won't help {PRONOUN/p_l/object} ceci/cela temps",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "r_c has un unexpected severe reaction le cacti, {PRONOUN/r_c/poss} throat swelling shut dans seconds. Unable call pour help, {PRONOUN/p_l/subject} fade loin toward StarClan. c_n va have mourn one plus chat",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "reg_death": "m_c died en essayant de communicate avec StarClan using a rare et dangereux ritual dans un attempt save {PRONOUN/m_c/poss} clan"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_lungwort1",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l et app1 tête en dehors pour lungwort, et p_l commence a lesson sur le value ceci/cela rare herbe pour treating yellowcough.",
+    "decline_text": "A chat attrape p_l's attention avant {PRONOUN/p_l/subject} peut partir Sighing, le expedition is delayed pour another temps",
+    "chance_of_success": 15,
+    "success_outcomes": [
+      {
+        "text": "Il prend eux/elles tout jour mais enfin, p_l aperçoit le speckled partie ils/elles've been cherchant, si/tellement crucial harvest avant le plants die retour dans le withering heat saison verte pour juste a deuxième p_l estime le weight de {PRONOUN/p_l/poss} responsibilities lift, et {PRONOUN/p_l/subject} {VERB/p_l/let/lets} en dehors a whoop et stop jouer avec app1.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "app1 écoute intently as le hours drift slchouettey par dans leur intense search, et alors enfin aperçoit a bush avec partie sprinkled avec white. It's lungwort! p_l showers {PRONOUN/app1/object} avec praise, app1 feeling aimer {PRONOUN/app1/subject} pourrait burst avec accomplishment.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Il prend tout s_c's considerable talent pour such choses chasse bas le lungwort within leur frontières, le médecine chats visiting chaque likely nook et cranny dans a carefully planned search pattern jusqu'à enfin ceux telltale speckled partie are a trouvé",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2",
+          "CLEVER,3"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Nuit tombe, et encore s_c insists ils/elles keep going - lungwort is le seulement reliable remède pour yellowcough, ils can't let c_n aller sans Épuisé mais determined, le médecine chats persist patiemment jusqu'à ils/elles trouver ceux precious speckled partie",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "thoughtful",
+          "confident",
+          "loyal",
+          "responsable",
+          "arrogant"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Ne... pas seulement faire ils/elles ne... pas trouver n'importe quoi mais app1 seems prendre dans absolutely rien quoi p_l is enseignement {PRONOUN/app1/object}, et par le temps ils/elles're au camp p_l veut scream.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_lungwort2",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l is sur a mission trouver lungwort maintenant que saison verte is sur le horizon. As le seulement reliable remède pour yellowcough, {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} determined que c_n stock haut",
+    "decline_text": "A chat attrape p_l's attention avant {PRONOUN/p_l/subject} peut partir camp",
+    "chance_of_success": 15,
+    "success_outcomes": [
+      {
+        "text": "Il prend {PRONOUN/p_l/object} tout jour mais enfin, p_l aperçoit le speckled partie {PRONOUN/p_l/subject}{VERB/p_l/'ve/'s} been cherchant, si/tellement crucial stock haut sur avant le withering heat saison verte pour juste a deuxième {PRONOUN/p_l/subject} {VERB/p_l/feel/estime} le weight de {PRONOUN/p_l/poss} responsibilities lift, le force que relief catching {PRONOUN/p_l/object} éteint guard.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement is le lungwort intact et growing gentiment, mais Il y a aussi a agréable patch plantain growing juste nearby. Frustratingly, p_l doesn't have le capacity carry tout au camp mais {PRONOUN/p_l/subject} {VERB/p_l/stick/sticks} le location dans {PRONOUN/p_l/poss} mind en tant que lieu return à.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Il prend tout s_c's considerable talent pour such choses chasse bas le lungwort within leur frontières, le guérisseur/guérisseuse visiting chaque likely nook et cranny dans a carefully planned search pattern jusqu'à enfin ceux telltale speckled partie are a trouvé",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2",
+          "CLEVER,3"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Nuit tombe, et encore s_c insists à {PRONOUN/s_c/self} que {PRONOUN/s_c/subject} {VERB/s_c/need/needs} keep going - {PRONOUN/s_c/subject} juste can't let c_n aller sans Épuisé mais determined, le guérisseur/guérisseuse persists patiemment jusqu'à {PRONOUN/s_c/subject} {VERB/s_c/find/finds} ceux precious speckled partie",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "thoughtful",
+          "confident",
+          "loyal",
+          "responsable",
+          "arrogant"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l cherche jusqu'à {PRONOUN/p_l/poss} pawpads are sore et {PRONOUN/p_l/poss} muscles épuisé mais can't trouver lungwort anywhere. {PRONOUN/p_l/subject/CAP} return camp disappointed, mais determined essayer encore It's simply aussi/trop important ne... pas keep a bon supply de.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "sore"
+            ],
+            "scars": []
+          }
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_lungwort3",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 3,
+    "min_max_status": {
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l is sur a mission trouver lungwort maintenant que saison verte is sur le horizon. As le seulement reliable remède pour yellowcough, {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} determined que c_n replenish leur stocks il {PRONOUN/p_l/subject/CAP} {VERB/p_l/take/takes} le long de a guerrier escort help.",
+    "decline_text": "A chat attrape p_l's attention avant {PRONOUN/p_l/subject} peut partir",
+    "chance_of_success": 15,
+    "success_outcomes": [
+      {
+        "text": "Il prend eux/elles tout jour mais enfin, p_l aperçoit le speckled partie ils/elles've been cherchant, si/tellement crucial stock haut sur avant le withering heat saison verte pour juste a deuxième {PRONOUN/p_l/subject} {VERB/p_l/feel/estime} le weight de {PRONOUN/p_l/poss} responsibilities lift, le force que relief catching {PRONOUN/p_l/object} éteint guard.",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "lungwort"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement is le lungwort intact et growing gentiment, mais Il y a aussi a agréable patch plantain growing juste nearby. p_l loads haut {PRONOUN/p_l/poss} mostly-obliging escort et porte le extensive harvest maison tail waving jovially avec {PRONOUN/p_l/poss} bon mood.",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "lungwort",
+          "plantain"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Il prend tout s_c's considerable talent pour such choses chasse bas le lungwort within leur frontières, le guérisseur/guérisseuse visiting chaque likely nook et cranny dans a carefully planned search pattern jusqu'à enfin ceux telltale speckled partie are a trouvé",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "many_herbs",
+          "lungwort"
+        ],
+        "stat_skill": [
+          "SENSE,2",
+          "CLEVER,3"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Nuit tombe, et encore s_c insists ils/elles keep going - ils/elles juste can't let c_n aller sans Épuisé mais determined, le guérisseur/guérisseuse persists patiemment jusqu'à ils/elles trouver ceux precious speckled partie",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "many_herbs",
+          "lungwort"
+        ],
+        "stat_trait": [
+          "thoughtful",
+          "confident",
+          "loyal",
+          "responsable",
+          "arrogant"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "par le/la temps ils/elles donner haut et return camp p_l is approaching explosion point avec r_c. {PRONOUN/r_c/subject/CAP}{VERB/r_c/'ve/'s} gotten dans le façon questioned le utiliser le cueillette mission, et dans general been utterly obnoxious aujourd'hui",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "troublesome",
+          "childish"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "p_l cherche jusqu'à {PRONOUN/p_l/poss} pawpads are sore et {PRONOUN/p_l/poss} muscles épuisé mais can't trouver lungwort anywhere. ils/elles return camp disappointed, mais determined essayer encore It's simply aussi/trop important ne... pas keep a bon supply de.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "sore"
+            ],
+            "scars": []
+          }
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_lungwort4",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l et app1 tête en dehors pour lungwort, et p_l commence a lesson sur le value ceci/cela rare herbe pour treating yellowcough.",
+    "decline_text": "A chat attrape p_l's attention avant {PRONOUN/p_l/subject} peut partir Sighing, le expedition is delayed pour another temps",
+    "chance_of_success": 15,
+    "success_outcomes": [
+      {
+        "text": "Il prend eux/elles tout jour mais enfin, p_l aperçoit le speckled partie ils/elles've been cherchant, si/tellement crucial harvest pendant que le growing saison is upon eux/elles. pour juste a deuxième {PRONOUN/p_l/subject} {VERB/p_l/feel/estime} le weight de {PRONOUN/p_l/poss} responsibilities lift, et ils/elles let en dehors a whoop et stop jouer avec app1.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "app1 écoute intently as le hours drift slchouettey par dans leur intense search, et alors enfin aperçoit a bush avec partie sprinkled avec white. It's lungwort! p_l showers {PRONOUN/app1/object} avec praise, app1 feeling aimer {PRONOUN/app1/subject} pourrait burst avec accomplishment.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Il prend tout s_c's considerable talent pour such choses chasse bas le lungwort within leur frontières, le médecine chats visiting chaque likely nook et cranny dans a carefully planned search pattern jusqu'à enfin ceux telltale speckled partie are a trouvé",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2",
+          "CLEVER,3"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Nuit tombe, et encore s_c insists ils/elles keep going - lungwort is le seulement reliable remède pour yellowcough, ils can't let c_n aller sans Épuisé mais determined, le médecine chats persist patiemment jusqu'à ils/elles trouver ceux precious speckled partie",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "thoughtful",
+          "confident",
+          "loyal",
+          "responsable",
+          "arrogant"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Ne... pas seulement faire ils/elles ne... pas trouver n'importe quoi mais app1 seems prendre dans absolutely rien quoi p_l is enseignement {PRONOUN/app1/object}, et par le temps ils/elles're au camp p_l veut scream.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_lungwort5",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l is sur a mission trouver lungwort maintenant que leaf-bare is ici As le seulement reliable remède pour yellowcough, {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} determined que c_n stock haut sur il",
+    "decline_text": "A chat attrape p_l's attention avant {PRONOUN/p_l/subject} peut partir camp",
+    "chance_of_success": 15,
+    "success_outcomes": [
+      {
+        "text": "Il prend {PRONOUN/p_l/object} tout jour mais enfin, p_l aperçoit le speckled partie {PRONOUN/p_l/subject}{VERB/p_l/'ve/'s} been cherchant, si/tellement crucial harvest pendant que le growing saison is upon eux/elles. pour juste a deuxième {PRONOUN/p_l/subject} {VERB/p_l/feel/estime} le weight de {PRONOUN/p_l/poss} responsibilities lift, le force que relief catching {PRONOUN/p_l/object} éteint guard.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement is le lungwort intact et growing gentiment, mais Il y a aussi a agréable patch plantain growing juste nearby. Frustratingly, p_l doesn't have le capacity carry tout au camp mais ils/elles stick le location dans {PRONOUN/p_l/poss} mind en tant que lieu return à.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Il prend tout s_c's considerable talent pour such choses chasse bas le lungwort within leur frontières, le guérisseur/guérisseuse visiting chaque likely nook et cranny dans a carefully planned search pattern jusqu'à enfin ceux telltale speckled partie are a trouvé",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2",
+          "CLEVER,3"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Nuit tombe, et encore s_c insists à {PRONOUN/s_c/self} que {PRONOUN/s_c/subject} {VERB/s_c/need/needs} keep going - {PRONOUN/s_c/subject} juste can't let c_n aller sans Épuisé mais determined, le guérisseur/guérisseuse persists patiemment jusqu'à {PRONOUN/s_c/subject} {VERB/s_c/find/finds} ceux precious speckled partie",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "thoughtful",
+          "confident",
+          "loyal",
+          "responsable",
+          "arrogant"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l cherche jusqu'à {PRONOUN/p_l/poss} pawpads are sore et {PRONOUN/p_l/poss} muscles épuisé mais can't trouver lungwort anywhere. {PRONOUN/p_l/subject/CAP} return camp disappointed, mais determined essayer encore It's simply aussi/trop important ne... pas keep a bon supply de.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "sore"
+            ],
+            "scars": []
+          }
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_lungwort6",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 3,
+    "min_max_status": {
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l is sur a mission trouver lungwort maintenant que leaf-bare is ici As le seulement reliable remède pour yellowcough, {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} determined que c_n won't courir en dehors il {PRONOUN/p_l/subject/CAP} prendre le long de a guerrier escort help.",
+    "decline_text": "A chat attrape p_l's attention avant {PRONOUN/p_l/subject} peut partir",
+    "chance_of_success": 15,
+    "success_outcomes": [
+      {
+        "text": "Il prend eux/elles tout jour mais enfin, p_l aperçoit le speckled partie ils/elles've been cherchant, si/tellement crucial harvest pendant que le growing saison is upon eux/elles. pour juste a deuxième {PRONOUN/p_l/subject} {VERB/p_l/feel/estime} le weight de {PRONOUN/p_l/poss} responsibilities lift, le force que relief catching {PRONOUN/p_l/object} éteint guard.",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "lungwort"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement is le lungwort intact et growing gentiment, mais Il y a aussi a agréable patch plantain growing juste nearby. p_l loads haut {PRONOUN/p_l/poss} mostly-obliging escort et porte le extensive harvest maison tail waving jovially avec {PRONOUN/p_l/poss} bon mood.",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "lungwort",
+          "plantain"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Il prend tout s_c's considerable talent pour such choses chasse bas le lungwort within leur frontières, le guérisseur/guérisseuse visiting chaque likely nook et cranny dans a carefully planned search pattern jusqu'à enfin ceux telltale speckled partie are a trouvé",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "many_herbs",
+          "lungwort"
+        ],
+        "stat_skill": [
+          "SENSE,2",
+          "CLEVER,3"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Nuit tombe, et encore s_c insists ils/elles keep going - ils/elles juste can't let c_n aller sans Épuisé mais determined, le guérisseur/guérisseuse persists patiemment jusqu'à ils/elles trouver ceux precious speckled partie",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "many_herbs",
+          "lungwort"
+        ],
+        "stat_trait": [
+          "thoughtful",
+          "confident",
+          "loyal",
+          "responsable",
+          "arrogant"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "par le/la temps ils/elles donner haut et return camp p_l is approaching explosion point avec r_c. {PRONOUN/r_c/subject/CAP}{VERB/r_c/'ve/'s} gotten dans le façon questioned le utiliser le cueillette mission, et dans general been utterly obnoxious aujourd'hui",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "troublesome",
+          "childish"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "p_l cherche jusqu'à {PRONOUN/p_l/poss} pawpads are sore et {PRONOUN/p_l/poss} muscles épuisé mais can't trouver lungwort anywhere. {PRONOUN/p_l/subject/CAP} return camp disappointed, mais determined essayer encore It's simply aussi/trop important ne... pas keep a bon supply de.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "sore"
+            ],
+            "scars": []
+          }
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_lungwort7",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "leaf-fall"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l et app1 tête en dehors pour lungwort, et p_l commence a lesson sur le value ceci/cela rare herbe pour treating yellowcough.",
+    "decline_text": "A chat attrape p_l's attention avant {PRONOUN/p_l/subject} peut partir Sighing, le expedition is delayed pour another temps",
+    "chance_of_success": 15,
+    "success_outcomes": [
+      {
+        "text": "Il prend eux/elles tout jour mais enfin, p_l aperçoit le speckled partie ils/elles've been cherchant, si/tellement crucial replenishing le clan's réserves après le long saison verte pour juste a deuxième {PRONOUN/p_l/subject} {VERB/p_l/feel/estime} le weight de {PRONOUN/p_l/poss} responsibilities lift, et {PRONOUN/p_l/subject} let en dehors a whoop et stop jouer avec app1.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "app1 écoute intently as le hours drift slchouettey par dans leur intense search, et alors enfin aperçoit a bush avec partie sprinkled avec white. It's lungwort! p_l showers {PRONOUN/app1/object} avec praise, app1 feeling aimer {PRONOUN/app1/subject} pourrait burst avec accomplishment.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Il prend tout s_c's considerable talent pour such choses chasse bas le lungwort within leur frontières, le médecine chats visiting chaque likely nook et cranny dans a carefully planned search pattern jusqu'à enfin ceux telltale speckled partie are a trouvé",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2",
+          "CLEVER,3"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Nuit tombe, et encore s_c insists ils/elles keep going - lungwort is le seulement reliable remède pour yellowcough, ils can't let c_n aller sans Épuisé mais determined, le médecine chats persist patiemment jusqu'à ils/elles trouver ceux precious speckled partie",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "thoughtful",
+          "confident",
+          "loyal",
+          "responsable",
+          "arrogant"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Ne... pas seulement faire ils/elles ne... pas trouver n'importe quoi mais app1 seems prendre dans absolutely rien quoi p_l is enseignement {PRONOUN/app1/object}, et par le temps ils/elles're au camp p_l veut scream.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_lungwort8",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "leaf-fall"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l is sur a mission trouver lungwort maintenant que leaf-fall is ici As le seulement reliable remède pour yellowcough, {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} determined que c_n replenish leur stocks il",
+    "decline_text": "A chat attrape p_l's attention avant {PRONOUN/p_l/subject} peut partir camp",
+    "chance_of_success": 15,
+    "success_outcomes": [
+      {
+        "text": "Il prend {PRONOUN/p_l/object} tout jour mais enfin, p_l aperçoit le speckled partie {PRONOUN/p_l/subject}{VERB/p_l/'ve/'s} been cherchant, si/tellement crucial replenishing le clan's réserves après le long saison verte pour juste a deuxième {PRONOUN/p_l/subject} {VERB/p_l/feel/estime} le weight de {PRONOUN/p_l/poss} responsibilities lift, le force que relief catching {PRONOUN/p_l/object} éteint guard.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement is le lungwort intact et growing gentiment, mais Il y a aussi a agréable patch plantain growing juste nearby. Frustratingly, p_l doesn't have le capacity carry tout au camp mais ils/elles stick le location dans {PRONOUN/p_l/poss} mind en tant que lieu return à.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Il prend tout s_c's considerable talent pour such choses chasse bas le lungwort within leur frontières, le guérisseur/guérisseuse visiting chaque likely nook et cranny dans a carefully planned search pattern jusqu'à enfin ceux telltale speckled partie are a trouvé",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2",
+          "CLEVER,3"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Nuit tombe, et encore s_c insists à {PRONOUN/s_c/self} que {PRONOUN/s_c/subject} {VERB/s_c/need/needs} keep going - {PRONOUN/s_c/subject} juste can't let c_n aller sans Épuisé mais determined, le guérisseur/guérisseuse persists patiemment jusqu'à {PRONOUN/s_c/subject} {VERB/s_c/find/finds} ceux precious speckled partie",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "thoughtful",
+          "confident",
+          "loyal",
+          "responsable",
+          "arrogant"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l cherche jusqu'à {PRONOUN/p_l/poss} pawpads are sore et {PRONOUN/p_l/poss} muscles épuisé mais can't trouver lungwort anywhere. {PRONOUN/p_l/subject/CAP} return camp disappointed, mais determined essayer encore It's simply aussi/trop important ne... pas keep a bon supply de.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "sore"
+            ],
+            "scars": []
+          }
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_lungwort9",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "leaf-fall"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 3,
+    "min_max_status": {
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l is sur a mission trouver lungwort maintenant que leaf-fall is ici As le seulement reliable remède pour yellowcough, {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} determined que c_n replenish leur stocks il {PRONOUN/p_l/subject/CAP} prendre le long de a guerrier escort help.",
+    "decline_text": "A chat attrape p_l's attention avant {PRONOUN/p_l/subject} peut partir",
+    "chance_of_success": 15,
+    "success_outcomes": [
+      {
+        "text": "Il prend eux/elles tout jour mais enfin, p_l aperçoit le speckled partie ils/elles've been cherchant, si/tellement crucial replenishing le clan's réserves après le long saison verte pour juste a deuxième {PRONOUN/p_l/subject} {VERB/p_l/feel/estime} le weight de {PRONOUN/p_l/poss} responsibilities lift, le force que relief catching {PRONOUN/p_l/subject} éteint guard.",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "lungwort"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement is le lungwort intact et growing gentiment, mais Il y a aussi a agréable patch plantain growing juste nearby. p_l loads haut {PRONOUN/p_l/poss} mostly-obliging escort et porte le extensive harvest maison tail waving jovially avec {PRONOUN/p_l/poss} bon mood.",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "lungwort",
+          "plantain"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Il prend tout s_c's considerable talent pour such choses chasse bas le lungwort within leur frontières, le guérisseur/guérisseuse visiting chaque likely nook et cranny dans a carefully planned search pattern jusqu'à enfin ceux telltale speckled partie are a trouvé",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "many_herbs",
+          "lungwort"
+        ],
+        "stat_skill": [
+          "SENSE,2",
+          "CLEVER,3"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Nuit tombe, et encore s_c insists ils/elles keep going - ils/elles juste can't let c_n aller sans Épuisé mais determined, le guérisseur/guérisseuse persists patiemment jusqu'à ils/elles trouver ceux precious speckled partie",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "many_herbs",
+          "lungwort"
+        ],
+        "stat_trait": [
+          "thoughtful",
+          "confident",
+          "loyal",
+          "responsable",
+          "arrogant"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "par le/la temps ils/elles donner haut et return camp p_l is approaching explosion point avec r_c. {PRONOUN/r_c/subject/CAP}{VERB/r_c/'ve/'s} gotten dans le façon questioned le utiliser le cueillette mission, et dans general been utterly obnoxious aujourd'hui",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "troublesome",
+          "childish"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "p_l cherche jusqu'à {PRONOUN/p_l/poss} pawpads are sore et {PRONOUN/p_l/poss} muscles épuisé mais can't trouver lungwort anywhere. {PRONOUN/p_l/subject/CAP} return camp disappointed, mais determined essayer encore It's simply aussi/trop important ne... pas keep a bon supply de.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "sore"
+            ],
+            "scars": []
+          }
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_rescue1",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que searching pour quelques specific herbes p_l is startled par weird sounds et chuchote sur le vent",
+    "decline_text": "Unnerved et unable discern si il is a sign de StarClan ou rien ils/elles aller retour c_n demander pour help et guidance.",
+    "chance_of_success": 35,
+    "success_outcomes": [
+      {
+        "text": "Sûr que il is a sign de StarClan, p_l suit le sounds et chuchote sur le vent et trouve un/une queen qui a perdu {PRONOUN/n_c:0/poss} vie dans a harsh kitting, {PRONOUN/n_c:0/poss} newborn chatons accrochées a corps que va jamais bouger encore p_l instantly wraps {PRONOUN/p_l/self} autour le chatons et orders r_c au camp trouver help et a queen willing nurse eux/elles.",
+        "exp": 10,
+        "weight": 20
+      },
+      {
+        "text": "p_l suit le strange sounds sur le vent et trouve un/une struggling queen avec {PRONOUN/n_c:0/poss} newborn chatons accrochées à {PRONOUN/n_c:0/object}. r_c sprints au camp obtenir help pendant que p_l essaie faire le/la queen manger quelques strengthening herbes Thankful pour le help, le/la queen joins c_n avec {PRONOUN/n_c:0/poss} chatons",
+        "exp": 10,
+        "weight": 5,
+        "new_cat": [
+          [
+            "can_birth",
+            "age:has_kits"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:newborn",
+            "backstory:outsider_roots2"
+          ]
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l suit le strange sounds sur le vent et finds le bodies un unknown queen avec leur chatons slchouettey going froid r_c va au camp obtenir help apporter leur bodies au camp payer respects et bury eux/elles.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "null,",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "null,",
+        "exp": 10,
+        "weight": 20,
+        "outsider_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_romance1",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        -1,
+        -1
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l va en dehors avec a guerrier escort, both pour sécurité comme {PRONOUN/p_l/subject} {VERB/p_l/look/looks} pour newleaf's bon buds, et pour carrying capacity devrait {PRONOUN/p_l/subject} trouver n'importe quoi",
+    "decline_text": "{PRONOUN/p_l/poss/CAP} escort is called loin sur a différent mission, et p_l decides reorganize le herbe store instead.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Surprisingly, r_c en réalité commence en haut a conversation avec {PRONOUN/p_l/object} propos le herbes ils/elles're cherchant. p_l launches dans le usual spiel, et à {PRONOUN/p_l/poss} astonishment, r_c is en réalité intéressé(e), et il fait {PRONOUN/p_l/poss} heart sentir lighter getting slièvre {PRONOUN/p_l/poss} knchouetteedge et compétences avec someone qui respects {PRONOUN/p_l/object}.",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c a toujours been bon talking, mais chatting avec r_c ils/elles sentir aimer ils/elles don't have be. It's juste un herbe cueillette patrouille mais s_c estime plus relaxed que ils/elles've un(e) senti dans moons quand ils/elles reviens camp smiling softly.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "MEDIATOR,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "It's un exhausting jour p_l commence chatting avec r_c pass le temps mais ils/elles have rien dans common et le other chat bluntly refuse talk propos boring herbes",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement faire ils/elles ne... pas trouver n'importe quoi p_l veut murder s_c. {PRONOUN/s_c/subject/CAP}{VERB/s_c/'re/'s} obnoxious et troublesome et childish, et simply ne... pas someone p_l apprécie interacting avec.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "troublesome",
+          "childish"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_romance2",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l tête en dehors leading a patrouille médecine chats aller trouver le buds nouvelle saison",
+    "decline_text": ". . .et ils/elles're called retour almost immédiatement, as one le anciens commence hacking haut quelque chose",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Le sol is slippery et damp, et as p_l tombe, r_c catches {PRONOUN/p_l/object}. It's a agréable reminder que le responsabilité looking après le clan is a slièvred one, et le rescue aussi fait p_l shiver agréablement.",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c a toujours been bon talking, mais chatting avec r_c ils/elles sentir aimer ils/elles don't have be. It's juste un herbe cueillette patrouille mais s_c estime plus relaxed que {PRONOUN/s_c/subject}{VERB/s_c/'ve/'s} un(e) senti dans moons quand ils/elles reviens camp smiling softly.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "MEDIATOR,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "It's un exhausting jour p_l commence chatting avec r_c pass le temps mais ils/elles have rien dans common.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement faire ils/elles ne... pas trouver n'importe quoi p_l veut murder s_c. {PRONOUN/s_c/subject/CAP}{VERB/s_c/'re/'s} obnoxious et troublesome et childish, et simply ne... pas someone p_l apprécie interacting avec.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "troublesome",
+          "childish"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_romance3",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l va en dehors avec a guerrier escort, both pour sécurité comme ils/elles regarder prendre advantage le leaf-bare growing saison et pour carrying capacity devrait ils/elles trouver n'importe quoi",
+    "decline_text": "{PRONOUN/p_l/poss/CAP} escort is called loin sur a différent mission, et p_l decides reorganize le herbe store instead.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Surprisingly, r_c en réalité commence en haut a conversation avec {PRONOUN/p_l/object} propos le herbes ils/elles're cherchant. p_l launches dans le usual spiel, et à {PRONOUN/p_l/poss} astonishment, r_c is en réalité intéressé(e), et il fait {PRONOUN/p_l/poss} heart sentir lighter getting slièvre {PRONOUN/p_l/poss} knchouetteedge et compétences avec someone qui respects {PRONOUN/p_l/object}.",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c a toujours been bon talking, mais chatting avec r_c ils/elles sentir aimer ils/elles don't have be. It's juste un herbe cueillette patrouille mais s_c estime plus relaxed que {PRONOUN/s_c/subject}{VERB/s_c/'ve/'s} un(e) senti dans moons quand ils/elles reviens camp smiling softly.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "MEDIATOR,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "It's un exhausting jour p_l commence chatting avec r_c pass le temps mais ils/elles have rien dans common et le other chat bluntly refuse talk propos boring herbes",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement faire ils/elles ne... pas trouver n'importe quoi p_l veut murder s_c. {PRONOUN/s_c/subject/CAP}{VERB/s_c/'re/'s} obnoxious et troublesome et childish, et simply ne... pas someone p_l apprécie interacting avec.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "troublesome",
+          "childish"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_romance4",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l tête en dehors leading a patrouille médecine chats aller trouver quelques le bounty leaf-bare.",
+    "decline_text": ". . .et ils/elles're called retour almost immédiatement, as one le anciens commence hacking haut quelque chose",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Le sol is dusty et slippery, et as p_l tombe, r_c catches {PRONOUN/p_l/object}. It's a agréable reminder que le responsabilité looking après le clan is a slièvred one, et le rescue aussi fait p_l shiver agréablement.",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c a toujours been bon talking, mais chatting avec r_c ils/elles sentir aimer ils/elles don't have be. It's juste un herbe cueillette patrouille mais s_c estime plus relaxed que {PRONOUN/s_c/subject}{VERB/s_c/'ve/'s} un(e) senti dans moons quand ils/elles reviens camp smiling softly.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "MEDIATOR,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "It's un exhausting jour p_l commence chatting avec r_c pass le temps mais ils/elles have rien dans common.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement faire ils/elles ne... pas trouver n'importe quoi p_l veut murder s_c. {PRONOUN/s_c/subject/CAP}{VERB/s_c/'re/'s} obnoxious et troublesome et childish, et simply ne... pas someone p_l apprécie interacting avec.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "troublesome",
+          "childish"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_romance5",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "leaf-fall"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l va en dehors avec a guerrier escort, both pour sécurité comme {PRONOUN/p_l/subject} {VERB/p_l/try/tries} stock haut sous le clear leaf-fall skies, et pour carrying capacity devrait {PRONOUN/p_l/subject} trouver n'importe quoi",
+    "decline_text": "{PRONOUN/p_l/poss/CAP} escort is called loin sur a différent mission, et p_l decides reorganize le herbe store instead.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Surprisingly, r_c en réalité commence en haut a conversation avec {PRONOUN/p_l/object} propos le herbes ils/elles're cherchant. p_l launches dans le usual spiel, et à {PRONOUN/p_l/poss} astonishment, r_c is en réalité intéressé(e), et il fait {PRONOUN/p_l/poss} heart sentir lighter getting slièvre {PRONOUN/p_l/poss} knchouetteedge et compétences avec someone qui respects {PRONOUN/p_l/object}.",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c a toujours been bon talking, mais chatting avec r_c ils/elles sentir aimer ils/elles don't have be. It's juste un herbe cueillette patrouille mais s_c estime plus relaxed que {PRONOUN/s_c/subject}{VERB/s_c/'ve/'s} un(e) senti dans moons quand ils/elles reviens camp smiling softly.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "MEDIATOR,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "It's un exhausting jour p_l commence chatting avec r_c pass le temps mais ils/elles have rien dans common et le other chat bluntly refuse talk propos boring herbes",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement faire ils/elles ne... pas trouver n'importe quoi p_l veut murder s_c. {PRONOUN/s_c/subject/CAP}{VERB/s_c/'re/'s} obnoxious et troublesome et childish, et simply ne... pas someone p_l apprécie interacting avec.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "troublesome",
+          "childish"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_romance6",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "leaf-fall"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l tête en dehors leading a patrouille médecine chats aller stock haut sur le premier harvests available dans leaf-fall.",
+    "decline_text": ". . .et ils/elles're called retour almost immédiatement, as one le anciens commence hacking haut quelque chose",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Le sol is slippery et damp, et as p_l tombe, r_c catches {PRONOUN/p_l/object}. It's a agréable reminder que le responsabilité looking après le clan is a slièvred one, et le rescue aussi fait p_l shiver agréablement.",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c a toujours been bon talking, mais chatting avec r_c ils/elles sentir aimer ils/elles don't have be. It's juste un herbe cueillette patrouille mais s_c estime plus relaxed que {PRONOUN/s_c/subject}{VERB/s_c/'ve/'s} un(e) senti dans moons quand ils/elles reviens camp smiling softly.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "MEDIATOR,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "It's un exhausting jour p_l commence chatting avec r_c pass le temps mais ils/elles have rien dans common.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement faire ils/elles ne... pas trouver n'importe quoi p_l veut murder s_c. {PRONOUN/s_c/subject/CAP}{VERB/s_c/'re/'s} obnoxious et troublesome et childish, et simply ne... pas someone p_l apprécie interacting avec.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "troublesome",
+          "childish"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_romance7",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l va en dehors avec a guerrier escort, both pour sécurité comme ils/elles cherche sorely avait besoin bon supplies que have survived saison verte si/tellement far, et pour carrying capacity devrait ils/elles trouver n'importe quoi",
+    "decline_text": "{PRONOUN/p_l/poss/CAP} escort is called loin sur a différent mission, et p_l decides reorganize le herbe store instead.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Surprisingly, r_c en réalité commence en haut a conversation avec {PRONOUN/p_l/object} propos le herbes ils/elles're cherchant. p_l launches dans le usual spiel, et à {PRONOUN/p_l/poss} astonishment, r_c is en réalité intéressé(e), et il fait {PRONOUN/p_l/poss} heart sentir lighter getting slièvre {PRONOUN/p_l/poss} knchouetteedge et compétences avec someone qui respects {PRONOUN/p_l/object}.",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c a toujours been bon talking, mais chatting avec r_c ils/elles sentir aimer ils/elles don't have be. It's juste un herbe cueillette patrouille mais s_c estime plus relaxed que {PRONOUN/s_c/subject}{VERB/s_c/'ve/'s} un(e) senti dans moons quand ils/elles reviens camp smiling softly.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "MEDIATOR,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "It's un exhausting jour p_l commence chatting avec r_c pass le temps mais ils/elles have rien dans common et le other chat bluntly refuse talk propos boring herbes",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement faire ils/elles ne... pas trouver n'importe quoi p_l veut murder s_c. {PRONOUN/s_c/subject/CAP}{VERB/s_c/'re/'s} obnoxious et troublesome et childish, et simply ne... pas someone p_l apprécie interacting avec.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "troublesome",
+          "childish"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_romance8",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l tête en dehors leading a patrouille médecine chats aller trouver n'importe bon herbes que have survived saison verte si/tellement far.",
+    "decline_text": "...et ils/elles're called retour almost immédiatement, as one le anciens commence hacking haut quelque chose",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Le sol is slippery avec frost, et comme p_l tombe, r_c catches {PRONOUN/p_l/object}. It's a agréable reminder que le responsabilité looking après le clan is a slièvred one, et le rescue aussi fait p_l shiver agréablement.",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c a toujours been bon talking, mais chatting avec r_c ils/elles sentir aimer ils/elles don't have be. It's juste un herbe cueillette patrouille mais s_c estime plus relaxed que {PRONOUN/s_c/subject}{VERB/s_c/'ve/'s} un(e) senti dans moons quand ils/elles reviens camp smiling softly.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "MEDIATOR,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "It's un exhausting jour p_l commence chatting avec r_c pass le temps mais ils/elles have rien dans common.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement faire ils/elles ne... pas trouver n'importe quoi p_l veut murder s_c. {PRONOUN/s_c/subject/CAP}{VERB/s_c/'re/'s} obnoxious et troublesome et childish, et simply ne... pas someone p_l apprécie interacting avec.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "troublesome",
+          "childish"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_appfirstsign1",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l is en dehors cueillir a peu herbes le behest de {PRONOUN/p_l/poss} mentorer. Le vent is gently rustling le scrubby herbe as {PRONOUN/p_l/subject} pad le long de.",
+    "decline_text": "juste avant le apprenti peut partir {PRONOUN/p_l/poss} mentorer convoque pour {PRONOUN/p_l/poss} attention. Apparently, ils/elles have a différent task que's plus pressing.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "p_l is plucking quelques rosemary quand {PRONOUN/p_l/poss} attention is suddenly grabbed par omen_list_sight/m_c. À le sight, le fur sur {PRONOUN/p_l/poss} retour prickles slightly et {PRONOUN/p_l/subject} peut entendre {PRONOUN/p_l/poss} thundering heartbeat. {PRONOUN/p_l/subject/CAP} have dire {PRONOUN/p_l/poss} mentorer propos ceci/cela sign correct loin",
+        "exp": 20,
+        "weight": 20
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l se sent pit dread beginning form dans {PRONOUN/p_l/poss} belly. {PRONOUN/p_l/subject/CAP} forgot où trouver le herbe que {PRONOUN/p_l/poss} mentorer voulait {PRONOUN/p_l/subject/CAP} odeur le air avec espoir, mais it's useless. {PRONOUN/p_l/subject/CAP}'ll have swallow {PRONOUN/p_l/poss} honte et return demander pour directions.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  }
+]

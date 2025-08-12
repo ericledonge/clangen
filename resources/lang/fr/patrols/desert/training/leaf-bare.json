@@ -1,0 +1,318 @@
+[
+  {
+    "patrol_id": "dst_train_leafbare_beetlesoloapp1",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "train_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "app1 crouches bas behind quelques herbe searching pour le ideal proie automne à {PRONOUN/app1/poss} deadly claws. dans front le mighty hunter, a brightly colored beetle alights sur a rocher",
+    "decline_text": "A beetle is beneath {PRONOUN/app1/poss} attention.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Ha! app1 pounces, le pathetic bug crunching underneath {PRONOUN/app1/poss} mighty blow, splattering et - ewwwww. Ew, ew ew ew, Il y a bug juice tout au-dessus {PRONOUN/app1/poss} paws, entre {PRONOUN/app1/poss} toes, EWWWWW!",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "Ha! app1 bondit, tail lashing furieusement as le beetle buzzes sous {PRONOUN/app1/poss} forepaws, claws sheathed. {PRONOUN/app1/subject/CAP} {VERB/app1/bat/bats} le bug éteint le rocher et onto le sol pouncing après il jumping et twisting as {PRONOUN/app1/poss} colorful proie flits autour de {PRONOUN/app1/poss} tête dans confused, concussed beetle-behavior, unused being un apprenti(e)'s nouveau/nouvelle favorite toy.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c pounces, flipping le beetle avec soft paws et flopping au-dessus onto {PRONOUN/app1/poss} retour observe le insect scurry one paw le other, si/tellement completely entranced par son color et tiny, perfect legs que {PRONOUN/app1/subject} {VERB/app1/don't/doesn't} remarque {PRONOUN/app1/poss} own compétence catching et keeping le bug.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,0"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Pendant que app1 is wiggling {PRONOUN/app1/poss} butt dans le perfect pouncing position, le beetle vole éteint Awwwww.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Slimy, yet satisfying! Curiosity completed, app1 wanders éteint - mais has report le guérisseur/guérisseuse den later, quand {PRONOUN/app1/poss} stomach reminds {PRONOUN/app1/object} pourquoi chats don't manger random bugs.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "stomachache"
+            ],
+            "scars": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_train_leafbare_flippedseasons_storylorelocked1",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "fst_hunt_random_greenleafsolowarrior1",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,1",
+      "tradition,1"
+    ],
+    "intro_text": "Le coolness le pluie sliding le long de r_c's pelt is quelque chose be savored, a rare treat as le gentle pluie shower washes par c_n. et le sol - it's si/tellement green, si/tellement vivant Pourquoi sous le Étoiles fait c_n ne... pas call ceci/cela saison saison verte quand tout autour eux/elles springs vie",
+    "decline_text": "Ne... pas chaque chat sur La patrouille est such un(e) fan le/la/les damp, et pendant que r_c est given temps vivre dans le/la/les moment ils/elles tout vouloir bouger sur soon.",
+    "success_outcomes": [
+      {
+        "text": "It's ancient, p_l explains. Older que c_n... maybe older que ceci/cela land. Non one is sûr quoi cursed le desert si/tellement dry, mais dans other lieu le soleil brings light, warmth que is a relief et ne... pas a punishment, et là le dry saison quand le soleil reaches son peak pouvoir is aussi le saison green partie",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_bord_story",
+        "stat_skill": [
+          "récit,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Là are Clans beyond le desert, p_l instructs. dans haut lieu et bas wet et, well, {PRONOUN/p_l/subject} {VERB/p_l/suppose/supposes} c_n are le chats où il is dry. Saison verte being le nom le dry saison is older que le expérience là <i>being</i> a dry saison dans ceux distant lieu saison verte is le saison plenty, ne... pas le harsh chose il is ici",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_bord_story",
+        "stat_skill": [
+          "tradition,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Là pourrait be novelty dans le patter pluie sur fur, mais novelty isn't toujours fun. Quand le chats essayer s'entraîner le sol a a tourné dans un(e) slippery, muddy mess que leur claws can't grip. Non one is sérieusement mal mais non one's dignity escapes unscathed either.",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "multi"
+            ],
+            "injuries": [
+              "sore",
+              "bruises"
+            ],
+            "scars": []
+          }
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort"
+            ],
+            "amount": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_train_leafbare_dreamtime_storylocked1",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_story",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ],
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,1"
+    ],
+    "intro_text": "dans le beginning rêve, le land was flat et vide p_l chuchote, setting le stage pour a histoire",
+    "decline_text": "Storytime is interrupted par a pluie shower, ne... pas ce anyone minds plus eau dans c_n's territoire",
+    "success_outcomes": [
+      {
+        "text": "Le Goorialla rainbow serpent cut formidable gouges dans le land, searching pour vie ne... pas be seul. Il called forth grenouilles qui spat haut le rivers, et animals populate le land, et laid bas le premier rules, rules ne... pas le Code du Guerrier, mais ecosystems et biospheres.",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_bord_story",
+        "stat_skill": [
+          "récit,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Avant rêve? Comment peut tu be <i>before rêve</i>, app1 asks, et won't juste settle bas et let p_l dire le tale.",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_train_argue",
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  }
+]

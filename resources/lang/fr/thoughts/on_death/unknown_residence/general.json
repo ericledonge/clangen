@@ -1,0 +1,46 @@
+[
+  {
+    "id": "general_death_outside_thoughts",
+    "thoughts": [
+      "Est fascinated par le nouveau ghostly monde {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} stumbled dans",
+      "Ne peut pas se tenir debout le sight de {PRONOUN/m_c/poss} own mort corps"
+    ]
+  },
+  {
+    "id": "ur_parent_death_to_newborn",
+    "thoughts": [
+      "S'accroche le warmth de {PRONOUN/m_c/poss} litter",
+      "Doesn't vouloir partir {PRONOUN/m_c/poss} litter derrière",
+      "Est heureux {PRONOUN/m_c/poss} chatons obtenir grow haut even si il Est sans {PRONOUN/m_c/object}",
+      "Sanglote knowing {PRONOUN/m_c/poss} chatons won't grow haut knowing {PRONOUN/m_c/object}",
+      "Se sent peace knowing {PRONOUN/m_c/poss} chatons sont taken care de",
+      "Distrusts le clan chats prendre {PRONOUN/m_c/poss} chatons"
+    ],
+    "random_age_constraint": [
+      "newborn"
+    ],
+    "relationship_constraint": [
+      "parent/child"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "ur_parent_death_to_newborn",
+    "thoughts": [
+      "Souhaite {PRONOUN/m_c/poss} chatons avait un chance grow haut",
+      "Est heureux ne... pas be seperated de {PRONOUN/m_c/poss} litter",
+      "Souhaite someone avait a trouvé {PRONOUN/m_c/object} dans temps save {PRONOUN/m_c/poss} chatons"
+    ],
+    "random_age_constraint": [
+      "newborn"
+    ],
+    "relationship_constraint": [
+      "parent/child"
+    ],
+    "random_living_status": [
+      "unknownresidence"
+    ]
+  }
+]

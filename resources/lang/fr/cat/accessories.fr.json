@@ -1,0 +1,598 @@
+{
+  "fr": {
+    "INFO": [
+      "zero devrait be quoi you'd aimer display sur le chat profile",
+      "one et beaucoup va be a utilisé sur events"
+    ],
+    "MAPLE LEAF": {
+      "zero": "feuille d'érable",
+      "many": "feuilles d'érable",
+      "one": "feuille d'érable"
+    },
+    "HOLLY": {
+      "zero": "houx",
+      "many": "houx",
+      "one": "houx"
+    },
+    "BLUE BERRIES": {
+      "zero": "baies bleues",
+      "many": "baies bleues",
+      "one": "baie bleue"
+    },
+    "FORGET ME NOTS": {
+      "zero": "fleurs myosotis",
+      "many": "fleurs myosotis",
+      "one": "fleur myosotis"
+    },
+    "RYE STALK": {
+      "zero": "tige seigle",
+      "many": "tiges seigle",
+      "one": "tige seigle"
+    },
+    "LAUREL": {
+      "zero": "laurier",
+      "many": "lauriers",
+      "one": "laurier"
+    },
+    "BLUEBELLS": {
+      "zero": "campanules",
+      "many": "campanules",
+      "one": "campanule"
+    },
+    "NETTLE": {
+      "zero": "ortie",
+      "many": "orties",
+      "one": "ortie"
+    },
+    "POPPY": {
+      "zero": "coquelicot",
+      "many": "coquelicots",
+      "one": "coquelicot"
+    },
+    "LAVENDER": {
+      "zero": "lavande",
+      "many": "fleurs lavande",
+      "one": "lavande"
+    },
+    "HERBS": {
+      "zero": "pelage couvert d'herbes",
+      "many": "herbes",
+      "one": "bouquet d'herbes"
+    },
+    "PETALS": {
+      "zero": "pelage couvert pétales",
+      "many": "pétales",
+      "one": "bouquet pétales"
+    },
+    "WISTERIA": {
+      "zero": "glycine",
+      "many": "glycines",
+      "one": "glycine"
+    },
+    "ROSE MALLOW": {
+      "zero": "mauve rose",
+      "many": "mauves roses",
+      "one": "mauve rose"
+    },
+    "PICKLEWEED": {
+      "zero": "salicorne",
+      "many": "salicornes",
+      "one": "salicorne"
+    },
+    "GOLDEN CREEPING JENNY": {
+      "zero": "lysimaque dorée",
+      "many": "lysimaques dorées",
+      "one": "lysimaque dorée"
+    },
+    "DESERT WILLOW": {
+      "zero": "saule du désert",
+      "many": "saules du désert",
+      "one": "saule du désert"
+    },
+    "CACTUS FLOWER": {
+      "zero": "fleur cactus",
+      "many": "fleurs cactus",
+      "one": "fleur cactus"
+    },
+    "PRAIRIE FIRE": {
+      "zero": "feu prairie",
+      "many": "feux prairie",
+      "one": "feu prairie"
+    },
+    "VERBENA EAR": {
+      "zero": "verveine",
+      "many": "verveines",
+      "one": "verveine"
+    },
+    "VERBENA PELT": {
+      "zero": "pelage couvert verveine",
+      "many": "verveines",
+      "one": "bouquet verveines"
+    },
+    "DRY HERBS": {
+      "zero": "pelage couvert d'herbes",
+      "many": "herbes séchées",
+      "one": "bouquet d'herbes séchées"
+    },
+    "DRY CATMINT": {
+      "zero": "cataire séchée",
+      "many": "cataire séchée",
+      "one": "cataire séchée"
+    },
+    "DRY NETTLES": {
+      "zero": "orties séchées",
+      "many": "orties séchées",
+      "one": "ortie séchée"
+    },
+    "DRY LAURELS": {
+      "zero": "lauriers séchés",
+      "many": "lauriers séchés",
+      "one": "laurier séché"
+    },
+    "OAK LEAVES": {
+      "zero": "feuilles chêne",
+      "many": "feuilles chêne",
+      "one": "feuille chêne"
+    },
+    "CATMINT": {
+      "zero": "cataire",
+      "many": "cataire",
+      "one": "cataire"
+    },
+    "MAPLE SEED": {
+      "zero": "graine d'érable",
+      "many": "graines d'érable",
+      "one": "graine d'érable"
+    },
+    "JUNIPER": {
+      "zero": "genévrier",
+      "many": "genévrier",
+      "one": "genévrier"
+    },
+    "RED FEATHERS": {
+      "zero": "plumes cardinal",
+      "many": "plumes cardinal",
+      "one": "plume cardinal"
+    },
+    "BLUE FEATHERS": {
+      "zero": "plumes corbeau",
+      "many": "plumes corbeau",
+      "one": "plume corbeau"
+    },
+    "JAY FEATHERS": {
+      "zero": "plumes geai",
+      "many": "plumes geai",
+      "one": "plume geai"
+    },
+    "MOTH WINGS": {
+      "zero": "ailes papillon nuit",
+      "many": "ailes papillon nuit",
+      "one": "aile papillon nuit"
+    },
+    "CICADA WINGS": {
+      "zero": "ailes cigale",
+      "many": "ailes cigale",
+      "one": "aile cigale"
+    },
+    "ORANGE POPPY": {
+      "zero": "coquelicot orange",
+      "many": "coquelicots oranges",
+      "one": "coquelicot orange"
+    },
+    "CYAN POPPY": {
+      "zero": "coquelicot cyan",
+      "many": "coquelicots cyans",
+      "one": "coquelicot cyan"
+    },
+    "WHITE POPPY": {
+      "zero": "coquelicot blanc",
+      "many": "coquelicots blancs",
+      "one": "coquelicot blanc"
+    },
+    "PINK POPPY": {
+      "zero": "coquelicot rose",
+      "many": "coquelicots roses",
+      "one": "coquelicot rose"
+    },
+    "CLOVER": {
+      "zero": "queue trèfle",
+      "many": "trèfles",
+      "one": "bouquet trèfles"
+    },
+    "DAISY": {
+      "zero": "queue pâquerette",
+      "many": "pâquerettes",
+      "one": "bouquet pâquerettes"
+    },
+    "LILY OF THE VALLEY": {
+      "zero": "muguet",
+      "many": "muguets",
+      "one": "muguet"
+    },
+    "HEATHER": {
+      "zero": "bruyère",
+      "many": "bruyère",
+      "one": "bruyère"
+    },
+    "SNAPDRAGON": {
+      "zero": "muflier",
+      "many": "mufliers",
+      "one": "muflier"
+    },
+    "GORSE": {
+      "zero": "fleurs d'ajonc",
+      "many": "fleurs d'ajonc",
+      "one": "fleurs d'ajonc"
+    },
+    "BULB WHITE": {
+      "zero": "bulbe fleur blanche",
+      "many": "bulbes fleur blanche",
+      "one": "bulbe fleur blanche"
+    },
+    "BULB YELLOW": {
+      "zero": "bulbe fleur jaune",
+      "many": "bulbes fleur jaune",
+      "one": "bulbe fleur jaune"
+    },
+    "BULB ORANGE": {
+      "zero": "bulbe fleur orange",
+      "many": "bulbes fleur orange",
+      "one": "bulbe fleur orange"
+    },
+    "BULB PINK": {
+      "zero": "bulbe fleur rose",
+      "many": "bulbes fleur rose",
+      "one": "bulbe fleur rose"
+    },
+    "BULB BLUE": {
+      "zero": "bulbe fleur bleue",
+      "many": "bulbes fleur bleue",
+      "one": "bulbe fleur bleue"
+    },
+    "RASPBERRY": {
+      "zero": "framboises",
+      "many": "framboises",
+      "one": "framboise"
+    },
+    "CATTAIL": {
+      "zero": "massette",
+      "many": "massettes",
+      "one": "massette"
+    },
+    "GULL FEATHERS": {
+      "zero": "plumes mouette",
+      "many": "plumes mouette",
+      "one": "plume mouette"
+    },
+    "SPARROW FEATHERS": {
+      "zero": "plumes moineau",
+      "many": "plumes moineau",
+      "one": "plume moineau"
+    },
+    "ROSY MOTH WINGS": {
+      "zero": "ailes papillon rose l'érable",
+      "many": "ailes papillon rose l'érable",
+      "one": "papillon rose l'érable"
+    },
+    "MORPHO BUTTERFLY": {
+      "zero": "ailes papillon morpho",
+      "many": "ailes papillon morpho",
+      "one": "papillon morpho"
+    },
+    "MONARCH BUTTERFLY": {
+      "zero": "ailes papillon monarque",
+      "many": "ailes papillon monarque",
+      "one": "papillon monarque"
+    },
+    "BLACK CICADA": {
+      "zero": "ailes cigale noire",
+      "many": "ailes cigale noire",
+      "one": "cigale noire"
+    },
+    "ROAD RUNNER FEATHER": {
+      "zero": "plume géocoucou",
+      "many": "plumes géocoucou",
+      "one": "plume géocoucou"
+    },
+    "CRIMSON": {
+      "zero": "collier en cuir cramoisi",
+      "many": "colliers en cuir cramoisi",
+      "one": "collier en cuir cramoisi"
+    },
+    "BLUE": {
+      "zero": "collier en cuir bleu",
+      "many": "colliers en cuir bleu",
+      "one": "collier en cuir bleu"
+    },
+    "CYAN": {
+      "zero": "collier en cuir cyan",
+      "many": "colliers en cuir cyan",
+      "one": "collier en cuir cyan"
+    },
+    "YELLOW": {
+      "zero": "collier en cuir jaune",
+      "many": "colliers en cuir jaune",
+      "one": "collier en cuir jaune"
+    },
+    "LIME": {
+      "zero": "collier en cuir vert clair",
+      "many": "colliers en cuir vert clair",
+      "one": "collier en cuir vert clair"
+    },
+    "GREEN": {
+      "zero": "collier en cuir vert",
+      "many": "colliers en cuir vert",
+      "one": "collier en cuir vert"
+    },
+    "RED": {
+      "zero": "collier en cuir rouge",
+      "many": "colliers en cuir rouge",
+      "one": "collier en cuir rouge"
+    },
+    "RAINBOW": {
+      "zero": "collier en cuir arc-en-ciel",
+      "many": "colliers en cuir arc-en-ciel",
+      "one": "collier en cuir arc-en-ciel"
+    },
+    "BLACK": {
+      "zero": "collier en cuir noir",
+      "many": "colliers en cuir noir",
+      "one": "collier en cuir noir"
+    },
+    "SPIKES": {
+      "zero": "collier en cuir pointes",
+      "many": "colliers en cuir pointes",
+      "one": "collier en cuir pointes"
+    },
+    "WHITE": {
+      "zero": "collier en cuir blanc",
+      "many": "colliers en cuir blanc",
+      "one": "collier en cuir blanc"
+    },
+    "PINK": {
+      "zero": "collier en cuir rose",
+      "many": "colliers en cuir rose",
+      "one": "collier en cuir rose"
+    },
+    "PURPLE": {
+      "zero": "collier en cuir violet",
+      "many": "colliers en cuir violet",
+      "one": "collier en cuir violet"
+    },
+    "MULTI": {
+      "zero": "collier en cuir lilas",
+      "many": "colliers en cuir lilas",
+      "one": "collier en cuir lilas"
+    },
+    "INDIGO": {
+      "zero": "collier en cuir indigo",
+      "many": "colliers en cuir indigo",
+      "one": "collier en cuir indigo"
+    },
+    "CRIMSONBELL": {
+      "zero": "collier clochette cramoisi",
+      "many": "colliers clochette cramoisi",
+      "one": "collier clochette cramoisi"
+    },
+    "BLUEBELL": {
+      "zero": "collier clochette bleu",
+      "many": "colliers clochette bleu",
+      "one": "collier clochette bleu"
+    },
+    "CYANBELL": {
+      "zero": "collier clochette cyan",
+      "many": "colliers clochette cyan",
+      "one": "collier clochette cyan"
+    },
+    "YELLOWBELL": {
+      "zero": "collier clochette jaune",
+      "many": "colliers clochette jaune",
+      "one": "collier clochette jaune"
+    },
+    "LIMEBELL": {
+      "zero": "collier clochette vert clair",
+      "many": "colliers clochette vert clair",
+      "one": "collier clochette vert clair"
+    },
+    "GREENBELL": {
+      "zero": "collier clochette vert",
+      "many": "colliers clochette vert",
+      "one": "collier clochette vert"
+    },
+    "REDBELL": {
+      "zero": "collier clochette rouge",
+      "many": "colliers clochette rouge",
+      "one": "collier clochette rouge"
+    },
+    "RAINBOWBELL": {
+      "zero": "collier clochette arc-en-ciel",
+      "many": "colliers clochette arc-en-ciel",
+      "one": "collier clochette arc-en-ciel"
+    },
+    "BLACKBELL": {
+      "zero": "collier clochette noir",
+      "many": "colliers clochette noir",
+      "one": "collier clochette noir"
+    },
+    "SPIKESBELL": {
+      "zero": "collier clochette pointes",
+      "many": "colliers clochette pointes",
+      "one": "collier clochette pointes"
+    },
+    "WHITEBELL": {
+      "zero": "collier clochette blanc",
+      "many": "colliers clochette blanc",
+      "one": "collier clochette blanc"
+    },
+    "PINKBELL": {
+      "zero": "collier clochette rose",
+      "many": "colliers clochette rose",
+      "one": "collier clochette rose"
+    },
+    "PURPLEBELL": {
+      "zero": "collier clochette violet",
+      "many": "colliers clochette violet",
+      "one": "collier clochette violet"
+    },
+    "MULTIBELL": {
+      "zero": "collier clochette lilas",
+      "many": "colliers clochette lilas",
+      "one": "collier clochette lilas"
+    },
+    "INDIGOBELL": {
+      "zero": "collier clochette indigo",
+      "many": "colliers clochette indigo",
+      "one": "collier clochette indigo"
+    },
+    "CRIMSONBOW": {
+      "zero": "collier noeud cramoisi",
+      "many": "colliers noeud cramoisi",
+      "one": "collier noeud cramoisi"
+    },
+    "BLUEBOW": {
+      "zero": "collier noeud bleu",
+      "many": "colliers noeud bleu",
+      "one": "collier noeud bleu"
+    },
+    "CYANBOW": {
+      "zero": "collier noeud cyan",
+      "many": "colliers noeud cyan",
+      "one": "collier noeud cyan"
+    },
+    "YELLOWBOW": {
+      "zero": "collier noeud jaune",
+      "many": "colliers noeud jaune",
+      "one": "collier noeud jaune"
+    },
+    "LIMEBOW": {
+      "zero": "collier noeud vert clair",
+      "many": "colliers noeud vert clair",
+      "one": "collier noeud vert clair"
+    },
+    "GREENBOW": {
+      "zero": "collier noeud vert",
+      "many": "colliers noeud vert",
+      "one": "collier noeud vert"
+    },
+    "REDBOW": {
+      "zero": "collier noeud rouge",
+      "many": "colliers noeud rouge",
+      "one": "collier noeud rouge"
+    },
+    "RAINBOWBOW": {
+      "zero": "collier noeud arc-en-ciel",
+      "many": "colliers noeud arc-en-ciel",
+      "one": "collier noeud arc-en-ciel"
+    },
+    "BLACKBOW": {
+      "zero": "collier noeud noir",
+      "many": "colliers noeud noir",
+      "one": "collier noeud noir"
+    },
+    "SPIKESBOW": {
+      "zero": "collier noeud doré",
+      "many": "colliers noeud doré",
+      "one": "collier noeud doré"
+    },
+    "WHITEBOW": {
+      "zero": "collier noeud blanc",
+      "many": "colliers noeud blanc",
+      "one": "collier noeud blanc"
+    },
+    "PINKBOW": {
+      "zero": "collier noeud rose",
+      "many": "colliers noeud rose",
+      "one": "collier noeud rose"
+    },
+    "PURPLEBOW": {
+      "zero": "collier noeud violet",
+      "many": "colliers noeud violet",
+      "one": "collier noeud violet"
+    },
+    "MULTIBOW": {
+      "zero": "collier noeud lilas",
+      "many": "colliers noeud lilas",
+      "one": "collier noeud lilas"
+    },
+    "INDIGOBOW": {
+      "zero": "collier noeud indigo",
+      "many": "colliers noeud indigo",
+      "one": "collier noeud indigo"
+    },
+    "CRIMSONNYLON": {
+      "zero": "collier en nylon cramoisi",
+      "many": "colliers en nylon cramoisi",
+      "one": "collier en nylon cramoisi"
+    },
+    "BLUENYLON": {
+      "zero": "collier en nylon bleu",
+      "many": "colliers en nylon bleu",
+      "one": "collier en nylon bleu"
+    },
+    "CYANNYLON": {
+      "zero": "collier en nylon cyan",
+      "many": "colliers en nylon cyan",
+      "one": "collier en nylon cyan"
+    },
+    "YELLOWNYLON": {
+      "zero": "collier en nylon jaune",
+      "many": "colliers en nylon jaune",
+      "one": "collier en nylon jaune"
+    },
+    "LIMENYLON": {
+      "zero": "collier en nylon vert clair",
+      "many": "colliers en nylon vert clair",
+      "one": "collier en nylon vert clair"
+    },
+    "GREENNYLON": {
+      "zero": "collier en nylon vert",
+      "many": "colliers en nylon vert",
+      "one": "collier en nylon vert"
+    },
+    "REDNYLON": {
+      "zero": "collier en nylon rouge",
+      "many": "colliers en nylon rouge",
+      "one": "collier en nylon rouge"
+    },
+    "RAINBOWNYLON": {
+      "zero": "collier en nylon arc-en-ciel",
+      "many": "colliers en nylon arc-en-ciel",
+      "one": "collier en nylon arc-en-ciel"
+    },
+    "BLACKNYLON": {
+      "zero": "collier en nylon noir",
+      "many": "colliers en nylon noir",
+      "one": "collier en nylon noir"
+    },
+    "SPIKESNYLON": {
+      "zero": "collier en nylon bleu et ou",
+      "many": "colliers en nylon bleu et ou",
+      "one": "collier en nylon bleu et ou"
+    },
+    "WHITENYLON": {
+      "zero": "collier en nylon blanc",
+      "many": "colliers en nylon blanc",
+      "one": "collier en nylon blanc"
+    },
+    "PINKNYLON": {
+      "zero": "collier en nylon rose",
+      "many": "colliers en nylon rose",
+      "one": "collier en nylon rose"
+    },
+    "PURPLENYLON": {
+      "zero": "collier en nylon violet",
+      "many": "colliers en nylon violet",
+      "one": "collier en nylon violet"
+    },
+    "MULTINYLON": {
+      "zero": "collier en nylon lilas",
+      "many": "colliers en nylon lilas",
+      "one": "collier en nylon lilas"
+    },
+    "INDIGONYLON": {
+      "zero": "collier en nylon indigo",
+      "many": "colliers en nylon indigo",
+      "one": "collier en nylon indigo"
+    }
+  }
+}

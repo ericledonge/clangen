@@ -1,0 +1,13 @@
+[
+  {
+    "id": "general_kittypet_dead_thoughts",
+    "thoughts": [
+      "admire le étoiles dans {PRONOUN/m_c/poss} fur",
+      "Wonders comment {PRONOUN/m_c/subject} ended haut ici",
+      "Est glad ce le clan chats sembler welcoming"
+    ],
+    "main_status_constraint": [
+      "kittypet"
+    ]
+  }
+]

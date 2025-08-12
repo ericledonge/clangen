@@ -1,0 +1,106 @@
+[
+  {
+    "patrol_id": "mtn_bord_leaf-fall_goatfight1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "leaf-fall"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "weight": 15,
+    "chance_of_success": 70,
+    "intro_text": "La patrouille entend un(e) strange thwacking sound le/la/les other side un(e) boulder. Après initial confusion, La patrouille réalise que il est courting saison pour le/la/les goats que vivre sur le/la/les montagne le/la/les sound doit be two buck goats engaged dans un(e) combat Il doit be assez le/la/les spectacle...",
+    "decline_text": "Fun as il peut be watch... il pourrait aussi end dans disaster. La patrouille décide it's ne... pas worth le/la/les risk et continues sur son façon",
+    "success_outcomes": [
+      {
+        "text": "assez le/la/les spectacle indeed! La patrouille observe dans awe le/la/les top le/la/les boulder as le/la/les two bucks vicieusement butt tête. Il turns dans un(e) fun game pour La patrouille as ils/elles playfully argue au-dessus lequel/laquelle buck ils/elles expect win.",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Pendant que le/la/les reste de La patrouille est hesitant, r_c bondit le/la/les top le/la/les boulder watch le/la/les montrer {PRONOUN/r_c/subject/CAP} {VERB/r_c/watch/watches} avec wonder comme le/la/les two bucks combat le/la/les urging r_c, le/la/les reste de La patrouille rejoint {PRONOUN/r_c/object} dans gawking le/la/les bataille",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "text": "comment est il même possible pour le/la/les bucks combat aimer que sans getting massive head-damage ou breaking leur horns? La patrouille observe jusqu'à one le/la/les bucks donne haut et retreats. As La patrouille marche au camp ils/elles tout playfully headbutt chaque other, thankfully ne... pas as difficile as le/la/les two buck goats a fait",
+        "exp": 20,
+        "weight": 15,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 7
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c creeps closer, voulant watch le/la/les montrer Unfortunately, {PRONOUN/r_c/subject} accidentellement {VERB/r_c/step/steps} sur un(e) mort(e) feuille et le/la/les crunch alerts le/la/les two bucks. La patrouille observe dans disappointment as le/la/les two bucks bleat et courir sight. Tout que bravado, et ils/elles étaient scared éteint par un(e) feuille",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "La patrouille observe avec glee, aussi/trop distracted par le/la/les montrer realize que le/la/les combattre bucks sont getting dangereusement proche It's aussi/trop tard react avant le/la/les two goats sont upon eux/elles, pushing leur combat correct dans le/la/les groupe chats La patrouille essaie scramble retour mais ne... pas everyone obtient loin unharmed.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "blunt_force_injury"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

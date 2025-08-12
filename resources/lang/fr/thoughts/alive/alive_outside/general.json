@@ -1,0 +1,181 @@
+[
+  {
+    "id": "general_outside_thoughts",
+    "thoughts": [
+      "A couru dans autre chat pendant que sheltering le pluie",
+      "Caught un massive souris!",
+      "Was chased loin le shelter {PRONOUN/m_c/subject} avait been staying dans",
+      "A obtenu invited spend le nuit avec un groupe friendly solitaires",
+      "A vu un helpless chat obtenir taken dans un metal box par Bipèdes",
+      "Was running carelessly travers le Chemin du Tonnerre et était nearly hit par un monstre",
+      "Chows bas sur quelques nourriture un Bipède est parti en en dehors pour {PRONOUN/m_c/object}",
+      "Est trapped dans un Bipède den",
+      "A trouvé un agréable dry den",
+      "A entendu un rumor hostile chats errants dans le area",
+      "Sniffs pour gibier",
+      "Se sent conflicted propos chasse dans autre chat's territoire",
+      "Écoute pour le alarm convoque oiseaux",
+      "Quickly veers loin un renard odeur",
+      "A entendu le yowls un combat dans le distance",
+      "Breathes un sigh relief quand {PRONOUN/m_c/subject} {VERB/m_c/escape/escapes} quelques dogs",
+      "A entendu un rumor chats errants dans le area",
+      "Se sent seul",
+      "A entendu un rumor propos un grand groupe chats dans le area",
+      "Est wandering travers le forêt",
+      "Finds comfort dans {PRONOUN/m_c/poss} solitude",
+      "Stops sniff un patch herbe",
+      "Regarde le nuages roll par",
+      "Bristles le alert call un oiseau",
+      "Est sneezing",
+      "Est hopelessly a perdu",
+      "A entendu un rumor de clan chats dans le area",
+      "A entendu un rumor de Bipèdes dans le area snatching haut chats"
+    ]
+  },
+  {
+    "id": "general_lost_thoughts",
+    "thoughts": [
+      "Desperately Essaie trouver {PRONOUN/m_c/poss} façon en arrière",
+      "Manque de {PRONOUN/m_c/poss} nest",
+      "Est asking un groupe solitaires si savoir où {PRONOUN/m_c/poss} clan Est",
+      "Rêveed propos finding {PRONOUN/m_c/poss} façon maison seulement réveiller haut seul encore",
+      "Takes stock de {PRONOUN/m_c/poss} surroundings",
+      "Wonders si {PRONOUN/m_c/subject} va even trouver {PRONOUN/m_c/poss} façon maison",
+      "Replays events dans {PRONOUN/m_c/poss} mind, se demande quoi {PRONOUN/m_c/subject} pourrait ont done differently",
+      "Questions si {PRONOUN/m_c/subject} va even trouver {PRONOUN/m_c/poss} façon à clan des Étoiles quand {PRONOUN/m_c/subject} {verb/__PLACEHOLDER_3__/pass/passes}",
+      "A pensé {PRONOUN/m_c/subject} a vu one de {PRONOUN/m_c/poss} camarades de clan mais realized il était juste un solitaire",
+      "Worries {PRONOUN/m_c/poss} clan thinks {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} un runaway traitor",
+      "Wonders comment {PRONOUN/m_c/subject} va survive sans {PRONOUN/m_c/poss} camarades de clan",
+      "Wonders si {PRONOUN/m_c/subject} va ever trouver {PRONOUN/m_c/poss} façon en arrière c_n",
+      "Est calling le names de {PRONOUN/m_c/poss} camarades de clan espérer someone hears {PRONOUN/m_c/object}",
+      "Wonders si clan des Étoiles Est encore regarde sur {PRONOUN/m_c/object}",
+      "Wonders si c_n un declared {PRONOUN/m_c/object} mort yet",
+      "Wonders si le clan Est searching pour {PRONOUN/m_c/object}",
+      "Thanks un solitaire qui a donné {PRONOUN/m_c/object} shelter",
+      "Est shaken par un cauchemar ce {PRONOUN/m_c/subject} couldn't réveiller haut de",
+      "Souhaite {PRONOUN/m_c/subject} {VERB/m_c/were/was} en arrière dans camp",
+      "Pense {PRONOUN/m_c/subject} might've been visited par un clan des Étoiles chat",
+      "Pense {PRONOUN/m_c/subject} caught odeur un c_n patrouille",
+      "Wonders si {PRONOUN/m_c/subject} peut maintain ce vie",
+      "Souhaite {PRONOUN/m_c/subject} {VERB/m_c/weren't/wasn't} en tant que utilisé ce as {PRONOUN/m_c/subject} {VERB/m_c/are/is}",
+      "A obtenu even plus a perdu que {PRONOUN/m_c/subject} {VERB/m_c/were/was} avant",
+      "Est effrayé ce {PRONOUN/m_c/subject} va jamais be a trouvé",
+      "Est considering becoming un chat domestique",
+      "Se sent abandoned par clan des Étoiles",
+      "Est starting obtenir a utilisé living seul",
+      "Se sent homesick",
+      "Est disturbed par dormir seul",
+      "Dayrêves propos returning maison",
+      "Se sent plus seul que ever",
+      "Regrette tout",
+      "Est propos donner haut",
+      "Refuses donner haut",
+      "Hesitantly a fait un deal avec un chat errant",
+      "Est en essayant de obtenir en arrière c_n as bientôt as possible",
+      "Wonders whether {PRONOUN/m_c/poss} camarades de clan wonder quoi est arrivé à {PRONOUN/m_c/object}",
+      "Wonders si {PRONOUN/m_c/poss} camarades de clan ont given haut searching pour {PRONOUN/m_c/object}",
+      "Trusts ce clan des Étoiles Est guiding {PRONOUN/m_c/poss} chaque et chaque step maison",
+      "Souhaite {PRONOUN/m_c/subject}'d juste stayed dans {PRONOUN/m_c/poss} nest instead going en en dehors ce jour",
+      "Panics le idée clan des Étoiles peut ne... pas be regarde sur {PRONOUN/m_c/object} en en dehors ici",
+      "A demandé un solitaire pour directions",
+      "A demandé un chat domestique pour directions",
+      "A demandé un rouge pour directions"
+    ],
+    "main_status_constraint": [
+      "apprenti",
+      "mediator apprenti",
+      "médecine chat apprenti",
+      "guerrier",
+      "mediator",
+      "médecine chat",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ]
+  },
+  {
+    "id": "lost_thoughts_to_random_cat",
+    "thoughts": [
+      "Est manque r_c",
+      "A pensé {PRONOUN/m_c/subject} spotted r_c pendant que wandering autour earlier"
+    ],
+    "main_status_constraint": [
+      "apprenti",
+      "mediator apprenti",
+      "médecine chat apprenti",
+      "guerrier",
+      "mediator",
+      "médecine chat",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "n'importe"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "lost_cats_with_family",
+    "thoughts": [
+      "Wonders comment {PRONOUN/m_c/poss} famille Est doing",
+      "Manque de {PRONOUN/m_c/poss} famille",
+      "Prays à clan des Étoiles ce {PRONOUN/m_c/poss} loved ones sont sûr"
+    ],
+    "relationship_constraint": [
+      "siblings",
+      "parent/child",
+      "child/parent"
+    ],
+    "main_status_constraint": [
+      "apprenti",
+      "mediator apprenti",
+      "médecine chat apprenti",
+      "guerrier",
+      "mediator",
+      "médecine chat",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ]
+  },
+  {
+    "id": "lost_cats_with_siblings",
+    "thoughts": [
+      "Espère {PRONOUN/m_c/poss} siblings sont doing okay"
+    ],
+    "relationship_constraint": [
+      "siblings"
+    ],
+    "main_status_constraint": [
+      "apprenti",
+      "mediator apprenti",
+      "médecine chat apprenti",
+      "guerrier",
+      "mediator",
+      "médecine chat",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ]
+  },
+  {
+    "id": "lost_cats_with_kits",
+    "thoughts": [
+      "Envoie un prayer le étoiles pour le sécurité de {PRONOUN/m_c/poss} chatons"
+    ],
+    "relationship_constraint": [
+      "parent/child"
+    ],
+    "main_status_constraint": [
+      "guerrier",
+      "mediator",
+      "médecine chat",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ]
+  }
+]

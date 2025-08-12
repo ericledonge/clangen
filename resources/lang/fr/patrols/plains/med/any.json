@@ -1,0 +1,3913 @@
+[
+  {
+    "patrol_id": "pln_med_soloripples1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_soloripples",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que cueillette bon eau p_l voit strange ripples sur le surface a puddle.",
+    "decline_text": "p_l is dans aussi/trop beaucoup a hurry et doesn't spare le rippling eau a deuxième glance.",
+    "chance_of_success": 45,
+    "success_outcomes": [
+      {
+        "text": "As p_l regarde dans le puddle, {PRONOUN/p_l/subject} {VERB/p_l/are/is} greeted par un intense vision. {PRONOUN/p_l/subject/CAP} {VERB/p_l/drop/drops} quoi {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} doing et {VERB/p_l/race/races} retour le camp consult {PRONOUN/p_l/poss} chef",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/are/is} greeted avec le vision a chat {PRONOUN/p_l/subject} avait failed save looking content et heureux dans StarClan, qui dit {PRONOUN/p_l/object} que {PRONOUN/p_l/subject} {VERB/p_l/were/was} ne... pas fault pour leur death. {PRONOUN/p_l/subject/CAP} {VERB/p_l/feel/estime} unburdened et peace après receiving que vision.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/gaze/gazes} dans le puddle, seulement voir le weird ripples were caused par a petit grenouille. p_l estime disappointed, parce que {PRONOUN/p_l/subject} vraiment pourrait have a utilisé quelques guidance de StarClan.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_clair1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "healer cats": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que sur a trip cueillir herbes p_l slows a stop. Le random patch herbe {PRONOUN/p_l/subject} {VERB/p_l/linger/lingers} sur doesn't regarder important mais {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} suddenly overcome par un otherworldly feeling clair_list_emotional/p_l. Quoi pourrait ceci/cela mean?",
+    "decline_text": "p_l is dans aussi/trop beaucoup a hurry, {PRONOUN/p_l/subject} {VERB/p_l/shake/shakes} le feeling éteint et {VERB/p_l/resolve/resolves} forget le disconcerting expérience",
+    "chance_of_success": 45,
+    "pl_skill_constraint": [
+      "CLAIRVOYANT,1"
+    ],
+    "success_outcomes": [
+      {
+        "text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/stop/stops} et {VERB/p_l/consider/considers} le feeling pour a moment allowing {PRONOUN/p_l/self} meditate sur il ceci/cela pourrait be important pour le futur, ou perhaps simply le leftover feelings un event long past... Either façon p_l doesn't reste aussi/trop long avant returning herbe collecting.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "random_herbs"
+        ]
+      },
+      {
+        "text": "Ces feelings pourrait prove important ils/elles have dans le past, au moins. p_l fait {PRONOUN/p_l/self} comfortable sur le patch, letting le feelings wash au-dessus {PRONOUN/p_l/object} et carry {PRONOUN/p_l/object} loin Eventually {PRONOUN/p_l/subject} {VERB/p_l/return/returns} herbe collecting, content dans le nouveau/nouvelle knchouetteedge et understanding {PRONOUN/p_l/subject}{VERB/p_l/'ve/'s} gained.",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "random_herbs"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "c'est une rien court disconcerting. p_l fait {PRONOUN/p_l/poss} meilleur shake éteint le feeling et hurry loin la zone. même si/tellement, {PRONOUN/p_l/subject} {VERB/p_l/find/finds} {PRONOUN/p_l/poss} mind occupied avec le memory et can't manage concentrate sur herbe cueillette",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_herblocation1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l regarde le calm, cloudless ciel et decides it's a bon opportunity montrer app1 où quelques le le plus commonly avait besoin herbes are located dans leur territoire both au-dessus de et below sol",
+    "decline_text": "As {PRONOUN/p_l/subject} {VERB/p_l/look/looks} app1's absent-minded gaze, {PRONOUn/p_l/subject} {VERB/p_l/hesitate/hesitates} et {VERB/p_l/change/changes} {PRONOUN/p_l/poss} mind. Maybe another jour voudrait be meilleur quand app1 is plus focused et moins liable obtenir a perdu dans le tunnels.",
+    "chance_of_success": 65,
+    "success_outcomes": [
+      {
+        "text": "app1 is focused et attentive, which donne p_l confidence que suivant temps là is un emergency, app1 va be able trouver le herbes {PRONOUN/app1/subject} {VERB/app1/need/needs} both au-dessus de et below sol sans {PRONOUN/p_l/object} si avait besoin",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "As p_l is explaining pourquoi et où le herbes are growing, app1 lets en dehors a shout et bolts ahead. p_l's surprise, {PRONOUN/app1/subject} {VERB/app1/have/has} a trouvé a previously unknown patch un uncommon herbe Stunned, mais filled avec fierté que {PRONOUN/app1/subject} a trouvé et recognized le herbe p_l promises {PRONOUN/app1/object} le premier pick gibier as soon comme ils/elles return camp",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 is constantly distracted, running ahead chaque petit noise ou intéressant(e) sight, beaucoup le frustration p_l. Evidently, non nouveau/nouvelle knchouetteedge va be gained que jour",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_herblocation2",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "pln_med_herblocation2",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "app1 a été sent en dehors dans le prairies essayer trouver quelques specific herbes seul.",
+    "decline_text": "Nervous et avec le feeling being watched sur le wide-open plains, {PRONOUN/app1/subject} {VERB/app1/decide/decides} aller au camp et essayer encore another jour {PRONOUN/app1/poss/CAP} mentorer won't be très pleased, mais {PRONOUN/app1/subject} {VERB/app1/rationalize/rationalizes} que it's mieux aller avec confidence que nerves.",
+    "chance_of_success": 65,
+    "success_outcomes": [
+      {
+        "text": "app1 is focused et determined prove {PRONOUN/app1/poss} independence. {PRONOUN/app1/subject/CAP} {VERB/app1/find/finds} le herbes easily, et {VERB/app1/bring/brings} eux/elles au camp avec {PRONOUN/app1/poss} tête held haut non sweat, non stress, non fuss.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "random_herbs"
+        ]
+      },
+      {
+        "text": "app1 va un herbe patch {PRONOUN/app1/subject}{VERB/app1/'re/'s} sûr {PRONOUN/app1/subject} {VERB/app1/know/knows}, seulement trouver le plants withered et mort {PRONOUN/app1/subject/CAP} {VERB/app1/don't/doesn't} donner haut chasser autour dans la zone jusqu'à {PRONOUN/app1/subject} {VERB/app1/find/finds} a smaller overlooked bush que encore has partie sur il",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "random_herbs"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 va un herbe patch {PRONOUN/app1/subject}{VERB/app1/'re/'s} sûr {PRONOUN/app1/subject} {VERB/app1/know/knows}, seulement trouver le plants withered et mort {PRONOUN/app1/subject/CAP} {VERB/app1/give/gives} haut et return camp {PRONOUN/app1/poss} tail dragging misérablement le long de le sol",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_appfirstsign1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "app1 pads en dehors camp cueillir quelques herbes le behest de {PRONOUN/app1/poss} mentorer. Le vent rustles le tall herbe as {PRONOUN/app1/subject} {VERB/app1/pad/pads} le long de.",
+    "decline_text": "Avant {PRONOUN/app1/subject} {VERB/app1/get/gets} plus que a peu pawsteps loin {PRONOUN/app1/poss} mentorer convoque {PRONOUN/app1/object} retour Apparently, quelque chose plus pressing has venir haut",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "p_l is plucking quelques verge d'or quand {PRONOUN/app1/poss} attention is suddenly grabbed par omen_list_sight/p_l. Le fur sur {PRONOUN/app1/poss} retour begins prickle slightly, le sound de {PRONOUN/app1/poss} heartbeat aimer thunder dans {PRONOUN/app1/poss} ears. {PRONOUN/app1/subject/CAP} {VERB/app1/turn/turns} et {VERB/app1/lièvre/lièvres} au camp herbes forgotten. {PRONOUN/app1/subject/CAP} {VERB/app1/need/needs} dire {PRONOUN/app1/poss} mentorer propos ceci/cela as soon as possible",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "verge d'or"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 se sent pit dread beginning form dans {PRONOUN/app1/poss} belly - {PRONOUN/app1/subject}{VERB/app1/'ve/'s} forgotten où trouver le herbe {PRONOUN/app1/poss} mentorer voulait {PRONOUN/app1/subject/CAP} {VERB/app1/taste/tastes} le air, espérer desperately pour quelques hint son telltale odeur, mais it's a useless effort. {PRONOUN/app1/subject/CAP}'ll have swallow {PRONOUN/app1/poss} fierté et return demander pour directions.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_rainygathering1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_rainygathering",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l leads a patrouille en dehors explore c_n's territoire et apporter retour n'importe herbes ils peut aperçoivent. {PRONOUN/p_l/poss/CAP} whiskers vouloir twitch avec chaque raindrop que hits eux/elles, mais le clan doesn't have le luxury s'asseoir inside loin le weather.",
+    "decline_text": "Someone convoque p_l retour et La patrouille est forgotten as ils/elles help un(e) Clanmate.",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "It's absolument miserable weather be cueillette herbes dans, et p_l wishes {PRONOUN/p_l/subject} didn't avoir à. Despite r_c presque slipping et falling au-dessus multiple times pendant La patrouille et tout eux/elles getting drenched le/la/les bone, ils/elles manage apporter retour un(e) peu herbes",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "Le entire patrouille mutely agrees grit leur teeth et ours il mais que doesn't stop le relief everyone estime quand ils/elles settle dans leur nests dry éteint A rather motley assortment herbes refreshes le guérisseur/guérisseuse den's stocks.",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "Le keen-eyed s_c aperçoit herbes quickly, et le chats harvest eux/elles et retreat retour le camp où it's agréable et dry. Non point dans lingering pour a heartbeat plus que ils/elles avoir besoin avec le weather aimer ceci/cela!",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "many_herbs",
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l <i>knows</i> le conditions are miserable, mais ceci/cela groupe is somehow plus insufferable! Ne... pas seulement {VERB/p_l/do/does} {PRONOUN/p_l/subject} have mettre haut avec ces chats pour un entire après-midi Il y a aussi rien montrer pour il le end le jour",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringcobwebs1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l sort dans la territoire stock haut sur cobwebs, quelque chose le clan jamais seems have enough de.",
+    "decline_text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/have/has} deuxième pensées propos leaving {PRONOUN/p_l/poss} patients behind et {VERB/p_l/decide/decides} aller another jour",
+    "chance_of_success": 70,
+    "success_outcomes": [
+      {
+        "text": "p_l finds plenty cobwebs, gently collecting eux/elles sur le ends sticks. Non chat va have le chance bleed en dehors - ne... pas maintenant avec si/tellement beaucoup cobwebs staunch leur blessures",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "cobwebs"
+        ]
+      },
+      {
+        "text": "p_l visite a peu de {PRONOUN/p_l/poss} favorite lieu cueillir cobwebs. Quand {PRONOUN/p_l/subject} {VERB/p_l/get/gets} au camp {PRONOUN/p_l/subject} {VERB/p_l/startle/startles} several chats sur {PRONOUN/p_l/poss} façon retour à {PRONOUN/p_l/poss} den - p_l is practically a walking cobweb, impossible voir beneath le sheer mass {PRONOUN/p_l/subject} {VERB/p_l/have/has} gathered.",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "cobwebs"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Over-tired caring pour {PRONOUN/p_l/poss} patients tout jour et nuit le seulement cobwebs p_l manages à 'collect' are le ones {PRONOUN/p_l/subject} accidentellement {VERB/p_l/walk/walks} into.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_cobweblesson1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_cobweblesson",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l sort dans la territoire avec app1, both stock haut sur cobwebs et enseigner le apprenti comment cueillir one le clan's le plus vital medical tools.",
+    "decline_text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/have/has} deuxième pensées leaving {PRONOUN/p_l/poss} patients behind, especially avec {PRONOUN/p_l/object} aussi bringing {PRONOUN/p_l/poss} apprenti et {VERB/p_l/decide/decides} aller another jour",
+    "chance_of_success": 70,
+    "success_outcomes": [
+      {
+        "text": "p_l finds plenty cobwebs, gently collecting eux/elles sur le ends sticks. app1 works difficile alongside {PRONOUN/p_l/object} cueillir as beaucoup as {PRONOUN/app1/subject} peut {PRONOUN/app1/poss} eyes glittering avec joy et fierté comme {PRONOUN/app1/subject} {VERB/app1/work/works}.",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l prend app1 a peu de {PRONOUN/p_l/poss} favorite lieu cueillir cobwebs. quand ils/elles obtenir au camp ils/elles end haut startling several chats sur leur façon retour leur den - p_l et app1 are practically walking cobwebs, impossible voir beneath le sheer mass ils/elles have gathered.",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 ne semble pas be able focus aujourd'hui et p_l isn't beaucoup mieux éteint fatigué enseignement {PRONOUN/p_l/poss} apprenti et caring pour {PRONOUN/p_l/poss} patients. Après app1 accidentellement ruins a cobweb pendant que playing avec il p_l decides call le whole chose éteint et essayer encore another jour",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_cobwebhelp1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "c_n peut jamais have enough cobwebs, p_l instructs {PRONOUN/p_l/poss} team, leading eux en dehors search pour eux",
+    "decline_text": "They're stopped avant ils partir camp - ces guerriers are avait besoin elsewhere. p_l's expedition va have wait.",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "p_l <i>mrrp</i>s avec laughter, observe r_c parade autour avec such a grand bundle cobwebs que {PRONOUN/r_c/subject} {VERB/r_c/keep/keeps} colliding avec choses dans {PRONOUN/r_c/poss} chemin {PRONOUN/r_c/subject} can't voir Le entire patrouille a gotten a wonderful haul, et it's un(e) très pleased guérisseur/guérisseuse que leads eux/elles au camp",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "La patrouille ramène un(e) vraiment massive haul et return dans bon humor, laughing as ils/elles set bas leur sticks spun-up webbing dans le/la/les guérisseur/guérisseuse den. p_l rejoint everyone as ils/elles s'asseoir bas slièvre tongues, ridding leur pelts dust et le/la/les odd spider as le/la/les chats catch haut avec chaque other et enjoy le/la/les jour",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "avec {PRONOUN/s_c/poss} keen eyes, s_c un(e) a knack pour spotting le/la/les gossamer-thin strands cobwebs. La patrouille suit {PRONOUN/s_c/poss} lead, et it's un(e) très successful cueillette mission.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "many_herbs",
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "peut guerriers ne... pas payer attention, même quelque chose as simple as cobwebs?! p_l tient {PRONOUN/p_l/poss} breath et counts ten avant {PRONOUN/p_l/subject} dismiss La patrouille, maintenant que chaque collected cobweb un(e) été ruined - quoi/que petit ils/elles a fait manage trouver",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringhorsetail1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l tête en dehors sur un herb-gathering patrouille searching pour le ever-green, ever-reliable horsetail harvest pour le herbe réserves.",
+    "decline_text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/have/has} deuxième pensées propos leaving {PRONOUN/p_l/poss} patients behind et {VERB/p_l/decide/decides} aller another jour",
+    "chance_of_success": 70,
+    "success_outcomes": [
+      {
+        "text": "en tant que plant que grandit sans losing n'importe son green dans leaf-bare, pendant que <i>aussi</i> having a crucial herbal utiliser dans staunching bloodflow, horsetail is a accueillent sight dans n'importe well-stocked guérisseur/guérisseuse den.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "horsetail"
+        ]
+      },
+      {
+        "text": "par snapping éteint le thick horsetail stem près du/de la base le plant, p_l is able drag un entire grand long shoot au camp {PRONOUN/p_l/subject/CAP} diligently {VERB/p_l/process/processes} il bas further dans smaller stem sections que are easily stored.",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "horsetail"
+        ]
+      },
+      {
+        "text": "s_c deftly picks en dehors un entire horsetail shoot, bringing retour quite le addition le clan's herbe réserves.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "many_herbs",
+          "horsetail"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l est distracted aujourd'hui, et il affects {PRONOUN/p_l/poss} work. La patrouille est unsuccessful.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_horsetaillesson1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l tête en dehors sur un herb-gathering patrouille searching pour le ever-green, ever-reliable horsetail harvest pour le herbe réserves. app1 trotte après eux/elles, asking {PRONOUN/p_l/object} pourquoi horsetail grandit si/tellement weirdly sans partie",
+    "decline_text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/have/has} deuxième pensées leaving {PRONOUN/p_l/poss} patients behind, especially avec {PRONOUN/p_l/object} aussi bringing {PRONOUN/p_l/poss} apprenti et {VERB/p_l/decide/decides} aller another jour",
+    "chance_of_success": 70,
+    "success_outcomes": [
+      {
+        "text": "p_l doesn't savoir pourquoi horsetail plants lack partie mais {PRONOUN/p_l/subject} {VERB/p_l/encourage/encourages} app1's interest dans le topic. en tant que plant que grandit sans losing n'importe son green dans leaf-bare, pendant que <i>aussi</i> having a crucial herbal utiliser dans staunching bloodflow, horsetail is a accueillent sight dans n'importe well-stocked guérisseur/guérisseuse den.",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "horsetail"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "par snapping éteint le thick horsetail stem près du/de la base le plant, p_l is able drag un entire grand long shoot au camp app1 processes il bas further dans petit stem sections que are easily stored, making a neat pile dans le guérisseur/guérisseuse den avec eux/elles.",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "horsetail"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "s_c deftly picks en dehors un entire horsetail shoot, bringing retour quite le addition le clan's herbe réserves as {PRONOUN/s_c/subject} {VERB/s_c/describe/describes} le plant's uses app1.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "many_herbs",
+          "horsetail"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l est distracted aujourd'hui, et il affects {PRONOUN/p_l/poss} work. La patrouille est unsuccessful, et app1 regarde haut à {PRONOUN/p_l/object} avec disappointment.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_horsetailhelp1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Bringing a motley assortment de Clanmates le long de avec {PRONOUN/p_l/object}, p_l tête en dehors sur un herb-gathering patrouille searching pour le ever-green, ever-reliable horsetail harvest pour le herbe réserves.",
+    "decline_text": "They're stopped avant ils partir camp - ces guerriers are avait besoin elsewhere. p_l's expedition va have wait.",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "en tant que plant que grandit sans losing n'importe son green dans leaf-bare, pendant que <i>aussi</i> having a crucial herbal utiliser dans staunching bloodflow, horsetail is a accueillent sight dans n'importe well-stocked guérisseur/guérisseuse den. Having other chats help {PRONOUN/p_l/object} fait p_l's patrouille un facile afternoon's work.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "horsetail"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "par snapping éteint le/la/les thick horsetail stem près du/de la base le/la/les plant, p_l est able drag un(e) entire shoot au camp La patrouille aide pull le long de le/la/les massive bush, causing several chats dans camp fluff haut dans alarm quand La patrouille traîne il travers camp p_l diligently processes il bas further dans smaller stem sections que sont easily stored.",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "horsetail"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "s_c deftly picks en dehors un entire horsetail shoot, bringing retour quite le addition le clan's herbe réserves avec le help le guerriers",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "many_herbs",
+          "horsetail"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l est distracted aujourd'hui, et il affects {PRONOUN/p_l/poss} work. La patrouille est unsuccessful, et le/la/les chats sont snappy avec chaque other.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringmoss1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_gatheringmoss",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "healer cats": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l remarque que le moss dans le guérisseur/guérisseuse den is getting vieux {PRONOUN/p_l/subject/CAP} {VERB/p_l/need/needs} aller et cueillir quelques plus",
+    "decline_text": "A chat requires {PRONOUN/p_l/poss} attention juste as {PRONOUN/p_l/subject} {VERB/p_l/go/goes} partir Moss va have wait.",
+    "chance_of_success": 70,
+    "success_outcomes": [
+      {
+        "text": "p_l quickly fait {PRONOUN/p_l/poss} façon le meilleur moss patch {PRONOUN/p_l/subject} {VERB/p_l/know/knows}. {PRONOUN/p_l/subject/CAP} {VERB/p_l/spend/spends} a bit temps slicing bits éteint avec {PRONOUN/p_l/poss} claws, prudent ne... pas obtenir n'importe roots ou terre dans le pile. Once {PRONOUN/p_l/subject} {VERB/p_l/'re/'s} satisfied, {PRONOUN/p_l/subject} {VERB/p_l/take/takes} a moment wrap {PRONOUN/p_l/poss} jaws autour le heap, alors {VERB/p_l/font/fait} {PRONOUN/p_l/poss} façon au camp",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "moss"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Mouse-dung! Quand p_l obtient le meilleur moss-gathering aperçoivent, {PRONOUN/p_l/subject} {VERB/p_l/find/finds} que quelques animal has dug haut le plus le moss. {PRONOUN/p_l/subject/CAP}'ll have partir le repos repopulate avant cueillette ceci/cela aperçoivent encore",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringmoss2",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_gatheringmoss",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l remarque que le moss dans le guérisseur/guérisseuse den is getting vieux Calling au-dessus app1, {PRONOUN/p_l/subject} {VERB/p_l/set/sets} en dehors cueillir plus",
+    "decline_text": "A chat requires {PRONOUN/p_l/poss} attention juste as {PRONOUN/p_l/subject} {VERB/p_l/go/goes} partir Moss va have wait.",
+    "chance_of_success": 70,
+    "success_outcomes": [
+      {
+        "text": "p_l leads le façon le meilleur moss patch {PRONOUN/p_l/subject} {VERB/p_l/know/knows}, avec app1 suivi proche behind. Le two chats scoop haut bits moss et faire respective piles - once le piles tourner dans mouthfuls, ils/elles capter le bundles nouveau/nouvelle bedding et commencer retour toward camp",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Mouse-dung! Quand le two chats arrive le meilleur moss-gathering aperçoivent, ils/elles trouver que quelques animal has dug haut le plus le moss. ils/elles'll have partir le repos repopulate avant cueillette ceci/cela aperçoivent encore",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringmoss3",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_gatheringmoss",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l remarque que le moss dans le guérisseur/guérisseuse den is getting vieux {PRONOUN/p_l/subject/CAP} {VERB/p_l/need/needs} aller et cueillir quelques plus et {PRONOUN/p_l/subject} {VERB/p_l/take/takes} a guerrier avec {PRONOUN/p_l/object} help.",
+    "decline_text": "A chat requires {PRONOUN/p_l/object} attention juste as {PRONOUN/p_l/subject} {VERB/p_l/go/goes} partir Moss va have wait.",
+    "chance_of_success": 70,
+    "success_outcomes": [
+      {
+        "text": "p_l leads le façon le meilleur moss patch {PRONOUN/p_l/subject} {VERB/p_l/know/knows}, avec r_c suivi proche behind. Le two chats scoop haut bits moss et faire leur respective piles. Once le piles tourner dans mouthfuls, ils/elles capter le bundles nouveau/nouvelle bedding et commencer retour toward camp",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Mouse-dung! Quand le two chats arrive le meilleur moss-gathering aperçoivent, ils/elles trouver que quelques animal has dug haut le plus le moss. ils/elles'll have partir le repos repopulate avant cueillette ceci/cela aperçoivent encore",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringmoss4",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_gatheringmoss",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l remarque que le moss dans le guérisseur/guérisseuse den is getting vieux {PRONOUN/p_l/subject/CAP} {VERB/p_l/need/needs} aller et cueillir plus si/tellement {PRONOUN/p_l/subject} {VERB/p_l/call/convoque} au-dessus quelques guerriers help {PRONOUN/p_l/object}.",
+    "decline_text": "A chat requires {PRONOUN/p_l/poss} attention juste as {PRONOUN/p_l/subject} {VERB/p_l/go/goes} partir Moss va have wait.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "p_l leads le façon le meilleur moss patch {PRONOUN/p_l/subject} {VERB/p_l/know/knows}, avec {PRONOUN/p_l/poss} entourage suivi proche behind. Le chats scoop haut bits moss et faire leur respective piles. Once le piles tourner dans mouthfuls, ils/elles capter le bundles nouveau/nouvelle bedding et commencer retour toward camp",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Mouse-dung! Quand le chats arrive le meilleur moss-gathering aperçoivent, ils/elles trouver que quelques animal has dug haut le plus le moss. ils/elles'll have partir le repos repopulate avant cueillette ceci/cela aperçoivent encore",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringrosemary1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_gatheringrosemary",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l has attend one de {PRONOUN/p_l/poss} grimmer jobs en tant que guérisseur/guérisseuse - le grounds où c_n va mourn leur mort avoir besoin be tended à. {PRONOUN/p_l/subject/CAP} {VERB/p_l/bring/brings} le long de app1 as {PRONOUN/p_l/poss} assistant pour ceci/cela trip, et le two chats tête en dehors dans relative silence.",
+    "decline_text": "Juste avant le two peut partir a chat convoque pour leur attention.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "même though Il y a rien différent propos ceci/cela lieu other que le serenity il was chosen pour, p_l toujours estime que le grief et amour leur Clanmates express ici a seeped dans chaque blade herbe ils/elles tidy le grounds together, collecting rosemary as ils/elles work. Il estime appropriate pour le plant grow ici quand son herbes are un(e) utilisé hide le odeur death.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "rosemary"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Il y a a sharp ychouette douleur followed par a string muttered curses, et p_l turns voir app1 holding one de {PRONOUN/app1/poss} paws éteint le sol Il seems que {PRONOUN/app1/subject} stepped sur a thorn. Ouch! ils/elles'll have aller au camp et fix que haut",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "petit cut"
+            ],
+            "scars": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringrosemary2",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_gatheringrosemary",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l has attend one de {PRONOUN/p_l/poss} grimmer jobs en tant que guérisseur/guérisseuse - le grounds où c_n va mourn leur mort avoir besoin be tended à. {PRONOUN/p_l/subject/CAP}{VERB/p_l/'re/'s} amenant avec r_c comme {PRONOUN/p_l/poss} assistant pour ceci/cela trip, et le two chats tête en dehors dans relative silence.",
+    "decline_text": "Juste avant le two peut partir a chat convoque pour leur attention.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "même though Il y a rien différent propos ceci/cela lieu other que le serenity il was chosen pour, p_l toujours estime que le grief et amour leur Clanmates express ici a seeped dans chaque blade herbe ils/elles tidy le grounds together, collecting rosemary as ils/elles work. Il estime appropriate pour le plant grow ici quand son herbes are un(e) utilisé hide le odeur death.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "rosemary"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Il y a a sharp ychouette douleur followed par a string muttered curses, et p_l turns voir r_c holding one de {PRONOUN/r_c/poss} paws éteint le sol Il seems que le other chat stepped sur a thorn. Ouch! ils/elles'll have aller au camp et fix que haut",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "petit cut"
+            ],
+            "scars": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_discussion1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_discussion",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        -1,
+        -1
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l et r_c tête dans le vast ouvert prairies chercher herbes discussing le latest news.",
+    "decline_text": "Il seems aimer quelques mischievous chat has gotten dans le herbe storage, et p_l has sort il tout au-dessus encore",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "ils/elles have a bon discussion pendant que foraging, suivi leur mental maps et odeur trails travers le seemingly featureless prairies as familiar as leur own pelts. Together, ils/elles venir haut avec several ideas discuss avec c_n's leadership.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Carefully plucking herbes ils/elles discuss le latest signs de StarClan et ponder quoi faire propos eux/elles. ils/elles penser haut quelques tentative plans et return camp discuss eux/elles avec le chef et lieutenant.",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "ils/elles fail interpret n'importe signs et sont aussi/trop irritated avec chaque other discuss n'importe other news. Furthermore, neither chat manages cueillir n'importe quoi parce que le trip is cut court par le discovery ominous Twoleg choses piled dans un abandoned, stinking heap.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_cobwebapps1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "gen_med_cobwebapps",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        2,
+        2
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As le apprentices tête en dehors collect cobwebs, app2 screws haut {PRONOUN/app2/poss} visage dans a stupid expression autour le stick {PRONOUN/app2/subject} {VERB/app2/hold/holds} dans {PRONOUN/app2/poss} mouth.",
+    "decline_text": "They're called au camp avait besoin pour other chores.",
+    "chance_of_success": 70,
+    "success_outcomes": [
+      {
+        "text": "Il fait app1 laugh, muffled travers {PRONOUN/app1/poss} own cobweb-gathering stick. It's bon have a ami autour pour le boring bits le jour app2 seems lighten haut chaque situation.",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "<i>Murrp</i>ing avec laughter, app1 clacks le stick {PRONOUN/app1/subject} {VERB/app1/hold/holds} dans {PRONOUN/app1/poss} own mouth against app2's. Le stick-bashing continues comme ils/elles collect cobwebs, et le après-midi is filled avec le apprentices muffled purrs et rit.",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le apprentices spend le entire patrouille messing autour avec leur sticks, même once là are cobwebs spun autour le ends eux/elles, et ils/elles end haut completely ruining quoi ils/elles've gathered...",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_dwindleherbsgathering1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l et r_c prendre a regarder leur supply herbes et decide combine leur efforts dans searching pour plus Two pose trained eyes are mieux que one!",
+    "decline_text": "Unfortunately, ils/elles are interrupted par a chat claiming ils/elles have un emergency. Runny terre is ne... pas un emergency. Ugh.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "p_l et r_c decide cast a wide net, searching pour le herbes scattered throughout le plains. As le soleil coule vers le horizon, ils/elles return avec leur mouths stuffed plein herbes prise leur well-memorized sources, pawpads sore le long walk.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l et r_c decide sur a petit amicalement competition - one guérisseur/guérisseuse another, aimer tout ceux silly bets le guerriers faire propos chasser proie ils/elles reunite quand le soleil is going bas et walk dans camp purring et playfully shoving chaque other avec both leur mouths plein herbes",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Both p_l et r_c are tense, et il montre. même though il devrait ne... pas be ceci/cela difficile trouver n'importe herbes ils/elles fail track bas a single one. ils/elles return camp frustrated et irritated avec chaque other.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Even though là devrait be beaucoup herbes ils fail trouver n'importe quoi p_l blames r_c pour distracting eux et ils obtenir dans a huge argument.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_cobwebapps2",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "romance",
+      "rom_two_apps"
+    ],
+    "patrol_art": "gen_med_cobwebapps",
+    "min_cats": 3,
+    "max_cats": 3,
+    "min_max_status": {
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        3,
+        3
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As le apprentices tête en dehors collect cobwebs, app2 screws haut {PRONOUN/app2/poss} visage dans a stupid expression autour le stick {PRONOUN/app2/subject} {VERB/app2/hold/holds} dans {PRONOUN/app2/poss} mouth.",
+    "decline_text": "They're called au camp avait besoin pour other chores.",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "app3 ignores il mais il fait app1 laugh, muffled travers {PRONOUN/app1/poss} own cobweb-gathering stick. It's bon have a ami autour pour le boring bits le jour app2 seems lighten haut chaque situation.",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "<i>Murrp</i>ing avec laughter, app1 clacks le stick {PRONOUN/app1/subject} {VERB/app1/hold/holds} dans {PRONOUN/app1/poss} own mouth against app2's. Le stick-bashing continues as ils/elles collect cobwebs, et le après-midi is filled avec le apprentices muffled purrs et rit, même though app3 seems solely focused sur le chore, content let le others muck propos si/tellement long comme tout obtient done.",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le apprentices spend le entire patrouille messing autour avec leur sticks, même once là are cobwebs spun autour le ends eux/elles, et ils/elles end haut completely ruining quoi ils/elles've gathered...",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_cobwebapps3",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "romance",
+      "rom_two_apps"
+    ],
+    "patrol_art": "gen_med_cobwebapps",
+    "min_cats": 4,
+    "max_cats": 4,
+    "min_max_status": {
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        4,
+        4
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As le apprentices tête en dehors collect cobwebs, app2 screws haut {PRONOUN/app2/poss} visage dans a stupid expression autour le stick {PRONOUN/app2/subject} {VERB/app2/hold/holds} dans {PRONOUN/app2/poss} mouth.",
+    "decline_text": "They're called au camp avait besoin pour other chores.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Le other apprentices ignore il mais il fait app1 laugh, muffled travers {PRONOUN/app1/poss} own cobweb-gathering stick. It's bon have a ami autour pour le boring bits le jour et app2 seems lighten haut chaque situation.",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "<i>Murrp</i>ing avec laughter, app1 clacks le stick {PRONOUN/app1/subject} {VERB/app1/hold/holds} dans {PRONOUN/app1/poss} own mouth against app2's. Le stick-bashing continues as ils/elles collect cobwebs, et le après-midi is filled avec le two's muffled purrs et rit, même though le other apprentices sembler solely focused sur le chore, content let ceux two muck propos si/tellement long comme tout obtient done.",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le apprentices spend le entire patrouille messing autour avec leur sticks, même once là are cobwebs spun autour le ends eux/elles, et ils/elles end haut completely ruining quoi ils/elles've gathered...",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_cobwebapps4",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "romance",
+      "rom_two_apps"
+    ],
+    "patrol_art": "gen_med_cobwebapps",
+    "min_cats": 5,
+    "max_cats": 5,
+    "min_max_status": {
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        5,
+        5
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As le apprentices tête en dehors collect cobwebs, app2 screws haut {PRONOUN/app2/poss} visage dans a stupid expression autour le stick {PRONOUN/app2/subject} {VERB/app2/hold/holds} dans {PRONOUN/app2/poss} mouth.",
+    "decline_text": "They're called au camp avait besoin pour other chores.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Le other apprentices ignore il mais il fait app1 laugh, muffled travers {PRONOUN/app1/poss} own cobweb-gathering stick. It's bon have a ami autour pour le boring bits le jour app2 seems lighten haut chaque situation.",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "<i>Murrp</i>ing avec laughter, app1 clacks le stick {PRONOUN/app1/subject} {VERB/app1/hold/holds} dans {PRONOUN/app1/poss} own mouth against app2's. Le stick-bashing continues as ils/elles collect cobwebs, et le après-midi is filled avec le two's muffled purrs et rit, même though le other apprentices sembler solely focused sur le chore, content let ceux two muck propos si/tellement long comme tout obtient done.",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le apprentices spend le entire patrouille messing autour avec leur sticks, même once là are cobwebs spun autour le ends eux/elles, et ils/elles end haut completely ruining quoi ils/elles've gathered...",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_cobwebapps5",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "romance",
+      "rom_two_apps"
+    ],
+    "patrol_art": "gen_med_cobwebapps",
+    "min_cats": 6,
+    "max_cats": 6,
+    "min_max_status": {
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        6,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As le apprentices tête en dehors collect cobwebs, app2 screws haut {PRONOUN/app2/poss} visage dans a stupid expression autour le stick {PRONOUN/app2/subject} {VERB/app2/hold/holds} dans {PRONOUN/app2/poss} mouth.",
+    "decline_text": "They're called au camp avait besoin pour other chores.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Le other apprentices ignore il mais il fait app1 laugh, muffled travers {PRONOUN/app1/poss} own cobweb-gathering stick. It's bon have a ami autour pour le boring bits le jour app2 seems lighten haut chaque situation.",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "<i>Murrp</i>ing avec laughter, app1 clacks le stick {PRONOUN/app1/subject} {VERB/app1/hold/holds} dans {PRONOUN/app1/poss} own mouth against app2's. Le stick-bashing continues as ils/elles collect cobwebs, et le après-midi is filled avec le two's muffled purrs et rit, même though le other apprentices sembler solely focused sur le chore, content let ceux two muck propos si/tellement long comme tout obtient done.",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le apprentices spend le entire patrouille messing autour avec leur sticks, même once là are cobwebs spun autour le ends eux/elles, et ils/elles end haut completely ruining quoi ils/elles've gathered...",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_cobwebapps6",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 3,
+    "max_cats": 3,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        3,
+        3
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Le apprentices tête en dehors dans la territoire suivi p_l a petit dubiously. Cueillette choses can't possibly be as difficile as chasser eux/elles - plants don't courir loin",
+    "decline_text": "They're called au camp avait besoin pour other chores.",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "It's a long weird, difficile jour <i>Yes,</i> ils/elles trouver cobwebs. <i>Yes,</i> ils/elles apporter eux/elles au camp - mais par StarClan, none le/la guerrier apprentices were expecting quelque chose as simple as cobweb cueillette be si/tellement difficile ne... pas quand il estime aimer ils/elles courir dans one chaque other chasse ils/elles definitely end haut avec a nouveau/nouvelle appreciation pour p_l's compétences",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "Once en dehors camp le/la/les apprentices realize ils/elles're en dehors leur depth et tourner p_l pour help. p_l, à {PRONOUN/p_l/poss} credit, est très gracious propos il et doesn't faire anyone sentir aimer un(e) souris-brain. par le/la temps La patrouille retourne avec un(e) successful haul, un(e) nouveau/nouvelle rapport thrives parmi eux/elles, regardless leur role.",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l est disgusted avec le/la/les general disdain {PRONOUN/p_l/subject} {VERB/p_l/feel/estime} le/la/les other apprentices, et comment overconfident il est dire {PRONOUN/p_l/object} herbe cueillette est facile quand La patrouille hasn't a trouvé <i>any</i> cobwebs! {PRONOUN/p_l/subject/CAP} {VERB/p_l/stalk/stalks} retour le/la/les guérisseur/guérisseuse den dans un(e) huff, unable ours being près du/de la other apprentices pour n'importe longer que {PRONOUN/p_l/subject} {VERB/p_l/have/has} been.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_cobwebapps7",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 4,
+    "max_cats": 4,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        4,
+        4
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Le apprentices tête en dehors dans la territoire suivi p_l a petit dubiously. Cueillette choses can't possibly be as difficile as chasser eux/elles - plants don't courir loin",
+    "decline_text": "They're called au camp avait besoin pour other chores.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "It's a long weird, difficile jour <i>Yes,</i> ils/elles trouver cobwebs. <i>Yes,</i> ils/elles apporter eux/elles au camp - mais par StarClan, none le/la guerrier apprentices were expecting quelque chose as simple as cobweb cueillette be si/tellement difficile ne... pas quand il estime aimer ils/elles courir dans one chaque other chasse ils/elles definitely end haut avec a nouveau/nouvelle appreciation pour p_l's compétences",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "Once en dehors camp le/la/les apprentices realize ils/elles're en dehors leur depth et tourner p_l pour help. p_l, à {PRONOUN/p_l/poss} credit, est très gracious propos il et doesn't faire anyone sentir aimer un(e) souris-brain. par le/la temps La patrouille retourne avec un(e) successful haul, un(e) nouveau/nouvelle rapport thrives parmi eux/elles, regardless leur role.",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l est disgusted avec le/la/les general disdain {PRONOUN/p_l/subject} {VERB/p_l/feel/estime} le/la/les other apprentices, et comment overconfident il est dire {PRONOUN/p_l/object} herbe cueillette est facile quand La patrouille hasn't a trouvé <i>any</i> cobwebs! {PRONOUN/p_l/subject/CAP} {VERB/p_l/stalk/stalks} retour le/la/les guérisseur/guérisseuse den dans un(e) huff, unable ours being près du/de la other apprentices pour n'importe longer que {PRONOUN/p_l/subject} {VERB/p_l/have/has} been.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_cobwebapps8",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 5,
+    "max_cats": 5,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        5,
+        5
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Le apprentices tête en dehors dans la territoire suivi p_l a petit dubiously. Cueillette choses can't possibly be as difficile as chasser eux/elles - plants don't courir loin",
+    "decline_text": "They're called au camp avait besoin pour other chores.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "It's a long weird, difficile jour <i>Yes,</i> ils/elles trouver cobwebs. <i>Yes,</i> ils/elles apporter eux/elles au camp - mais par StarClan, none le/la guerrier apprentices were expecting quelque chose as simple as cobweb cueillette be si/tellement difficile ne... pas quand il estime aimer ils/elles courir dans one chaque other chasse ils/elles definitely end haut avec a nouveau/nouvelle appreciation pour p_l's compétences",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "Once en dehors camp le/la/les apprentices realize ils/elles're en dehors leur depth et tourner p_l pour help. p_l, à {PRONOUN/p_l/poss} credit, est très gracious propos il et doesn't faire anyone sentir aimer un(e) souris-brain. par le/la temps La patrouille retourne avec un(e) successful haul, un(e) nouveau/nouvelle rapport thrives parmi eux/elles, regardless leur role.",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l est disgusted avec le/la/les general disdain {PRONOUN/p_l/subject} {VERB/p_l/feel/estime} le/la/les other apprentices, et comment overconfident il est dire {PRONOUN/p_l/object} herbe cueillette est facile quand La patrouille hasn't a trouvé <i>any</i> cobwebs! {PRONOUN/p_l/subject/CAP} {VERB/p_l/stalk/stalks} retour le/la/les guérisseur/guérisseuse den dans un(e) huff, unable ours being près du/de la other apprentices pour n'importe longer que {PRONOUN/p_l/subject} {VERB/p_l/have/has} been.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_cobwebapps9",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 6,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Le apprentices tête en dehors dans la territoire suivi p_l a petit dubiously. Cueillette choses can't possibly be as difficile as chasser eux/elles, plants don't courir loin",
+    "decline_text": "They're called au camp avait besoin pour other chores.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "It's a long weird, difficile jour <i>Yes,</i> ils/elles trouver cobwebs. <i>Yes,</i> ils/elles apporter eux/elles au camp - mais par StarClan, none le/la guerrier apprentices were expecting quelque chose as simple as cobweb cueillette be si/tellement difficile ne... pas quand il estime aimer ils/elles courir dans one chaque other chasse ils/elles definitely end haut avec a nouveau/nouvelle appreciation pour p_l's compétences",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "Once en dehors camp le/la/les apprentices realize ils/elles're en dehors leur depth et tourner p_l pour help. p_l, à {PRONOUN/p_l/poss} credit, est très gracious propos il et doesn't faire anyone sentir aimer un(e) souris-brain. par le/la temps La patrouille retourne avec un(e) successful haul, un(e) nouveau/nouvelle rapport thrives parmi eux/elles, regardless leur role.",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "cobwebs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l est disgusted avec le/la/les general disdain {PRONOUN/p_l/subject} {VERB/p_l/feel/estime} le/la/les other apprentices, et comment overconfident il est dire {PRONOUN/p_l/object} herbe cueillette est facile quand La patrouille hasn't a trouvé <i>any</i> cobwebs! {PRONOUN/p_l/subject/CAP} {VERB/p_l/stalk/stalks} retour le/la/les guérisseur/guérisseuse den dans un(e) huff, unable ours being près du/de la other apprentices pour n'importe longer que {PRONOUN/p_l/subject} {VERB/p_l/have/has} been.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_mossapps1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "gen_med_mossapps",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        2,
+        2
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l vient haut rencontrer r_c, quietly apologizing propos r_c being sent help p_l collect moss.",
+    "decline_text": "They're called au camp avait besoin pour other chores.",
+    "chance_of_success": 70,
+    "success_outcomes": [
+      {
+        "text": "Il y a rien apologize pour! r_c donne un coup de p_l's shoulder affectueusement, brushing past eux/elles avec a smile comme ils/elles partir camp It's a fine façon spend le après-midi et a bon chat spend il avec!",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "r_c seems somewhat irritated premier mais as p_l keeps chatting avec {PRONOUN/r_c/object}, {PRONOUN/r_c/subject} {VERB/r_c/start/starts} chaud haut et both apprentices sentir beaucoup plus comfortable avec chaque other par le temps ils/elles apporter leur mossy loot au camp",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c shrugs, tailtip twitching avec irritation. It's fine, it's totally ne... pas aimer {PRONOUN/r_c/subject}'d prefer be chasser doing quelque chose en réalité useful... que attitude, unfortunately, persists throughout La patrouille, et chaque apprenti est aussi/trop snappy et standofpoisson cueillir n'importe quoi other que negative pensées",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_mossapps2",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "romance",
+      "rom_two_apps"
+    ],
+    "patrol_art": "gen_med_mossapps",
+    "min_cats": 3,
+    "max_cats": 3,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        3,
+        3
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As le apprentices tête en dehors collect moss, app3 screws haut {PRONOUN/app3/poss} visage dans a stupid expression le menial nature le task.",
+    "decline_text": "They're called au camp avait besoin pour other chores.",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Though le other chat leur groupe doesn't regarder thrilled, app1 insists Il y a rien apologize pour. app2 donne un coup de app1's shoulder affectueusement, brushing past {PRONOUN/app1/object} avec a smile comme ils/elles partir camp It's a fine façon spend le après-midi et a bon chat spend il avec!",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "en dehors le chats dans le groupe app2 is le one que seems irritated propos il premier As app1 keeps chatting avec {PRONOUN/app2/object}, however, {PRONOUN/app2/subject} {VERB/app2/start/starts} chaud haut et both apprentices sentir beaucoup plus comfortable avec chaque other par le temps ils/elles apporter leur mossy loot au camp",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "le/la/les other apprentices exchange un(e) glance, tailtips twitching avec irritation. It's fine, it's totally ne... pas aimer ils/elles'd prefer be chasser doing quelque chose en réalité useful... que attitude, unfortunately, persists throughout La patrouille, et chaque apprenti est aussi/trop snappy et standofpoisson cueillir n'importe quoi other que negative pensées",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_mossapps3",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "romance",
+      "rom_two_apps"
+    ],
+    "patrol_art": "gen_med_mossapps",
+    "min_cats": 4,
+    "max_cats": 4,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        4,
+        4
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As le apprentices tête en dehors collect moss, app3 screws haut {PRONOUN/app3/poss} visage dans a stupid expression le menial nature le task.",
+    "decline_text": "They're called au camp avait besoin pour other chores.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Though le others leur groupe don't regarder thrilled, app2 insists Il y a rien apologize pour. app2 donne un coup de app1's shoulder affectueusement, brushing past {PRONOUN/app1/object} avec a smile comme ils/elles partir camp It's a fine façon spend le après-midi et a bon chat spend il avec!",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "en dehors le chats dans le groupe app2 is le one que seems irritated propos il premier As app1 keeps chatting avec {PRONOUN/app2/object}, however, {PRONOUN/app2/subject} {VERB/app2/start/starts} chaud haut et both apprentices sentir beaucoup plus comfortable avec chaque other par le temps ils/elles apporter leur mossy loot au camp",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "le/la/les other apprentices exchange un(e) glance, tailtips twitching avec irritation. It's fine, it's totally ne... pas aimer ils/elles'd prefer be chasser doing quelque chose en réalité useful... que attitude, unfortunately, persists throughout La patrouille, et chaque apprenti est aussi/trop snappy et standofpoisson cueillir n'importe quoi other que negative pensées",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_mossapps4",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_mossapps",
+    "min_cats": 3,
+    "max_cats": 3,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        3,
+        3
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Le apprentices are sent éteint dans la territoire cueillir moss pour le guérisseur/guérisseuse den.",
+    "decline_text": "They're called au camp avait besoin pour other chores.",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's a traditional chore pour apprentices, it's ne... pas a particularly <i>intéressant(e)</i> one. encore, le task isn't as important as le Clanmates helping, et though Il y a a bit complaining, tout le apprentices are glad have le chance spend temps together.",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "p_l est determined prove {PRONOUN/p_l/self} le/la/les other apprentices, et fortunately {PRONOUN/p_l/subject} {VERB/p_l/don't/doesn't} push il aussi/trop far. Despite {PRONOUN/p_l/poss} enthusiasm, {PRONOUN/p_l/subject} {VERB/p_l/avoid/avoids} bossing everyone around, et instead {VERB/p_l/encourage/encourages} La patrouille dans leur duties. {PRONOUN/p_l/subject/CAP}{VERB/p_l/'re/'s} un(e) bit stiff, sûr mais {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} ne... pas unlikeable!",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 et app2 commencer argue, ruining everyone's jour",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_mossapps5",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_mossapps",
+    "min_cats": 4,
+    "max_cats": 4,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        4,
+        4
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Le apprentices tête en dehors dans la territoire suivi p_l a petit dubiously. Cueillette choses can't possibly be as difficile as chasser eux/elles - plants don't courir loin",
+    "decline_text": "They're called au camp avait besoin pour other chores.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's a traditional chore pour apprentices, it's ne... pas a particularly <i>intéressant(e)</i> one. encore, le task isn't as important as le Clanmates helping, et though Il y a a bit complaining, tout le apprentices are glad have le chance spend temps together.",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "p_l est determined prove {PRONOUN/p_l/self} le/la/les other apprentices, et fortunately {PRONOUN/p_l/subject} {VERB/p_l/don't/doesn't} push il aussi/trop far. Despite {PRONOUN/p_l/poss} enthusiasm, {PRONOUN/p_l/subject} {VERB/p_l/avoid/avoids} bossing everyone around, et instead {VERB/p_l/encourage/encourages} La patrouille dans leur duties. {PRONOUN/p_l/subject/CAP}{VERB/p_l/'re/'s} un(e) bit stiff, sûr mais {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} ne... pas unlikeable!",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 et app2 commencer argue, ruining everyone's jour",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_mossapps6",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "romance",
+      "rom_two_apps"
+    ],
+    "patrol_art": "gen_med_mossapps",
+    "min_cats": 5,
+    "max_cats": 5,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        5,
+        5
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As le apprentices tête en dehors collect moss, app3 screws haut {PRONOUN/app3/poss} visage dans a stupid expression le menial nature le task.",
+    "decline_text": "They're called au camp avait besoin pour other chores.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Though le others leur groupe don't regarder thrilled, app2 insists Il y a rien apologize pour. app2 donne un coup de app1's shoulder affectueusement, brushing past {PRONOUN/app1/object} avec a smile comme ils/elles partir camp It's a fine façon spend le après-midi et a bon chat spend il avec!",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "en dehors le chats dans le groupe app2 is le one que seems irritated propos il premier As app1 keeps chatting avec {PRONOUN/app2/object}, however, {PRONOUN/app2/subject} {VERB/app2/start/starts} chaud haut et both apprentices sentir beaucoup plus comfortable avec chaque other par le temps ils/elles apporter leur mossy loot au camp",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "le/la/les other apprentices exchange un(e) glance, tailtips twitching avec irritation. It's fine, it's totally ne... pas aimer ils/elles'd prefer be chasser doing quelque chose en réalité useful... que attitude, unfortunately, persists throughout La patrouille, et chaque apprenti est aussi/trop snappy et standofpoisson cueillir n'importe quoi other que negative pensées",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_mossapps7",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_mossapps",
+    "min_cats": 5,
+    "max_cats": 5,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        5,
+        5
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Le apprentices tête en dehors dans la territoire suivi p_l a petit dubiously. Cueillette choses can't possibly be as difficile as chasser eux/elles - plants don't courir loin",
+    "decline_text": "They're called au camp avait besoin pour other chores.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's a traditional chore pour apprentices, it's ne... pas a particularly <i>intéressant(e)</i> one. encore, le task isn't as important as le Clanmates helping, et though Il y a a bit complaining, tout le apprentices are glad have le chance spend temps together.",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "p_l est determined prove {PRONOUN/p_l/self} le/la/les other apprentices, et fortunately {PRONOUN/p_l/subject} {VERB/p_l/don't/doesn't} push il aussi/trop far. Despite {PRONOUN/p_l/poss} enthusiasm, {PRONOUN/p_l/subject} {VERB/p_l/avoid/avoids} bossing everyone around, et instead {VERB/p_l/encourage/encourages} La patrouille dans leur duties. {PRONOUN/p_l/subject/CAP}{VERB/p_l/'re/'s} un(e) bit stiff, sûr mais {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} ne... pas unlikeable!",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 et app2 commencer argue, ruining everyone's jour",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_mossapps8",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "romance",
+      "rom_two_apps"
+    ],
+    "patrol_art": "gen_med_mossapps",
+    "min_cats": 6,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        6,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As le apprentices tête en dehors collect moss, app3 screws haut {PRONOUN/app3/poss} visage dans a stupid expression le menial nature le task.",
+    "decline_text": "They're called au camp avait besoin pour other chores.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Though le others leur groupe don't regarder thrilled, app2 insists Il y a rien apologize pour. app2 donne un coup de app1's shoulder affectueusement, brushing past {PRONOUN/app1/object} avec a smile comme ils/elles partir camp It's a fine façon spend le après-midi et a bon chat spend il avec!",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "en dehors le chats dans le groupe app2 is le one que seems irritated propos il premier As app1 keeps chatting avec {PRONOUN/app2/object}, however, {PRONOUN/app2/subject} {VERB/app2/start/starts} chaud haut et both apprentices sentir beaucoup plus comfortable avec chaque other par le temps ils/elles apporter leur mossy loot au camp",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "le/la/les other apprentices exchange un(e) glance, tailtips twitching avec irritation. It's fine, it's totally ne... pas aimer ils/elles'd prefer be chasser doing quelque chose en réalité useful... que attitude, unfortunately, persists throughout La patrouille, et chaque apprenti est aussi/trop snappy et standofpoisson cueillir n'importe quoi other que negative pensées",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_mossapps9",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_mossapps",
+    "min_cats": 6,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Le apprentices tête en dehors dans la territoire suivi p_l a petit dubiously. Cueillette choses can't possibly be as difficile as chasser eux/elles - plants don't courir loin",
+    "decline_text": "They're called au camp avait besoin pour other chores.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Pendant que it's a traditional chore pour apprentices, it's ne... pas a particularly <i>intéressant(e)</i> one. encore, le task isn't as important as le Clanmates helping, et though Il y a a bit complaining, tout le apprentices are glad have le chance spend temps together.",
+        "exp": 20,
+        "weight": 20,
+        "herbs": [
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "p_l est determined prove {PRONOUN/p_l/self} le/la/les other apprentices, et fortunately {PRONOUN/p_l/subject} {VERB/p_l/don't/doesn't} push il aussi/trop far. Despite {PRONOUN/p_l/poss} enthusiasm, {PRONOUN/p_l/subject} {VERB/p_l/avoid/avoids} bossing everyone around, et instead {VERB/p_l/encourage/encourages} La patrouille dans leur duties. {PRONOUN/p_l/subject/CAP}{VERB/p_l/'re/'s} un(e) bit stiff, sûr mais {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} ne... pas unlikeable!",
+        "exp": 20,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "moss"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 et app2 commencer argue, ruining everyone's jour",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  }
+]

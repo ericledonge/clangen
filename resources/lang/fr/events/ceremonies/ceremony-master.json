@@ -1,0 +1,3391 @@
+{
+  "app_0": [
+    [
+      "apprenti",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c a atteint l'âge de six lunes et a été fait(e) apprenti(e)."
+  ],
+  "app_1": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c a atteint l'âge de six lunes et a été fait(e) apprenti(e), avec (mentorer) comme {PRONOUN/m_c/poss} mentorer."
+  ],
+  "app_2": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Newly-fait(e) apprenti m_c touche le museau avec {PRONOUN/m_c/poss} nouveau mentorer, (mentorer)."
+  ],
+  "app_3": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "prudent",
+      "insecure",
+      "nerveux",
+      "gloomy"
+    ],
+    "m_c carefully touche le museau avec {PRONOUN/m_c/poss} nouveau mentorer (mentorer), looking quite intimidated et nerveux."
+  ],
+  "app_4": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "adventurous",
+      "ambitious",
+      "bloodthirsty",
+      "bold",
+      "daring",
+      "confident",
+      "féroce",
+      "arrogant",
+      "competitive",
+      "cunning",
+      "sincere",
+      "flamboyant"
+    ],
+    "m_c excitedly touche le museau avec {PRONOUN/m_c/poss} nouveau mentorer (mentorer), looking quite eager commencer formation"
+  ],
+  "app_5": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "ambitious",
+      "confident",
+      "arrogant",
+      "competitive",
+      "cunning",
+      "sincere",
+      "flamboyant"
+    ],
+    "m_c strides haut à {PRONOUN/m_c/poss} nouveau mentorer, looking très fier et excité be apprenticed à (mentorer)."
+  ],
+  "app_6": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "bold",
+      "daring",
+      "charismatic",
+      "childish",
+      "féroce",
+      "playful",
+      "strange",
+      "troublesome",
+      "oblivious",
+      "flamboyant"
+    ],
+    "dans {PRONOUN/m_c/poss} eagerness, m_c accidentally shoves {PRONOUN/m_c/poss} nez into (mentorer)'s donc difficile ce (mentorer) flinches dos dans surprise. m_c sheepishly apologizes et le two have a bon laugh propos il"
+  ],
+  "app_7": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "insecure",
+      "nerveux",
+      "thoughtful",
+      "gloomy"
+    ],
+    "(mentorer) sees comment nerveux m_c is et whispers a silencieux encouragement à {PRONOUN/m_c/object} as ils touch noses, promising be a bon mentorer à {PRONOUN/m_c/object}."
+  ],
+  "app_8": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "froid",
+      "insecure",
+      "lonesome",
+      "strange",
+      "nerveux",
+      "insecure",
+      "compatissant",
+      "thoughtful",
+      "gloomy"
+    ],
+    "m_c touche le museau avec (mentorer), wondering whether ce is truly le correct sentier pour {PRONOUN/m_c/object}."
+  ],
+  "app_9": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "calm",
+      "froid",
+      "sneaky",
+      "strict",
+      "wise",
+      "cunning"
+    ],
+    "m_c remains calm as {PRONOUN/m_c/subject} {VERB/m_c/touch/touches} noses avec (mentorer), mais {PRONOUN/m_c/poss} twitching queue gives loin comment excité {PRONOUN/m_c/subject} truly {VERB/m_c/are/is}."
+  ],
+  "app_10": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "adventurous",
+      "bold",
+      "daring",
+      "childish",
+      "confident",
+      "loyal",
+      "righteous",
+      "arrogant",
+      "competitive",
+      "sincere",
+      "flamboyant"
+    ],
+    "m_c ne peut pas sembler s'asseoir encore as {PRONOUN/m_c/subject} {VERB/m_c/bounce/bounces} haut touch noses avec (mentorer), swearing {PRONOUN/m_c/subject}'ll be le meilleur guerrier le clan has ever seen."
+  ],
+  "app_11": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "calm",
+      "prudent",
+      "froid",
+      "compatissant",
+      "sneaky",
+      "strict",
+      "vengeful",
+      "wise",
+      "cunning"
+    ],
+    "m_c sits haut straighter as {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} appelé forward be a fait un apprenti. Pendant que {PRONOUN/m_c/subject} {VERB/m_c/try/tries} regarder calm et collected, {PRONOUN/m_c/subject} encore {VERB/m_c/tremble/trembles} a bit as {PRONOUN/m_c/subject} {VERB/m_c/touch/touches} noses avec (mentorer)."
+  ],
+  "app_12": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "adventurous",
+      "ambitious",
+      "shameless",
+      "troublesome",
+      "arrogant",
+      "competitive",
+      "grumpy",
+      "oblivious",
+      "flamboyant",
+      "rebellious"
+    ],
+    "Almost immédiatement après m_c touche le museau avec (mentorer), {PRONOUN/m_c/subject} {VERB/m_c/start/starts} asking propos quand they're going aller en dehors et explore le territoire."
+  ],
+  "app_13": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "adventurous",
+      "bold",
+      "daring",
+      "childish",
+      "playful",
+      "shameless",
+      "strange",
+      "troublesome",
+      "arrogant",
+      "competitive",
+      "flamboyant",
+      "rebellious"
+    ],
+    "m_c fidgets impatiently beside (mentorer) as {PRONOUN/m_c/subject} {VERB/m_c/wait/waits} pour le réunion end. {PRONOUN/m_c/subject/CAP}{VERB/m_c/'re/'s} enfin un apprenti! {PRONOUN/m_c/subject/CAP} {VERB/m_c/want/wants} hurry haut obtenir en dehors là et aller aller aller"
+  ],
+  "app_14": [
+    [
+      "apprenti",
+      "no_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Newly-fait(e) apprenti m_c wishes {PRONOUN/m_c/subject} avait someone mentorer {PRONOUN/m_c/object}."
+  ],
+  "app_15": [
+    [
+      "apprenti",
+      "no_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c n'est pas confident dans {PRONOUN/m_c/poss} ability s'entraîner {PRONOUN/m_c/self}, mais va essayer anyway."
+  ],
+  "app_16": [
+    [
+      "apprenti",
+      "no_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c is frustrated ce {PRONOUN/m_c/subject} {VERB/m_c/don't/doesn't} have a mentorer."
+  ],
+  "app_17": [
+    [
+      "apprenti",
+      "no_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c n'est pas sûr quoi faire sans le guidance a mentorer."
+  ],
+  "app_18": [
+    [
+      "apprenti",
+      "no_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c wonders si {PRONOUN/m_c/subject} peut obtenir par sans le guidance a mentorer."
+  ],
+  "app_19": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "abandoned",
+      "all_traits"
+    ],
+    "m_c is donc donc très excité enfin have a mentorer, solidifying {PRONOUN/m_c/object} as partie le clan {PRONOUN/m_c/subject/CAP}{VERB/m_c/'re/'s} reconnaissant be ici vraiment... mais (mentorer) ne peut pas replace le parent qui donné {PRONOUN/m_c/object} ce clan le parent qui should've been ici chanting {PRONOUN/m_c/poss} nom"
+  ],
+  "app_20": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "adventurous",
+      "bloodthirsty",
+      "bold",
+      "daring",
+      "childish",
+      "froid",
+      "féroce",
+      "lonesome",
+      "shameless",
+      "sneaky",
+      "troublesome",
+      "vengeful",
+      "arrogant",
+      "grumpy",
+      "rebellious"
+    ],
+    "As m_c touche le museau avec (mentorer), {PRONOUN/m_c/subject} {VERB/m_c/espoir/espère} qu\\'{PRONOUN/(mentorer)/subject} sera a bon mentorer qui ne voudra pas lui assigner des tâches ennuyeuses. N'importe quoi sauf ramasser de la mousse ou enlever les tiques"
+  ],
+  "app_21": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "adventurous",
+      "bold",
+      "daring",
+      "féroce",
+      "playful",
+      "sincere"
+    ],
+    "(old_name) sits dans front le clan avec fierté {PRONOUN/m_c/poss} tiny heart beating donc rapide {PRONOUN/m_c/subject} {VERB/m_c/think/thinks} il pourrait explode! {PRONOUN/m_c/subject/CAP} très excitedly {VERB/m_c/touch/touches} noses avec (mentorer), heureux commencer {PRONOUN/m_c/poss} apprenticeship."
+  ],
+  "app_22": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "compatissant",
+      "aimer",
+      "faithful",
+      "charismatic",
+      "loyal",
+      "nerveux",
+      "responsable",
+      "righteous",
+      "strange",
+      "strict",
+      "wise",
+      "thoughtful"
+    ],
+    "Surprising (mentorer), le premier chose ce m_c fait après {PRONOUN/m_c/poss} apprenti cérémonie is cueillir moss, juste faire sûr everyone has bon bedding."
+  ],
+  "app_23": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "compatissant",
+      "aimer",
+      "faithful",
+      "ambitious",
+      "charismatic",
+      "loyal",
+      "responsable",
+      "righteous",
+      "strict",
+      "wise",
+      "thoughtful"
+    ],
+    "m_c touche le museau avec (mentorer) et espère que {PRONOUN/m_c/subject}'ll obtenir chasser premier donc {PRONOUN/m_c/subject} peut faire sûr le clan is fed."
+  ],
+  "app_24": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "compatissant",
+      "aimer",
+      "faithful",
+      "ambitious",
+      "calm",
+      "charismatic",
+      "confident",
+      "loyal",
+      "responsable",
+      "wise",
+      "cunning"
+    ],
+    "Eager apprendre le meilleur ways aider {PRONOUN/m_c/poss} clan thrive, m_c excitedly touche le museau avec (mentorer)."
+  ],
+  "app_25": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "compatissant",
+      "aimer",
+      "faithful",
+      "charismatic",
+      "childish",
+      "playful",
+      "thoughtful",
+      "sincere"
+    ],
+    "m_c ronronne donc difficile ce {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} shaking as {PRONOUN/m_c/subject} {VERB/m_c/touch/touches} noses avec (mentorer)."
+  ],
+  "app_26": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "compatissant",
+      "aimer",
+      "faithful",
+      "bold",
+      "daring",
+      "confident",
+      "féroce",
+      "loyal",
+      "righteous",
+      "wise",
+      "gloomy",
+      "sincere"
+    ],
+    "m_c silently swears à clan des Étoiles faire {PRONOUN/m_c/poss} meilleur pour le clan as {PRONOUN/m_c/subject} {VERB/m_c/touch/touches} noses avec (mentorer)."
+  ],
+  "app_27": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "ambitious",
+      "bloodthirsty",
+      "bold",
+      "daring",
+      "confident",
+      "féroce",
+      "loyal",
+      "righteous",
+      "troublesome",
+      "vengeful",
+      "thoughtful",
+      "arrogant",
+      "competitive",
+      "oblivious",
+      "flamboyant"
+    ],
+    "As m_c touche le museau avec (mentorer), {PRONOUN/m_c/subject} {VERB/m_c/espoir/espère} {PRONOUN/m_c/subject}'ll obtenir faire quelque chose ce va vraiment impress le clan sur {PRONOUN/m_c/poss} premier jour. Maybe {PRONOUN/m_c/subject} pourrait catch a grand fat lapin? Ou chase éteint a renard! That'll montrer le clan {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} le meilleur apprenti anyone's ever seen!"
+  ],
+  "app_28": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "ambitious",
+      "bloodthirsty",
+      "bold",
+      "daring",
+      "féroce",
+      "troublesome",
+      "vengeful",
+      "arrogant",
+      "competitive",
+      "grumpy"
+    ],
+    "m_c sits excitedly beside (mentorer) as le réunion ends et espère {PRONOUN/m_c/subject}'ll be doing quelque chose exciting aimer bataille formation premier {PRONOUN/m_c/poss/CAP} griffes are itching tear quelque chose"
+  ],
+  "app_29": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "ambitious",
+      "calm",
+      "prudent",
+      "froid",
+      "lonesome",
+      "compatissant",
+      "responsable",
+      "sneaky",
+      "strict",
+      "wise"
+    ],
+    "m_c touche le museau avec {PRONOUN/m_c/poss} mentorer, (mentorer), looking ennuyé et unimpressed. Mais sur le inside, {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} bouncing around avec euphoria comme si {PRONOUN/m_c/subject} {VERB/m_c/were/was} encore a chaton!"
+  ],
+  "app_30": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "ambitious",
+      "shameless",
+      "troublesome",
+      "arrogant",
+      "competitive",
+      "grumpy",
+      "rebellious"
+    ],
+    "m_c a été pestering everyone pendant des lunes sur quand {PRONOUN/m_c/subject} enfin {VERB/m_c/get/gets} be un apprenti, et everyone is soulagé ce they're enfin libre le jeune cat's nagging... Jusqu'à {PRONOUN/m_c/subject} {VERB/m_c/start/starts} asking propos quand {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} going be a guerrier as soon as le réunion ends."
+  ],
+  "app_31": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "bold",
+      "daring",
+      "confident",
+      "strange",
+      "arrogant",
+      "rebellious"
+    ],
+    "As {PRONOUN/m_c/poss} mentorer is propos be chosen, m_c interrupts et announces {PRONOUN/m_c/subject} {VERB/m_c/want/wants} {PRONOUN/m_c/poss} mentorer be (mentorer). {PRONOUN/m_c/subject/CAP} {VERB/m_c/stride/strides} forward avec confidence touch noses avec (mentorer) quand it's allowed."
+  ],
+  "app_32": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "bold",
+      "daring",
+      "childish",
+      "playful",
+      "competitive",
+      "oblivious",
+      "flamboyant"
+    ],
+    "m_c ne peut pas believe {PRONOUN/m_c/poss} apprenticeship is enfin ici Nearly tripping au-dessus {PRONOUN/m_c/poss} own pattes, {PRONOUN/m_c/subject} {VERB/m_c/scurry/scurries} haut à (mentorer), excitedly touching noses avec {PRONOUN/(mentorer)/object}."
+  ],
+  "app_33": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "insecure",
+      "nerveux"
+    ],
+    "Newly apprenticed m_c ne peut pas aider mais squeak quand {PRONOUN/m_c/poss} mentorer's nom is announced. {PRONOUN/m_c/subject/CAP} {VERB/m_c/run/runs} avec {PRONOUN/m_c/poss} oreilles lowered dans embarrassment touch noses avec (mentorer)."
+  ],
+  "app_34": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "general_parents",
+      "no_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Le clan gathers around et urges (old_name) aller le front le foule. Ne... pas having a chef n'est pas un excuse force a chat stay dans le nursery quand they're six lunes vieux (old_name) is renamed m_c, et le clan votes faire (mentorer) {PRONOUN/m_c/poss} mentorer."
+  ],
+  "app_35": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "general_parents",
+      "no_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Le clan cheers pour le nouveau apprenti, m_c. Ils allow {PRONOUN/m_c/object} choose {PRONOUN/m_c/poss} own mentorer: m_c chooses (mentorer)."
+  ],
+  "app_36": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "general_parents",
+      "no_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "avec m_c's apprenti cérémonie completed, Il y a encore le problème figuring en dehors qui va mentorer {PRONOUN/m_c/object}. (mentorer) steps forward premier donc m_c touche le museau avec {PRONOUN/(mentorer)/object}."
+  ],
+  "app_37": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "alive1_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "observe avec fierté comme m_c is nommé et given à (mentorer) apprenti sous p1 {VERB/p1/know/knows} ce {PRONOUN/(mentorer)/subject} {VERB/(mentorer)/were/was} a bon choix."
+  ],
+  "app_38": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "alive1_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name) loudly complains as p1 pulls {PRONOUN/m_c/object} au-dessus quickly toiletter {PRONOUN/m_c/poss} pelt. {PRONOUN/m_c/subject/CAP} {VERB/m_c/manage/manages} wriggle loin et scurry éteint le front le foule pour {PRONOUN/m_c/poss} cérémonie, où {PRONOUN/m_c/subject} {VERB/m_c/are/is} renamed m_c et apprenticed à (mentorer)."
+  ],
+  "app_39": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "alive1_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Even though {PRONOUN/m_c/subject} {VERB/m_c/are/is} excité enfin be a fait un apprenti, il takes a bit coaxing par p1 pour (old_name) step forward pour {PRONOUN/m_c/poss} cérémonie. p1 regarde dans fierté as {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} nommé m_c et touche le museau avec (mentorer)."
+  ],
+  "app_40": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "dead1_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c espère que dead_par1 is observe de clan des Étoiles avec fierté comme {PRONOUN/m_c/subject} {VERB/m_c/are/is} apprenticed à (mentorer)."
+  ],
+  "app_41": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "dead1_parents",
+      "general_leader",
+      "clanborn",
+      "all_traits"
+    ],
+    "m_c wishes ce {PRONOUN/m_c/subject} pourrait be happier propos being a fait un apprenti as {PRONOUN/m_c/subject} {VERB/m_c/touch/touches} noses avec (mentorer), mais tout {PRONOUN/m_c/subject} peut penser propos is comment beaucoup {PRONOUN/m_c/subject} {VERB/m_c/wish/wishes} ce dead_par1 was encore là chant {PRONOUN/m_c/poss} nom avec le repos le clan"
+  ],
+  "app_42": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "dead1_parents",
+      "general_leader",
+      "clanborn",
+      "all_traits"
+    ],
+    "m_c tries keep haut a courageux visage as {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} apprenticed à (mentorer), mais {PRONOUN/m_c/subject} {VERB/m_c/keep/keeps} stealing glances le foule, as si en essayant de trouver dead_par1 despite knowing {PRONOUN/dead_par1/subject}{VERB/dead_par1/'re/'s} non longer avec {PRONOUN/m_c/object}."
+  ],
+  "app_43": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "dead1_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c sits beside {PRONOUN/m_c/poss} nouveau mentorer (mentorer) as le réunion comes a proche {PRONOUN/m_c/poss/CAP} griffes dig into le sol as {PRONOUN/m_c/subject} {VERB/m_c/glare/glares} haut le ciel wondering pourquoi dead_par1 ne pouvait pas be là avec {PRONOUN/m_c/object} such un important moment"
+  ],
+  "app_44": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "dead1_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c smiles haut le étoiles as {PRONOUN/m_c/subject} {VERB/m_c/sit/sits} beside (mentorer). Le étoiles sembler brillent brighter dans response: m_c knows it's a sign ce dead_par1 is encore observe au-dessus {PRONOUN/m_c/object}."
+  ],
+  "app_45": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "dead2_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "As m_c touche le museau avec {PRONOUN/m_c/poss} nouveau mentorer (mentorer), {PRONOUN/m_c/subject} {VERB/m_c/font/fait} a silent promise dead_par1 faire {PRONOUN/dead_par1/object} fier et prendre care le clan dans {PRONOUN/dead_par1/poss} absence."
+  ],
+  "app_46": [
+    [
+      "apprenti",
+      "general_mentor",
+      "alive2_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name) runs haut le front le foule, eager obtenir {PRONOUN/m_c/poss} nouveau nom Quand {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} appelé m_c pour le premier temps p1 et p2's voices peut be entendu le loudest as le clan accueille le nouveau apprenti."
+  ],
+  "app_47": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "dead2_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c espère que dead_par1 et dead_par2 are observe de clan des Étoiles avec fierté comme {PRONOUN/m_c/subject} {VERB/m_c/are/is} apprenticed à (mentorer)."
+  ],
+  "app_48": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "dead2_parents",
+      "general_leader",
+      "clanborn",
+      "all_traits"
+    ],
+    "m_c wishes ce {PRONOUN/m_c/subject} pourrait be happier propos being a fait un apprenti as {PRONOUN/m_c/subject} {VERB/m_c/touch/touches} noses avec (mentorer), mais tout {PRONOUN/m_c/subject} peut penser propos is comment beaucoup {PRONOUN/m_c/subject} {VERB/m_c/wish/wishes} ce dead_par1 et dead_par2 were encore là chant {PRONOUN/m_c/poss} nom avec le repos le clan"
+  ],
+  "app_49": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "dead2_parents",
+      "general_leader",
+      "clanborn",
+      "all_traits"
+    ],
+    "m_c tries keep haut a courageux visage as {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} apprenticed à (mentorer), mais {PRONOUN/m_c/subject} {VERB/m_c/keep/keeps} stealing glances le foule, as si en essayant de trouver dead_par1 et dead_par2 despite knowing they're non longer avec {PRONOUN/m_c/object}."
+  ],
+  "app_50": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "dead2_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c sits beside {PRONOUN/m_c/poss} nouveau mentorer (mentorer) as le réunion comes a proche {PRONOUN/m_c/poss/CAP} griffes dig into le sol as {PRONOUN/m_c/subject} {VERB/m_c/glare/glares} haut le ciel wondering pourquoi dead_par1 et dead_par2 ne pouvait pas be là avec {PRONOUN/m_c/object} such un important moment"
+  ],
+  "app_51": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "dead2_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c smiles haut le étoiles as {PRONOUN/m_c/subject} {VERB/m_c/sit/sits} beside (mentorer). Le étoiles sembler brillent brighter dans response: m_c knows it's a sign ce dead_par1 et dead_par2 are encore observe au-dessus {PRONOUN/m_c/object}."
+  ],
+  "app_52": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "yes_leader_mentor",
+      "dead2_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "As m_c touche le museau avec {PRONOUN/m_c/poss} nouveau mentorer (mentorer), {PRONOUN/m_c/subject} {VERB/m_c/font/fait} a silent promise dead_par1 et dead_par2 faire eux fier, et prendre care le clan dans {PRONOUN/m_c/poss} parents' absence."
+  ],
+  "app_53": [
+    [
+      "apprenti",
+      "yes_leader_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(Les yeux de mentorer) convoque une réunion. {PRONOUN/(mentorer)/subject/CAP} {VERB/(mentorer)/have/has} been observe (old_name) depuis un moment maintenant et {VERB/(mentorer)/have/has} décidé de mentorer {PRONOUN/m_c/object} personnellement. m_c brillent de fierté"
+  ],
+  "app_54": [
+    [
+      "apprenti",
+      "yes_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "ambitious",
+      "daring",
+      "arrogant"
+    ],
+    "(old_name) a toujours souhaité be le hero de {PRONOUN/m_c/poss} clan un(e) guerrier admiré par tout Touching noses avec m_c, (mentorer) espère que {PRONOUN/m_c/subject} {VERB/m_c/are/is} going stay wary le dangers leur territoire et ne... pas endanger {PRONOUN/m_c/self}."
+  ],
+  "med_app_0": [
+    [
+      "guérisseur apprenti",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name), aimer chaque jeune chaton, avait rêves becoming a guerrier a jeune age. However, as {PRONOUN/m_c/subject} grew older, {PRONOUN/m_c/subject} savait ce {PRONOUN/m_c/poss} destiny lay dans le guérisseur tanière. {PRONOUN/m_c/subject/CAP} happily {VERB/m_c/take/takes} haut {PRONOUN/m_c/poss} nouveau lieu en tant que guérisseur apprenti - looking forward guérison {PRONOUN/m_c/poss} Clanmates pour beaucoup lunes venir"
+  ],
+  "med_app_1": [
+    [
+      "guérisseur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c has décidé de ce chasse et combattre is ne... pas le façon {PRONOUN/m_c/subject} {VERB/m_c/want/wants} provide pour {PRONOUN/m_c/poss} clan Instead, {PRONOUN/m_c/subject} {VERB/m_c/have/has} chosen serve {PRONOUN/m_c/poss} clan par guérison et communing avec clan des Étoiles. (mentorer) proudly devient {PRONOUN/m_c/poss} mentorer."
+  ],
+  "med_app_2": [
+    [
+      "guérisseur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "intéressé dans herbes even dans {PRONOUN/m_c/poss} kithood, m_c is eager be apprenticed à (mentorer)."
+  ],
+  "med_app_3": [
+    [
+      "guérisseur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "intéressé dans tout le myths et stories raconté par le anciens et queens, m_c decides devenir a guérisseur apprenti, espérer someday speak ceux gone avant (mentorer) loves {PRONOUN/m_c/poss} determination et eagerness apprendre et agrees prendre {PRONOUN/m_c/object} sur as {PRONOUN/(mentorer)/poss} apprenti."
+  ],
+  "med_app_4": [
+    [
+      "guérisseur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Le a pensé seul combattre et souffrir another chat fait m_c shiver. {PRONOUN/m_c/subject/CAP} {VERB/m_c/decide/decides} guérir instead combat, et (mentorer) takes {PRONOUN/m_c/object} sous {PRONOUN/(mentorer)/poss} wing."
+  ],
+  "med_app_5": [
+    [
+      "guérisseur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "ambitious",
+      "arrogant"
+    ],
+    "voulant se tenir debout en dehors parmi {PRONOUN/m_c/poss} Clanmates plus m_c decides devenir a guérisseur et est apprenticed à (mentorer)."
+  ],
+  "med_app_6": [
+    [
+      "guérisseur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "bloodthirsty"
+    ],
+    "À gain access both vie-saving herbes et vie-threatening poisons, m_c decides devenir a guérisseur et est apprenticed à (mentorer)."
+  ],
+  "med_app_7": [
+    [
+      "guérisseur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "nerveux",
+      "insecure",
+      "gloomy"
+    ],
+    "inquiet {PRONOUN/m_c/subject} peut ne... pas be a bon hunter ou fighter mais encore voulant faire {PRONOUN/m_c/poss} clan fier somehow, m_c decides devenir a guérisseur apprenti sous (mentorer)."
+  ],
+  "med_app_8": [
+    [
+      "guérisseur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(mentorer) se dresse avant le clan et announces ce {PRONOUN/(mentorer)/subject} ne voudra pas be là forever et ce il is temps {PRONOUN/(mentorer)/subject} pris sur un apprenti. {PRONOUN/(mentorer)/subject/CAP} {VERB/(mentorer)/tell/tells} le clan ce {PRONOUN/(mentorer)/subject} {VERB/(mentorer)/have/has} specifically chosen (old_name), maintenant m_c, be {PRONOUN/(mentorer)/poss} nouveau apprenti."
+  ],
+  "med_app_9": [
+    [
+      "guérisseur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(mentorer) a non doubt dans {PRONOUN/(mentorer)/poss} mind qui {PRONOUN/(mentorer)/poss} nouveau apprenti devrait be. (old_name) has toujours been looking pour un excuse be dans {PRONOUN/(mentorer)/poss} tanière, asking endless questions propos quoi chaque herbe is et quoi it's un(e) utilisé pour As (mentorer) announces ce le newly nommé m_c va be {PRONOUN/(mentorer)/poss} apprenti, {PRONOUN/(mentorer)/subject} {VERB/(mentorer)/see/sees} m_c's yeux shining dans delight et excitement. (mentorer) knows {PRONOUN/(mentorer)/subject} {VERB/(mentorer)/were/was} correct dans choosing {PRONOUN/m_c/object}."
+  ],
+  "med_app_10": [
+    [
+      "guérisseur apprenti",
+      "no_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Newly-fait(e) guérisseur apprenti m_c learns le façon guérison travers guidance de clan des Étoiles."
+  ],
+  "med_app_11": [
+    [
+      "guérisseur apprenti",
+      "no_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "clan des Étoiles speaks: le nouveau guérisseur apprenti sera be m_c. m_c is unsure si {PRONOUN/m_c/subject} {VERB/m_c/are/is} prêt pour le role sans a mentorer, mais le étoiles promise guide {PRONOUN/m_c/object}."
+  ],
+  "med_app_12": [
+    [
+      "guérisseur apprenti",
+      "no_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Le clan faut a nouveau guérisseur et m_c est choisi(e) pour le role. m_c is stunned ce {PRONOUN/m_c/subject} {VERB/m_c/were/was} chosen mais {VERB/m_c/agree/agrees} anyway, knowing comment badly le clan faut a guérisseur."
+  ],
+  "med_app_13": [
+    [
+      "guérisseur apprenti",
+      "no_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c a décidé de ce chasse et combattre is ne... pas le façon {PRONOUN/m_c/subject} {VERB/m_c/want/wants} provide pour {PRONOUN/m_c/poss} clan Instead, {PRONOUN/m_c/subject} {VERB/m_c/have/has} chosen serve {PRONOUN/m_c/poss} clan par guérison et communing avec clan des Étoiles - qui va be le ones s'entraîner {PRONOUN/m_c/object} dans le absence un(e) proper mentorer."
+  ],
+  "med_app_14": [
+    [
+      "guérisseur apprenti",
+      "no_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "intéressé dans herbes even dans {PRONOUN/m_c/poss} kithood, m_c is eager be a fait le nouveau guérisseur apprenti et apprendre comment guérir ceux qui venu avant {PRONOUN/m_c/object}."
+  ],
+  "med_app_15": [
+    [
+      "guérisseur apprenti",
+      "no_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Le a pensé seul combattre et souffrir another chat fait m_c shiver. Knowing le clan faut a guérisseur, {PRONOUN/m_c/subject} {VERB/m_c/seize/seizes} le chance faire bon pour le clan sans harming others. {PRONOUN/m_c/subject/CAP} {VERB/m_c/take/takes} sur le role guérisseur apprenti."
+  ],
+  "med_app_16": [
+    [
+      "guérisseur apprenti",
+      "no_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Knowing le clan is dans desperate avoir besoin a guérisseur et voulant faire quelque chose se tenir debout en dehors et sembler plus important m_c announces mid-réunion ce {PRONOUN/m_c/subject} {VERB/m_c/want/wants} be le nouveau guérisseur apprenti."
+  ],
+  "med_app_17": [
+    [
+      "guérisseur apprenti",
+      "general_mentor",
+      "dead1_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c decides devenir a guérisseur apprenti dans espère que {PRONOUN/m_c/subject} va be able voir dead_par1 dans clan des Étoiles."
+  ],
+  "med_app_18": [
+    [
+      "guérisseur apprenti",
+      "general_mentor",
+      "dead1_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "As le nouveau guérisseur apprenti, m_c rêves de clan des Étoiles pour le premier temps {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} greeted par beaucoup clan des Étoiles chats one whom {PRONOUN/m_c/subject} {VERB/m_c/recognize/recognizes} as dead_par1, qui is observe avec fierté comme le repos de clan des Étoiles's ranks accept le nouveau guérisseur apprenti."
+  ],
+  "med_app_19": [
+    [
+      "guérisseur apprenti",
+      "general_mentor",
+      "dead2_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c decides devenir a guérisseur apprenti dans espère que {PRONOUN/m_c/subject} va be able voir dead_par1 et dead_par2 dans clan des Étoiles."
+  ],
+  "med_app_20": [
+    [
+      "guérisseur apprenti",
+      "general_mentor",
+      "dead2_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "As le nouveau guérisseur apprenti, m_c rêves de clan des Étoiles pour le premier temps {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} greeted par beaucoup clan des Étoiles chats two whom {PRONOUN/m_c/subject} {VERB/m_c/recognize/recognizes} as dead_par1 et dead_par2, qui are observe avec fierté comme le repos de clan des Étoiles's ranks accept le nouveau guérisseur apprenti."
+  ],
+  "med_app_21": [
+    [
+      "guérisseur apprenti",
+      "general_mentor",
+      "general_leader",
+      "general_backstory",
+      "faithful"
+    ],
+    "m_c a été looking et wondering propos le mysteries le étoiles ever depuis {PRONOUN/m_c/subject} premier opened {PRONOUN/m_c/poss} yeux. (mentorer) promises {PRONOUN/m_c/object} {PRONOUN/m_c/poss} own lieu amongst eux en tant que plein guérisseur one jour."
+  ],
+  "med_app_22": [
+    [
+      "guérisseur apprenti",
+      "general_mentor",
+      "general_leader",
+      "general_backstory",
+      "wise"
+    ],
+    "m_c sees non reason sully {PRONOUN/m_c/poss} griffes avec sang {PRONOUN/m_c/subject} {VERB/m_c/are/is} far plus intéressé dans le connaissance et sagesse ce peut be gained par a guérisseur apprenti. (mentorer) promises enseigner {PRONOUN/m_c/object} tout {PRONOUN/(mentorer)/subject} {VERB/(mentorer)/know/knows} et ils aller into le guérisseur tanière together immédiatement après le cérémonie."
+  ],
+  "med_app_23": [
+    [
+      "guérisseur apprenti",
+      "general_mentor",
+      "general_leader",
+      "general_backstory",
+      "thoughtful"
+    ],
+    "m_c a été wondering et pondering propos le mysteries vie et le meaning il tout (mentorer) is eager commencer enseignement {PRONOUN/m_c/object}; {PRONOUN/m_c/subject} {VERB/m_c/sound/sounds} aimer a delight work avec"
+  ],
+  "med_app_24": [
+    [
+      "guérisseur apprenti",
+      "general_mentor",
+      "general_leader",
+      "general_backstory",
+      "aimer"
+    ],
+    "m_c was jamais intéressé dans combattre et decides instead devote {PRONOUN/m_c/poss} vie guérison et helping tout kinds chats dans n'importe façon {PRONOUN/m_c/subject} peut (mentorer) is almost awed quand {PRONOUN/(mentorer)/subject} {VERB/(mentorer)/see/sees} le determination et amour m_c estime pour tout le chats ce {PRONOUN/m_c/subject} {VERB/m_c/meet/meets} et est extremely fier devenir {PRONOUN/m_c/poss} mentorer."
+  ],
+  "med_app_25": [
+    [
+      "guérisseur apprenti",
+      "general_mentor",
+      "general_leader",
+      "general_backstory",
+      "confident",
+      "arrogant",
+      "cunning",
+      "flamboyant",
+      "rebellious"
+    ],
+    "Après m_c touche le museau avec (mentorer), {PRONOUN/m_c/subject} immédiatement {VERB/m_c/run/runs} towards le guérisseur tanière, boasting ce {PRONOUN/m_c/subject} va be le meilleur guérisseur n'importe clan has ever seen."
+  ],
+  "med_app_26": [
+    [
+      "guérisseur apprenti",
+      "general_mentor",
+      "general_leader",
+      "general_backstory",
+      "bold",
+      "arrogant",
+      "rebellious"
+    ],
+    "Correct après {PRONOUN/m_c/poss} guérisseur apprenti cérémonie, m_c declares ce {PRONOUN/m_c/subject} ne voudra pas hesitate dire (mentorer) si {PRONOUN/(mentorer)/subject}{VERB/(mentorer)/'re/'s} being a souris-brain. Tout le other chats immédiatement gasp et regarder à (mentorer)'s reaction. Ils relax as {PRONOUN/(mentorer)/subject} seulement {VERB/(mentorer)/laugh/laughs} et says ce m_c mieux prove ce {PRONOUN/m_c/subject} {VERB/m_c/have/has} le compétences dos ce haut"
+  ],
+  "med_app_27": [
+    [
+      "guérisseur apprenti",
+      "general_mentor",
+      "general_leader",
+      "general_backstory",
+      "vengeful"
+    ],
+    "Pendant que m_c fait ne... pas vraiment aimer other chats {PRONOUN/m_c/subject} {VERB/m_c/dislike/dislikes} combattre even plus {PRONOUN/m_c/subject/CAP} {VERB/m_c/prefer/prefers} a plus cunning approach, et being a guérisseur gives {PRONOUN/m_c/object} le opportunity faire donc (mentorer) takes {PRONOUN/m_c/object} sur as apprenti, admiring {PRONOUN/m_c/poss} sharp tongue et le cunning gleam dans {PRONOUN/m_c/poss} yeux."
+  ],
+  "med_app_28": [
+    [
+      "guérisseur apprenti",
+      "general_mentor",
+      "general_leader",
+      "general_backstory",
+      "adventurous"
+    ],
+    "m_c a toujours longed pour aventure et {PRONOUN/m_c/subject} {VERB/m_c/feel/estime} aimer being un(e) guérisseur apprenti va be le greatest aventure eux tout (mentorer) eagerly accepts such un eager et willing apprenti."
+  ],
+  "mediator_app_0": [
+    [
+      "médiateur apprenti",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c decides serve {PRONOUN/m_c/poss} clan en tant que médiateur. {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} delighted begin formation"
+  ],
+  "mediator_app_1": [
+    [
+      "médiateur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c estime malade le mere a pensé combattre {PRONOUN/m_c/subject/CAP} {VERB/m_c/decide/decides} s'entraîner en tant que médiateur. (mentorer) is nommé as {PRONOUN/m_c/poss} mentorer."
+  ],
+  "mediator_app_2": [
+    [
+      "médiateur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c is fascinated par (mentorer)'s ability solve disputes sans tooth ou griffe. (mentorer) takes {PRONOUN/m_c/object} sous {PRONOUN/(mentorer)/poss} wing - {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} clearly eager apprendre"
+  ],
+  "mediator_app_3": [
+    [
+      "médiateur apprenti",
+      "no_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "maintenant plus que ever, m_c realizes le clan is dans avoir besoin a médiateur. {PRONOUN/m_c/subject/CAP} {VERB/m_c/decide/decides} step haut le task."
+  ],
+  "mediator_app_4": [
+    [
+      "médiateur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "thoughtful",
+      "compatissant"
+    ],
+    "impressionné par {PRONOUN/m_c/poss} eagerness, (mentorer) chooses m_c as le clan's nouveau médiateur apprenti."
+  ],
+  "mediator_app_5": [
+    [
+      "médiateur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "thoughtful",
+      "compatissant"
+    ],
+    "m_c a taken suivi (mentorer) around pendant {PRONOUN/(mentorer)/poss} quotidiennes duties, fascinated par le vie un(e) médiateur. (mentorer) is heureux s'entraîner {PRONOUN/m_c/object}."
+  ],
+  "mediator_app_6": [
+    [
+      "médiateur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c has toujours been intéressé dans helping {PRONOUN/m_c/poss} clan mais was jamais bon avec herbes ou combattre {PRONOUN/m_c/subject} trouvé {PRONOUN/m_c/poss} calling en tant que médiateur apprenti sous (mentorer), où m_c peut serve avec {PRONOUN/m_c/poss} words."
+  ],
+  "mediator_app_7": [
+    [
+      "médiateur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Despite le odd choix, m_c is firm qu\\'{PRONOUN/m_c/subject} sera (mentorer)'s apprenti: {PRONOUN/m_c/subject} {VERB/m_c/want/wants} aider le clan travers words et influence, ne... pas travers griffe ou croc."
+  ],
+  "mediator_app_8": [
+    [
+      "médiateur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Being a médiateur apprenti was tout ce m_c pourrait be bon avec (mentorer)'s guidance, m_c espère {PRONOUN/m_c/subject} peut change le clan"
+  ],
+  "mediator_app_9": [
+    [
+      "médiateur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c avait been waiting pour ce moment {PRONOUN/m_c/subject}'ll enfin be a médiateur apprenti et be guidé par (mentorer) sur comment solve le clan's issues - {PRONOUN/m_c/poss} one goal dans vie"
+  ],
+  "mediator_app_10": [
+    [
+      "médiateur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c toujours voulu aider {PRONOUN/m_c/poss} Clanmates, mais n'ont pas fait vouloir guérir ou combat: {PRONOUN/m_c/subject} {VERB/m_c/chose/chooses} devenir a médiateur apprenti, espérer ce (mentorer) peut enseigner {PRONOUN/m_c/object} comment resolve le clan's issues."
+  ],
+  "mediator_app_11": [
+    [
+      "médiateur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name) ne peut pas contain le energy flowing travers {PRONOUN/m_c/object}: {PRONOUN/m_c/subject} {VERB/m_c/are/is} officially going begin formation be a médiateur! {PRONOUN/m_c/subject/CAP} {VERB/m_c/earn/earns} {PRONOUN/m_c/poss} apprenti nom m_c, et va be guidé par (mentorer) sur {PRONOUN/m_c/poss} voyage"
+  ],
+  "mediator_app_12": [
+    [
+      "médiateur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name) se dresse alert quand appelé: {PRONOUN/m_c/subject} {VERB/m_c/know/knows} quoi {PRONOUN/m_c/subject} {VERB/m_c/want/wants} dans vie - be a médiateur. {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} nommé m_c et given à (mentorer) commencer {PRONOUN/m_c/poss} formation"
+  ],
+  "mediator_app_13": [
+    [
+      "médiateur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Knowing ce le clan eu besoin someone mediate leur problems, (old_name) décidé de devenir a médiateur apprenti. {PRONOUN/m_c/subject/CAP} {VERB/m_c/earn/earns} {PRONOUN/m_c/poss} apprenti nom m_c, et est given (mentorer) mentorer {PRONOUN/m_c/object}."
+  ],
+  "mediator_app_14": [
+    [
+      "médiateur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name) avait taken suivi (mentorer) around pendant que {PRONOUN/(mentorer)/subject} a fait {PRONOUN/(mentorer)/poss} tasks, asking questions et listening. Il n'était pas a surprise {PRONOUN/m_c/subject} choisi devenir a médiateur apprenti sous (mentorer) après earning {PRONOUN/m_c/poss} apprenti nom m_c."
+  ],
+  "mediator_app_15": [
+    [
+      "médiateur apprenti",
+      "yes_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name) toujours rêvé becoming a médiateur: maintenant ce {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} m_c, un apprenti being mentored par (mentorer), il estime aimer a wish venir true."
+  ],
+  "med_0": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name) is given {PRONOUN/m_c/poss} plein nom m_c et welcomed en tant que plein guérisseur."
+  ],
+  "med_0_a": [
+    [
+      "médecine chat",
+      "unprepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name) a struggled apprendre le compétences un(e) guérisseur, mais {PRONOUN/m_c/subject} {VERB/m_c/refuse/refuses} s'entraîner en tant que guerrier. {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} trop vieux remain un apprenti et as le other médecine chats regarder avec pity, {PRONOUN/m_c/subject} {VERB/m_c/are/is} hesitantly given le nom m_c."
+  ],
+  "med_0_b": [
+    [
+      "médecine chat",
+      "tôt",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name) a shown exceptional aptitude et compétence pendant {PRONOUN/m_c/poss} court apprenticeship. Although it's rare pour un(e) guérisseur apprenti be given {PRONOUN/m_c/poss} nom donc jeune m_c plus que deserves le honneur"
+  ],
+  "med_1": [
+    [
+      "médecine chat",
+      "prepared",
+      "dead_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "As (old_name) is given {PRONOUN/m_c/poss} plein nom m_c et welcomed as le nouveau guérisseur le clan {PRONOUN/m_c/subject} {VERB/m_c/look/looks} le étoiles et {VERB/m_c/espoir/espère} ce (deadmentor) va be là avec le repos de clan des Étoiles dans {PRONOUN/m_c/poss} rêves"
+  ],
+  "med_2": [
+    [
+      "médecine chat",
+      "prepared",
+      "dead_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name) encore ne peut pas believe qu\\'{PRONOUN/m_c/poss} mentorer is gone. {PRONOUN/m_c/subject/CAP} {VERB/m_c/don't/doesn't} sentir prêt guérir le clan et donc politely declines being given a nom yet. However, as {PRONOUN/m_c/subject} {VERB/m_c/visit/visits} clan des Étoiles ce half lune, (deadmentor) appears à {PRONOUN/m_c/object} dans a rêve {PRONOUN/(deadmentor)/subject/CAP} {VERB/(deadmentor)/assure/assures} (old_name) ce {PRONOUN/m_c/subject} sera alright sans {PRONOUN/(deadmentor)/object}, et ce {PRONOUN/m_c/subject} {PRONOUN/m_c/subject/CAP}1 prêt pour {PRONOUN/m_c/poss} plein nom Se reposer {PRONOUN/m_c/subject/CAP}3 muzzle sur (old_name)'s tête, (deadmentor) names {PRONOUN/m_c/object} m_c."
+  ],
+  "med_3": [
+    [
+      "médecine chat",
+      "prepared",
+      "alive_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Whisperings sur le vent tickle à (previous_mentor)'s oreilles as {PRONOUN/(previous_mentor)/subject} {VERB/(previous_mentor)/gaze/gazes} haut le étoiles un echo rolling smoothly éteint {PRONOUN/(previous_mentor)/poss} tongue. clan des Étoiles blesses m_c et accueille {PRONOUN/m_c/object}!"
+  ],
+  "med_4": [
+    [
+      "médecine chat",
+      "prepared",
+      "alive_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "avec le étoiles softly shining et lighting leur pelts, (previous_mentor) gives (old_name) {PRONOUN/m_c/poss} plein nom m_c. Ils both partager le repos le nuit avec clan des Étoiles, celebrating leur bon fortune dans having another guérisseur."
+  ],
+  "med_5": [
+    [
+      "médecine chat",
+      "prepared",
+      "alive_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Inspired par (old_name)'s boundless energy et courage (previous_mentor) names {PRONOUN/m_c/object} m_c, et accueille {PRONOUN/m_c/object} en tant que plein guérisseur."
+  ],
+  "med_6": [
+    [
+      "médecine chat",
+      "prepared",
+      "alive_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Having enfin reached le end de {PRONOUN/m_c/poss} apprenticeship, newly nommé guérisseur m_c estime Il y a encore donc beaucoup apprendre et frets propos whether ou ne... pas {PRONOUN/m_c/subject} {VERB/m_c/are/is} prêt avec twitching moustaches, (previous_mentor) assures {PRONOUN/m_c/object} ce clan des Étoiles va toujours be là guide {PRONOUN/m_c/object}."
+  ],
+  "med_7_clan": [
+    [
+      "médecine chat",
+      "prepared",
+      "alive_mentor",
+      "general_parents",
+      "general_leader",
+      "clanborn",
+      "all_traits"
+    ],
+    "(previous_mentor) encore remembers quand (old_name) was juste a chaton batting around dans le guérisseur tanière, asking endless questions propos tout sous le soleil (previous_mentor) chuckles avec fondness comme m_c asks pourquoi {PRONOUN/m_c/poss} nouveau nom was chosen avec shining yeux et twitching moustaches."
+  ],
+  "med_7_abandoned": [
+    [
+      "médecine chat",
+      "prepared",
+      "alive_mentor",
+      "general_parents",
+      "general_leader",
+      "abandoned",
+      "all_traits"
+    ],
+    "(previous_mentor) encore remembers quand (old_name) was juste a chaton batting around dans le guérisseur tanière, asking endless questions propos tout sous le soleil (previous_mentor) chuckles avec fondness comme m_c asks pourquoi {PRONOUN/m_c/poss} nouveau nom was chosen avec shining yeux et twitching moustaches."
+  ],
+  "med_8": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name) is taken speak avec clan des Étoiles. {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} given le nom m_c et {VERB/m_c/are/is} maintenant a plein guérisseur le clan"
+  ],
+  "med_9": [
+    [
+      "médecine chat",
+      "prepared",
+      "no_valid_previous_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Le temps has venir pour (old_name) be given {PRONOUN/m_c/poss} plein guérisseur nom (old_name) requests ce one le other Clans médecine chats nom {PRONOUN/m_c/object}. Le eldest le médecine chats steps forward et gives (old_name) le nom m_c."
+  ],
+  "med_10": [
+    [
+      "médecine chat",
+      "prepared",
+      "no_valid_previous_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "avec {PRONOUN/m_c/poss} formation complete, clan des Étoiles decides allow (old_name) choose {PRONOUN/m_c/poss} own nom {PRONOUN/m_c/subject/CAP} {VERB/m_c/nom/names} {PRONOUN/m_c/self} m_c, et {VERB/m_c/return/returns} le clan le suivant matin en tant que plein guérisseur."
+  ],
+  "med_11": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "adventurous"
+    ],
+    "As beaucoup as le guerrier apprentis teased, (old_name) savait le truth. Là is donc beaucoup voir et faire en tant que plein guérisseur et m_c pourrait hardly wait obtenir a commencé almost charging éteint avant {PRONOUN/m_c/poss} cérémonie ended."
+  ],
+  "med_12": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "compatissant"
+    ],
+    "Helping chats guérir is quoi (old_name) fait meilleur {PRONOUN/m_c/poss/CAP} plein nom m_c proves le clan ce {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} fully qualified faire donc et ce clan des Étoiles has accepté {PRONOUN/m_c/object}."
+  ],
+  "med_13": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "ambitious"
+    ],
+    "As {PRONOUN/m_c/subject} {VERB/m_c/take/takes} {PRONOUN/m_c/poss} premier steps into being a plein guérisseur, (old_name) quietly reflects ce {PRONOUN/m_c/subject} pourrait juste have le le plus powerful position dans le clan maintenant ce {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} m_c. clan des Étoiles itself has accepté {PRONOUN/m_c/object}, speaks travers {PRONOUN/m_c/object}... et m_c va remember ce"
+  ],
+  "med_14": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "bloodthirsty"
+    ],
+    "clan des Étoiles gives {PRONOUN/m_c/object} sagesse {PRONOUN/m_c/poss} clan gives {PRONOUN/m_c/object} force (old_name) va utiliser ce pouvoir guérir {PRONOUN/m_c/poss} guerriers well après bataille. {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} maintenant m_c, et {VERB/m_c/swear/swears} jamais tourner loin quoi faut doing."
+  ],
+  "med_15": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "bold",
+      "arrogant",
+      "rebellious"
+    ],
+    "(old_name) peut have butted tête avec nearly chaque clan member là is, mais being able argue was a blessing en tant que guérisseur. m_c va have continuer shoving odd mixtures bas everyone's throats, après tout clan des Étoiles va be observe {PRONOUN/m_c/object} avec fierté"
+  ],
+  "med_16": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "calm"
+    ],
+    "(old_name) a proven {PRONOUN/m_c/self} have one le le plus invaluable traits a guérisseur peut have - un(e) level tête sous pressure. Le étoiles de Silverpelt twinkle dans joy et acceptance as m_c receives {PRONOUN/m_c/poss} plein nom et duties en tant que guérisseur."
+  ],
+  "med_17": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "prudent"
+    ],
+    "Il is (old_name)'s attention detail ce earns {PRONOUN/m_c/object} {PRONOUN/m_c/poss} guérisseur nom m_c. {PRONOUN/m_c/subject/CAP} va serve le clan long et well, avec non one doubting le compétence et connaissance herbes {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} spent donc beaucoup lunes apprentissage"
+  ],
+  "med_18": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "charismatic",
+      "flamboyant"
+    ],
+    "(old_name)'s charming attitude fait as beaucoup pour {PRONOUN/m_c/poss} patients as {PRONOUN/m_c/poss} compétence fait {PRONOUN/m_c/subject/CAP} va continuer guérir avec words et herbes comme m_c, maintenant ce {PRONOUN/m_c/subject} {VERB/m_c/are/is} a plein guérisseur c_n."
+  ],
+  "med_19": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "childish",
+      "flamboyant"
+    ],
+    "Though {PRONOUN/m_c/poss} actions peut venir éteint as lighthearted, (old_name) a travaillé difficile earn {PRONOUN/m_c/poss} nom m_c, et vows ce {PRONOUN/m_c/subject}'ll protect c_n en tant que guérisseur. {PRONOUN/m_c/subject/CAP} {VERB/m_c/start/starts} giggling correct après {PRONOUN/m_c/subject} {VERB/m_c/say/says} il causing un(e) peu ronronne amusement onlookers both ici et dans clan des Étoiles."
+  ],
+  "med_20": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "froid",
+      "gloomy"
+    ],
+    "Non one knows quoi (old_name) is thinking as {PRONOUN/m_c/subject} {VERB/m_c/receive/receives} {PRONOUN/m_c/poss} guérisseur nom m_c, seulement ce {PRONOUN/m_c/poss} yeux are focused, clear, et as immovable as ice. Non one doubts ce {PRONOUN/m_c/subject} va be well suited le heartbreaks ce awaits tout médecine chats"
+  ],
+  "med_21": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "compatissant"
+    ],
+    "Excellent médecine chats have as beaucoup heart as ils faire brains, et (old_name) proves {PRONOUN/m_c/subject} {VERB/m_c/have/has} both par le temps {PRONOUN/m_c/subject} {VERB/m_c/earn/earns} {PRONOUN/m_c/poss} nom m_c, proving a gentle touch fait as beaucoup bon as le correct herbes"
+  ],
+  "med_22": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "confident",
+      "arrogant",
+      "cunning",
+      "rebellious"
+    ],
+    "(old_name) is donc sûr de {PRONOUN/m_c/poss} compétence as guérisseur ce {PRONOUN/m_c/subject} {VERB/m_c/ask/asks} choose {PRONOUN/m_c/poss} own nom Pendant que il peut ne... pas be traditional, non one peut penser a mieux fitting nom pour {PRONOUN/m_c/object} que le one {PRONOUN/m_c/subject} choisi {PRONOUN/m_c/self}, et accueillent m_c warmly en tant que plein guérisseur."
+  ],
+  "med_23": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "daring",
+      "rebellious"
+    ],
+    "(old_name)'s methods are a petit unconventional, mais it's difficile argue avec results - et (old_name) gets results. {PRONOUN/m_c/subject/CAP} {VERB/m_c/gain/gains} {PRONOUN/m_c/poss} guérisseur nom m_c, whilst le oldest guérisseur dans le Clans warns {PRONOUN/m_c/object} ne... pas faire n'importe quoi trop risky."
+  ],
+  "med_24": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "compatissant"
+    ],
+    "Il y a donc beaucoup douleur ce c_n has endure ce (old_name) has décidé de guérir il tout non matter le cost. clan des Étoiles has accepté {PRONOUN/m_c/poss} passion et supports {PRONOUN/m_c/object} avec le nom m_c, espérer ce ils peut aider ease quelques le burden m_c placed sur {PRONOUN/m_c/self}."
+  ],
+  "med_25": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "faithful"
+    ],
+    "(old_name) a connu ce clan des Étoiles a été observe au-dessus {PRONOUN/m_c/object} depuis {PRONOUN/m_c/subject} un(e) commencé {PRONOUN/m_c/poss} apprenticeship. {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} given le nom m_c en l'honneur de {PRONOUN/m_c/poss} faith. Tonight tout nights, as {PRONOUN/m_c/subject} {VERB/m_c/feel/estime} star-speckled pelts weaving around {PRONOUN/m_c/object} et whispering {PRONOUN/m_c/poss} nouveau nom {PRONOUN/m_c/subject} {PRONOUN/m_c/subject}1 ce clan des Étoiles va guide {PRONOUN/m_c/poss} pawsteps en tant que plein guérisseur."
+  ],
+  "med_26": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "féroce"
+    ],
+    "Pendant {PRONOUN/m_c/poss} apprenticeship, (old_name) struggled avec le meilleur façon protect c_n - avec dents ou avec tinctures - mais maintenant ce {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} m_c, {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} certain {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} a fait le correct choix be a guérisseur. {PRONOUN/m_c/subject/CAP} va keep practicing ce bataille bouger {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} appris... juste dans case."
+  ],
+  "med_27": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "insecure",
+      "gloomy"
+    ],
+    "As le end de {PRONOUN/m_c/poss} apprenticeship nears, (old_name) is inquiet clan des Étoiles ne voudra pas accept {PRONOUN/m_c/object} en tant que plein guérisseur. However, le cérémonie plays en dehors sans a hitch, et m_c is honoré en tant que sa tué guérisseur."
+  ],
+  "med_28": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "insecure",
+      "gloomy"
+    ],
+    "Pendant que le repos le clan peut ne... pas understand il (old_name) apprécie {PRONOUN/m_c/poss} temps seul dans le guérisseur tanière. dans fait maintenant ce {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} m_c, {PRONOUN/m_c/subject} ne peut pas wait obtenir dos il - et loin le center attention."
+  ],
+  "med_29": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "insecure"
+    ],
+    "Guérison a sprain, comforting a bruised chaton, soothing a sore ancien - tout ces choses donner (old_name) meaning dans {PRONOUN/m_c/poss} vie en tant que guérisseur. clan des Étoiles honors {PRONOUN/m_c/poss} caring heart avec le nom m_c."
+  ],
+  "med_30": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "loyal"
+    ],
+    "c_n has raised et cared pour (old_name), et (old_name) wants rien plus mais faire le même prendre sur le nom m_c en tant que plein guérisseur. {PRONOUN/m_c/subject/CAP} va be thinking comment care pour c_n jusqu'à le jour {PRONOUN/m_c/subject} {VERB/m_c/depart/departs} pour clan des Étoiles, et maybe even après"
+  ],
+  "med_31": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "nerveux"
+    ],
+    "(old_name) knows tout le herbes {PRONOUN/m_c/subject} {VERB/m_c/know/knows} comment treat rat mord, mais surely {PRONOUN/m_c/subject} {VERB/m_c/need/faut} apprendre plus clan des Étoiles assures {PRONOUN/m_c/object} ce {PRONOUN/m_c/subject}'ll faire fine, et gives {PRONOUN/m_c/object} le nom m_c en tant que sign confiance even si m_c is sûr it's encore trop soon."
+  ],
+  "med_32": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "compatissant"
+    ],
+    "Il is (old_name)'s willingness s'asseoir et listen ce assures le other médecine chats it's temps donner {PRONOUN/m_c/object} {PRONOUN/m_c/poss} nom m_c. m_c thanks eux graciously et tucks {PRONOUN/m_c/self} dos bas listen le suivant chat speak."
+  ],
+  "med_33": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "playful"
+    ],
+    "Non one knows comment (old_name) a obtenu {PRONOUN/m_c/poss} griffes sur il mais {PRONOUN/m_c/subject} {VERB/m_c/manage/manages} jouer avec a shiny piece de Twoleg stuff pendant {PRONOUN/m_c/poss} entire guérisseur cérémonie. Quand demandé pourquoi m_c replied ce one de {PRONOUN/m_c/poss} patients pourrait aimer il et {PRONOUN/m_c/subject} voulu faire sûr il was sûr"
+  ],
+  "med_34": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "responsable"
+    ],
+    "(old_name) toujours owns haut à {PRONOUN/m_c/poss} mistakes et puts le work dans fix eux mais {PRONOUN/m_c/subject} {VERB/m_c/are/is} encore surpris quand {PRONOUN/m_c/subject} {VERB/m_c/get/gets} {PRONOUN/m_c/poss} guérisseur nom m_c. {PRONOUN/m_c/subject/CAP} {VERB/m_c/promise/promises} work twice as difficile be worthy il"
+  ],
+  "med_35": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "righteous"
+    ],
+    "(old_name) says a silent prayer à clan des Étoiles as {PRONOUN/m_c/subject} {VERB/m_c/receive/receives} {PRONOUN/m_c/poss} guérisseur nom m_c. clan des Étoiles protect {PRONOUN/m_c/object}, clan des Étoiles protect tout c_n, {PRONOUN/m_c/subject} {VERB/m_c/espoir/espère} {PRONOUN/m_c/subject}'ll receive plus guidance dans le lunes ahead."
+  ],
+  "med_36": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "shameless",
+      "arrogant",
+      "grumpy",
+      "oblivious"
+    ],
+    "(old_name) blurts en dehors {PRONOUN/m_c/poss} nouveau guérisseur nom m_c, cutting éteint le words le cérémonie mid-miauler, ne... pas surprising anyone. Il y a non arguing avec m_c, donc le other médecine chats cheer pour {PRONOUN/m_c/object} travers ronronne amusement."
+  ],
+  "med_37": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "sneaky"
+    ],
+    "(old_name)'s yeux glint as {PRONOUN/m_c/subject} {VERB/m_c/get/gets} le guérisseur nom m_c. Non one seems remarque ce {PRONOUN/m_c/subject} {VERB/m_c/don't/didn't} agree tout le vows being a guérisseur: seulement nodding quelques et agreeing others avec a miauler."
+  ],
+  "med_38": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "strange",
+      "oblivious"
+    ],
+    "Non one knows pourquoi (old_name) apporté a moss ball à {PRONOUN/m_c/poss} guérisseur naming cérémonie. clan des Étoiles grants {PRONOUN/m_c/object} le nom m_c tout le même welcoming {PRONOUN/m_c/object} into le plein mysteries de clan des Étoiles."
+  ],
+  "med_39": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "strict"
+    ],
+    "Le façon (old_name) is sitting is donc stiff tu pourrait utiliser {PRONOUN/m_c/object} as reinforcement pour le camp walls. Even quand {PRONOUN/m_c/subject} {VERB/m_c/get/gets} {PRONOUN/m_c/poss} guérisseur nom m_c, {PRONOUN/m_c/subject} {VERB/m_c/don't/doesn't} loosen haut et seulement sembler s'asseoir even straighter."
+  ],
+  "med_40": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "thoughtful"
+    ],
+    "Even though ce is {PRONOUN/m_c/poss} guérisseur naming cérémonie, (old_name) peut seulement penser propos de {PRONOUN/m_c/poss} Clanmates dos camp {PRONOUN/m_c/subject/CAP} {VERB/m_c/ask/asks} si {PRONOUN/m_c/subject} peut return tôt après {PRONOUN/m_c/subject} {VERB/m_c/get/gets} {PRONOUN/m_c/poss} nom m_c."
+  ],
+  "med_41": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "thoughtful"
+    ],
+    "clan des Étoiles honors le façon (old_name) toujours goes le extra step faire {PRONOUN/m_c/poss} meilleur en tant que guérisseur, et gives {PRONOUN/m_c/object} le nom m_c, knowing ce m_c va continuer faire {PRONOUN/m_c/poss} meilleur"
+  ],
+  "med_42": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "troublesome"
+    ],
+    "Ce is a serious temps pour (old_name), {PRONOUN/m_c/poss} guérisseur naming cérémonie! Naturally, {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} cracking jokes et being irreverent correct haut jusqu'à le moment {PRONOUN/m_c/subject} {VERB/m_c/get/gets} {PRONOUN/m_c/poss} nom m_c, et seulement quiets bas long enough penser quelque chose funny add."
+  ],
+  "med_43": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "vengeful"
+    ],
+    "Le other médecine chats mistake il as being calm, mais (old_name) n'est pas silencieux parce que {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} paix, mais parce que {PRONOUN/m_c/subject} {VERB/m_c/are/is} en colère. Chaque snide remark, chaque temps someone sneered à {PRONOUN/m_c/object}, chaque temps {PRONOUN/m_c/subject} {VERB/m_c/were/was} treated moins que tout il goes travers {PRONOUN/m_c/poss} mind. maintenant ce {PRONOUN/m_c/subject} {VERB/m_c/are/is} m_c, c_n mieux treat {PRONOUN/m_c/object} avec respect ou là va be consequences."
+  ],
+  "med_44": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "vengeful"
+    ],
+    "guérisseur formation avait juste a senti correct pour (old_name), plus aimer remembering que apprentissage aimer {PRONOUN/m_c/subject} avait done ce avant Quand il comes temps pour {PRONOUN/m_c/poss} naming cérémonie, {PRONOUN/m_c/subject} {VERB/m_c/ask/asks} nom {PRONOUN/m_c/self}, et {VERB/m_c/choose/chooses} m_c pour {PRONOUN/m_c/poss} nom Il estime correct pour {PRONOUN/m_c/object} be appelé m_c."
+  ],
+  "med_45": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "dead1_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name) almost sobs as {PRONOUN/m_c/subject} {VERB/m_c/spot/spots} dead_par1 stepping en dehors le foule de clan des Étoiles chats towards {PRONOUN/m_c/object} congratulate {PRONOUN/m_c/object} sur completing {PRONOUN/m_c/poss} formation dead_par1 rests {PRONOUN/dead_par1/poss} muzzle sur (old_name)'s tête, naming {PRONOUN/m_c/object} m_c, et welcoming {PRONOUN/m_c/object} en tant que plein guérisseur."
+  ],
+  "med_46": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "dead1_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "en tant que clan des Étoiles chat steps forward donner (old_name) {PRONOUN/m_c/poss} nouveau nom m_c, {PRONOUN/m_c/subject} {VERB/m_c/spot/spots} dead_par1 observe {PRONOUN/m_c/object} proudly parmi le clan des Étoiles chats"
+  ],
+  "med_47": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "dead2_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name) almost sobs as {PRONOUN/m_c/subject} {VERB/m_c/spot/spots} dead_par1 et dead_par2 step en dehors le foule towards {PRONOUN/m_c/object} congratulate {PRONOUN/m_c/object} sur completing {PRONOUN/m_c/poss} formation dead_par1 rests {PRONOUN/dead_par1/poss} muzzle sur (old_name)'s tête, naming {PRONOUN/m_c/object} m_c, et welcoming {PRONOUN/m_c/object} en tant que plein guérisseur."
+  ],
+  "med_48": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "dead2_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name) almost sobs as {PRONOUN/m_c/subject} {VERB/m_c/spot/spots} dead_par1 et dead_par2 step en dehors le starry foule congratulate {PRONOUN/m_c/object} sur completing {PRONOUN/m_c/poss} formation dead_par2 rests {PRONOUN/dead_par2/poss} muzzle sur (old_name)'s tête, naming {PRONOUN/m_c/object} m_c, et welcoming {PRONOUN/m_c/object} en tant que plein guérisseur."
+  ],
+  "med_50": [
+    [
+      "médecine chat",
+      "prepared",
+      "general_mentor",
+      "dead2_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "en tant que clan des Étoiles chat steps forward donner (old_name) {PRONOUN/m_c/poss} nouveau nom m_c, {PRONOUN/m_c/subject} {VERB/m_c/spot/spots} dead_par1 et dead_par2 observe {PRONOUN/m_c/object} proudly."
+  ],
+  "med_51": [
+    [
+      "médecine chat",
+      "prepared",
+      "alive_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name) a attendu un(e) long temps pour ce jour! Heart pounding, {PRONOUN/m_c/subject} {VERB/m_c/listen/listens} intently as (previous_mentor) names {PRONOUN/m_c/object} m_c après {PRONOUN/m_c/poss} r_h."
+  ],
+  "med_52": [
+    [
+      "médecine chat",
+      "prepared",
+      "alive_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Inspired par (old_name)'s r_h, (previous_mentor) names {PRONOUN/m_c/object} m_c et accueille {PRONOUN/m_c/object} en tant que plein guérisseur."
+  ],
+  "warrior_0": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "c_n accueille m_c en tant que nouveau guerrier, honorant {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_0_a": [
+    [
+      "guerrier",
+      "unprepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Although {PRONOUN/m_c/poss} formation a été long (old_name) a échoué master le compétences eu besoin un(e) guerrier. However, {PRONOUN/m_c/subject} {VERB/m_c/are/is} devenant trop vieux stay dans le apprentis' tanière. Le mood is tense et awkward as {PRONOUN/m_c/subject} {VERB/m_c/are/is} nommé m_c et honoré pour {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_0_b": [
+    [
+      "guerrier",
+      "tôt",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name) a excelled chaque task placed avant {PRONOUN/m_c/object}. Despite {PRONOUN/m_c/poss} jeune age, {PRONOUN/m_c/subject} {VERB/m_c/are/is} plus que prêt be un(e) guerrier. {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} given le nom m_c, honorer {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_1": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "l_n convoque le clan en réunion et déclare que (old_name) devient guerrier. {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} maintenant appelé m_c et {VERB/m_c/are/is} celebrated pour {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_2": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "l_n se dresse au-dessus du clan et proclame que (old_name) sera désormais connu sous le nom de m_c, honorant {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_3": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "l_n rests {PRONOUN/l_n/poss} muzzle sur m_c's tête et declares {PRONOUN/m_c/object} be a guerrier(ère) à part entière c_n, honorer {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_4": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "l_n a suivi les progrès de (old_name) pendant des lunes et estime ce il is enfin temps pour {PRONOUN/m_c/object} obtenir {PRONOUN/m_c/poss} nom de guerrier {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} reçoit le nom m_c en l'honneur de {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_5": [
+    [
+      "guerrier",
+      "prepared",
+      "dead_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name) se dresse avant le chef. {PRONOUN/m_c/subject/CAP} devrait be happier, mais as {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} given {PRONOUN/m_c/poss} nom de guerrier m_c en l'honneur de {PRONOUN/m_c/poss} r_h, {PRONOUN/m_c/subject} {VERB/m_c/cast/casts} a regarder le foule. {PRONOUN/m_c/subject/CAP} {VERB/m_c/wish/wishes} ce (deadmentor) pourrait be là voir {PRONOUN/m_c/object} maintenant"
+  ],
+  "warrior_6": [
+    [
+      "guerrier",
+      "prepared",
+      "alive_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(previous_mentor) est assis dans la foule, poitrine gonflée de fierté as {PRONOUN/(previous_mentor)/subject} {VERB/(previous_mentor)/watch/regarde} (old_name) être nommé m_c, et honoré pour {PRONOUN/m_c/poss} r_h. {PRONOUN/(previous_mentor)/subject/CAP} {VERB/(previous_mentor)/consider/considère} {PRONOUN/(previous_mentor)/self} chanceux ont été able s'entraîner un si formidable jeune chat et looks forward seeing le guerrier {PRONOUN/m_c/subject} {VERB/m_c/become/devient}."
+  ],
+  "warrior_7": [
+    [
+      "guerrier",
+      "prepared",
+      "alive_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(previous_mentor) gives (old_name) a friendly nudge quand le chef convoque le jeune cat's nom {PRONOUN/(previous_mentor)/subject/CAP} {VERB/(previous_mentor)/watch/regarde} avec fierté comme (old_name) steps forward receive {PRONOUN/m_c/poss} nouveau nom m_c, et {VERB/m_c/are/is} honoré pour {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_8": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "adventurous",
+      "oblivious"
+    ],
+    "(old_name) sits dans front le clan eager receive {PRONOUN/m_c/poss} nom mais {PRONOUN/m_c/poss} focus seems somewhere else, somewhere beyond le horizon. {PRONOUN/m_c/subject/CAP} barely {VERB/m_c/seem/seems} be paying attention as {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} nommé m_c après {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_9": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "compatissant"
+    ],
+    "l_n gazes bas proudly upon (old_name). {PRONOUN/m_c/subject/CAP} {VERB/m_c/had/has} spent {PRONOUN/m_c/poss} whole apprenticeship helping le clan et donc {PRONOUN/m_c/subject} {VERB/m_c/are/is} nommé m_c après {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_10": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "ambitious"
+    ],
+    "(old_name)'s yeux gleam as {PRONOUN/m_c/subject} {VERB/m_c/stare/stares} haut l_n, vowing silently à {PRONOUN/m_c/self} one jour be haut là {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} nommé m_c après {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_11": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "bloodthirsty"
+    ],
+    "Although (old_name)'s eagerness combat a parti l_n un(e) petit inquiet avant {PRONOUN/l_n/subject} {VERB/l_n/know/knows} ce le clan peut count sur (old_name)'s bravoure et sharp griffes quand ils avoir besoin eux le le plus en l'honneur de {PRONOUN/m_c/poss} r_h, (old_name) is given le nom m_c."
+  ],
+  "warrior_12": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "bold",
+      "arrogant",
+      "cunning"
+    ],
+    "(old_name) se dresse tall et puffs en dehors {PRONOUN/m_c/poss} poitrine as l_n announces {PRONOUN/m_c/subject} {VERB/m_c/are/is} prêt pour {PRONOUN/m_c/poss} nom de guerrier {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} given le nom m_c après {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_13": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "calm",
+      "cunning"
+    ],
+    "(old_name) sits avant le clan oreilles pricked forward et gaze calm as l_n addresses le clan {PRONOUN/m_c/subject/CAP} {VERB/m_c/bow/bows} {PRONOUN/m_c/poss} tête as {PRONOUN/m_c/subject} {VERB/m_c/are/is} nommé m_c après {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_14": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "prudent"
+    ],
+    "(old_name) sits neatly dans front l_n as {PRONOUN/l_n/subject} {VERB/l_n/talk/talks} propos comment well (old_name) a fait dans {PRONOUN/m_c/poss} assessment. {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} nommé m_c après {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_15": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "charismatic",
+      "flamboyant",
+      "rebellious"
+    ],
+    "(old_name) holds {PRONOUN/m_c/poss} tête haut as l_n announces il is temps pour {PRONOUN/m_c/object} be given {PRONOUN/m_c/poss} nom de guerrier {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} nommé m_c en l'honneur de {PRONOUN/m_c/poss} r_h, et le clan explodes into bruyant cheers."
+  ],
+  "warrior_16": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "childish",
+      "oblivious"
+    ],
+    "(old_name) barely seems be paying attention, focused instead sur a fluttering feuille l_n a repeat {PRONOUN/m_c/poss} nom un(e) peu times avant {PRONOUN/m_c/subject} enfin {VERB/m_c/pay/pays} attention long enough donner {PRONOUN/m_c/poss} vow. Sighing, le chef names {PRONOUN/m_c/object} m_c après {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_17": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "childish"
+    ],
+    "Pendant que l_n is ne... pas quite sûr ce (old_name) has outgrown {PRONOUN/m_c/poss} childish quirks ou {PRONOUN/m_c/poss} amour pranks, {PRONOUN/l_n/subject} {VERB/l_n/accueillent/accueille} {PRONOUN/m_c/object} en tant que guerrier(ère) à part entière le clan naming {PRONOUN/m_c/object} m_c après {PRONOUN/m_c/poss} lightheartedness et r_h."
+  ],
+  "warrior_18": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "froid",
+      "grumpy",
+      "gloomy"
+    ],
+    "(old_name) remains completely silencieux as l_n names {PRONOUN/m_c/object} m_c après {PRONOUN/m_c/poss} r_h. Avant anyone peut congratulate {PRONOUN/m_c/object}, however, {PRONOUN/m_c/subject} {VERB/m_c/turn/turns} et {VERB/m_c/walk/walks} loin sans a mot faire {PRONOUN/m_c/poss} silent vigil."
+  ],
+  "warrior_19": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "froid",
+      "cunning",
+      "gloomy"
+    ],
+    "(old_name) stares l_n as {PRONOUN/l_n/subject} {VERB/l_n/speak/speaks}. l_n is sûr il ne fait pas mean n'importe quoi mais (old_name)'s lack enthusiasm worries {PRONOUN/l_n/object}. Brushing past il l_n gives {PRONOUN/m_c/object} le nom m_c après {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_20": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "compatissant"
+    ],
+    "(old_name) was donc occupé helping another chat {PRONOUN/m_c/subject} {VERB/m_c/were/was} nearly tard pour {PRONOUN/m_c/poss} own guerrier cérémonie. {PRONOUN/m_c/subject/CAP} {VERB/m_c/rush/rushes} s'asseoir bas making il juste dans temps l_n gazes proudly bas à {PRONOUN/m_c/object} as {PRONOUN/l_n/subject} {VERB/l_n/nom/names} {PRONOUN/m_c/object} m_c après {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_21": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "compatissant",
+      "aimer"
+    ],
+    "l_n a toujours a pensé (old_name) avait un(e) kind heart, knowing ce {PRONOUN/m_c/subject} {VERB/m_c/are/is} prêt pour times paix, mais ne fait pas savoir comment ce heart va serve dans guerre. Nevertheless, {PRONOUN/l_n/subject} {VERB/l_n/nom/names} {PRONOUN/m_c/object} m_c après {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_22": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "confident",
+      "arrogant"
+    ],
+    "(old_name) soaks haut tout le attention as {PRONOUN/m_c/subject} {VERB/m_c/stand/se dresse} avant {PRONOUN/m_c/poss} clan eager pour {PRONOUN/m_c/poss} nouveau nom l_n gives {PRONOUN/m_c/object} le nom m_c après {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_23": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "daring",
+      "grumpy"
+    ],
+    "(old_name) looks haut le chef avec fierté {PRONOUN/m_c/subject/CAP} savait tout ce difficile work - proving {PRONOUN/m_c/subject} {VERB/m_c/were/was} le meilleur apprenti dans le clan - was worth il even si il caused {PRONOUN/m_c/object} a lot trouble. {PRONOUN/m_c/subject/CAP} {VERB/m_c/hold/holds} {PRONOUN/m_c/poss} tête haut comme {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} nommé m_c après {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_24": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "daring"
+    ],
+    "(old_name) sits avant le clan avec a determined regarder sur {PRONOUN/m_c/poss} visage l_n is inquiet ce {PRONOUN/m_c/poss} refusal dos bas et tendency jump headfirst into danger va end poorly pour {PRONOUN/m_c/object}, et espère que sitting vigil overnight va change ce (old_name) is nommé m_c après {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_25": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "compatissant"
+    ],
+    "(old_name) ronronne as {PRONOUN/m_c/subject} {VERB/m_c/feel/estime} le joy et fierté de {PRONOUN/m_c/poss} Clanmates wash au-dessus {PRONOUN/m_c/object}. l_n looks bas upon {PRONOUN/m_c/object}, yeux glowing avec fierté comme {PRONOUN/l_n/subject} {VERB/l_n/nom/names} {PRONOUN/m_c/object} m_c après {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_26": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "faithful"
+    ],
+    "(old_name)'s yeux glimmer pendant que l_n talks propos de {PRONOUN/m_c/poss} accomplishments. {PRONOUN/m_c/poss/CAP} gaze n'est pas focused sur le chef, however, mais le étoiles shining behind {PRONOUN/l_n/object}. As {PRONOUN/m_c/subject} {VERB/m_c/are/is} given le nom m_c, {PRONOUN/m_c/subject} {VERB/m_c/wonder/wonders} si clan des Étoiles honors {PRONOUN/m_c/poss} r_h, trop"
+  ],
+  "warrior_27": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "faithful"
+    ],
+    "As l_n gives (old_name) le nom m_c, {PRONOUN/l_n/subject} {VERB/l_n/swear/swears} ce {PRONOUN/l_n/subject} {VERB/l_n/see/sees} quelques starry chats hurlant leur support amongst {PRONOUN/l_n/poss} other Clanmates."
+  ],
+  "warrior_28": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "féroce",
+      "grumpy"
+    ],
+    "(old_name) sits dans front le chef, queue twitching dos et forth as {PRONOUN/m_c/subject} {VERB/m_c/await/awaits} {PRONOUN/m_c/poss} nom de guerrier {PRONOUN/m_c/subject/CAP}{VERB/m_c/'re/'s} eager pour ce cérémonie be done donc {PRONOUN/m_c/subject} peut aller dos work et faire sûr le clan is sûr enfin, l_n looks bas upon {PRONOUN/m_c/object} et names {PRONOUN/m_c/object} m_c après {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_29": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "insecure"
+    ],
+    "{PRONOUN/m_c/poss/CAP} formation is done déjà (old_name) n'est pas entirely sûr si {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} quite as prêt be a guerrier as le chef claims {PRONOUN/m_c/object} be. {PRONOUN/m_c/poss/CAP} voice trembles quand {PRONOUN/m_c/subject} {VERB/m_c/take/takes} {PRONOUN/m_c/poss} vow. As {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} renamed m_c, en l'honneur de {PRONOUN/m_c/poss} r_h, {PRONOUN/m_c/subject} ne peut pas aider mais wonder si ce is truly quelque chose ce describes {PRONOUN/m_c/object}."
+  ],
+  "warrior_30": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "lonesome",
+      "gloomy"
+    ],
+    "(old_name), maintenant nommé m_c pour {PRONOUN/m_c/poss} r_h, peut seulement awkwardly thank {PRONOUN/m_c/poss} Clanmates as {PRONOUN/m_c/subject} {VERB/m_c/weave/weaves} travers le foule ronronnant chats Once le réunion comes a proche {PRONOUN/m_c/subject} {VERB/m_c/slink/slinks} en dehors camp be seul depuis un moment"
+  ],
+  "warrior_31": [
+    [
+      "guerrier",
+      "prepared",
+      "alive_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "aimer",
+      "sincere"
+    ],
+    "(old_name) is overjoyed enfin be a guerrier. Après l_n renames {PRONOUN/m_c/object} et honors {PRONOUN/m_c/poss} r_h, m_c nuzzles (previous_mentor), thanking {PRONOUN/(previous_mentor)/object} pour {PRONOUN/(previous_mentor)/poss} guidance."
+  ],
+  "warrior_32": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "loyal"
+    ],
+    "(old_name) looks around à {PRONOUN/m_c/poss} Clanmates avec adoration pendant que l_n announces ce {PRONOUN/m_c/poss} nouveau nom va be m_c, après {PRONOUN/m_c/poss} r_h. m_c is heureux be a guerrier maintenant mais mostly {PRONOUN/m_c/subject} juste {VERB/m_c/want/wants} celebrate avec {PRONOUN/m_c/poss} clan whether it's pour {PRONOUN/m_c/object} ou ne... pas"
+  ],
+  "warrior_33": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "nerveux"
+    ],
+    "(old_name) fidgets nervously as {PRONOUN/m_c/subject} {VERB/m_c/step/steps} forward dans front le clan Ce is un important moment donc {PRONOUN/m_c/subject} {VERB/m_c/try/tries} ne... pas hide {PRONOUN/m_c/poss} visage le foule as l_n gives {PRONOUN/m_c/object} le nom m_c en l'honneur de {PRONOUN/m_c/poss} r_h. {PRONOUN/m_c/subject/CAP} quickly {VERB/m_c/scurry/scurries} dos into le foule once le cérémonie is done, silently espérer ce ce va be le dernier cérémonie {PRONOUN/m_c/subject} ever {VERB/m_c/step/steps}0."
+  ],
+  "warrior_34": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "nerveux"
+    ],
+    "As (old_name) nervously approaches {PRONOUN/m_c/poss} chef, l_n ne peut pas aider mais sentir {PRONOUN/m_c/poss} hesitance pourrait cost {PRONOUN/m_c/object} {PRONOUN/m_c/poss} vie dans bataille. Steeling {PRONOUN/l_n/self} against {PRONOUN/l_n/poss} doubts, l_n gives (old_name) le nom m_c honneur {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_35": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "compatissant"
+    ],
+    "(old_name) sits unbothered as l_n rattles sur travers le long formal words le guerrier cérémonie. {PRONOUN/l_n/subject/CAP} {VERB/l_n/give/gives} (old_name) le nom m_c, honorer {PRONOUN/m_c/poss} r_h. m_c has non complaints propos le long vigil {PRONOUN/m_c/subject} doit s'asseoir ce nuit."
+  ],
+  "warrior_36": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "playful"
+    ],
+    "(old_name) bounces haut le front le clan plein excitement. {PRONOUN/m_c/subject/CAP} {VERB/m_c/try/tries} prendre ce somewhat seriously, mais {PRONOUN/m_c/subject} encore {VERB/m_c/crack/cracks} a joke au-dessus quelque chose le chef says. l_n gently scolds {PRONOUN/m_c/object} pour il mais ne peut pas aider ronronnant le long de as {PRONOUN/l_n/subject} {VERB/l_n/nom/names} {PRONOUN/m_c/object} m_c après {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_37": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "responsable"
+    ],
+    "(old_name) a shown plus maturity que le plus chats {PRONOUN/m_c/poss} age, toujours offering prendre sur le le pire apprenti jobs premier et counting le proie dans le pile savoir juste comment beaucoup catch sur patrouille. l_n was tempted faire {PRONOUN/m_c/object} un(e) guerrier sooner, mais maintenant va have faire {PRONOUN/l_n/subject/CAP} {VERB/l_n/nom/names} {PRONOUN/m_c/object} m_c après {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_38": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "righteous",
+      "sincere"
+    ],
+    "(old_name) se dresse tall avant le clan gaze determined as l_n says {PRONOUN/m_c/subject} {VERB/m_c/are/is} prêt pour {PRONOUN/m_c/poss} nom de guerrier (old_name) takes le vow seriously, et promises toujours faire quoi is meilleur pour everyone. Gaze fier, l_n names {PRONOUN/m_c/object} m_c après {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_39": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "shameless",
+      "sincere"
+    ],
+    "(old_name) is encore messy après tussling avec someone else et ne fait pas even bother toiletter {PRONOUN/m_c/self} avant trotting haut le front le foule. {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} nommé m_c, et honoré pour {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_40": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "sneaky"
+    ],
+    "(old_name) pads forward silently avant sitting dans front de {PRONOUN/m_c/poss} chef. {PRONOUN/m_c/subject/CAP} {VERB/m_c/remain/remains} juste as silencieux as {PRONOUN/m_c/poss} steps forward pour l_n nom {PRONOUN/m_c/object} m_c et honneur {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_41": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "strange"
+    ],
+    "(old_name) is nearly tard pour {PRONOUN/m_c/poss} cérémonie, having been double checking quelque chose pour reasons non one knows. l_n remains patient as (old_name) sits bas dans front de {PRONOUN/l_n/object}. l_n names {PRONOUN/m_c/object} m_c, honorer {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_42": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "strict"
+    ],
+    "(old_name) grumbles à {PRONOUN/m_c/self} as l_n changes juste a single mot dans le cérémonie. {PRONOUN/m_c/subject/CAP} {VERB/m_c/know/knows} mieux que correct {PRONOUN/l_n/object} pendant such un important cérémonie though, et {PRONOUN/m_c/subject} peut speak l_n propos il later. Pour maintenant {PRONOUN/m_c/subject} {VERB/m_c/listen/listens} as {PRONOUN/m_c/subject} {VERB/m_c/are/is} given le nom m_c, et {VERB/m_c/are/is} honoré pour {PRONOUN/m_c/subject/CAP}0 r_h."
+  ],
+  "warrior_43": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "thoughtful"
+    ],
+    "l_n hops haut onto le réunion spot trouver ce (old_name) has set moss le long de il dans preparation pour le réunion donc ce l_n peut be plus comfortable travers le long cérémonie. ronronnant, l_n gives {PRONOUN/m_c/object} le nom m_c pour {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_44": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "thoughtful",
+      "wise",
+      "cunning"
+    ],
+    "l_n almost estime intimidated par le connaissance (old_name) has gathered dans {PRONOUN/m_c/poss} lunes formation et estime confident quand {PRONOUN/l_n/subject} {VERB/l_n/nom/names} {PRONOUN/m_c/object} m_c en l'honneur de {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_45": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "troublesome",
+      "rebellious"
+    ],
+    "(old_name)'s penchant pour devenant into, et even starting, trouble a almost a fait l_n hold dos sur making {PRONOUN/m_c/object} a guerrier. However, l_n peut dire ce (old_name) un(e) été en essayant de vraiment difficile lately faire haut pour il et il voudrait sentir cruel faire {PRONOUN/m_c/object} wait n'importe longer. Donc l_n names {PRONOUN/m_c/object} m_c en l'honneur de {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_46": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "vengeful"
+    ],
+    "As (old_name) takes {PRONOUN/m_c/poss} vow et est nommé m_c après {PRONOUN/m_c/poss} r_h, {PRONOUN/m_c/poss} pensées are moins sur protecting le clan et plus donc sur ensuring ce anyone qui harms il va payer dans kind."
+  ],
+  "warrior_47": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "wise",
+      "cunning"
+    ],
+    "(old_name)'s advice a aidé beaucoup chats throughout {PRONOUN/m_c/poss} days as un apprenti. Even l_n has sought {PRONOUN/m_c/object} en dehors times. l_n has non doubts dans {PRONOUN/l_n/poss} mind ce (old_name) is prêt be un(e) guerrier, et names {PRONOUN/m_c/object} m_c, honorer {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_48": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "no_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "c_n rallies around (old_name) dans celebration. Even sans a chef, vie doit aller sur et (old_name) has proven {PRONOUN/m_c/subject} {VERB/m_c/are/is} prêt pour {PRONOUN/m_c/poss} nom de guerrier (old_name) is allowed choose {PRONOUN/m_c/poss} own suffix, et {PRONOUN/m_c/subject} {VERB/m_c/nom/names} {PRONOUN/m_c/self} m_c. Le clan cheers pour le nouveau guerrier, honorer {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_49": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "no_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name) sits avec {PRONOUN/m_c/poss} clan ronronnant comme {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} félicité sur finishing {PRONOUN/m_c/poss} formation Quand given le option choose {PRONOUN/m_c/poss} nom however, (old_name) ne peut pas vraiment penser a suffix, et asks {PRONOUN/m_c/poss} Clanmates pour quelques suggestions. Après hearing a peu ideas, (old_name) decides être nommé m_c. Le clan cheers {PRONOUN/m_c/poss} nouveau nom et honors {PRONOUN/m_c/object} pour {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_50": [
+    [
+      "guerrier",
+      "prepared",
+      "dead_mentor",
+      "general_parents",
+      "no_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "chef ou non chef, c_n faut plus guerriers, et (old_name) a été working incredibly difficile lately. Le clan agrees ce {PRONOUN/m_c/subject} devrait be a fait a guerrier. As {PRONOUN/m_c/subject} {VERB/m_c/are/is} nommé m_c, honorer {PRONOUN/m_c/poss} r_h, m_c wishes ce (deadmentor) pourrait be là cheer pour {PRONOUN/m_c/object}."
+  ],
+  "warrior_51": [
+    [
+      "guerrier",
+      "prepared",
+      "dead_mentor",
+      "general_parents",
+      "no_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Ils ne font pas care si Il y a non chef; le clan knows ce (old_name) is deserving de {PRONOUN/m_c/poss} plein nom Ils cueillir hold a cérémonie pour (old_name), et nom {PRONOUN/m_c/object} m_c, honorer {PRONOUN/m_c/poss} r_h. m_c is fier de {PRONOUN/m_c/self}, though a partie de {PRONOUN/m_c/object} encore wishes ce (deadmentor) was encore là voir {PRONOUN/m_c/object}."
+  ],
+  "warrior_52": [
+    [
+      "guerrier",
+      "prepared",
+      "alive_mentor",
+      "general_parents",
+      "no_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "chef ou non chef, c_n faut plus guerriers, et (old_name) a été working incredibly difficile lately. Le clan agrees ce {PRONOUN/m_c/subject} devrait be a fait a guerrier. Ils cueillir around le apprenti, et (previous_mentor) is nudged forward faire le honneur donner {PRONOUN/m_c/object} {PRONOUN/m_c/poss} nom ronronnant dans fierté pour {PRONOUN/(previous_mentor)/poss} apprenti, (previous_mentor) rests {PRONOUN/(previous_mentor)/poss} muzzle sur (old_name)'s tête, et names {PRONOUN/m_c/object} m_c, honorer {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_53": [
+    [
+      "guerrier",
+      "prepared",
+      "alive_mentor",
+      "general_parents",
+      "no_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "{PRONOUN/(previous_mentor)/subject/CAP} {VERB/(previous_mentor)/don't/doesn't} care si Il y a non chef; (previous_mentor) knows ce (old_name) is deserving de {PRONOUN/m_c/poss} plein nom {PRONOUN/(previous_mentor)/subject/CAP} {VERB/(previous_mentor)/rassembler/gathers} le clan hold a cérémonie pour (old_name), naming {PRONOUN/m_c/object} m_c et honorer {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_54": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "alive1_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "p1 peut hardly believe comment quickly temps a passed depuis (old_name) was un(e) chaton. Il encore estime aimer juste hier ce {PRONOUN/m_c/subject} {VERB/m_c/were/was} tumbling around le nursery, chasing Après moss ball ou quelques other cat's queue. Misty-eyed avec fierté et joy, p1 throws {PRONOUN/p1/poss} tête dos et tries cheer le loudest comme (old_name) is nommé m_c et honoré pour {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_55": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "alive1_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "As le clan cheers pour le nouveau guerrier, m_c, p1 ronronne loudly. {PRONOUN/p1/poss/CAP} chaton is enfin a guerrier! A nouveau voyage has begun pour m_c, et p1 knows ce m_c's r_h va lead {PRONOUN/m_c/object} travers n'importe quoi"
+  ],
+  "warrior_56": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "alive2_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "p1 et p2's yeux rencontrer et ils ronronner avec fierté comme (old_name) steps forward receive {PRONOUN/m_c/poss} nouveau nom m_c, et {VERB/m_c/are/is} honoré pour {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_57": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "dead2_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Are dead_par1 et dead_par2 observe de clan des Étoiles? (old_name) wonders ce as {PRONOUN/m_c/subject} {VERB/m_c/step/steps} dans front le clan {PRONOUN/m_c/subject/CAP} {VERB/m_c/espoir/espère} donc {PRONOUN/m_c/subject/CAP} truly {VERB/m_c/do/does}. As {PRONOUN/m_c/subject} {VERB/m_c/are/is} given le nom m_c en l'honneur de {PRONOUN/m_c/poss} r_h, m_c espère que {PRONOUN/m_c/poss} parents are là cheering avec leur Clanmates dans le étoiles pour leur chaton."
+  ],
+  "warrior_58": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "dead2_parents",
+      "general_leader",
+      "clanborn",
+      "all_traits"
+    ],
+    "(old_name) tries keep {PRONOUN/m_c/poss} tête haut as {PRONOUN/m_c/subject} {VERB/m_c/step/steps} forward, et {VERB/m_c/are/is} given le nom m_c en l'honneur de {PRONOUN/m_c/poss} r_h. Il ne fait pas sembler fair. dead_par1 et dead_par2 devrait be ici avec {PRONOUN/m_c/object}! Ils promised ils voudrait m_c looks le étoiles {PRONOUN/m_c/poss} anger et frustration vanishing. Il estime comme though le étoiles are brighter, et {PRONOUN/m_c/subject} {VERB/m_c/know/knows} ce even si ils cannot be là dans corps {PRONOUN/m_c/poss} parents are là dans esprit."
+  ],
+  "warrior_59": [
+    [
+      "guerrier",
+      "prepared",
+      "alive_leader_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(previous_mentor) gathers le clan pour a réunion. {PRONOUN/(previous_mentor)/subject/CAP} {VERB/(previous_mentor)/have/has} spent beaucoup lunes formation (old_name), et it's temps pour {PRONOUN/m_c/object} be reçoit {PRONOUN/m_c/poss} nom de guerrier (previous_mentor) gives {PRONOUN/m_c/object} le nom m_c et honors {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_60": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "dead2_parents",
+      "yes_leader",
+      "general_backstory",
+      "righteous",
+      "faithful",
+      "loyal",
+      "responsable"
+    ],
+    "As c_n hurle m_c's nouveau nom l_n murmurs ce dead_par1 et dead_par2 voudrait be fier de {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_61": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "dead2_parents",
+      "general_leader",
+      "general_backstory",
+      "righteous",
+      "faithful",
+      "aimer",
+      "responsable",
+      "lonesome",
+      "strange",
+      "thoughtful",
+      "wise",
+      "sincere"
+    ],
+    "dead_par1 et dead_par2 watch au-dessus (old_name) encore As {PRONOUN/m_c/subject} {VERB/m_c/step/steps} forward, le nom m_c settling upon {PRONOUN/m_c/object} aimer sunlight sur {PRONOUN/m_c/poss} pelt, {PRONOUN/m_c/subject} {VERB/m_c/carry/carries} {PRONOUN/m_c/poss} parents' legacy avec {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_62": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "dead1_parents",
+      "general_leader",
+      "general_backstory",
+      "righteous",
+      "faithful",
+      "aimer",
+      "responsable",
+      "lonesome",
+      "strange",
+      "thoughtful",
+      "wise",
+      "sincere"
+    ],
+    "dead_par1 regarde au-dessus (old_name) encore As {PRONOUN/m_c/subject} {VERB/m_c/step/steps} forward, le nom m_c settling upon {PRONOUN/m_c/object} aimer sunlight sur {PRONOUN/m_c/poss} pelt, {PRONOUN/m_c/subject} {VERB/m_c/carry/carries} {PRONOUN/m_c/poss} parent's legacy avec {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_63": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "dead1_parents",
+      "general_leader",
+      "general_backstory",
+      "faithful",
+      "aimer",
+      "ambitious",
+      "lonesome",
+      "strange",
+      "thoughtful",
+      "wise",
+      "sincere"
+    ],
+    "As (old_name) steps forward prendre haut le mantle m_c, {PRONOUN/m_c/subject} {VERB/m_c/feel/estime} le vent ruffle travers {PRONOUN/m_c/poss} fourrure, aimer a touch approbation. {PRONOUN/m_c/subject/CAP} {VERB/m_c/wonder/wonders} si dead_par1 voudrait approve le r_h m_c is honoré pour"
+  ],
+  "warrior_64": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "alive2_parents",
+      "general_leader",
+      "general_backstory",
+      "childish",
+      "lonesome",
+      "insecure",
+      "nerveux",
+      "grumpy"
+    ],
+    "(old_name) meets p1 et p2's yeux as {PRONOUN/m_c/subject} {VERB/m_c/swell/swells} avec fierté prendre {PRONOUN/m_c/poss} hard-earned lieu dans le spotlight dans front tout c_n. Given le nom m_c en l'honneur de {PRONOUN/m_c/poss} r_h, {PRONOUN/m_c/subject} {VERB/m_c/bask/basks} dans le celebration de {PRONOUN/m_c/poss} nom de guerrier {PRONOUN/m_c/poss} famille par {PRONOUN/m_c/poss} side."
+  ],
+  "warrior_65": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "alive2_parents",
+      "yes_leader",
+      "general_backstory",
+      "ambitious",
+      "bold",
+      "daring",
+      "righteous",
+      "adventurous",
+      "confident",
+      "shameless",
+      "arrogant",
+      "competitive",
+      "flamboyant"
+    ],
+    "nommé m_c pour {PRONOUN/m_c/poss} r_h, le nouveau guerrier squares {PRONOUN/m_c/poss} shoulders avant c_n, heart plein le hard-won joy de {PRONOUN/m_c/poss} Clanmates hurlant {PRONOUN/m_c/poss} nom p1's heureux slitted yeux fierté et p2's voice leading le call. Tout {PRONOUN/m_c/poss} efforts obtenir ici ont été worth il Ce is juste le beginning."
+  ],
+  "warrior_66": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "yes_leader",
+      "general_backstory",
+      "troublesome",
+      "lonesome",
+      "froid",
+      "grumpy",
+      "gloomy",
+      "rebellious",
+      "strict",
+      "arrogant"
+    ],
+    "Maybe Il y a ceux parmi c_n qui obtenir sur (old_name)'s nerves, mais {PRONOUN/m_c/subject}'d donner {PRONOUN/m_c/poss} sang sweat, et tears keep ceux fuzzballs sûr et l_n knows il (old_name) is nommé m_c pour {PRONOUN/m_c/poss} r_h, et steps forward prendre le mantle a guerrier."
+  ],
+  "warrior_67": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "alive2_parents",
+      "yes_leader",
+      "general_backstory",
+      "insecure",
+      "nerveux",
+      "calm",
+      "prudent",
+      "gloomy"
+    ],
+    "As l_n convoque c_n together, (old_name) desperately suppresses {PRONOUN/m_c/poss} shivers. Quoi si {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} ne... pas prêt Quoi si ce is a mistake? Mais hearing p1 hurler frantically p2 hurry haut helps (old_name) trouver reserves calm. {PRONOUN/m_c/subject/CAP} {VERB/m_c/belong/belongs} ici et stepping haut be honoré pour {PRONOUN/m_c/poss} r_h avec le nom m_c fills {PRONOUN/m_c/object} avec confidence."
+  ],
+  "warrior_68": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "alive2_parents",
+      "yes_leader",
+      "general_backstory",
+      "aimer",
+      "compatissant",
+      "calm",
+      "prudent",
+      "thoughtful",
+      "sincere"
+    ],
+    "As p1 et p2 fuss, erasing chaque others' efforts léchant (old_name)'s fourrure flat, (old_name) ronronne. Surrounded par {PRONOUN/m_c/poss} parents, l_n names {PRONOUN/m_c/object} m_c pour le r_h {PRONOUN/m_c/subject} {VERB/m_c/have/has} shown dans {PRONOUN/m_c/poss} formation welcoming {PRONOUN/m_c/object} prendre {PRONOUN/m_c/poss} lieu en tant que guerrier(ère) à part entière c_n."
+  ],
+  "warrior_69": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "alive2_parents",
+      "yes_leader",
+      "general_backstory",
+      "charismatic",
+      "ambitious",
+      "confident",
+      "childish",
+      "righteous",
+      "arrogant",
+      "competitive",
+      "flamboyant"
+    ],
+    "(old_name) practically glows avec delight, basking dans le glory de {PRONOUN/m_c/poss} naming cérémonie, dans le attention et praise de {PRONOUN/m_c/poss} parents. l_n names {PRONOUN/m_c/object} m_c pour {PRONOUN/m_c/poss} r_h comme le nouveau guerrier preens avec accomplishment."
+  ],
+  "warrior_70": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "alive2_parents",
+      "yes_leader",
+      "general_backstory",
+      "charismatic",
+      "ambitious",
+      "confident",
+      "childish",
+      "righteous",
+      "arrogant",
+      "competitive",
+      "flamboyant"
+    ],
+    "(old_name) a thrown {PRONOUN/m_c/self} chaque challenge dans {PRONOUN/m_c/poss} sentier, et l_n notes {PRONOUN/m_c/subject} {VERB/m_c/have/has} le r_h un(e) tiger, peut il serve {PRONOUN/m_c/object} well. It's temps pour (old_name) prendre both {PRONOUN/m_c/poss} lieu as un adulte c_n, et {PRONOUN/m_c/poss} plein nom m_c."
+  ],
+  "warrior_71": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "oblivious",
+      "calm",
+      "wise"
+    ],
+    "As le clan hurle m_c's nouveau nom de guerrier {PRONOUN/m_c/subject} {VERB/m_c/smile/smiles} et {VERB/m_c/nod/nods}, pleased mais ne... pas overcome. l_n jumps bas congratulate {PRONOUN/m_c/object}. As leur tête press together, l_n whispers ce a balanced sense self et r_h va serve m_c well."
+  ],
+  "warrior_72": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "strict",
+      "responsable"
+    ],
+    "avec c_n gathered pour celebration, l_n highlights (old_name)'s r_h, {PRONOUN/m_c/poss} dedication truth, et le Code du Guerrier. Il is pour ce ce l_n names {PRONOUN/m_c/object} m_c, welcoming {PRONOUN/m_c/object} en tant que guerrier(ère) à part entière c_n."
+  ],
+  "warrior_73": [
+    [
+      "guerrier",
+      "prepared",
+      "alive_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "charismatic",
+      "responsable",
+      "prudent"
+    ],
+    "Le poise, decorum, et r_h (old_name) acts avec are a credit c_n, l_n miaule. (old_name) tries vivre haut such joli words, mais tout {PRONOUN/m_c/subject} peut focus sur are le ringing hurle m_c comme {PRONOUN/m_c/poss} nouveau nom de guerrier echos around camp"
+  ],
+  "warrior_74": [
+    [
+      "guerrier",
+      "prepared",
+      "alive_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "childish",
+      "oblivious",
+      "insecure"
+    ],
+    "l_n convoque c_n attention. Ils are gathered ici celebrate le difficile work, persistence, et r_h c_n's newest guerrier. (old_name)'s jaw drops as {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} summoned forward, et {PRONOUN/m_c/subject} {VERB/m_c/sit/sits}, disbelieving mais thrilled, as l_n grants {PRONOUN/m_c/object} le nom m_c et cheers break en dehors"
+  ],
+  "warrior_75": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "responsable",
+      "sincere",
+      "loyal"
+    ],
+    "Tout {PRONOUN/m_c/poss} difficile work has venir ce m_c se dresse straight et fier, adorned avec {PRONOUN/m_c/poss} nouveau nom et le congratulations de {PRONOUN/m_c/poss} clan Demain demain {PRONOUN/m_c/subject} va return responsabilité et service et r_h. Tonight is {PRONOUN/m_c/poss} nuit celebrate."
+  ],
+  "warrior_76": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "ambitious",
+      "confident"
+    ],
+    "l_n convoque (old_name) forward, honorer {PRONOUN/m_c/poss} r_h avec le nom m_c. One jour, it'll be m_c's pouvoir grant names le guerriers c_n. Ce marks le premier completed goal sur ce quest."
+  ],
+  "warrior_77": [
+    [
+      "guerrier",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "troublesome",
+      "rebellious",
+      "daring",
+      "adventurous"
+    ],
+    "(old_name) ne peut pas aider le façon {PRONOUN/m_c/poss} queue lashes, excitement bubbling au-dessus into bouncy energy as le clan gathers. l_n mentions {PRONOUN/m_c/poss} r_h, mais quoi (old_name) cares propos is le <i>nom</i>. m_c means liberty, means control au-dessus {PRONOUN/m_c/poss} own vie means le freedom wander et chasser sur {PRONOUN/m_c/poss} own, rien holding {PRONOUN/m_c/object} dos. {PRONOUN/m_c/subject/CAP} ne peut pas wait!"
+  ],
+  "warrior_78": [
+    [
+      "guerrier",
+      "prepared",
+      "alive_mentor",
+      "alive2_parents",
+      "yes_leader",
+      "general_backstory",
+      "competitive",
+      "flamboyant",
+      "charismatic",
+      "righteous"
+    ],
+    "Hearing l_n speak propos de {PRONOUN/m_c/poss} r_h dans front tout le clan seeing (previous_mentor)'s approving nod, p1's yeux shining avec fierté p2 ronronnant bruyant enough choke sur le sound, il tout comes together into a moment brilliant recognition et celebration comme m_c takes sur {PRONOUN/m_c/poss} nom de guerrier"
+  ],
+  "warrior_79": [
+    [
+      "guerrier",
+      "prepared",
+      "alive_mentor",
+      "alive2_parents",
+      "yes_leader",
+      "general_backstory",
+      "grumpy",
+      "gloomy",
+      "froid",
+      "strange"
+    ],
+    "Even à {PRONOUN/m_c/poss} own naming cérémonie, m_c ne fait pas amour being le center attention, le tip de {PRONOUN/m_c/poss} queue twitching avec unease. Mais {PRONOUN/m_c/subject} encore {VERB/m_c/accept/accepts} (previous_mentor)'s congratulations et {PRONOUN/m_c/poss} parents' fier ronronne, smiling slightly quand l_n praises {PRONOUN/m_c/poss} r_h."
+  ],
+  "warrior_80": [
+    [
+      "guerrier",
+      "prepared",
+      "alive_mentor",
+      "alive1_parents",
+      "yes_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(previous_mentor) backs haut donner p1 room tuck (old_name) underneath {PRONOUN/p1/poss} chin one dernier temps as p1 murmurs comment fier {PRONOUN/p1/subject} {VERB/p1/are/is}. l_n convoque (old_name) forward avec words honorer {PRONOUN/m_c/poss} r_h, comme {PRONOUN/m_c/subject} {VERB/m_c/take/takes} haut le nom m_c et {VERB/m_c/step/steps} into plein devoirs de guerrier."
+  ],
+  "warrior_81": [
+    [
+      "guerrier",
+      "prepared",
+      "alive_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "loyal",
+      "faithful",
+      "sincere",
+      "aimer"
+    ],
+    "As l_n exults (old_name)'s r_h, (old_name) quietly tucks {PRONOUN/m_c/poss} tête against (previous_mentor)'s épaule, deeply respectful. Il estime unreal receive {PRONOUN/m_c/poss} plein nom et m_c va encore be coming à (previous_mentor) pour advice pour beaucoup lunes dans le futur."
+  ],
+  "warrior_82": [
+    [
+      "guerrier",
+      "prepared",
+      "alive_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "féroce",
+      "bloodthirsty",
+      "vengeful",
+      "loyal"
+    ],
+    "Together (old_name) et (previous_mentor) have torn griffes et taken names, et as (old_name) is honoré pour {PRONOUN/m_c/poss} r_h et nommé m_c, they're ne... pas planning sur stopping n'importe temps soon!"
+  ],
+  "mediator_0": [
+    [
+      "médiateur",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name) has proven {PRONOUN/m_c/self} sa tué handling le clan's disputes. {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} given le nom m_c, et le clan honors {PRONOUN/m_c/poss} nouveau médiateur."
+  ],
+  "mediator_0_a": [
+    [
+      "médiateur",
+      "unprepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Although (old_name) is encore ne... pas prêt devenir a plein médiateur, {PRONOUN/m_c/subject} {VERB/m_c/are/is} trop vieux remain dans le apprentis' tanière. A réunion is appelé, et {PRONOUN/m_c/subject} {VERB/m_c/are/is} given le nom m_c. Le mood is tense et pitying."
+  ],
+  "mediator_0_b": [
+    [
+      "médiateur",
+      "tôt",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(old_name) a taken à {PRONOUN/m_c/poss} médiateur formation aimer a poisson eau Although jeune {PRONOUN/m_c/subject} {VERB/m_c/are/is} prêt prendre sur le duties un(e) plein médiateur. {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} given le nom m_c, et le clan celebrates."
+  ],
+  "mediator_1": [
+    [
+      "médiateur",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c is welcomed en tant que fully entraîné médiateur le clan"
+  ],
+  "mediator_2": [
+    [
+      "médiateur",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "Although quelques clan members have doubts de (old_name)'s abilities, l_n gives {PRONOUN/m_c/object} le nom m_c et accueille {PRONOUN/m_c/object} as le clan's nouveau médiateur."
+  ],
+  "mediator_3": [
+    [
+      "médiateur",
+      "prepared",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "As (old_name) has finished {PRONOUN/m_c/poss} médiateur formation l_n gives {PRONOUN/m_c/object} le nom m_c après {PRONOUN/m_c/poss} r_h, welcoming {PRONOUN/m_c/object} as le clan's nouveau médiateur."
+  ],
+  "mediator_4": [
+    [
+      "médiateur",
+      "alive_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "(previous_mentor) tells l_n ce (old_name) has completed {PRONOUN/m_c/poss} médiateur formation l_n gives {PRONOUN/m_c/object} le nom m_c après {PRONOUN/m_c/poss} r_h, welcoming {PRONOUN/m_c/object} as le clan's nouveau médiateur."
+  ],
+  "elder_0": [
+    [
+      "ancien",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c souhaité join le anciens. Le clan honors {PRONOUN/m_c/object} et tout le service m_c has given eux"
+  ],
+  "elder_1": [
+    [
+      "ancien",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "l_n proudly convoque a clan réunion honneur m_c's service le clan Il is temps {PRONOUN/m_c/subject} {VERB/m_c/retraite/retires} peacefully le anciens' tanière."
+  ],
+  "elder_2": [
+    [
+      "ancien",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c wishes join le anciens. l_n convoque une réunion et le clan honors {PRONOUN/m_c/object} et tout le service m_c has given eux"
+  ],
+  "elder_3": [
+    [
+      "ancien",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c's been resistant retiring, mais le aches et pains vieux age have worn {PRONOUN/m_c/object} bas {PRONOUN/m_c/subject/CAP} {VERB/m_c/approach/approaches} l_n, et {VERB/m_c/are/is} honoré pour {PRONOUN/m_c/poss} tireless service."
+  ],
+  "elder_4": [
+    [
+      "ancien",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c a été looking forward à {PRONOUN/m_c/poss} lunes repos as un ancien. {PRONOUN/m_c/subject/CAP} happily {VERB/m_c/retraite/retires}, quickly settling into le anciens' tanière."
+  ],
+  "elder_5": [
+    [
+      "ancien",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "temps has taken son toll et m_c has noticed {PRONOUN/m_c/self} slowing bas {PRONOUN/m_c/subject/CAP} {VERB/m_c/have/has} travaillé timelessly pour beaucoup lunes, mais il is temps pour {PRONOUN/m_c/object} retraite."
+  ],
+  "elder_6": [
+    [
+      "ancien",
+      "general_mentor",
+      "general_parents",
+      "yes_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "m_c holds {PRONOUN/m_c/poss} tête haut haut as l_n convoque upon clan des Étoiles witness m_c's service c_n. Ce is a retirement hard-earned."
+  ],
+  "elder_7": [
+    [
+      "ancien",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "all_traits"
+    ],
+    "As m_c enters into le sunset de {PRONOUN/m_c/poss} vie {PRONOUN/m_c/subject} {VERB/m_c/join/joins} le ranks le anciens sans regret, looking forward le repos {PRONOUN/m_c/subject} {VERB/m_c/have/has} earned."
+  ],
+  "elder_8": [
+    [
+      "ancien",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "flamboyant",
+      "rebellious",
+      "sneaky",
+      "shameless",
+      "charismatic"
+    ],
+    "m_c grins travers le celebration de {PRONOUN/m_c/poss} retirement, looking forward being le gossipiest ancien sur ce side le rising soleil"
+  ],
+  "elder_9": [
+    [
+      "ancien",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "responsable",
+      "ambitious",
+      "strict",
+      "insecure"
+    ],
+    "m_c stops {PRONOUN/m_c/poss} queue twitching as {PRONOUN/m_c/poss} retirement is announced. {PRONOUN/m_c/subject/CAP} {VERB/m_c/know/knows} c_n va be fine sans {PRONOUN/m_c/object} sur le front lines, {PRONOUN/m_c/subject} {VERB/m_c/know/knows} ce is le correct temps relax {PRONOUN/m_c/poss} griffes et let {PRONOUN/m_c/poss} responsibilities automne de {PRONOUN/m_c/poss} pattes, mais it's difficile letting aller"
+  ],
+  "elder_10": [
+    [
+      "ancien",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "gloomy",
+      "nerveux",
+      "lonesome",
+      "insecure"
+    ],
+    "m_c takes a deep breath, et tries voir le celebration de {PRONOUN/m_c/poss} retirement en tant que compliment, ne... pas un exile le anciens' tanière. {PRONOUN/m_c/subject/CAP} {VERB/m_c/know/knows} il n'est pas meant ce façon"
+  ],
+  "elder_11": [
+    [
+      "ancien",
+      "general_mentor",
+      "general_parents",
+      "general_leader",
+      "general_backstory",
+      "loyal",
+      "righteous",
+      "féroce",
+      "bloodthirsty",
+      "vengeful",
+      "sincere"
+    ],
+    "m_c sits avec a puffed en dehors pelt fierté hearing c_n celebrate {PRONOUN/m_c/poss} achievements. Retiring means faire confiance younger, fresher chats prendre haut le combat keep c_n sûr mais {PRONOUN/m_c/subject} {VERB/m_c/think/thinks} {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} done le meilleur {PRONOUN/m_c/subject} could've pass sur {PRONOUN/m_c/poss} lessons."
+  ]
+}

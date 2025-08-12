@@ -1,0 +1,53 @@
+[
+  {
+    "id": "group_4_negative_gossip",
+    "cat_amount": 4,
+    "intensity": "bas",
+    "interactions": [
+      "m_c is gossiping avec r_c1 propos r_c2 et r_c3"
+    ],
+    "relationship_constraint": {
+      "m_c_to_r_c2": [
+        "dislikes"
+      ],
+      "r_c1_to_r_c2": [
+        "dislikes"
+      ],
+      "m_c_to_r_c3": [
+        "dislikes"
+      ],
+      "r_c1_to_r_c3": [
+        "dislikes"
+      ]
+    },
+    "specific_reaction": {
+      "m_c_to_r_c1": {
+        "comfort": "increase"
+      },
+      "m_c_to_r_c2": {
+        "like": "decrease"
+      },
+      "r_c1_to_r_c2": {
+        "like": "decrease"
+      },
+      "r_c2_to_m_c": {
+        "like": "decrease"
+      },
+      "r_c2_to_r_c1": {
+        "like": "decrease"
+      },
+      "m_c_to_r_c3": {
+        "like": "decrease"
+      },
+      "r_c1_to_r_c3": {
+        "like": "decrease"
+      },
+      "r_c3_to_m_c": {
+        "like": "decrease"
+      },
+      "r_c3_to_r_c1": {
+        "like": "decrease"
+      }
+    }
+  }
+]

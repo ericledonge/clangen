@@ -1,0 +1,14 @@
+[
+  {
+    "id": "general_loner_dead_thoughts",
+    "thoughts": [
+      "Wanders autour {PRONOUN/m_c/poss} ancien territoire",
+      "Chatches sight de clan chats près de {PRONOUN/m_c/poss} ancien territoire",
+      "Explores places {PRONOUN/m_c/subject} {VERB/m_c/were/was} afraid aller dans vie",
+      "Chassers pour gibier, malgré ne... pas se sent affamé"
+    ],
+    "main_status_constraint": [
+      "loner"
+    ]
+  }
+]

@@ -1,0 +1,3008 @@
+[
+  {
+    "patrol_id": "pln_med_romance_leaf-bare1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l va en dehors avec a guerrier escort, both pour sécurité comme {PRONOUN/p_l/subject} {VERB/p_l/look/looks} pour sorely avait besoin bon supplies que have survived leaf-bare si/tellement far, et pour carrying capacity devrait {PRONOUN/p_l/subject} trouver n'importe quoi",
+    "decline_text": "{PRONOUN/p_l/poss/CAP} escort is called loin sur a différent mission, et p_l decides reorganize le herbe store instead.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Surprisingly, r_c en réalité commence en haut a conversation avec {PRONOUN/p_l/object} propos le herbes ils/elles're cherchant. p_l launches dans le usual spiel, et à {PRONOUN/p_l/poss} astonishment, r_c is en réalité intéressé(e), et il fait {PRONOUN/p_l/poss} heart sentir lighter getting slièvre {PRONOUN/p_l/poss} knchouetteedge et compétences avec someone qui respects {PRONOUN/p_l/object}.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c a toujours been bon talking, si/tellement il isn't a grand surprise que p_l finds il si/tellement facile chat avec {PRONOUN/s_c/object}. It's juste un herbe cueillette patrouille mais p_l estime plus relaxed que {PRONOUN/p_l/subject}{VERB/p_l/'ve/'s} un(e) senti dans moons quand {PRONOUN/p_l/subject} {VERB/p_l/return/returns} camp smiling softly.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "It's un exhausting jour p_l commence chatting avec r_c pass le temps mais ils/elles have rien dans common, et le other chat bluntly refuse talk propos boring herbes",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement faire ils/elles ne... pas trouver n'importe quoi mais p_l is <i>ceci/cela<i/> proche murdering s_c. {PRONOUN/s_c/subject/CAP}{VERB/s_c/'re/'s} obnoxious, troublesome, childish... et simply ne... pas someone p_l apprécie interacting avec.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "troublesome",
+          "childish"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_romance_leaf-bare2",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l tête en dehors leading a patrouille médecine chats aller trouver n'importe bon herbes que have survived leaf-bare si/tellement far.",
+    "decline_text": "... et ils/elles're called retour almost immédiatement, as one le anciens has a commencé hacking quelque chose haut",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Le sol is slippery avec frost, et comme p_l tombe, r_c catches {PRONOUN/p_l/object}. It's a agréable reminder que le responsabilité looking après le clan is a slièvred one, et le rescue aussi fait p_l shiver agréablement.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c a toujours been bon talking, si/tellement il isn't a grand surprise que p_l finds il si/tellement facile chat avec {PRONOUN/s_c/object}. It's juste un herbe cueillette patrouille mais p_l estime plus relaxed que {PRONOUN/p_l/subject}{VERB/p_l/'ve/'s} un(e) senti dans moons quand {PRONOUN/p_l/subject} {VERB/p_l/return/returns} camp smiling softly.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1",
+          "MEDIATOR,1"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "It's un exhausting jour p_l commence chatting avec r_c pass le temps mais ils/elles have rien dans common.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement faire ils/elles ne... pas trouver n'importe quoi mais p_l is <i>ceci/cela<i/> proche murdering s_c. {PRONOUN/s_c/subject/CAP}{VERB/s_c/'re/'s} obnoxious, troublesome, childish... et simply ne... pas someone p_l apprécie interacting avec.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "troublesome",
+          "childish"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringblackberry_leaf-bare1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_gatheringblackberry_leaf-bare1",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Hmm. p_l tête en dehors décidant que c_n a besoin plus blackberry partie dans leur réserves.",
+    "decline_text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/have/has} deuxième pensées propos leaving {PRONOUN/p_l/poss} patients behind et {VERB/p_l/decide/decides} aller another jour",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que blackberries don't perdre leur partie completely, leaf-bare is difficile sur chaque plant. p_l a balance le plant's a besoin, le clan's un(e) besoin, et {PRONOUN/p_l/poss} own frozen paws, as {PRONOUN/p_l/subject} {VERB/p_l/try/tries} cueillir quoi {PRONOUN/p_l/subject} peut",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "blackberry"
+        ]
+      },
+      {
+        "text": "Edging en dehors sur a slippery frozen rocher obtenir plus height, p_l manages pick loin quelques encore-living partie le blackberry plant.",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "blackberry"
+        ]
+      },
+      {
+        "text": "s_c aperçoit a sheltered corner que a protected un(e) branch blackberry le froid et expertly maneuvers dans pluck le partie pour c_n.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "blackberry"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le blackberry bramble has died retour withered et dry, et p_l can't obtenir n'importe bon partie ceci/cela. {PRONOUN/p_l/subject/CAP} {VERB/p_l/note/notes} avec growing concern que leaf-bare pourrait have killed le plant.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "p_l carefully edges en dehors onto a slippery, frozen rocher en essayant de obtenir closer a branch blackberry partie que are encore green. {PRONOUN/p_l/subject/CAP} {VERB/p_l/overcompensate/overcompensates} {PRONOUN/p_l/poss} balance, falling dans a deep snowbank que {PRONOUN/p_l/subject} {VERB/p_l/emerge/emerges} avec a deep shiver racking {PRONOUN/p_l/poss} corps",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "scars": [
+              "FROSTFACE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par frostbite searching pour herbes dans leaf-bare."
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringblackberry_leaf-bare2",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l tête en dehors avec app1, décidant que c_n a besoin plus blackberry partie dans leur réserves.",
+    "decline_text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/have/has} deuxième pensées leaving {PRONOUN/p_l/poss} patients behind, especially avec {PRONOUN/p_l/object} aussi bringing {PRONOUN/p_l/poss} apprenti et {VERB/p_l/decide/decides} aller another jour",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Pendant que blackberries don't perdre leur partie completely, leaf-bare is difficile sur chaque plant. p_l a balance le plant's a besoin, le clan's a besoin, et {PRONOUN/p_l/poss} own frozen paws, as {PRONOUN/p_l/subject} {VERB/p_l/try/tries} cueillir quoi {PRONOUN/p_l/subject} peut It's un(e) formidable help having app1 avec {PRONOUN/p_l/object}, though {PRONOUN/p_l/subject} {VERB/p_l/stay/stays} cognizant que le younger chat can't be en dehors dans le froid tant que {PRONOUN/p_l/object}.",
+        "exp": 30,
+        "weight": 20,
+        "herbs": [
+          "blackberry"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "Edging en dehors sur a slippery frozen rocher obtenir plus height, p_l manages pick loin quelques encore-living partie le blackberry plant. app1 tient {PRONOUN/app1/poss} breath, espérer {PRONOUN/app1/poss} mentorer vient bas unscathed.",
+        "exp": 30,
+        "weight": 5,
+        "herbs": [
+          "blackberry"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "s_c aperçoit a sheltered corner que a protected un(e) branch blackberry le froid et expertly maneuvers dans pluck le partie pour c_n. {PRONOUN/s_c/subject/CAP} {VERB/s_c/leave/leaves} app1 outside, ne... pas voulant risk {PRONOUN/s_c/poss} apprenti dans le neige et thorns.",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "blackberry"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le blackberry bramble a died retour withered et dry, et p_l can't obtenir n'importe bon partie ceci/cela. {PRONOUN/p_l/subject/CAP} {VERB/p_l/note/notes} avec growing concern que leaf-bare pourrait have killed le plant, exchanging un(e) inquiet glance avec app1.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "r_c carefully edges en dehors onto a slippery, frozen rocher en essayant de obtenir closer a branch blackberry partie que are encore green. {PRONOUN/r_c/subject/CAP} {VERB/r_c/overbalance/overbalances}, falling dans a deep snowbank que {PRONOUN/r_c/subject} {VERB/r_c/emerge/emerges} avec a deep shiver racking {PRONOUN/r_c/poss} corps",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "scars": [
+              "FROSTTAIL"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par frostbite searching pour herbes dans leaf-bare."
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringblackberry_leaf-bare3",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Hmm. p_l tête en dehors décidant que c_n a besoin plus blackberry partie dans leur réserves, amenant avec anyone qui isn't busy avec other work.",
+    "decline_text": "They're stopped avant ils partir camp - ces guerriers are avait besoin elsewhere. p_l's expedition va have wait.",
+    "chance_of_success": 20,
+    "success_outcomes": [
+      {
+        "text": "Pendant que blackberries don't perdre leur laisse/part completely, leaf-bare est difficile sur chaque plant. p_l un(e) balance le/la/les plant's a besoin, le clan's a besoin, et {PRONOUN/p_l/poss} own frozen paws, as {PRONOUN/p_l/subject} {VERB/p_l/try/tries} cueillir quoi/que {PRONOUN/p_l/subject} peut. La patrouille voit {PRONOUN/p_l/poss} stress et gathers autour support {PRONOUN/p_l/object}.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "blackberry"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "Edging en dehors sur un(e) slippery frozen rocher obtenir plus height, p_l manages pick loin quelques encore-living laisse/part le/la/les blackberry plant. le/la/les reste de La patrouille gingerly suit {PRONOUN/p_l/poss} lead, et together ils/elles manage as decent un(e) harvest as anyone peut expect leaf-bare.",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "blackberry"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "s_c aperçoit un(e) sheltered corner que un(e) protected un(e) branch blackberry le/la/les froid et expertly maneuvers dans pluck le/la/les laisse/part pour c_n. {PRONOUN/s_c/subject/CAP} {VERB/s_c/pass/passes} eux/elles en dehors le/la/les members de La patrouille within le/la/les thicket, et {PRONOUN/s_c/poss} entourage ensures que s_c est able apporter un(e) huge quantity bon blackberry laisse/part maison",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "blackberry"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le blackberry bramble a died retour withered et dry, et p_l can't obtenir n'importe bon partie ceci/cela. {PRONOUN/p_l/subject/CAP} {VERB/p_l/note/notes} avec growing concern que leaf-bare pourrait have killed le plant. ils/elles'll have essayer un(e) différent blackberry bush sur another jour",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "r_c carefully edges en dehors onto a slippery, frozen rocher en essayant de obtenir closer a branch blackberry partie que are encore green. {PRONOUN/r_c/subject/CAP} {VERB/r_c/overbalance/overbalances}, falling dans a deep snowbank que {PRONOUN/r_c/subject} {VERB/r_c/emerge/emerges} avec a deep shiver racking {PRONOUN/r_c/poss} corps",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "scars": [
+              "FROSTFACE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par frostbite searching pour herbes dans leaf-bare."
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringburdock_leaf-bare1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As le snows leaf-bare blow autour camp p_l eyes {PRONOUN/p_l/poss} herbe réserves. {PRONOUN/p_l/subject/CAP} devrait encore be able dig haut burdock. p_l tête en dehors replenish le clan's stocks.",
+    "decline_text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/have/has} deuxième pensées propos leaving {PRONOUN/p_l/poss} patients behind et {VERB/p_l/decide/decides} aller another jour",
+    "chance_of_success": 20,
+    "success_outcomes": [
+      {
+        "text": "p_l's pawpads are nearly frozen, en essayant de dig haut burdock dans le froid mais {PRONOUN/p_l/subject} {VERB/p_l/manage/manages} il et it's worth tout le effort et misery savoir comment crucial ces bon herbes pourrait be pour le clan",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "burdock"
+        ]
+      },
+      {
+        "text": "It's très difficult, especially avec le plant's leafy top-half gone jusqu'à nouvelle saison mais p_l somehow manages trouver a burdock plant et apporter son roots maison",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "burdock"
+        ]
+      },
+      {
+        "text": "s_c remembers exactement où le burdock plant grew dans saison verte même si it's buried sous neige maintenant Après tout s_c is après le roots, et ceux are encore perfectly harvestable dans leaf-bare.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "burdock"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Maybe {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} juste coming bas avec a runny nose, mais p_l doesn't manage sniff en dehors n'importe burdock, et il estime aimer a wasted après-midi",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "r_c digs et digs et digs, mais finalement {PRONOUN/r_c/subject} {VERB/r_c/have/has} admit failure et donner haut le search pour burdock root. Le froid has leached tout le heat de {PRONOUN/r_c/poss} pelt, et {PRONOUN/r_c/subject} {VERB/r_c/arrive/arrives} au camp miserable et froid",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "scars": [
+              "FROSTMITT"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par frostbite searching pour herbes dans leaf-bare."
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringburdock_leaf-bare2",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As le snows leaf-bare blow autour camp p_l eyes {PRONOUN/p_l/poss} herbe réserves. {PRONOUN/p_l/subject/CAP} devrait encore be able dig haut burdock. p_l tête en dehors replenish le clan's stocks, bringing app1 le long de.",
+    "decline_text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/have/has} deuxième pensées leaving {PRONOUN/p_l/poss} patients behind, especially avec {PRONOUN/p_l/object} aussi bringing {PRONOUN/p_l/poss} apprenti et {VERB/p_l/decide/decides} aller another jour",
+    "chance_of_success": 20,
+    "success_outcomes": [
+      {
+        "text": "p_l's et app1's pawpads are nearly frozen, en essayant de dig haut burdock dans le froid mais somehow ils/elles manage il et it's worth tout le effort et misery savoir comment crucial ces bon herbes pourrait be pour le clan",
+        "exp": 30,
+        "weight": 20,
+        "herbs": [
+          "burdock"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "It's très difficult, especially avec le plant's leafy top-half gone jusqu'à nouvelle saison mais p_l somehow manages trouver a burdock plant et apporter son roots maison Laying le thin roots en dehors dans a neat pile dans le herbe réserves fait p_l's entire corps thrum avec a contented purr, comme fait seeing comment difficile app1 is working apprendre herbcraft.",
+        "exp": 30,
+        "weight": 5,
+        "herbs": [
+          "burdock"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "s_c remembers exactement où le burdock plant grew dans saison verte même si it's buried sous neige maintenant Après tout s_c is après le roots, et ceux are encore perfectly harvestable dans leaf-bare.",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "burdock"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Maybe {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} juste coming bas avec a runny nose, mais p_l doesn't manage sniff en dehors n'importe burdock, et il estime aimer a wasted après-midi {PRONOUN/p_l/subject/CAP} {VERB/p_l/avoid/avoids} snapping app1, qui seems unable identify le common herbe mais {PRONOUN/p_l/subject} definitely {VERB/p_l/come/comes} proche",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "La patrouille digs et digs et digs, mais finalement ils/elles avoir admit failure et donner haut le/la/les search pour burdock root. r_c dans particular est shivering et chilled le/la/les bone par le/la/les temps ils/elles return, empty-pawed et miserable.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "scars": [
+              "FROSTMITT"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par frostbite searching pour herbes dans leaf-bare."
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringburdock_leaf-bare3",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As le snows leaf-bare blow autour camp p_l eyes {PRONOUN/p_l/poss} herbe réserves. {PRONOUN/p_l/subject/CAP} devrait encore be able dig haut burdock. p_l tête en dehors replenish le clan's stocks, amenant avec anyone qui isn't busy avec other work.",
+    "decline_text": "They're stopped avant ils partir camp - ces guerriers are avait besoin elsewhere. p_l's expedition va have wait.",
+    "chance_of_success": 20,
+    "success_outcomes": [
+      {
+        "text": "p_l's pawpads are nearly frozen, en essayant de dig haut burdock dans le froid mais {PRONOUN/p_l/subject} {VERB/p_l/manage/manages} il et it's worth tout le effort et misery savoir comment crucial ces bon herbes pourrait be pour le clan {PRONOUN/p_l/poss/CAP} Clanmates purr le sight le sale roots.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "burdock"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "It's très difficult, especially avec le plant's leafy top-half gone jusqu'à nouvelle saison mais p_l somehow manages trouver a burdock plant et apporter son roots maison Laying le thin roots en dehors dans a neat pile dans le herbe réserves fait p_l's entire corps thrum avec a contented purr, et {PRONOUN/p_l/poss} Clanmates smile, appreciating leur hardworking guérisseur/guérisseuse.",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "burdock"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "s_c remembers exactement où le burdock plant grew dans saison verte même si it's buried sous neige maintenant Après tout s_c is après le roots, et ceux are encore perfectly harvestable dans leaf-bare.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "burdock"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "peut-être {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} juste coming bas avec un(e) runny nose, mais p_l doesn't manage sniff en dehors n'importe burdock, et non one else sur La patrouille est très helpful either. {PRONOUN/p_l/subject/CAP} {VERB/p_l/return/returns} camp sans n'importe burdock, prickling avec frustration.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "La patrouille digs et digs et digs, mais finalement ils/elles avoir admit failure et donner haut le/la/les search pour burdock root. r_c dans particular est shivering et chilled le/la/les bone par le/la/les temps ils/elles return, empty-pawed et miserable.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "scars": [
+              "FROSTMITT"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par frostbite searching pour herbes dans leaf-bare."
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringdaisy_leaf-bare1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_gatheringdaisy_leaf-bare1",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "dans le leaf-bare neige le chances finding n'importe usable pâquerettes sembler slim. p_l hesitates - devrait {PRONOUN/p_l/subject} même essayer regarder",
+    "decline_text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/have/has} deuxième pensées propos leaving {PRONOUN/p_l/poss} patients behind et {VERB/p_l/decide/decides} aller another jour",
+    "chance_of_success": 20,
+    "success_outcomes": [
+      {
+        "text": "It's miserable work, scraping loin snowy pawful par awful, froid pawful. However, p_l manages trouver a patch wilted, soggy, mais encore green pâquerettes harvest partie de.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "daisy"
+        ]
+      },
+      {
+        "text": "Il estime nearly impossible, mais le glimpse soggy green stuff le end leur froid search fait il tout worth il ou... kind worth il p_l is <i>sure</i> it'll sembler worth il once {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} retour dans {PRONOUN/p_l/poss} agréable chaud nest.",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "daisy"
+        ]
+      },
+      {
+        "text": "It's ne... pas juste spotting choses que s_c is talented à - finding pâquerettes dans leaf-bare is difficile enough, mais finding bon non-wilted partie is suivant impossible, et it's a mark s_c's unique compétences que {PRONOUN/s_c/subject} {VERB/s_c/manage/manages} il",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "daisy"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Ne... pas seulement fait p_l end haut soaked le skin, mais {PRONOUN/p_l/subject} aussi {VERB/p_l/don't/doesn't} end haut finding n'importe pâquerettes sous le neige either! Quoi a wasted et horribly chilly jour",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Ne... pas seulement fait r_c end haut soaked le skin, mais {PRONOUN/r_c/subject} aussi {VERB/r_c/don't/doesn't} end haut finding n'importe pâquerettes sous le neige par le/la temps {PRONOUN/r_c/subject} {VERB/r_c/return/returns} camp {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} est parti froid wet, et shivering violently. Quoi a terrible, horrible, non bon très mauvais jour",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "scars": [
+              "FROSTTAIL"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par frostbite searching pour herbes dans leaf-bare."
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringdaisy_leaf-bare2",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "dans le leaf-bare neige le chances finding n'importe usable pâquerettes sembler slim. p_l hesitates - devrait {PRONOUN/p_l/subject} même essayer regarder et est bringing app1 a bon idée",
+    "decline_text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/have/has} deuxième pensées leaving {PRONOUN/p_l/poss} patients behind, especially avec {PRONOUN/p_l/object} aussi bringing {PRONOUN/p_l/poss} apprenti et {VERB/p_l/decide/decides} aller another jour",
+    "chance_of_success": 20,
+    "success_outcomes": [
+      {
+        "text": "It's miserable work, scraping loin snowy pawful par awful, froid pawful. However, p_l manages trouver a patch wilted, soggy, mais encore green pâquerettes harvest partie de. {PRONOUN/p_l/subject/CAP} {VERB/p_l/slièvre/slièvres} un épuisé regarder commiseration avec app1.",
+        "exp": 40,
+        "weight": 20,
+        "herbs": [
+          "daisy"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "Il estime nearly impossible, mais le glimpse soggy green stuff le end leur froid search fait il tout worth il ou... kind worth il p_l is <i>sure</i> it'll sembler worth il once ils/elles're retour dans leur agréable chaud nests, et app1 a été a real trooper aujourd'hui",
+        "exp": 40,
+        "weight": 5,
+        "herbs": [
+          "daisy"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "It's ne... pas juste spotting choses que s_c is talented à - finding pâquerettes dans leaf-bare is difficile enough, mais finding bon non-wilted partie is suivant impossible, et it's a mark s_c's unique compétences que {PRONOUN/s_c/subject} {VERB/s_c/manage/manages} il app1 trails dans {PRONOUN/s_c/poss} réveiller wide-eyed et impressionné.",
+        "exp": 40,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "daisy"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Ne... pas seulement fait p_l end haut soaked le skin, mais {PRONOUN/p_l/subject} aussi {VERB/p_l/don't/doesn't} end haut finding n'importe pâquerettes sous le neige either! Quoi a wasted et horribly chilly jour",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement fait r_c end haut soaked le skin, mais {PRONOUN/r_c/subject} aussi {VERB/r_c/don't/doesn't} end haut finding n'importe pâquerettes sous le neige par le/la temps {PRONOUN/r_c/subject} {VERB/r_c/return/returns} camp {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} est parti froid wet, et shivering violently. Quoi a terrible, horrible, non bon très mauvais jour",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "scars": [
+              "FROSTTAIL"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par frostbite searching pour herbes dans leaf-bare."
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringdaisy_leaf-bare3",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "dans le leaf-bare neige le chances finding n'importe usable pâquerettes sembler slim. p_l hesitates - devrait {PRONOUN/p_l/subject} même essayer regarder",
+    "decline_text": "They're stopped avant ils partir camp - ces guerriers are avait besoin elsewhere. p_l's expedition va have wait.",
+    "chance_of_success": 20,
+    "success_outcomes": [
+      {
+        "text": "It's miserable work, scraping loin snowy pawful par awful, froid pawful. However, p_l manages trouver a patch wilted, soggy, mais encore green pâquerettes harvest partie de. {PRONOUN/p_l/poss/CAP} Clanmates purr le sight le mushy green partie having spent juste as beaucoup energy digging pour eux/elles as p_l.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "daisy"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "Il estime nearly impossible, mais le glimpse soggy green stuff le end leur froid search fait il tout worth il ou... kind worth il p_l is <i>sure</i> it'll sembler worth il once ils/elles're tout retour dans leur agréable chaud nests.",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "daisy"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "It's ne... pas juste spotting choses que s_c est talented à - finding pâquerettes dans leaf-bare est difficile enough, mais finding bon non-wilted laisse/part est suivant impossible, et it's un(e) mark s_c's unique compétences que {PRONOUN/s_c/subject} {VERB/s_c/manage/manages} il Il reminds everyone sur La patrouille juste comment lucky c_n est avoir s_c as un(e) guérisseur/guérisseuse.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "daisy"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Ne... pas seulement fait p_l end haut soaked le skin, mais {PRONOUN/p_l/subject} aussi {VERB/p_l/don't/doesn't} end haut finding n'importe pâquerettes sous le neige either! Quoi a wasted et horribly chilly jour",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement fait r_c end haut soaked le skin, mais {PRONOUN/r_c/subject} aussi {VERB/r_c/don't/doesn't} end haut finding n'importe pâquerettes sous le neige par le/la temps {PRONOUN/r_c/subject} {VERB/r_c/return/returns} camp {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} est parti froid wet, et shivering violently. Quoi a terrible, horrible, non bon très mauvais jour",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "scars": [
+              "FROSTTAIL"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par frostbite searching pour herbes dans leaf-bare."
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringdandelion_leaf-bare1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Le froid leaf-bare pourrait have killed éteint a lot greenery, mais p_l knows que le dandelions are seulement playing mort si {PRONOUN/p_l/subject} peut obtenir {PRONOUN/p_l/poss} paws sur a plant, le roots va encore hold bon, milky-white sap.",
+    "decline_text": "{PRONOUN/p_l/poss/CAP} {VERB/p_l/have/has} deuxième pensées propos leaving {PRONOUN/p_l/poss} patients behind et {VERB/p_l/decide/decides} aller another jour",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "p_l can't say it's <i>fun,</i> swiping loin neige scrounge pour le stems et roots wilted dandelions below, mais quoi matters currently is que it's <i>possible.</i>",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "dandelion"
+        ]
+      },
+      {
+        "text": "It's a vraiment miserable, gray jour mais même le colds leaf-bare can't dampen p_l's joy quand {PRONOUN/p_l/subject} {VERB/p_l/manage/manages} uncover a couple bon dandelion plants.",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "dandelion"
+        ]
+      },
+      {
+        "text": "It's ne... pas juste spotting choses que s_c is talented à - finding dandelions dans leaf-bare is difficile enough, mais finding bon non-wilted partie is suivant impossible, et it's a mark s_c's unique compétences que {PRONOUN/s_c/subject} {VERB/s_c/manage/manages} il",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "dandelion"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Ne... pas seulement fait p_l end haut soaked le skin, mais {PRONOUN/p_l/subject} aussi {VERB/p_l/don't/doesn't} end haut finding n'importe dandelions sous le neige either! Quoi a wasted et horribly chilly jour",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Ne... pas seulement fait r_c end haut soaked le skin, mais {PRONOUN/r_c/subject} aussi {VERB/r_c/don't/doesn't} end haut finding n'importe dandelions sous le neige par le/la temps {PRONOUN/r_c/subject} {VERB/r_c/return/returns} camp {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} est parti froid wet, et shivering violently. Quoi a terrible, horrible, non bon très mauvais jour",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "scars": [
+              "FROSTTAIL"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par frostbite searching pour herbes dans leaf-bare."
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringdandelion_leaf-bare2",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Le froid leaf-bare pourrait have killed éteint a lot greenery, mais p_l knows que le dandelions are seulement playing mort si ils peut obtenir leur paws sur a plant, le roots va encore hold bon, milky-white sap. Seems it's temps pour app1 apprendre propos quoi resources are encore available cueillir pendant leaf-bare.",
+    "decline_text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/have/has} deuxième pensées leaving {PRONOUN/p_l/poss} patients behind, especially avec {PRONOUN/p_l/object} aussi bringing {PRONOUN/p_l/poss} apprenti et {VERB/p_l/decide/decides} aller another jour",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "p_l can't say it's <i>fun,</i> swiping loin neige scrounge pour le stems et roots wilted dandelions below, mais quoi matters currently is que it's <i>possible.</i> encore, {PRONOUN/p_l/subject} {VERB/p_l/praise/praises} app1 as ils/elles tête retour maison avec leur harvest - {PRONOUN/app1/subject} {VERB/app1/have/has}n't uttered a single mot complaint propos le miserable conditions, et p_l couldn't be prouder.",
+        "exp": 40,
+        "weight": 20,
+        "herbs": [
+          "dandelion"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "It's a vraiment miserable, gray jour mais même le colds leaf-bare can't dampen app1's happiness quand {PRONOUN/app1/subject} {VERB/app1/manage/manages} uncover a couple bon dandelion plants. observe {PRONOUN/app1/object} trouver joy dans safeguarding le clan donne p_l a swoop fierté et affection pour le apprenti Le chemin a guérisseur/guérisseuse suits le jeune chat well.",
+        "exp": 40,
+        "weight": 5,
+        "herbs": [
+          "dandelion"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "It's ne... pas juste spotting choses que s_c is talented à - finding dandelions dans leaf-bare is difficile enough, mais finding bon non-wilted partie is suivant impossible, et it's a mark s_c's unique compétences que {PRONOUN/s_c/subject} {VERB/s_c/manage/manages} il app1 trails dans {PRONOUN/s_c/poss} réveiller wide-eyed et impressionné.",
+        "exp": 40,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "dandelion"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Ne... pas seulement fait p_l end haut soaked le skin, mais {PRONOUN/p_l/subject} aussi {VERB/p_l/don't/doesn't} end haut finding n'importe dandelions sous le neige either! Quoi a wasted et horribly chilly jour",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement fait r_c end haut soaked le skin, mais {PRONOUN/r_c/subject} aussi {VERB/r_c/don't/doesn't} end haut finding n'importe dandelions sous le neige par le/la temps {PRONOUN/r_c/subject} {VERB/r_c/return/returns} camp {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} est parti froid wet, et shivering violently. Quoi a terrible, horrible, non bon très mauvais jour",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "scars": [
+              "FROSTTAIL"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par frostbite searching pour herbes dans leaf-bare."
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringdandelion_leaf-bare3",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "leader": [
+        -1,
+        -1
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Le froid leaf-bare pourrait have killed éteint a lot greenery, mais p_l knows que le dandelions are seulement playing mort si {PRONOUN/p_l/subject} peut obtenir {PRONOUN/p_l/poss} paws sur a plant, le roots va encore hold bon, milky-white sap. {PRONOUN/p_l/subject/CAP} {VERB/p_l/bring/brings} le long de a patrouille shivering Clanmates - plus paws va faire light work digging travers le neige",
+    "decline_text": "They're stopped avant ils partir camp - ces guerriers are avait besoin elsewhere. p_l's expedition va have wait.",
+    "chance_of_success": 20,
+    "success_outcomes": [
+      {
+        "text": "p_l can't say it's <i>fun,</i> swiping loin neige scrounge pour le stems et roots wilted dandelions below, mais quoi matters currently is que it's <i>possible.</i> {PRONOUN/p_l/subject/CAP} specifically {VERB/p_l/ensure/ensures} que, quand ils/elles return camp avec le additions le herbe réserves, le whole camp voit {PRONOUN/p_l/object} praising {PRONOUN/p_l/poss} long-suffering patrouille le chef",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "dandelion"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "It's a vraiment miserable, gray jour mais même le colds leaf-bare can't dampen p_l's joy quand {PRONOUN/p_l/subject} {VERB/p_l/manage/manages} uncover a couple bon dandelion plants. {PRONOUN/p_l/subject/CAP} {VERB/p_l/font/fait} sûr vérification haut sur le pawpads le guerriers qui helped {PRONOUN/p_l/object} once everyone is retour dans camp voulant faire sûr everyone is alright et ne... pas aussi/trop chilled.",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "dandelion"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "It's ne... pas juste spotting choses que s_c est talented à - finding dandelions dans leaf-bare est difficile enough, mais finding bon non-wilted laisse/part est suivant impossible, et it's un(e) mark s_c's unique compétences que {PRONOUN/s_c/subject} {VERB/s_c/manage/manages} il Il reminds everyone sur La patrouille juste comment lucky c_n est avoir s_c as un(e) guérisseur/guérisseuse.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "dandelion"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Ne... pas seulement fait p_l end haut soaked le skin, mais {PRONOUN/p_l/subject} aussi {VERB/p_l/don't/doesn't} end haut finding n'importe dandelions sous le neige either! Quoi a wasted et horribly chilly jour",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "Ne... pas seulement fait r_c end haut soaked le skin, mais {PRONOUN/r_c/subject} aussi {VERB/r_c/don't/doesn't} end haut finding n'importe dandelions sous le neige par le/la temps {PRONOUN/r_c/subject} {VERB/r_c/return/returns} camp {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} est parti froid wet, et shivering violently. Quoi a terrible, horrible, non bon très mauvais jour",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "scars": [
+              "FROSTTAIL"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par frostbite searching pour herbes dans leaf-bare."
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringjuniper_leaf-bare1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_gatheringjuniper_leaf-bare1",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "It's ne... pas finding bon juniper que's le problème Un evergreen plant, ils/elles reliably grow travers le froid - mais ils/elles're grand shrubs, parfois grand enough be arbres et escalade dans ces slippery conditions pourrait be dangereux",
+    "decline_text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/have/has} deuxième pensées propos leaving {PRONOUN/p_l/poss} patients behind et {VERB/p_l/decide/decides} aller another jour",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "À au moins {PRONOUN/p_l/subject} {VERB/p_l/don't/doesn't} have dig travers le neige pour ces partie p_l soupire, slchouettey et carefully snipping éteint juniper parmi le tree's branches.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "juniper"
+        ]
+      },
+      {
+        "text": "parfois, p_l finds {PRONOUN/p_l/self} près giddy avec gratitude pour evergreens, plants que scoff leaf-bare et grow dans spite il It's ne... pas un effect le plant - juniper calms, ne... pas induces euphoria - juste le relief encore having a bon herbe source dans leaf-bare.",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "juniper"
+        ]
+      },
+      {
+        "text": "parfois, it's ne... pas finding plants harvest que is le problème it's finding plants à <i>en sécurité</i> harvest. s_c trouve un/une juniper arbre sur a slope, avec easily accessible lower branches harvest sans needing risk {PRONOUN/s_c/poss} neck escalade dans leaf-bare.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "juniper"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l trouve un/une couple juniper arbres avec leur evergreen partie shocking against le scarcity leaf-bare, mais none have n'importe branches que are bas enough harvest en sécurité.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "r_c, edging en dehors onto a skinny branch essayer obtenir quelques juniper partie slips sur le frosted wood et plummets éteint le arbre hitting le sol difficile",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "blunt_force_injury",
+              "cold_injury"
+            ],
+            "scars": [
+              "SIDE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred falling a juniper arbre en essayant de harvest son feuilles dans le froid neige leaf-bare."
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringjuniper_leaf-bare2",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "It's ne... pas finding bon juniper que's le problème Un evergreen plant, ils/elles reliably grow travers le froid - mais ils/elles're grand shrubs, parfois grand enough be arbres et escalade dans ces slippery conditions pourrait be dangereux p_l hesitates, inquiet propos bringing app1 le long de sous ces conditions, mais dit {PRONOUN/p_l/self} it's a apprentissage opportunity.",
+    "decline_text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/have/has} deuxième pensées leaving {PRONOUN/p_l/poss} patients behind, especially avec {PRONOUN/p_l/object} aussi bringing {PRONOUN/p_l/poss} apprenti et {VERB/p_l/decide/decides} aller another jour",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "À au moins {PRONOUN/p_l/subject} {VERB/p_l/don't/doesn't} have dig travers le neige pour ces partie p_l soupire, slchouettey et carefully snipping éteint juniper parmi le tree's branches. app1 is très hesitant join {PRONOUN/p_l/object} haut là mais finalement overcomes {PRONOUN/app1/poss} peur leaf-rassembler sur a lower branch... <i>très</i> carefully.",
+        "exp": 40,
+        "weight": 20,
+        "herbs": [
+          "juniper"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "parfois, p_l finds {PRONOUN/p_l/self} près giddy avec gratitude pour evergreens, plants que scoff leaf-bare et grow dans spite il It's ne... pas un effect le plant - juniper calms, ne... pas induces euphoria - juste le relief encore having a bon herbe source dans leaf-bare. app1 donne {PRONOUN/p_l/object} a weird regarder though, prompting p_l explain {PRONOUN/p_l/poss} wide smile.",
+        "exp": 40,
+        "weight": 5,
+        "herbs": [
+          "juniper"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "parfois, it's ne... pas finding plants harvest que is le problème it's finding plants à <i>en sécurité</i> harvest. s_c trouve un/une juniper arbre sur a slope, avec easily accessible lower branches harvest sans s_c ou app1 needing risk leur neck escalade dans leaf-bare.",
+        "exp": 40,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "juniper"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l trouve un/une couple juniper arbres avec leur evergreen partie shocking against le scarcity leaf-bare, mais none have n'importe branches que are bas enough harvest en sécurité.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "r_c, edging en dehors onto a skinny branch essayer obtenir quelques juniper partie slips sur le frosted wood et plummets éteint le arbre hitting le sol difficile",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "blunt_force_injury",
+              "cold_injury"
+            ],
+            "scars": [
+              "SIDE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred falling a juniper arbre en essayant de harvest son feuilles dans le froid neige leaf-bare."
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringjuniper_leaf-bare3",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "leader": [
+        -1,
+        -1
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "It's ne... pas finding bon juniper que's le problème Un evergreen plant, ils/elles reliably grow travers le froid - mais ils/elles're grand shrubs, parfois grand enough be arbres et escalade dans ces slippery conditions pourrait be dangereux avec espoir le guerriers accompanying p_l va be able help.",
+    "decline_text": "They're stopped avant ils partir camp - ces guerriers are avait besoin elsewhere. p_l's expedition va have wait.",
+    "chance_of_success": 20,
+    "success_outcomes": [
+      {
+        "text": "à au moins ils/elles don't avoir dig travers le/la/les neige pour ces laisse/part. p_l soupire, slchouettey et carefully snipping éteint juniper parmi le/la/les tree's branches. La patrouille rejoint {PRONOUN/p_l/object}, tense et focused, et it's un(e) weary groupe que retourne au camp as le/la/les soleil dips toward le/la/les horizon, épuisé - mais successful.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "juniper"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "parfois, p_l finds {PRONOUN/p_l/self} près giddy avec gratitude pour evergreens, plants que scoff leaf-bare et grow dans spite il It's ne... pas un effect le plant - juniper calms, ne... pas induces euphoria - juste le relief encore having a bon herbe source dans leaf-bare, et le warmth having {PRONOUN/p_l/poss} Clanmates là help {PRONOUN/p_l/object} cueillir il",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "juniper"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "parfois, it's ne... pas finding plants harvest que is le problème it's finding plants à <i>en sécurité</i> harvest. s_c trouve un/une juniper arbre sur a slope, avec easily accessible lower branches harvest sans n'importe chat needing risk leur neck escalade dans leaf-bare.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "juniper"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l trouve un/une couple juniper arbres avec leur evergreen partie shocking against le scarcity leaf-bare, mais none have n'importe branches que are bas enough harvest en sécurité.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "r_c, edging en dehors onto a skinny branch essayer obtenir quelques juniper partie slips sur le frosted wood et plummets éteint le arbre hitting le sol difficile",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "blunt_force_injury",
+              "cold_injury"
+            ],
+            "scars": [
+              "SIDE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred falling a juniper arbre en essayant de harvest son feuilles dans le froid neige leaf-bare."
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringwildgarlic_leaf-bare1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Il y a a limited selection herbes p_l peut même cherche dans leaf-bare, mais si {PRONOUN/p_l/subject} peut remember où le wild garlic grew dans saison verte it's {PRONOUN/p_l/inposs} pour le prendre",
+    "decline_text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/have/has} deuxième pensées propos leaving {PRONOUN/p_l/poss} patients behind et {VERB/p_l/decide/decides} aller another jour",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "p_l retourne au camp avec stone-cold paws et a nouveau hatred pour digging, mais carrying bulbs garlic.",
+        "exp": 30,
+        "weight": 20,
+        "herbs": [
+          "wild_garlic"
+        ]
+      },
+      {
+        "text": "quelque chose tu vraiment don't vouloir dans leaf-bare is un infection, et que's exactement quoi garlic's stinky specialty is. Après long exhausting jour dans le froid p_l manages apporter retour a bon haul leur bulbs pour le herbe réserves.",
+        "exp": 30,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "wild_garlic"
+        ]
+      },
+      {
+        "text": "s_c knows exactement où aller - là was a thick patch wild garlic que grew dans un exposed area. {PRONOUN/s_c/subject/CAP} {VERB/s_c/prove/proves} {PRONOUN/s_c/self} correct et it's seulement un utter et complete douleur dig en dehors le bulbs. Well, au moins {PRONOUN/s_c/subject}{VERB/s_c/'ve/'s} a obtenu eux/elles maintenant",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "many_herbs",
+          "wild_garlic"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l cherche et cherche, mais finalement {PRONOUN/p_l/subject} {VERB/p_l/have/has} admit defeat. {PRONOUN/p_l/subject/CAP} can't remember où le garlic grew quand le monde was chaud",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Quand p_l arrive au camp {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} shivering et froid Digging dans le leaf-bare sol dans a search pour bulbs que weren't là was both unproductive et senseless.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "scars": [
+              "FROSTMITT"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par frostbite searching pour herbes dans leaf-bare."
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringwildgarlic_leaf-bare2",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Il y a a limited selection herbes p_l peut même cherche dans leaf-bare, mais si {PRONOUN/p_l/subject} ou app1 peut seulement remember où le wild garlic grew dans saison verte it's theirs pour le prendre",
+    "decline_text": "{PRONOUN/p_l/subject/CAP} {VERB/p_l/have/has} deuxième pensées leaving {PRONOUN/p_l/poss} patients behind, especially avec {PRONOUN/p_l/object} aussi bringing {PRONOUN/p_l/poss} apprenti et {VERB/p_l/decide/decides} aller another jour",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "p_l et app1 return camp avec stone-cold paws et a nouveau hatred pour digging, mais carrying bulbs garlic.",
+        "exp": 40,
+        "weight": 20,
+        "herbs": [
+          "wild_garlic"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "quelque chose tu vraiment don't vouloir dans leaf-bare is un infection, et que's exactement quoi garlic's stinky specialty is. Après long exhausting jour dans le froid p_l manages apporter retour a bon haul leur bulbs pour le herbe réserves avec app1.",
+        "exp": 40,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "wild_garlic"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "s_c knows exactement où aller - là was a thick patch wild garlic que grew dans un exposed area. {PRONOUN/s_c/subject/CAP} {VERB/s_c/prove/proves} {PRONOUN/s_c/self} correct et it's seulement un utter et complete douleur dig en dehors le bulbs. Well, au moins {PRONOUN/s_c/subject}{VERB/s_c/'ve/'s} a obtenu eux/elles maintenant",
+        "exp": 40,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "many_herbs",
+          "wild_garlic"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l cherche et cherche, mais finalement {PRONOUN/p_l/subject} {VERB/p_l/have/has} admit defeat. {PRONOUN/p_l/subject/CAP} can't remember où le garlic grew quand le monde was chaud",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "Quand le failed patrouille arrive au camp r_c is shivering et froid Digging dans le leaf-bare sol dans a search pour bulbs que weren't là was both unproductive et senseless.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "scars": [
+              "FROSTMITT"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par frostbite searching pour herbes dans leaf-bare."
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_med_gatheringwildgarlic_leaf-bare3",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Il y a a limited selection herbes p_l peut même cherche dans leaf-bare, même avec a patrouille helping {PRONOUN/p_l/object}, mais si {PRONOUN/p_l/subject} peut remember où le wild garlic grew dans saison verte it's {PRONOUN/p_l/inposs} pour le prendre",
+    "decline_text": "They're stopped avant ils partir camp - ces guerriers are avait besoin elsewhere. p_l's expedition va have wait.",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "p_l et la patrouille return camp avec stone-cold paws et un(e) nouveau/nouvelle hatred pour digging, mais carrying bulbs garlic.",
+        "exp": 30,
+        "weight": 20,
+        "herbs": [
+          "wild_garlic"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "quelque chose tu vraiment don't vouloir dans leaf-bare is un infection, et que's exactement quoi garlic's stinky specialty is. Après long exhausting jour dans le froid p_l manages apporter retour a bon haul leur bulbs pour le herbe réserves avec La patrouille.",
+        "exp": 30,
+        "weight": 5,
+        "herbs": [
+          "many_herbs",
+          "wild_garlic"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "s_c knows exactement où aller - là was a thick patch wild garlic que grew dans un exposed area. {PRONOUN/s_c/subject/CAP} {VERB/s_c/prove/proves} {PRONOUN/s_c/self} correct et it's seulement un utter et complete douleur dig en dehors le bulbs. Well, au moins {PRONOUN/s_c/subject}{VERB/s_c/'ve/'s} a obtenu eux/elles maintenant",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "SENSE,2"
+        ],
+        "herbs": [
+          "many_herbs",
+          "wild_garlic"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l cherche et cherche, mais finalement {PRONOUN/p_l/subject} {VERB/p_l/have/has} admit defeat. {PRONOUN/p_l/subject/CAP} can't remember où le garlic grew quand le monde was chaud",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "Quand le failed patrouille arrive au camp r_c is shivering et froid Digging dans le leaf-bare sol dans a search pour bulbs que weren't là was both unproductive et senseless.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "scars": [
+              "FROSTMITT"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par frostbite searching pour herbes dans leaf-bare."
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  }
+]

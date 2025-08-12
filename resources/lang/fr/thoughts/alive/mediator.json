@@ -1,0 +1,208 @@
+[
+  {
+    "id": "mediator_gen",
+    "thoughts": [
+      "Est se sent un sense fierté après mediating un difficult argument",
+      "Souhaite {PRONOUN/m_c/poss} camarades de clan voudrait juste talk chaque other",
+      "Est upset sur un récents negotiation avec un rival clan",
+      "Negotiates un herbe médicinale trade avec autre clan",
+      "Est negotiating avec un chat domestique faire utiliser le herbes médicinales dans leur Bipède garden",
+      "Est dismayed comment quickly {PRONOUN/m_c/poss} camarades de clan obtenir dans arguments",
+      "Se sent épuisé après mediating donc beaucoup arguments",
+      "Se sent fierté pour {PRONOUN/m_c/poss} work",
+      "Est mediating un couple's relationship",
+      "Est mediating un long temps friendship entre two camarades de clan",
+      "Est se sent frustrated après un failed negotiation",
+      "Est se sent épuisé resolving petty arguments",
+      "Veut solve un dispute avec autre clan",
+      "Wonders si mediating Est meant be donc draining",
+      "Wonders si being un guerrier voudrait ont been plus fun",
+      "Est fier comment well {PRONOUN/m_c/subject} {VERB/m_c/are/is} doing as un médiateur",
+      "Accidentally a fait un argument pire",
+      "Est fier getting travers un difficult mediation session",
+      "Se sent épuisé de {PRONOUN/m_c/poss} camarades de clan bickering",
+      "Est écoute les deux sides un argument",
+      "Est se sent un bit underappreciated pour {PRONOUN/m_c/poss} mediation",
+      "Est se demande si {PRONOUN/m_c/subject} a fait le correct decision dans becoming un médiateur",
+      "Est soulagé {PRONOUN/m_c/subject} broke haut un argument avant il a commencé",
+      "Est espérer le clan peut stay peaceful",
+      "Est contemplating enseignement le clan communichation compétences",
+      "Est mediating un petit disagreement entre two camarades de clan",
+      "Wonders si c_n considers {PRONOUN/m_c/object} be un bon médiateur"
+    ]
+  },
+  {
+    "id": "mediator_to_alive_mediator",
+    "thoughts": [
+      "Est discussing conflict resolution strategies avec r_c",
+      "Pense r_c peut ont worsened un c_n argument",
+      "Pense r_c a fait un grand travail resolving un conflict"
+    ],
+    "random_status_constraint": [
+      "mediator",
+      "mediator apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "mediator_to_alive_kits",
+    "thoughts": [
+      "Avait fix un argument entre le chatons... encore"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ]
+  },
+  {
+    "id": "mediator_to_alive_leader",
+    "thoughts": [
+      "Est upset avec le chef sur un frontière dispute gone faux",
+      "Mediated un réunion entre senior guerriers et le chef sur récents clan decisions",
+      "Pense r_c devrait be plus prudent regarding clan relations"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "mediator_to_alive_elder",
+    "thoughts": [
+      "Avait fix un argument entre l'anciens... encore"
+    ],
+    "random_status_constraint": [
+      "ancien"
+    ]
+  },
+  {
+    "id": "bloodthirsty_mediator",
+    "thoughts": [
+      "Est se demande si {PRONOUN/m_c/subject} devrait sabotage un relationship ce Est going un bit trop well",
+      "Souhaite break haut un sickeningly lovey-dovey couple",
+      "Chuckles à {PRONOUN/m_c/self} après sabotaging autre relationship"
+    ],
+    "main_trait_constraint": [
+      "bloodthirsty"
+    ]
+  },
+  {
+    "id": "cold_mediator",
+    "thoughts": [
+      "Est judging two camarades de clan pour leur foolish argument",
+      "Souhaite break haut un sickeningly lovey-dovey couple",
+      "Est sitting en arrière et regarde un argument prendre lieu"
+    ],
+    "main_trait_constraint": [
+      "froid"
+    ]
+  },
+  {
+    "id": "compassionate_mediator",
+    "thoughts": [
+      "Se sent mauvais pour un parent qui Ne peut pas sembler obtenir le long de avec leur enfant",
+      "Wonders pourquoi everyone Ne peut pas juste obtenir le long de"
+    ],
+    "main_trait_constraint": [
+      "compatissant"
+    ]
+  },
+  {
+    "id": "fierce_mediator",
+    "thoughts": [
+      "Est greatly annoyed par un camarade de clan's inability accept ils étaient dans le faux",
+      "Est combattre le urge shake quelques sense dans un camarade de clan"
+    ],
+    "main_trait_constraint": [
+      "fierce"
+    ]
+  },
+  {
+    "id": "insecure_mediator",
+    "thoughts": [
+      "Finds mediating emotionally draining",
+      "Est inquiet {PRONOUN/m_c/subject} peut ont a fait choses pire"
+    ],
+    "main_trait_constraint": [
+      "insecure"
+    ]
+  },
+  {
+    "id": "loving_mediator",
+    "thoughts": [
+      "Wonders pourquoi everyone Ne peut pas juste obtenir le long de",
+      "Sees tous sides le argument"
+    ],
+    "main_trait_constraint": [
+      "aimer"
+    ]
+  },
+  {
+    "id": "nervous_mediator",
+    "thoughts": [
+      "Finds mediating emotionally draining",
+      "Est se sent inquiet avec tous le haut tension récemment"
+    ],
+    "main_trait_constraint": [
+      "nervous"
+    ]
+  },
+  {
+    "id": "righteous_mediator",
+    "thoughts": [
+      "Est greatly annoyed par un camarade de clan's inability accept ils étaient dans le faux"
+    ],
+    "main_trait_constraint": [
+      "righteous"
+    ]
+  },
+  {
+    "id": "troublesome_mediator",
+    "thoughts": [
+      "Est looking pour un pair sabotage, en en dehors boredom",
+      "Solves problems par starting eux"
+    ],
+    "main_trait_constraint": [
+      "troublesome"
+    ]
+  },
+  {
+    "id": "vengeful_mediator",
+    "thoughts": [
+      "Est se demande si {PRONOUN/m_c/subject} devrait sabotage un relationship ce Est going un bit trop well",
+      "Souhaite break haut un sickeningly lovey-dovey couple",
+      "Est sitting en arrière et regarde un argument prendre lieu"
+    ],
+    "main_trait_constraint": [
+      "vengeful"
+    ]
+  },
+  {
+    "id": "mediator_to_dead_mediator",
+    "thoughts": [
+      "Souhaite {PRONOUN/m_c/subject} pourrait demander r_c pour advice",
+      "Wonders comment r_c voudrait ont handled c_n's le plus récents conflict"
+    ],
+    "random_status_constraint": [
+      "mediator"
+    ],
+    "random_living_status": [
+      "starclan"
+    ]
+  },
+  {
+    "id": "mediator_to_newborn",
+    "thoughts": [
+      "Readies {PRONOUN/m_c/self} pour le emotions un nouveau birth pourrait provoke"
+    ],
+    "main_status_constraint": [
+      "mediator"
+    ],
+    "random_status_constraint": [
+      "newborn"
+    ]
+  }
+]

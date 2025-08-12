@@ -1,0 +1,63 @@
+{
+  "fr": {
+    "training_kit": "Ce chat n'a pas encore commencé son entraînement.",
+    "training_app": "Ce chat n'a pas terminé son entraînement.",
+    "training_mentors": {
+      "zero": "Ce chat n'a pas eu mentorer, ou son mentorer est inconnu.",
+      "one": "{PRONOUN/m_c/subject/CAP} a été mentoré{PRONOUN/m_c/ending} par %{mentors}.",
+      "many": "{PRONOUN/m_c/subject/CAP} a été mentoré{PRONOUN/m_c/ending} par %{mentors}."
+    },
+    "training_mentor_trait_influence": "%{mentorer} a influencé {PRONOUN/m_c/object} pour être plus susceptible de %{influence}.",
+    "training_mentor_skill_influence": "%{mentorer} a aidé {PRONOUN/m_c/object} devenir meilleur{PRONOUN/m_c/ending} en %{influence}.",
+    "graduation_honor": "Quand {PRONOUN/m_c/subject} a obtenu son diplôme, {PRONOUN/m_c/subject} a été honoré(e){PRONOUN/m_c/ending} pour %{honorer}.",
+    "graduation_early": "Son entraînement s'est si bien passé qu'{PRONOUN/m_c/subject} a obtenu son diplôme en avance à %{age} lunes.",
+    "graduation_normal": "{PRONOUN/m_c/subject/CAP} a obtenu son diplôme à %{age} lunes.",
+    "graduation_late": "{PRONOUN/m_c/subject/CAP} a obtenu son diplôme en retard à %{age} lunes.",
+    "mentored": "{PRONOUN/m_c/subject/CAP} a mentoré %{apprentices}.",
+    "comment": "Chef vivre strings pour history text ou text où m_c is a inclus dans le area son being called à",
+    "leader_death_final": "a perdu sa dernière vie",
+    "leader_death_all": "a perdu toutes ses vies",
+    "leader_death_remaining": "a perdu le reste ses vies",
+    "leader_death_cardinal": {
+      "one": "a perdu sa %{cardinal} vie",
+      "many": "a perdu ses %{cardinal} vies"
+    },
+    "leader_death_retired": "a perdu sa dernière vie restante",
+    "leader_death_default": "a perdu une vie",
+    "leader_lost_lives": {
+      "one": "a perdu une vie.",
+      "many": "a perdu %{count} vies."
+    },
+    "comment_two": "Chef vivre strings pour text où m_c is ne... pas a inclus où son being called ie patrouille outcome text",
+    "n_leader_death_final": "m_c a perdu sa dernière vie",
+    "n_leader_death_all": "m_c a perdu toutes ses vies",
+    "n_leader_death_remaining": "m_c a perdu le reste ses vies",
+    "n_leader_death_cardinal": {
+      "one": "m_c a perdu sa %{cardinal} vie",
+      "many": "m_c a perdu ses %{cardinal} vies"
+    },
+    "n_leader_death_retired": "m_c a perdu sa dernière vie restante",
+    "n_leader_death_default": "m_c a perdu une vie",
+    "n_leader_lost_lives": {
+      "one": "m_c a perdu une vie.",
+      "many": "m_c a perdu %{count} vies."
+    },
+    "regular_death": "%{cats} est mort{PRONOUN/m_c/ending}.",
+    "death_cause": "%{death} quand {PRONOUN/m_c/subject} %{text}",
+    "murdered": "%{nom} a assassiné %{victims}.",
+    "murder_revealed_to_clan": "Le clan le sait.",
+    "murder_not_revealed_to_clan": "Le clan l'ignore.",
+    "murder_revealed_to_individual": "%{nom} le sait.",
+    "leader_lives_left_df": {
+      "zero": "le chef n'a plus vies et a rejoint la Forêt Sombre.",
+      "one": "le chef a une vie restante.",
+      "many": "le chef a %{count} vies restantes."
+    },
+    "leader_lives_left_sc": {
+      "zero": "le chef n'a plus vies et a rejoint le clan des Étoiles.",
+      "one": "le chef a une vie restante.",
+      "many": "le chef a %{count} vies restantes."
+    },
+    "scar_from_injury": "m_c a été balafré{PRONOUN/m_c/ending} par une blessure (%{injury_name})."
+  }
+}

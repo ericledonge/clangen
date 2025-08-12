@@ -1,0 +1,51 @@
+[
+  {
+    "id": "gen_dead_newborn",
+    "thoughts": [
+      "Mewls pitifully pour milk",
+      "Snoozes peacefully",
+      "Wobbles autour clan des Étoiles happily",
+      "Est boire milk un clan des Étoiles queen",
+      "Essaie opening {PRONOUN/m_c/poss} eyes voir le étoiles everyone Est talking propos de",
+      "Essaie practice walking pour jouer avec le autre chats",
+      "Attempts snarl mais peut seulement manage un tiny mewl",
+      "Rolls travers le starry herbe"
+    ],
+    "main_age_constraint": [
+      "newborn"
+    ]
+  },
+  {
+    "id": "gen_dead_newborn_to_alive_parent",
+    "thoughts": [
+      "Pense {PRONOUN/m_c/subject} a entendu r_c's voice",
+      "Est mewling pour r_c",
+      "Searches pour r_c's odeur",
+      "Blindly reaches en en dehors pour r_c"
+    ],
+    "relationship_constraint": [
+      "child/parent"
+    ],
+    "random_living_status": [
+      "living"
+    ],
+    "main_age_constraint": [
+      "newborn"
+    ]
+  },
+  {
+    "id": "gen_dead_newborn_to_dead_other",
+    "thoughts": [
+      "Est being watched par r_c",
+      "Est being bathed par r_c",
+      "Est tucked sous r_c's belly",
+      "Blindly swipes r_c's queue"
+    ],
+    "random_living_status": [
+      "starclan"
+    ],
+    "main_age_constraint": [
+      "newborn"
+    ]
+  }
+]

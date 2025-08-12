@@ -1,0 +1,15 @@
+{
+  "fr": {
+    "current_mate": "current mate",
+    "prev_mate": "previous mate",
+    "parent_of_inter": "parent de %{nom}",
+    "second_parent": "deuxième parent: %{nom}",
+    "blood_parent": {
+      "one": "sang parent: %{nom}",
+      "many": "sang parents: %{nom}"
+    },
+    "mate_of_inter": "mate de %{nom}",
+    "littermates": "litter mates",
+    "child_of_inter": "enfant de %{nom}"
+  }
+}

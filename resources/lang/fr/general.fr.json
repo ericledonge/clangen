@@ -1,0 +1,222 @@
+{
+  "fr": {
+    "moons_age": {
+      "one": "1 lune",
+      "many": "%{count} lunes"
+    },
+    "moons_age_in_death": {
+      "one": "1 lune (dans la mort)",
+      "many": "%{count} lunes (dans la mort)"
+    },
+    "moons_age_in_life": {
+      "one": "1 lune (en vie)",
+      "many": "%{count} lunes (en vie)"
+    },
+    "moon_date": "lune %{moon}",
+    "leader": {
+      "one": "chef",
+      "many": "chefs"
+    },
+    "deputy": {
+      "one": "lieutenant",
+      "many": "lieutenants"
+    },
+    "warrior": {
+      "one": "guerrier",
+      "many": "guerriers"
+    },
+    "medicine cat": {
+      "one": "guérisseur",
+      "many": "guérisseurs"
+    },
+    "mediator": {
+      "one": "médiateur",
+      "many": "médiateurs"
+    },
+    "apprentice": {
+      "one": "apprenti",
+      "many": "apprentis"
+    },
+    "medicine cat apprentice": {
+      "one": "apprenti guérisseur",
+      "many": "apprentis guérisseurs"
+    },
+    "mediator apprentice": {
+      "one": "apprenti médiateur",
+      "many": "apprentis médiateurs"
+    },
+    "queen": {
+      "one": "reine",
+      "many": "reines"
+    },
+    "queen/pregnant": {
+      "one": "reine/chat enceinte",
+      "many": "reines/chats enceintes"
+    },
+    "newborn": {
+      "one": "nouveau-né",
+      "many": "nouveau-nés"
+    },
+    "kitten": {
+      "one": "chaton",
+      "many": "chatons"
+    },
+    "kitten_profile": "jeune",
+    "adolescent": "adolescent",
+    "young adult": "jeune adulte",
+    "adult": "adulte",
+    "senior adult": "adulte âgé",
+    "senior": "ancien",
+    "kit": {
+      "one": "petit",
+      "many": "petits"
+    },
+    "elder": {
+      "one": "ancien",
+      "many": "anciens"
+    },
+    "loner": {
+      "one": "solitaire",
+      "many": "solitaires"
+    },
+    "rogue": {
+      "one": "vagabond",
+      "many": "vagabonds"
+    },
+    "kittypet": {
+      "one": "chat domestique",
+      "many": "chats domestiques"
+    },
+    "former Clancat": {
+      "one": "ancien chat clan",
+      "many": "anciens chats clan"
+    },
+    "clancat": {
+      "one": "chat clan",
+      "many": "chats clan"
+    },
+    "exiled": {
+      "one": "exilé de",
+      "many": "exilé de"
+    },
+    "lost": "perdu",
+    "mate": {
+      "one": "compagnon",
+      "many": "compagnons"
+    },
+    "she-cat": "chatte",
+    "tom": "matou",
+    "cat": "chat",
+    "female": "femelle",
+    "male": "mâle",
+    "trans female": "femelle trans",
+    "trans male": "mâle trans",
+    "nonbinary": "non-binaire",
+    "is": "est",
+    "are": "sont",
+    "can_work": "Ce chat peut travailler",
+    "cant_work": "Ce chat n'est pas capable travailler",
+    "cant_work_condition": "Ne peut pas travailler avec cette condition",
+    "exp_label": "exp: %{exp}",
+    "newleaf": "nouvelle-feuille",
+    "Newleaf": "Nouvelle-feuille",
+    "greenleaf": "feuille-verte",
+    "Greenleaf": "Feuille-verte",
+    "leaf-fall": "chute-des-feuilles",
+    "Leaf-fall": "Chute-des-feuilles",
+    "leaf-bare": "feuille-nue",
+    "Leaf-bare": "Feuille-nue",
+    "relation_BLOOD": "",
+    "relation_ADOPTIVE": "adoptif",
+    "relation_HALF_BLOOD": "demi-frère/sœur",
+    "relation_NOT_BLOOD": "pas lien sang",
+    "relation_RELATED": "lié par le sang",
+    "related_label": "lié: %{relation}",
+    "related_text": "lié",
+    "niece": "nièce",
+    "nephew": "neveu",
+    "siblings_child": "enfant frère/sœur",
+    "aunt": "tante",
+    "uncle": "oncle",
+    "parents_sibling": "frère/sœur du parent",
+    "grandmother": "grand-parent",
+    "grandfather": "grand-parent",
+    "grandparent": "grand-parent",
+    "granddaughter": "petit-enfant",
+    "grandson": "petit-enfant",
+    "grandchild": "petit-enfant",
+    "mother": "parent",
+    "father": "parent",
+    "parent": "parent",
+    "daughter": "enfant",
+    "son": "enfant",
+    "child": "enfant",
+    "sister": "frère/sœur",
+    "brother": "frère/sœur",
+    "sibling": "frère/sœur",
+    "sibling_littermate": "%{relation} (de la même portée)",
+    "cousin_male": "cousin",
+    "cousin_female": "cousine",
+    "cousin_nb": "cousin",
+    "clan": "clan de %{nom}",
+    "starclan": "clan des Étoiles",
+    "dark_forest": "Forêt Sombre",
+    "unknown_residence": "Résidence Inconnue",
+    "your_clan": "Votre clan",
+    "cotc": "Chats Hors du clan",
+    "empty": "vide",
+    "none": "aucun",
+    "name_search": "recherche par nom",
+    "has_a_mate": "a un compagnon",
+    "cats_mate": "compagnon de %{nom}",
+    "mate_none": "compagnon: aucun",
+    "mate_living": "(vivant)",
+    "mate_dead": "(mort)",
+    "mate_away": "(absent)",
+    "mate_label": {
+      "one": "compagnon: %{mates}",
+      "many": "compagnons: %{mates}"
+    },
+    "mate_extra": {
+      "one": "1 autre",
+      "many": "%{count} autres"
+    },
+    "mentor": {
+      "one": "mentorer",
+      "many": "mentors"
+    },
+    "mentor_label": "mentorer: %{mentorer}",
+    "apprentice_label": {
+      "zero": "",
+      "one": "apprenti: %{apprentices}",
+      "many": "apprentis: %{apprentices}"
+    },
+    "former_apprentice_label": {
+      "one": "ancien apprenti: %{apprentices}",
+      "many": "anciens apprentis: %{apprentices}"
+    },
+    "apprentice_extra": {
+      "zero": "",
+      "one": "1 autre",
+      "many": "%{count} autres"
+    },
+    "dead_label": "%{nom} (mort)",
+    "mark_favorite": "Marquer comme favori",
+    "remove_favorite": "Retirer des favoris",
+    "has_permanent_condition": "a une condition permanente",
+    "born_with": "né avec cette condition",
+    "had_perm_condition_for": {
+      "one": "a cette condition depuis %{count} lune",
+      "many": "a cette condition depuis %{count} lunes"
+    },
+    "had_injury_for": "a été blessé pendant %{moons}",
+    "pregnant_for": "a été enceinte pendant %{moons}",
+    "recovering_from_birth_for": "se remet l'accouchement depuis %{moons}",
+    "sick": "malade",
+    "injured": "blessé",
+    "grieving": "en deuil",
+    "fleas": "infesté puces",
+    "is_infected": "est infecté",
+    "is_festering": "s'infecte"
+  }
+}

@@ -1,0 +1,810 @@
+[
+  {
+    "patrol_id": "mtn_train_eagles1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "mtn_train_eagles",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Le chats tête en dehors dans le crisp clear nouvelle saison soleil et p_l leads eux/elles vers a massive messy aigle nest.",
+    "decline_text": "Quand ils obtenir là ils discover ce ce nest isn't being a utilisé ce nouvelle saison Disappointing.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "ceci/cela proche le nest, le aigles prendre remarkably petit remarque other animals. app1 peut même voir moineaus nipping dans et en dehors leur own nests, tiny choses woven dans le aigle one. It's un opportunity observe a side le oiseaus oiseaus que app1 jamais expected voir - apprendre leur corps language et watch eux/elles avec leur chicks.",
+        "exp": 15,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l dit app1 watch carefully as le parents arrive et partir le nest - c'est une one le seulement times a chat peut study comment un aigle vole sans danger. Le adults are far aussi/trop focused sur leur brood, et leur brood far aussi/trop focused sur squabbling, pour either remarque le c_n chats",
+        "exp": 15,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "As ils/elles hide, observe le aigles feed leur chicks, s_c dit app1 le histoire un aigle chick que once fell son nest et was abandoned par son parents. c_n a pris il dans, et quand il fledged au-dessus son premier hiver il a tourné dans a fierce she-cat whose claws pourrait se tenir debout haut même le mightiest predator.",
+        "exp": 15,
+        "weight": 20,
+        "stat_skill": [
+          "récit,1",
+          "tradition,1"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 cannot believe que going près un aigle camp pourrait ever possibly be sûr et flatly refuse aller",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "p_l can't obtenir app1 prendre le formation session sérieusement. {PRONOUN/app1/subject/CAP} {VERB/app1/font/fait} aussi/trop beaucoup noise, ne... pas understanding le importance et danger le opportunity.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_eagles2",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "mtn_train_eagles",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Le chats tête en dehors dans le crisp clear nouvelle saison soleil et p_l leads eux/elles vers a massive messy aigle nest.",
+    "decline_text": "quand ils/elles obtenir là le tunnels regarder muddier que p_l expected, et le formation is called éteint jusqu'à le chats peut be sûr ils/elles're sûr",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "ceci/cela proche le nest, le aigles prendre remarkably petit remarque other animals. app1 peut même voir moineaus nipping dans et en dehors leur own nests, tiny choses woven dans le aigle one. It's un opportunity observe a side le oiseaus oiseaus que app1 jamais expected voir - apprendre leur corps language et watch eux/elles avec leur chicks.",
+        "exp": 15,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l dit app1 watch carefully as le parents arrive et partir le nest - c'est une one le seulement times a chat peut study comment un aigle vole sans danger. Le adults are far aussi/trop focused sur leur brood, et leur brood far aussi/trop focused sur squabbling, pour either remarque le c_n chats",
+        "exp": 15,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c montre app1 le façon le aigle rips apart son proie feed son nestlings, explaining comment que beak lethally rips et twists, pointing en dehors comment le aigle tient son claws grip son proie It's a comprehensive - si scary - lesson, et app1 learns a lot.",
+        "exp": 15,
+        "weight": 20,
+        "stat_skill": [
+          "TEACHER,1"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 cannot believe que going près un aigle camp pourrait ever possibly be sûr et flatly refuse aller",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "p_l can't obtenir app1 prendre le formation session sérieusement. {PRONOUN/app1/subject/CAP} {VERB/app1/font/fait} aussi/trop beaucoup noise, ne... pas understanding le importance et danger le opportunity.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_eagles3",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "mtn_train_eagles",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        2,
+        2
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Le chats tête en dehors dans le crisp clear nouvelle saison soleil et p_l leads eux/elles vers a massive messy aigle nest.",
+    "decline_text": "quand ils/elles obtenir là le tunnels regarder muddier que p_l expected, et le formation is called éteint jusqu'à le chats peut be sûr ils/elles're sûr",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "ceci/cela proche le nest, le aigles prendre remarkably petit remarque other animals. app1 peut même voir moineaus nipping dans et en dehors leur own nests, tiny choses woven dans le aigle one. It's a formidable opportunity watch le oiseaus et apprendre leur corps language, et a parental side eux/elles que le apprentices jamais expected.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l dit le apprentices watch carefully as le parents arrive et partir le nest - c'est une one le seulement times a chat peut study comment un aigle vole sans danger. Le adults are far aussi/trop focused sur leur brood, et leur brood far aussi/trop focused sur squabbling, pour either remarque le c_n chats",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "As ils/elles hide, observe le aigles feed leur chicks, s_c dit le apprentices le histoire un aigle chick que once fell son nest et was abandoned par son parents. c_n a pris il dans, et quand il fledged au-dessus son premier hiver il a tourné dans a fierce she-cat whose claws pourrait se tenir debout haut même le mightiest predator.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "tradition,1",
+          "récit,1"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 cannot believe que going près un(e) aigle camp pourrait ever possiblement be sûr et flatly refuse aller app2 essaie comfort {PRONOUN/app1/object}, mais La patrouille est called éteint",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "p_l can't obtenir app1 prendre le formation session sérieusement. {PRONOUN/app1/subject/CAP} {VERB/app1/font/fait} aussi/trop beaucoup noise, ne... pas understanding le importance et danger le opportunity. {PRONOUN/app1/subject/CAP} {VERB/app1/distract/distracts} app2 as well, et finalement p_l has donner haut sur enseignement",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_eagles4",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "mtn_train_eagles",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        2,
+        2
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Le chats tête en dehors dans le crisp clear nouvelle saison soleil et p_l leads eux/elles vers a massive messy aigle nest.",
+    "decline_text": "quand ils/elles obtenir là le tunnels regarder muddier que p_l expected, et le formation is called éteint jusqu'à le chats peut be sûr ils/elles're sûr",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "ceci/cela proche le nest, le aigles prendre remarkably petit remarque other animals. app1 peut même voir moineaus nipping dans et en dehors leur own nests, tiny choses woven dans le aigle one. It's a formidable opportunity watch le oiseaus et apprendre leur corps language, et a parental side eux/elles que le apprentices jamais expected.",
+        "exp": 15,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l dit le apprentices watch carefully as le parents arrive et partir le nest - c'est une one le seulement times a chat peut study comment un aigle vole sans danger. Le adults are far aussi/trop focused sur leur brood, et leur brood far aussi/trop focused sur squabbling, pour either remarque le c_n chats",
+        "exp": 15,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c montre app1 le façon le aigle rips apart son proie feed son nestlings, explaining comment que beak lethally rips et twists, pointing en dehors comment le aigle tient son claws grip son proie It's a comprehensive - si scary - lesson, et app1 learns a lot.",
+        "exp": 15,
+        "weight": 20,
+        "stat_skill": [
+          "TEACHER,1"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 cannot believe que going près un(e) aigle camp pourrait ever possiblement be sûr et flatly refuse aller app2 essaie comfort {PRONOUN/app1/object}, mais La patrouille est called éteint",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "p_l can't obtenir app1 prendre le formation session sérieusement. {PRONOUN/app1/subject/CAP} {VERB/app1/font/fait} aussi/trop beaucoup noise, ne... pas understanding le importance et danger le opportunity. {PRONOUN/app1/subject/CAP} {VERB/app1/distract/distracts} app2 as well, et finalement p_l has donner haut sur enseignement",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_snowcrunching3",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "rom_two_apps",
+      "romance"
+    ],
+    "patrol_art": "mtn_train_snowcrunching",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        2,
+        2
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Le apprentices emerge dans a pre-dawn monde hushed et smothered dans a dusting neige app1 et app2 tear éteint dans la territoire près camp looking jouer",
+    "decline_text": "leur mentors are déjà haut pour le jour et call eux/elles retour There'll be temps jouer later.",
+    "chance_of_success": 70,
+    "success_outcomes": [
+      {
+        "text": "Le neige seems have melted et refrozen pendant le nuit et app1 darts lightly au-dessus le top le thin crust. app2 suit {PRONOUN/app1/object}, seulement immédiatement entendre a crack et sink haut à {PRONOUN/app2/poss} haunches dans le fluffy stuff. Teasingly, app1 court autour près de {PRONOUN/app2/object}, et il turns dans a game app2 romping travers le neige en essayant de catch {PRONOUN/app1/object}.",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "app1 trouve un/une snowdrift, et {PRONOUN/app1/subject} et app2 spend le tôt matin par turning il dans a très respectable neige den, complete avec a court entrance tunnel. ils/elles're debating quoi call le camp leur petit clan quand leur mentors arrive, congratulating eux/elles sur running un excellent wilderness survival session sans supervision.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Après pendant que romping autour dans le heavy neige app1 complains le froid seeping dans {PRONOUN/app1/poss} fur. s_c digs a petit hollow et invite {PRONOUN/app1/object} dans curl haut avec {PRONOUN/s_c/object}. Strictly pour warmth, course. ils/elles both reste là watch le soleil rise et cuddle. pour warmth.",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "can_have_stat": [
+          "app2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le apprentices trouver a promising patch bon neige seulement trouver il conceals un vieux dirtplace trench underneath. Ne... pas seulement fait il stink, mais maintenant ils/elles have propre il haut aussi/trop, tout pendant que en essayant de hide le fait ce ils/elles disturbed il dans le premier lieu Il partie eux/elles both irritated et grossed en dehors",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "As ils/elles jouer dans le neige app1 tombe sur {PRONOUN/app1/self} embarrassingly, et suddenly decides {PRONOUN/app1/subject} {VERB/app1/remember/remembers} que {PRONOUN/app1/subject} {VERB/app1/have/has} other choses {PRONOUN/app1/subject} devrait be doing.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_train_newleaf_hibernation_storylorelocked1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "nouvelle saison"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_warrior_crouching_perplexed",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ],
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,1",
+      "tradition,1"
+    ],
+    "intro_text": "Regarder ceci/cela. p_l gestures avec {PRONOUN/p_l/poss} tail, calling app1's attention le other side le vast vallée dans le neige quelque chose is erupting en dehors a massive burrow.",
+    "decline_text": "Meilleur ne... pas be anywhere près a ours bon hibernation, le chats decide.",
+    "success_outcomes": [
+      {
+        "text": "Have ils ever starved? A senti faim gnawing leur belly jusqu'à il flips, filled il avec eau juste obtenir a moment's relief, a senti leur limbs tremble avec weakness comme leur mind desperately yearns pour proie Comment long a fait ce prendre a jour a quarter a lune Imagine several moons dans a row sans nourriture Stay loin ourss emerging hibernation.",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_train_ghost",
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 prend one regarder le ours emerging sur le opposite slope et turns courir pour maison Il prend p_l almost half le distance camp catch haut avec {PRONOUN/app1/object} encore et {PRONOUN/p_l/subject} {VERB/p_l/congratulate/congratulates} app1 sur {PRONOUN/app1/poss} vitesse comme {PRONOUN/p_l/subject} {VERB/p_l/pant/pants}. app1 didn't avoir besoin worry, though; que sow is slowed par elle newborn cubs.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ]
+  }
+]

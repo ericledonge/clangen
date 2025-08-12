@@ -1,0 +1,17 @@
+{
+  "fr": {
+    "kit_amount": {
+      "one": "single kitten",
+      "many": "litter de %{count} chatons"
+    },
+    "pregnant_secret": "%{nom} a apporté un %{insert} dos camp mais refused talk propos leur origin.",
+    "leader_kitting_death": "est mort shortly après kitting",
+    "leader_kitting_death_severe": "est mort après un harsh kitting",
+    "kitting_death": "%{nom} est mort pendant que kitting.",
+    "kitting_death_severe": "%{nom} est mort après un harsh kitting.",
+    "half_blood_kitting_thought": {
+      "one": "est glad qui {PRONOUN/m_c/poss} chaton est sûr",
+      "many": "est glad qui {PRONOUN/m_c/poss} chatons sont sûr"
+    }
+  }
+}

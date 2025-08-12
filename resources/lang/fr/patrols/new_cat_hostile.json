@@ -1,0 +1,3404 @@
+[
+  {
+    "patrol_id": "gen_bord_newcat_hostile1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "gen_gen_newcat_hostile",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "La patrouille sent un/une solitaire sur la territoire. ils/elles confronte le/la chat, qui se rend rapidement et begs pour un abri.",
+    "decline_text": "La patrouille décide le/la solitaire ne vaut pas leur temps.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "La patrouille cède et le/la solitaire est autorisé(e) rejoindre le clan",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "status:guerrier",
+            "loner"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      },
+      {
+        "text": "La patrouille cède et le/la solitaire est autorisé(e) rejoindre le clan amenant avec {PRONOUN/n_c:0/poss} portée chatons affamés.",
+        "exp": 10,
+        "weight": 5,
+        "new_cat": [
+          [
+            "age:has_kits",
+            "loner"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:kitten",
+            "backstory:outsider_roots2"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "le/la loner seems have deuxième pensées {PRONOUN/n_c:0/subject/CAP} quickly {VERB/n_c:0/turn/turns} tail et {VERB/n_c:0/take/takes} éteint Bon riddance alors",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1,
+        "new_cat": [
+          [
+            "réunion",
+            "loner"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "Le patrouille advances threateningly towards le loner, qui retaliates avec a quick swipe p_l's muzzle. Pendant que p_l is stunned, {PRONOUN/n_c:0/subject} {VERB/n_c:0/font/fait} {PRONOUN/n_c:0/poss} getaway.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1,
+        "new_cat": [
+          [
+            "réunion",
+            "loner"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "clan"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -15
+          }
+        ]
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "Le patrouille dit le chat partir ou sentir leur claws. Le loner seems choose vie et quickly prend éteint",
+        "exp": 10,
+        "weight": 20,
+        "outsider_rep": -2,
+        "new_cat": [
+          [
+            "loner",
+            "réunion"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_newcat_hostile2",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "gen_gen_newcat_hostile",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "p_l sent un/une loner sur la territoire {PRONOUN/p_l/subject/CAP} {VERB/p_l/confront/confronts} le/la chat qui se rend rapidement et begs pour un abri.",
+    "decline_text": "p_l {VERB/p_l/decide/decides} le loner isn't worth {PRONOUN/p_l/poss} temps",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "p_l relents et le/la loner est autorisé(e) rejoindre le clan",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "status:guerrier",
+            "loner"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      },
+      {
+        "text": "p_l relents et le/la loner est autorisé(e) rejoindre le clan amenant avec {PRONOUN/n_c:0/poss} portée chatons affamés.",
+        "exp": 10,
+        "weight": 5,
+        "new_cat": [
+          [
+            "age:has_kits",
+            "loner"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:kitten",
+            "backstory:outsider_roots2"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "le/la loner seems have deuxième pensées {PRONOUN/n_c:0/subject/CAP} quickly {VERB/n_c:0/turn/turns} tail et {VERB/n_c:0/take/takes} éteint Bon riddance alors",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1,
+        "new_cat": [
+          [
+            "réunion",
+            "loner"
+          ]
+        ]
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "p_l advances threateningly towards le loner, qui retaliates avec a quick swipe à {PRONOUN/p_l/poss} muzzle. Pendant que p_l is stunned, {PRONOUN/n_c:0/subject} {VERB/n_c:0/font/fait} {PRONOUN/n_c:0/poss} getaway.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1,
+        "new_cat": [
+          [
+            "réunion",
+            "loner"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "clan"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -15
+          }
+        ]
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "p_l dit le chat partir ou sentir {PRONOUN/p_l/poss} claws. Le loner seems choose vie et quickly prend éteint",
+        "exp": 10,
+        "weight": 20,
+        "outsider_rep": -2,
+        "new_cat": [
+          [
+            "loner",
+            "réunion"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_newcatkittypet3",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "La patrouille sent un/une chat domestique sur la territoire. ils/elles confronte le/la chat, qui se rend rapidement et begs pour un abri.",
+    "decline_text": "La patrouille décide le/la chat domestique ne vaut pas leur temps.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "La patrouille cède et le/la chat domestique est autorisé(e) rejoindre le clan",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "status:guerrier",
+            "kittypet"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      },
+      {
+        "text": "La patrouille cède et le/la chat domestique est autorisé(e) rejoindre le clan amenant avec {PRONOUN/n_c:0/poss} portée chatons affamés.",
+        "exp": 10,
+        "weight": 5,
+        "new_cat": [
+          [
+            "age:has_kits",
+            "kittypet"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:kitten",
+            "backstory:outsider_roots2"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "le/la chat domestique graduellement devient plus et plus frightened à La patrouille's descriptions de clan vie {PRONOUN/n_c:0/subject/CAP} {VERB/n_c:0/decide/decides} tourner tail et courir",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1,
+        "new_cat": [
+          [
+            "réunion",
+            "kittypet"
+          ]
+        ]
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "Le patrouille advances threateningly towards le kittypet, qui retaliates avec a quick swipe p_l's muzzle. Pendant que p_l is stunned, ils faire leur getaway.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "Le patrouille dit le chat partir ou sentir leur claws. Le kittypet seems choose vie et quickly prend éteint",
+        "exp": 10,
+        "weight": 20,
+        "outsider_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_newcatkittypet4",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "p_l sent un/une kittypet sur la territoire {PRONOUN/p_l/subject/CAP} {VERB/p_l/confront/confronts} le/la chat qui se rend rapidement et begs pour un abri.",
+    "decline_text": "p_l {VERB/p_l/decide/decides} le kittypet isn't worth {PRONOUN/p_l/poss} temps",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "p_l relents et le/la kittypet est autorisé(e) rejoindre le clan",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "status:guerrier",
+            "kittypet"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      },
+      {
+        "text": "p_l relents et le/la kittypet est autorisé(e) rejoindre le clan amenant avec {PRONOUN/n_c:0/poss} portée chatons affamés.",
+        "exp": 10,
+        "weight": 5,
+        "new_cat": [
+          [
+            "age:has_kits",
+            "kittypet"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:kitten"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le kittypet gradually devient plus et plus frightened p_l's descriptions de clan vie Ils decide tourner tail et courir",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1,
+        "new_cat": [
+          [
+            "réunion",
+            "kittypet"
+          ]
+        ]
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "p_l advances threateningly towards le kittypet, qui retaliates avec a quick swipe à {PRONOUN/p_l/poss} muzzle. Pendant que p_l is stunned, {PRONOUN/n_c:0/subject} {VERB/n_c:0/font/fait} {PRONOUN/n_c:0/poss} getaway.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1,
+        "new_cat": [
+          [
+            "réunion",
+            "loner"
+          ]
+        ]
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "p_l dit le chat partir ou sentir {PRONOUN/p_l/poss} claws. Le kittypet seems choose vie et quickly prend éteint",
+        "exp": 10,
+        "weight": 20,
+        "outsider_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_newcatthunderpath2",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "gen_bord_newcatthunderpath",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "r_c trouve un/une chat blessé près du/de la Chemin du Tonnerre.",
+    "decline_text": "Ils partir le wounded chat seul.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "La patrouille s'approche du/de la chat et voit quelques signs vie La patrouille, après quelques hésitations, décide apporter le/la chat au camp pour qu'ils/elles puissent être soigné(e)s par le/la/les guérisseur/guérisseuse. le/la chat les remercie profusément et promet les rembourser en rejoignant le clan et être le/la meilleur(e) guerrier/guerrière {PRONOUN/n_c:0/subject} peut.",
+        "exp": 10,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "n_c:0"
+            ],
+            "injuries": [
+              "blunt_force_injury"
+            ],
+            "no_results": true
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "As r_c inspects le/la chat {PRONOUN/r_c/subject} {VERB/r_c/find/finds} que {PRONOUN/n_c:0/subject} {VERB/n_c:0/are/is} chasse déjà avec {PRONOUN/n_c:0/poss} ancêtres.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": 0,
+        "new_cat": [
+          [
+            "réunion",
+            "mort"
+          ]
+        ]
+      },
+      {
+        "text": "Le chats attempt carry le/la chat au camp mais le/la chat passes sur le façon ils/elles stop bury le/la chat avant continuing maison",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": 0
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "Le patrouille essaie drive le chat loin mais {PRONOUN/n_c:0/subject} {VERB/n_c:0/trip/trips} et {VERB/n_c:0/stumble/stumbles} au-dessus a loose twig. {PRONOUN/n_c:0/subject/CAP} {VERB/n_c:0/lie/lies} sur le sol et {VERB/n_c:0/don't/doesn't} obtenir retour haut Le patrouille prend a bit temps bury {PRONOUN/n_c:0/object} - juste keep le scavengers loin",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1,
+        "new_cat": [
+          [
+            "réunion",
+            "mort"
+          ]
+        ]
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "Le patrouille drives le chat le territoire It's ne... pas c_n's problème",
+        "exp": 10,
+        "weight": 20,
+        "outsider_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_newcatthunderpath6",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "gen_bord_newcatthunderpath",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "p_l trouve un/une chat blessé près du/de la Chemin du Tonnerre.",
+    "decline_text": "p_l partie le wounded chat seul.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "p_l s'approche du/de la chat et voit quelques signs vie Après quelques hésitations, {PRONOUN/p_l/subject} {VERB/p_l/decide/decides} apporter le/la chat au camp pour qu'ils/elles puissent être soigné(e)s par le guérisseur/guérisseuse. le/la chat thanks {PRONOUN/p_l/object} profusément et promises repay {PRONOUN/p_l/object} en rejoignant le clan et être le/la meilleur(e) guerrier {PRONOUN/n_c:0/subject} peut",
+        "exp": 10,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "n_c:0"
+            ],
+            "injuries": [
+              "blunt_force_injury"
+            ],
+            "no_results": true
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "As p_l inspects le/la chat {PRONOUN/p_l/subject} {VERB/r_c/find/finds} que {PRONOUN/n_c:0/subject} {VERB/n_c:0/are/is} chasse déjà avec {PRONOUN/n_c:0/poss} ancêtres.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": 0,
+        "new_cat": [
+          [
+            "réunion",
+            "mort"
+          ]
+        ]
+      },
+      {
+        "text": "p_l attempts carry le/la chat au camp mais le/la chat passes sur le façon {PRONOUN/p_l/subject/CAP} {VERB/p_l/stop/stops} bury le/la chat avant continuing maison",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": 0
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "p_l essaie drive le chat loin mais {PRONOUN/n_c:0/subject} {VERB/n_c:0/trip/trips} et {VERB/n_c:0/stumble/stumbles} au-dessus a loose twig. {PRONOUN/n_c:0/subject/CAP} {VERB/n_c:0/lie/lies} sur le sol et {VERB/n_c:0/don't/doesn't} obtenir retour haut p_l prend a bit temps bury {PRONOUN/n_c:0/object} - juste keep le scavengers loin",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1,
+        "new_cat": [
+          [
+            "réunion",
+            "mort"
+          ]
+        ]
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "p_l drives le chat le territoire It's ne... pas c_n's problème",
+        "exp": 10,
+        "weight": 20,
+        "outsider_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_hostilesparrowgift1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "dans le middle remarking le frontière p_l trouve un/une distinct odeur trail has crossed il",
+    "decline_text": "p_l prend note il mais il faudra attendre till {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} terminé(e)s avec ceci et retour au camp",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "La patrouille immédiatement s'arrête leur frontière marking et switches pistage le/la/les odeur le/la/les intruder instead. le/la/les end le/la/les trail ils/elles trouver un(e) vieux chat domestique, wheezing {PRONOUN/n_c:0/poss} Twoleg's nom Begrudgingly, p_l orders La patrouille drag {PRONOUN/n_c:0/object} au camp - ceci/cela chat a besoin medicinal attention.",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "age:senior",
+            "male",
+            "backstory:refugee6"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1,
+        "injury": [
+          {
+            "cats": [
+              "n_c:0"
+            ],
+            "injuries": [
+              "carrionplace maladie"
+            ],
+            "no_results": true
+          }
+        ]
+      },
+      {
+        "text": "La patrouille immédiatement s'arrête leur frontière marking et switches pistage le/la/les odeur le/la/les intruder instead. le/la/les end le/la/les trail ils/elles trouver un(e) vieux chat domestique, wheezing {PRONOUN/n_c:0/poss} Twoleg's nom s_c obtient entre La patrouille (furious le/la/les intrusion) et le/la/les hapless intruder - dans Tigger's nom ceci/cela chat deserves leur help.",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "tradition,1",
+          "récit,1"
+        ],
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "new_cat": [
+          [
+            "age:senior",
+            "male",
+            "backstory:refugee6"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1,
+        "injury": [
+          {
+            "cats": [
+              "n_c:0"
+            ],
+            "injuries": [
+              "carrionplace maladie"
+            ],
+            "no_results": true
+          }
+        ]
+      },
+      {
+        "text": "Swerving follow le/la/les odeur trail, La patrouille presque tombe sur un(e) reine qui crache. Chancelant surprise, non one entend exactement quoi/que elle spits en dehors propos ne jamais laisser elle-même être prise - mais elle attrape quelque chose et flees. It's seulement as La patrouille se regroupe que/qui/cela ils/elles entendre le/la/les appels détressés elle autres chatons.",
+        "exp": 20,
+        "weight": 5,
+        "new_cat": [
+          [
+            "female",
+            "loner",
+            "age:has_kits",
+            "réunion"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:newborn",
+            "backstory:abandoned2"
+          ],
+          [
+            "age:newborn",
+            "loner",
+            "réunion",
+            "parent:0"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -50
+          }
+        ],
+        "outsider_rep": -2
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c dit p_l {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} as bon as odeur-blind, et La patrouille ignores le/la/les odeur.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": 0,
+        "relationships": [
+          {
+            "cats_from": [
+              "p_l"
+            ],
+            "cats_to": [
+              "r_c"
+            ],
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "mutual": false,
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "Essayer as ils/elles pourrait, La patrouille peut't identify qui est parti ceci/cela odeur trail ou où il leads. Il doesn't smell aimer un(e) Clancat, mais que's petit reassurance as le/la/les chats tête retour report ceci/cela le/la/les repos c_n.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": 0
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "Le patrouille immédiatement s'arrête leur frontière marking et switches pistage le odeur le intruder instead. À le end le trail ils trouver un vieux kittypet, wheezing {PRONOUN/n_c:0/poss} Twoleg's nom Ils essayer drive le kittypet éteint - mais {PRONOUN/n_c:0/poss} trop faible et le guerriers trop practiced fort bataille",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -4,
+        "new_cat": [
+          [
+            "age:senior",
+            "male",
+            "backstory:refugee6",
+            "réunion",
+            "mort"
+          ]
+        ]
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "Le patrouille immédiatement s'arrête leur frontière marking et switches pistage le odeur le intruder instead. À le end le trail ils trouver un vieux kittypet, wheezing {PRONOUN/n_c:0/poss} Twoleg's nom Ils drive le struggling kittypet éteint c_n territoire protecting le clan a source sickness - non mercy pour intruders.",
+        "exp": 10,
+        "weight": 20,
+        "outsider_rep": -2,
+        "new_cat": [
+          [
+            "age:senior",
+            "male",
+            "backstory:refugee6",
+            "réunion",
+            "mort"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_hostilebinglegift1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Padding le long de le frontière p_l checks once - twice - three times... et crosses au-dessus c_n's markers, venturing beyond dans unclaimed land.",
+    "decline_text": "p_l thinks mieux de {PRONOUN/p_l/poss} risky aventure et retreats retour connu territoire",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Il y a aucune garantie que {PRONOUN/n_c:0/subject}{VERB/n_c:0/'re/'s} encore dans la zone - si/tellement p_l's oreilles se dressent capter {PRONOUN/n_c:0/poss} odeur. n_c:0 is basking sur quelques détritus de Bipède, mais quand {PRONOUN/n_c:0/subject} {VERB/n_c:0/spot/spots} p_l, {PRONOUN/n_c:0/subject} {VERB/n_c:0/jump/jumps} bas trottant vers avec queue en l'air, touchant joyeusement museau museau avec p_l.",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "age:adult",
+            "réunion",
+            "backstory:loner3"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 30
+          }
+        ],
+        "outsider_rep": 1
+      },
+      {
+        "text": "Depuis n_c:0 stumbled dans {PRONOUN/p_l/poss} vie everything's changed. {PRONOUN/p_l/subject/CAP}'d jamais trade le flutter dans {PRONOUN/p_l/poss} whiskers, le thrill dans {PRONOUN/p_l/poss} heart ces stolen moments. mais c_n voudrait jamais approve.",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "age:mate",
+            "réunion",
+            "mate:p_l",
+            "backstory:loner3"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "confiance",
+              "comfort"
+            ],
+            "amount": 30
+          },
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "romance"
+            ],
+            "amount": 50
+          }
+        ],
+        "outsider_rep": 1
+      },
+      {
+        "text": "chaque battement cœur {PRONOUN/p_l/subject}{VERB/p_l/'ve/'s} spent avec n_c:0 a été incertain, nouveau/nouvelle, excitant(e), et aussi temporaire en tant que floraison d'une fleur. {PRONOUN/n_c:0/subject/CAP} {VERB/n_c:0/aren't/isn't} rentrant la maison avec p_l, p_l's accepté cela. mais ils/elles peuvent encore se voir, pour tant que n_c:0 lingers près c_n's frontières.",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "age:mate",
+            "réunion",
+            "mate:p_l",
+            "backstory:loner3"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "confiance",
+              "comfort"
+            ],
+            "amount": 30
+          },
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "romance"
+            ],
+            "amount": 50
+          }
+        ],
+        "outsider_rep": 1
+      },
+      {
+        "text": "n_c:0 - p_l's cœur bondit et lâche avec chaque visite, chaque fois a pari sur si {PRONOUN/p_l/poss} amour caché va sera encore là pour le suivant moment volé. p_l se battra pour eux/elles, s'il vous plaît, <i>s'il vous plaît</i> n_c:0, reviens c_n. reste.",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "age:mate",
+            "mate:p_l",
+            "backstory:loner4"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "confiance",
+              "comfort"
+            ],
+            "amount": 30
+          },
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "romance"
+            ],
+            "amount": 50
+          },
+          {
+            "cats_from": [
+              "clan"
+            ],
+            "cats_to": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -20
+          }
+        ],
+        "outsider_rep": 1
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le moments les plus doux durent le moins longtemps. chaque battement cœur spent avec n_c:0 is incertain, nouveau/nouvelle, excitant(e), et aussi temporaire en tant que floraison d'une fleur. {PRONOUN/n_c:0/subject/CAP} {VERB/n_c:0/aren't/isn't} rentrant la maison avec p_l, p_l's accepté cela. mais le fait est que - p_l peut aller avec {PRONOUN/n_c:0/object}.",
+        "exp": 0,
+        "weight": 20,
+        "new_cat": [
+          [
+            "age:mate",
+            "réunion",
+            "mate:p_l",
+            "backstory:loner3"
+          ]
+        ],
+        "lost_cats": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "confiance",
+              "comfort"
+            ],
+            "amount": 30
+          },
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "romance"
+            ],
+            "amount": 50
+          }
+        ],
+        "outsider_rep": 0
+      },
+      {
+        "text": "reviens c_n, p_l urges quand {PRONOUN/p_l/subject} {VERB/p_l/find/finds} n_c:0, resuming le argument ils/elles've been having. reviens, join c_n, be p_l's mate pour real. mais n_c:0 shakes {PRONOUN/n_c:0/poss} tête c_n va jamais accept un outsider. <br>Then partir Partir et si p_l ever voit n_c:0 encore well, p_l va <i>not</i> forgive ceci/cela.",
+        "exp": 0,
+        "weight": 20,
+        "new_cat": [
+          [
+            "age:mate",
+            "réunion",
+            "mate:p_l",
+            "backstory:loner3"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "confiance",
+              "comfort",
+              "romance"
+            ],
+            "amount": 30
+          },
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ],
+        "outsider_rep": 0
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "Venir retour c_n, p_l urges quand {PRONOUN/p_l/subject} {VERB/p_l/find/finds} n_c:0, resuming le argument they've been having. It's useless. dans response p_l urging {PRONOUN/n_c:0/object}, hounding {PRONOUN/n_c:0/object}, demanding choses n_c:0 isn't prepared donner le loner simply turns {PRONOUN/n_c:0/poss} retour walking loin pour le dernier temps",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "age:mate",
+            "réunion",
+            "mate:p_l",
+            "backstory:loner3"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "romance"
+            ],
+            "amount": 30
+          },
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ],
+        "outsider_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "Venir retour c_n, p_l urges quand {PRONOUN/p_l/subject} {VERB/p_l/find/finds} n_c:0, resuming le argument they've been having. Venir retour join c_n, be p_l's mate pour real. Mais n_c:0 shakes {PRONOUN/n_c:0/poss} tête c_n va jamais accept un outsider. <br>Then partir Partir et si p_l ever voit n_c:0 encore well, p_l va <i>not</i> forgive ce",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "age:mate",
+            "réunion",
+            "mate:p_l",
+            "backstory:loner3"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "romance"
+            ],
+            "amount": 30
+          },
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ],
+        "outsider_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_newkit3",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "gen_bord_newkit",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "r_c finds un abandoned chaton whose parents are nowhere be a trouvé",
+    "decline_text": "ils/elles decide partir le chaton seul.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Le chaton is taken au camp et nursed retour health.",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "status:kitten",
+            "backstory:abandoned1"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le chaton is taken au camp mais grandit faible et meurt a peu days later.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": 0
+      },
+      {
+        "text": "La patrouille s'approche du/de la chaton seulement realize que it's déjà gone. ils/elles rapidement bury il et bouger sur.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": 0
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "Le chaton sent de Twolegs, le patrouille a non interest dans quoi va sûrement grow be un(e) faible chat",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "Le patrouille bouge le chaton loin le territoire ils have non interest dans strange chatons",
+        "exp": 10,
+        "weight": 20,
+        "outsider_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_newkit4",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "gen_bord_newkit",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "r_c finds un abandoned chaton whose parents are nowhere be a trouvé",
+    "decline_text": "p_l decides partir le chaton seul.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Le chaton is taken au camp et nursed retour health.",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "status:kitten",
+            "backstory:abandoned1"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le chaton is taken au camp mais grandit faible et meurt a peu days later.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": 0
+      },
+      {
+        "text": "p_l s'approche du/de la chaton seulement realize que it's déjà gone. {PRONOUN/p_l/subject/CAP} swiftly {VERB/p_l/bury/buries} il et {VERB/p_l/move/moves} sur.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": 0
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "Le chaton sent de Twolegs, p_l a non interest dans quoi va sûrement grow be un(e) faible chat",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "p_l bouge le chaton loin le territoire {PRONOUN/p_l/subject} {VERB/p_l/have/has} non interest dans strange chatons",
+        "exp": 10,
+        "weight": 20,
+        "outsider_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_healer_hostile1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "La patrouille sent un/une solitaire sur la territoire. r_c trouve le/la solitaire, qui offers leur guérison compétences dans exchange pour un abri.",
+    "decline_text": "La patrouille declines leur offer et sends eux éteint",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Le nouveau/nouvelle guérisseur/guérisseuse is welcomed dans le clan",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "status:medicine chat",
+            "loner"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      },
+      {
+        "text": "Le nouveau/nouvelle guérisseur/guérisseuse is accueilli(e) dans le clan avec {PRONOUN/n_c:0/poss} portée chatons",
+        "exp": 10,
+        "weight": 5,
+        "new_cat": [
+          [
+            "status:medicine chat",
+            "age:has_kits",
+            "loner"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:kitten",
+            "backstory:outsider_roots2"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Après hearing plus propos ton clan le loner decides ne... pas join, quickly turning et prendre éteint",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": 0,
+        "new_cat": [
+          [
+            "réunion",
+            "loner"
+          ]
+        ]
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "Le patrouille advances threateningly towards le loner, qui retaliates avec a quick swipe p_l's muzzle. Pendant que p_l is stunned, ils faire leur getaway.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1,
+        "new_cat": [
+          [
+            "réunion",
+            "loner"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "clan"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -15
+          }
+        ]
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "Healer ou ne... pas le patrouille dit le chat partir ou sentir leur claws. Le loner seems choose vie et quickly prend éteint",
+        "exp": 10,
+        "weight": 20,
+        "outsider_rep": -2,
+        "new_cat": [
+          [
+            "loner",
+            "réunion"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_healer_hostile2",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "p_l sent un/une loner sur la territoire Quand {PRONOUN/p_l/subject} {VERB/p_l/find/finds} le/la loner, ils/elles offer leur guérison compétences dans exchange pour un abri.",
+    "decline_text": "p_l declines leur offer et sends eux éteint",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Le nouveau/nouvelle guérisseur/guérisseuse is welcomed dans le clan",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "status:medicine chat",
+            "loner"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      },
+      {
+        "text": "Le nouveau/nouvelle guérisseur/guérisseuse is accueilli(e) dans le clan avec {PRONOUN/n_c:0/poss} portée chatons",
+        "exp": 10,
+        "weight": 5,
+        "new_cat": [
+          [
+            "status:medicine chat",
+            "age:has_kits",
+            "loner"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:kitten",
+            "backstory:outsider_roots2"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Après hearing plus propos ton clan le loner decides ne... pas join, quickly turning et prendre éteint",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": 0,
+        "new_cat": [
+          [
+            "réunion",
+            "loner"
+          ]
+        ]
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "p_l advances threateningly towards le loner, qui retaliates avec a quick swipe à {PRONOUN/p_l/poss} muzzle. Pendant que p_l is stunned, ils faire leur getaway.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1,
+        "new_cat": [
+          [
+            "réunion",
+            "loner"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "clan"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -15
+          }
+        ]
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "Healer ou ne... pas p_l dit le chat partir ou sentir {PRONOUN/p_l/poss} claws. Le loner seems choose vie et quickly prend éteint",
+        "exp": 10,
+        "weight": 20,
+        "outsider_rep": -2,
+        "new_cat": [
+          [
+            "loner",
+            "réunion"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_lonerchase2",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "gen_bord_lonerchase",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "La patrouille prudemment bouge vers le/la/les sound barking. près du/de la frontière ils/elles aperçoivent un(e) dog chasing quelque chose Oh non, it's un(e) chat!",
+    "decline_text": "La patrouille décide ne... pas interfere. sûrement le/la chat peut handle itself, le/la/les dog isn't même que grand",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "La patrouille rapidement saute dans action. ils/elles capture le/la/les dog's attention et draw il loin le/la chat. r_c reste hidden et va le/la chat pendant que le/la/les reste de La patrouille lures le/la/les dog loin ils/elles're unharmed, et ceci/cela display bravoure fait eux/elles vouloir rejoindre le clan",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "loner"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1,
+        "injury": [
+          {
+            "cats": [
+              "n_c:0"
+            ],
+            "injuries": [
+              "blunt_force_injury"
+            ],
+            "no_results": true
+          }
+        ]
+      },
+      {
+        "text": "s_c bondit dans action, pelting vers le dog avec a ychouette rising dans {PRONOUN/s_c/poss} throat. Le dog regarde alarmed par ceci/cela newcomer et abandons le chase comme s_c swipes il le/la loner, ruffled mais unharmed, is amazed par ceci/cela display. Après quelques chatting, ils/elles decide join le clan",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,1"
+        ],
+        "new_cat": [
+          [
+            "loner"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1,
+        "injury": [
+          {
+            "cats": [
+              "n_c:0"
+            ],
+            "injuries": [
+              "blunt_force_injury"
+            ],
+            "no_results": true
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "La patrouille rapidement saute dans action. ils/elles capture le/la/les dog's attention et draw il loin le/la chat. r_c stayed hidden pendant que le/la/les reste de La patrouille lured le/la/les dog loin mais quand {PRONOUN/r_c/subject} {VERB/r_c/go/goes} trouver le/la chat, {PRONOUN/r_c/subject} {VERB/r_c/see/sees} que it's encore running! Oh well, au moins ils/elles're alright.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": 0,
+        "new_cat": [
+          [
+            "réunion",
+            "loner"
+          ]
+        ]
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "Le loner escapes le dog par escalade a arbre et scowls le patrouille qui s'est tenu debout par observe. Le patrouille leers retour dans return. c_n doesn't owe loners n'importe quoi",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1,
+        "new_cat": [
+          [
+            "loner",
+            "réunion"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "clan"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -20
+          }
+        ]
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "Le patrouille observe as le loner grimpe haut a spindly arbre escape le dog, et alors promptly proceed chase le dog en dehors le territoire et viciously spit le loner ne... pas cross le frontière",
+        "exp": 10,
+        "weight": 20,
+        "outsider_rep": -2,
+        "new_cat": [
+          [
+            "loner",
+            "réunion"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_bord_noise3",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "As La patrouille est checking le/la/les lignes de frontière, ils/elles entendre un(e) odd sound coming un(e) nearby bush.",
+    "decline_text": "It's probablement rien La patrouille laisse/part le/la/les noise seul et continues sur leur façon",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "p_l va vérification le bush et trouve un/une kittypet cowering inside. Le pathetic chose regarde terrified et Après quick hiss p_l il va scrambling retour en dehors la territoire",
+        "exp": 10,
+        "weight": 20
+      },
+      {
+        "text": "p_l pads vers le bush vérification sur le noise quand a lapin bursts en dehors None le chats are quick enough catch il mais au moins le noise was rien dangereux",
+        "exp": 10,
+        "weight": 5
+      },
+      {
+        "text": "s_c prend le lead dans checking le noise, et it's a bon chose {PRONOUN/s_c/subject} a fait parce que le moment {PRONOUN/s_c/subject} step closer le bush a rogue vient springing en dehors s_c is quick bat eux/elles loin hissing et spitting, avant promptly chasing le rogue en dehors la territoire Il was hardly a combat vraiment.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,1"
+        ],
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l pads closer le bush, intent sur finding le source le noise, seulement venir face-à-face avec a mouffette! Le poor chat ends haut stinking pour days après le unfortunate incident.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "s_c doesn't même hesitate avant splitting de La patrouille vérification sur le/la/les source le/la/les noise. {PRONOUN/s_c/subject/CAP} rapidement {VERB/s_c/regret/regrets} {PRONOUN/s_c/poss} impulsivity, however, quand un(e) en colère raton laveur bursts le/la/les bush! s_c obtient assez le/la/les scare, mais thankfully le/la/les raton laveur seulement voulait obtenir loin de {PRONOUN/s_c/object} et rapidement court éteint retour dans le/la/les undergrowth.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "daring",
+          "bold",
+          "ambitious"
+        ]
+      },
+      {
+        "text": "p_l prend le lead dans checking le source le noise et vient face-à-face avec a rogue hiding dans le bush! Le rogue prend a swipe p_l mais doesn't obtenir beaucoup damage dans avant p_l retaliates et poursuit le intruder en dehors c_n territoire",
+        "exp": 0,
+        "weight": 10,
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ],
+        "injury": [
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "BRIDGE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c gained a scar après tussling avec a rogue.",
+          "reg_death": "m_c died blessures sustained dans a combat avec a rogue.",
+          "lead_death": "died blessures sustained dans a combat avec a rogue"
+        }
+      },
+      {
+        "text": "p_l commence pad vers le bush. Avant {PRONOUN/p_l/subject} peut même reach il however, a gang rogues burst en dehors hiding! A combat ensues et though le rogues are finalement driven éteint r_c is killed dans le process.",
+        "exp": 0,
+        "weight": 10,
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:2"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ],
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "BRIDGE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c gained a scar après tussling avec a rogue.",
+          "reg_death": "m_c was died blessures sustained dans a combat avec a rogue.",
+          "lead_death": "died blessures sustained dans a combat avec a rogue"
+        }
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "p_l finds a gang rogues dans le bush! p_l turns tail et court, le sound gloating le dernier chose dans p_l's ears, hearing comment petit le rogues penser c_n.",
+        "exp": 0,
+        "weight": 20,
+        "new_cat": [
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ],
+          [
+            "rogue",
+            "réunion"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0",
+              "n_c:1",
+              "n_c:2"
+            ],
+            "cats_to": [
+              "clan"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -50
+          }
+        ]
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "p_l checks le bush et finds a kittypet cowering inside. p_l scratches son ears éteint et sends il sur son façon",
+        "exp": 10,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_hunt_twolegplacekittens_hostile1",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "fst_hunt_twolegplace",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "La patrouille s'approche un(e) Twoleg nest dans le/la/les bois pendant que chasser",
+    "decline_text": "La patrouille décide chasse elsewhere.",
+    "chance_of_success": 40,
+    "relationship_constraint": [
+      "mates"
+    ],
+    "success_outcomes": [
+      {
+        "text": "p_l entend r_c doucement calling {PRONOUN/p_l/object} travers le/la/les bushes. p_l lâche le/la/les idée suivi souris odeur, hurrying à {PRONOUN/p_l/poss} mate's side. r_c, tête poking dans le/la/les nest's garden travers un(e) gap dans le/la/les fence, murmurs quelque chose propos de Twoleg chatons Twoleg chatons non, r_c corrects, le/la/les <i>Twolegs' kits</i>, le/la/les Twolegs <i>avoir kittens</i> wandering travers le/la/les nest's garden. Uneasily, La patrouille laisse/part, mais both chats minds return le/la/les jeune chats dans le/la/les days que follow.",
+        "exp": 30,
+        "weight": 20,
+        "new_cat": [
+          [
+            "kittypet",
+            "female",
+            "mort",
+            "age:has_kits"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:kitten",
+            "backstory:abandoned1,abandoned4"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      },
+      {
+        "text": "près du/de la Twoleg den, p_l suddenly entend furious grchouettes. Tiny, adorable, furious grchouettes. A kitten essaie pounce sur p_l, barely coming haut à {PRONOUN/p_l/poss} elbows. Avant petit teeth peut faire n'importe damage, p_l gently flips le tiny chat au-dessus et lieu a gentle paw sur leur retour completely pinning eux/elles as ils/elles struggle avec tout leur pourrait r_c, called au-dessus par le mighty combat asks le petit guerrier quoi sur terre ils/elles're doing. Pourquoi ils/elles're défense leur territoire course! Il pourrait ne... pas be le done chose dans c_n, mais p_l is enchanted par le tiny guerrier's bravoure, et est willing vouch pour eux/elles.",
+        "exp": 30,
+        "weight": 5,
+        "new_cat": [
+          [
+            "kittypet",
+            "female",
+            "mort",
+            "age:has_kits"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:kitten",
+            "backstory:abandoned1,abandoned4"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      },
+      {
+        "text": "Furious, high-pitched ychouettes greet La patrouille as un(e) tiny chat domestique kitten vient roaring en dehors le/la/les Twoleg nest essayer et combat eux/elles. Terrifying. s_c tips le/la/les petit fighter au-dessus et carefully scruffs le/la/les tiny guerrier/guerrière, wondering quoi/que faire avec eux/elles - s_c doesn't particulièrement vouloir mal eux/elles, même si ils/elles aren't un(e) Clancat. le/la/les kitten insists que/qui/cela ils/elles're un(e) grand chat et ils/elles're <b>fine</b>, mais après un(e) couple minutes, fait reveal leur mother est mort(e). Twolegs avoir a gardé eux/elles vivant somehow, mais c_n va faire mieux et such un(e) fierce heart shouldn't be est parti wither dans un(e) soft chat domestique vie",
+        "exp": 30,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "thoughtful"
+        ],
+        "new_cat": [
+          [
+            "kittypet",
+            "female",
+            "mort",
+            "age:has_kits"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:kitten",
+            "backstory:abandoned1,abandoned4"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Twoleg chatons scare la patrouille loin",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "Le kittypet kittens en essayant de furieusement défendre leur territoire ruin tout le chasser be avait Le patrouille retourne maison irritated mais impressed par le kittens' bravoure",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "A kittypet kitten approaches le patrouille yowling furieusement. p_l bats il aside as le guerriers continuer chasser unruffled.",
+        "exp": 30,
+        "weight": 20,
+        "outsider_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_med_rescue5",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "gen_med_rescue",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que searching pour quelques specific herbes p_l is startled par weird sounds et chuchote sur le vent",
+    "decline_text": "Unnerved et unable discern si il is a sign de StarClan ou rien {PRONOUN/p_l/subject} {VERB/p_l/go/goes} retour c_n demander pour help et guidance.",
+    "chance_of_success": 45,
+    "success_outcomes": [
+      {
+        "text": "Le sounds die loin et alors commencer haut encore dans strange, unpredictable intervals. Investigating, p_l suddenly finds {PRONOUN/p_l/self} nose nose avec a panting, bleeding queen, one desperately en essayant de keep {PRONOUN/n_c:0/poss} newborn litter silencieux p_l brings le/la queen au camp où le clan suspicious mais obedient le code, prend eux/elles dans.",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "status:guerrier",
+            "can_birth",
+            "age:has_kits"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:newborn",
+            "backstory:outsider_roots2"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      },
+      {
+        "text": "p_l voit a worn et weary queen protecting {PRONOUN/n_c:0/poss} mewling litter. Ne... pas heureux mais unwilling et unable aller against {PRONOUN/p_l/poss} beloved code, {PRONOUN/p_l/subject} {VERB/p_l/take/takes} eux/elles tout au camp refusing let r_c say a mot against il",
+        "exp": 10,
+        "weight": 5,
+        "new_cat": [
+          [
+            "age:has_kits",
+            "can_birth"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:newborn",
+            "backstory:outsider_roots2"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l voit le/la/les corps un(e) unknown queen avec leur chatons beside eux/elles, slchouettey cooling dans le/la/les matin breeze. {PRONOUN/p_l/subject/CAP} {VERB/p_l/are/is} filled avec un(e) unexpected sense grief. p_l et le/la/les reste de La patrouille prendre le/la/les temps carry et bury eux/elles outside leur frontières.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": 0
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "p_l begrudgingly suit le sound, seulement trouver le bodies un unknown queen et leur chatons beside eux Si p_l avait been quicker... Whatever le case, {PRONOUN/p_l/subject} {VERB/p_l/return/returns} maison {PRONOUN/p_l/poss} mind clouded.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "p_l hisses à StarClan pour le sign, refusing follow il son source, et quoi pourrait ont été.",
+        "exp": 10,
+        "weight": 20,
+        "outsider_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_med_rescue6",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "gen_med_rescue",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que searching pour quelques specific herbes p_l is startled par weird sounds et chuchote sur le vent",
+    "decline_text": "Unnerved et unable discern si il is a sign de StarClan ou rien {PRONOUN/p_l/subject} {VERB/p_l/go/goes} retour c_n demander pour help et guidance.",
+    "chance_of_success": 45,
+    "success_outcomes": [
+      {
+        "text": "Sûr que il is a sign de StarClan, p_l suit le faint wailing. Instead, {PRONOUN/p_l/subject} {VERB/p_l/find/finds} a queen qui a perdu {PRONOUN/n_c:0/poss} vie dans a harsh kitting, {PRONOUN/n_c:0/poss} newborn chatons accrochées a corps que va jamais bouger encore p_l hesitates, mais wraps {PRONOUN/p_l/self} autour le chatons et orders r_c retour le camp fetch help. {PRONOUN/p_l/subject/CAP} {VERB/p_l/are/is} going have argue keep eux/elles.",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "age:has_kits",
+            "mort",
+            "réunion",
+            "can_birth"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:newborn",
+            "backstory:orphaned1,orphaned2"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      },
+      {
+        "text": "p_l et {PRONOUN/p_l/poss} patrouille venir across a portée frantically mewling chatons desperately en essayant de réveiller haut leur mort parent. Unsure mais ne... pas willing pour eux/elles die ils/elles apporter le chatons retour le clan be raised as one eux/elles.",
+        "exp": 10,
+        "weight": 5,
+        "new_cat": [
+          [
+            "age:has_kits",
+            "mort",
+            "réunion",
+            "can_birth"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:newborn",
+            "backstory:orphaned1,orphaned2"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l voit le/la/les corps un(e) unknown queen avec leur chatons beside eux/elles, slchouettey cooling dans le/la/les matin breeze. {PRONOUN/p_l/subject/CAP} {VERB/p_l/are/is} filled avec un(e) unexpected sense grief. p_l et le/la/les reste de La patrouille prendre le/la/les temps carry et bury eux/elles outside leur frontières.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": 0
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "p_l begrudgingly suit le sound, seulement trouver le bodies un unknown queen et leur chatons beside eux Si p_l avait been quicker... Whatever le case, {PRONOUN/p_l/subject} {VERB/p_l/return/returns} maison {PRONOUN/p_l/poss} mind clouded.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "p_l hisses à StarClan pour le sign, refusing follow il son source, et quoi pourrait ont été.",
+        "exp": 10,
+        "weight": 20,
+        "outsider_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_med_rescue7",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "gen_med_rescue",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        -1,
+        -1
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que searching pour quelques specific herbes p_l is startled par weird sounds et chuchote sur le vent",
+    "decline_text": "Unnerved et unable discern si il is a sign de StarClan ou rien {PRONOUN/p_l/subject} {VERB/p_l/go/goes} retour c_n demander pour help et guidance.",
+    "chance_of_success": 45,
+    "success_outcomes": [
+      {
+        "text": "Le sounds die loin et alors commencer haut encore dans strange, unpredictable intervals. Investigating, p_l suddenly finds {PRONOUN/p_l/self} nose nose avec a panting, bleeding queen, one desperately en essayant de keep {PRONOUN/n_c:0/poss} newborn litter silencieux p_l brings le/la queen au camp où le clan suspicious mais obedient le code, prend eux/elles dans.",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "age:has_kits",
+            "can_birth"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:newborn",
+            "backstory:outsider_roots2"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      },
+      {
+        "text": "p_l voit a worn et weary queen protecting {PRONOUN/n_c:0/poss} mewling litter. Ne... pas heureux mais unwilling et unable aller against {PRONOUN/p_l/poss} beloved code, {PRONOUN/p_l/subject} {VERB/p_l/take/takes} eux/elles tout au camp",
+        "exp": 10,
+        "weight": 5,
+        "new_cat": [
+          [
+            "age:has_kits",
+            "can_birth"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:newborn",
+            "backstory:outsider_roots2"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l voit le corps un unknown queen avec leur chatons beside eux/elles, slchouettey cooling dans le matin breeze. {PRONOUN/p_l/subject/CAP} {VERB/p_l/are/is} filled avec un unexpected sense grief. {PRONOUN/p_l/subject/CAP} {VERB/p_l/take/takes} carry et bury eux/elles outside leur frontières.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": 0
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "p_l begrudgingly suit le sound, seulement trouver le bodies un unknown queen et leur chatons beside eux Si p_l avait been quicker... Whatever le case, {PRONOUN/p_l/subject} {VERB/p_l/return/returns} maison {PRONOUN/p_l/poss} mind clouded.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "p_l hisses à StarClan pour le sign, refusing follow il son source, et quoi pourrait ont été.",
+        "exp": 10,
+        "weight": 20,
+        "outsider_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_med_rescue8",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "gen_med_rescue",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        -1,
+        -1
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que searching pour quelques specific herbes p_l is startled par weird sounds et chuchote sur le vent",
+    "decline_text": "Unnerved et unable discern si il is a sign de StarClan ou rien {PRONOUN/p_l/subject} {VERB/p_l/go/goes} retour c_n demander pour help et guidance.",
+    "chance_of_success": 45,
+    "success_outcomes": [
+      {
+        "text": "Sûr que il is a sign de StarClan, p_l suit le faint wailing. Instead, {PRONOUN/p_l/subject} {VERB/p_l/find/finds} a queen qui a perdu {PRONOUN/n_c:0/poss} vie dans a harsh kitting, {PRONOUN/n_c:0/poss} newborn chatons accrochées a corps que va jamais bouger encore p_l hesitates, mais wraps {PRONOUN/p_l/self} autour le chatons {PRONOUN/p_l/subject/CAP} {VERB/p_l/are/is} going have argue keep eux/elles.",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "age:has_kits",
+            "mort",
+            "réunion",
+            "can_birth"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:newborn",
+            "backstory:orphaned1,orphaned2"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      },
+      {
+        "text": "p_l rencontre a portée frantically mewling chatons desperately en essayant de réveiller haut leur mort parent. Unsure mais ne... pas willing pour eux/elles die {PRONOUN/p_l/subject} {VERB/p_l/bring/brings} le chatons retour le clan be raised as one eux/elles.",
+        "exp": 10,
+        "weight": 5,
+        "new_cat": [
+          [
+            "age:has_kits",
+            "mort",
+            "réunion",
+            "can_birth"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:newborn",
+            "backstory:orphaned1,orphaned2"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l voit le corps un unknown queen avec leur chatons beside eux/elles, slchouettey cooling dans le matin breeze. {PRONOUN/p_l/subject/CAP} {VERB/p_l/are/is} filled avec un unexpected sense grief. {PRONOUN/p_l/subject/CAP} {VERB/p_l/take/takes} carry et bury eux/elles outside leur frontières.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": 0
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "p_l begrudgingly suit le sound, seulement trouver le bodies un unknown queen et leur chatons beside eux Si p_l avait been quicker... Whatever le case, {PRONOUN/p_l/subject} {VERB/p_l/return/returns} maison {PRONOUN/p_l/poss} mind clouded.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "p_l hisses à StarClan pour le sign, refusing follow il son source, et quoi pourrait ont été.",
+        "exp": 10,
+        "weight": 20,
+        "outsider_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_med_rescuesoloapp_hostile1",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "med_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que searching pour quelques specific herbes p_l is startled par weird sounds et chuchote sur le vent",
+    "decline_text": "Unnerved et unable discern si il is a sign de StarClan ou rien {PRONOUN/p_l/subject} {VERB/p_l/go/goes} retour c_n demander pour help et guidance.",
+    "chance_of_success": 45,
+    "success_outcomes": [
+      {
+        "text": "Le sounds die loin et alors commencer haut encore dans strange, unpredictable intervals. Investigating, p_l suddenly finds {PRONOUN/p_l/self} nose nose avec a panting, bleeding queen, one desperately en essayant de keep {PRONOUN/n_c:0/poss} newborn litter silencieux {PRONOUN/p_l/subject/CAP} {VERB/p_l/watch/watches} avec incertitude, mais quand le/la queen begs pour help {PRONOUN/p_l/subject} can't refuse.",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "age:has_kits",
+            "can_birth"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:newborn",
+            "backstory:outsider_roots2"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      },
+      {
+        "text": "p_l suit le strange sounds sur le vent et trouve un/une struggling queen avec {PRONOUN/n_c:0/poss} newborn chatons accrochées à {PRONOUN/n_c:0/object}. Panicking, {PRONOUN/p_l/subject} {VERB/p_l/run/runs} pour maison Il alerts c_n le problème et begrudgingly ils/elles prendre le/la queen et chatons dans.",
+        "exp": 10,
+        "weight": 5,
+        "new_cat": [
+          [
+            "age:has_kits",
+            "can_birth"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:newborn",
+            "backstory:outsider_roots2"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l voit le corps un unknown queen avec leur chatons beside eux/elles, slchouettey cooling dans le matin breeze. {PRONOUN/p_l/subject/CAP} {VERB/p_l/are/is} filled avec un unexpected sense grief. {PRONOUN/p_l/subject/CAP} {VERB/p_l/take/takes} carry et bury eux/elles outside leur frontières.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": 0
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "p_l begrudgingly suit le sound, seulement trouver le bodies un unknown queen et leur chatons beside eux Si p_l avait been quicker... Whatever le case, {PRONOUN/p_l/subject} {VERB/p_l/return/returns} maison {PRONOUN/p_l/poss} mind clouded.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "p_l hisses à StarClan pour le sign, refusing follow il son source, et quoi pourrait ont été.",
+        "exp": 10,
+        "weight": 20,
+        "outsider_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_med_rescuesoloapp_hostile2",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "med_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que searching pour quelques specific herbes p_l is startled par weird sounds et chuchote sur le vent",
+    "decline_text": "Unnerved et unable discern si il is a sign de StarClan ou rien {PRONOUN/p_l/subject} {VERB/p_l/go/goes} retour c_n demander pour help et guidance.",
+    "chance_of_success": 45,
+    "success_outcomes": [
+      {
+        "text": "p_l rencontre a portée frantically mewling chatons desperately en essayant de réveiller haut leur mort parent. Unsure mais ne... pas willing pour eux/elles die {PRONOUN/p_l/subject} {VERB/p_l/bring/brings} le chatons retour le clan be raised as one eux/elles.",
+        "exp": 10,
+        "weight": 20,
+        "new_cat": [
+          [
+            "age:has_kits",
+            "mort",
+            "réunion",
+            "can_birth"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:newborn",
+            "backstory:orphaned1,orphaned2"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      },
+      {
+        "text": "Il prend vieillit pour p_l pinpoint le sounds. Eventually {PRONOUN/p_l/subject} {VERB/p_l/uncover/uncovers} le hidden birthing nest a mort froid queen, {PRONOUN/n_c:0/poss} newborn chatons par {PRONOUN/n_c:0/poss} side. It's against tout p_l a été a dit propos outsiders, mais {PRONOUN/p_l/subject} can't partir le kittens die.",
+        "exp": 10,
+        "weight": 5,
+        "new_cat": [
+          [
+            "age:has_kits",
+            "mort",
+            "réunion",
+            "can_birth"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:newborn",
+            "backstory:orphaned1,orphaned2"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l voit le corps un unknown queen avec leur chatons beside eux/elles, slchouettey cooling dans le matin breeze. {PRONOUN/p_l/subject/CAP} {VERB/p_l/are/is} filled avec un unexpected sense grief. {PRONOUN/p_l/subject/CAP} {VERB/p_l/take/takes} carry et bury eux/elles outside leur frontières.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": 0
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "p_l begrudgingly suit le sound, seulement trouver le bodies un unknown queen et leur chatons beside eux Si p_l avait been quicker... Whatever le case, {PRONOUN/p_l/subject} {VERB/p_l/return/returns} maison {PRONOUN/p_l/poss} mind clouded.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "p_l hisses à StarClan pour le sign, refusing follow il son source, et quoi pourrait ont été.",
+        "exp": 10,
+        "weight": 20,
+        "outsider_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "mnt_hunt_newcat_leaf-barecatcryhostile1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "chasser"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "It's a froid jour dans c_n's territoire et app1 is le seulement chat stepping en dehors {PRONOUN/app1/subject/CAP}{VERB/app1/'re/'s} par {PRONOUN/app1/self} quand {PRONOUN/app1/subject} {VERB/app1/hear/hears} a chat screaming pour help.",
+    "decline_text": "Nope, ne... pas aujourd'hui Il y a non façon app1 is running après ghost chats non thank tu",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "It's probably dangereux mais curiosity leads app1 sur, où {PRONOUN/app1/subject} carefully {VERB/app1/peek/peeks} au-dessus a ridge as le source le pleure. A pampered helpless kittypet court retour et forth au-dessus le Chemin du Tonnerre, pleading fearfully pour Twolegs, encore et encore et encore Il isn't jusqu'à leur voice has gone hoarse et scratchy que app1 bondit en dehors surprise eux/elles - ceux Twolegs aren't coming retour et le/la kittypet peut either follow app1, ou freeze.",
+        "exp": 20,
+        "weight": 20,
+        "new_cat": [
+          [
+            "kittypet"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1,
+        "injury": [
+          {
+            "cats": [
+              "n_c:0"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "no_results": true
+          }
+        ]
+      },
+      {
+        "text": "StarClan, mais le/la chat {PRONOUN/app1/subject} {VERB/app1/find/finds} is weird, {PRONOUN/n_c:0/poss} fur soft et thin, {PRONOUN/n_c:0/poss} pleure desperate as {PRONOUN/n_c:0/subject} call dans confusion. app1 observe jusqu'à {PRONOUN/app1/poss} paws are froid et uncomfortable, crouched behind cover, mais le dumb outsider doesn't même essayer steal proie {PRONOUN/n_c:0/subject/CAP} juste {VERB/n_c:0/wail/wails} pour help, quieter et quieter as {PRONOUN/n_c:0/subject} {VERB/n_c:0/begin/begins} perdre {PRONOUN/n_c:0/poss} voice. enfin, app1 can't prendre il anyone - striding en dehors {PRONOUN/app1/subject} {VERB/app1/tell/tells} le/la chat follow {PRONOUN/app1/object}, le chef va savoir quoi faire avec ceci/cela.",
+        "exp": 20,
+        "weight": 5,
+        "new_cat": [
+          [
+            "kittypet"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1,
+        "injury": [
+          {
+            "cats": [
+              "n_c:0"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "no_results": true
+          }
+        ]
+      },
+      {
+        "text": "app1 suit le triste pleure trouver a kittypet, a perdu et seul et froid {PRONOUN/app1/subject/CAP} {VERB/app1/watch/watches} sous a rocher overhang, mais non en réalité le/la kittypet is <i>que stupid</i> et il vraiment seems likely ils/elles'll freeze death si app1 doesn't faire quelque chose Ugh. Fine, well app1 peut apporter eux/elles au camp et alors it's le chef's problème deal avec, ne... pas app1's.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "adventurous",
+          "playful",
+          "strange",
+          "childish",
+          "shameless"
+        ],
+        "new_cat": [
+          [
+            "kittypet"
+          ]
+        ],
+        "relationships": [
+          {
+            "cats_from": [
+              "n_c:0"
+            ],
+            "cats_to": [
+              "patrouille"
+            ],
+            "values": [
+              "aimer",
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ],
+        "outsider_rep": 1,
+        "injury": [
+          {
+            "cats": [
+              "n_c:0"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "no_results": true
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "le/la chat seems be moving tout au-dessus le lieu et enfin, app1 donne haut et va maison aussi/trop fatigué catch plus que a mouthful.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1
+      },
+      {
+        "text": "s_c convoque en dehors le/la chat seulement be a rencontré avec raucous cawing. {VERB/s_c/Are/Is} {PRONOUN/s_c/subject} being laughed à {PRONOUN/s_c/subject/CAP} {VERB/s_c/decide/decides} slink éteint leaving il be.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "troublesome",
+          "bold",
+          "daring",
+          "ambitious"
+        ],
+        "outsider_rep": -1
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "app1 charges après le sound attaque le chat seulement pour a kittypet bowl {PRONOUN/app1/object} correct au-dessus as le terrified Twoleg pet, fully grown et fat, court app1 au-dessus dans leur haste obtenir loin",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "app1 hurle ce ce is c_n's territoire et Il y a non help pour anyone else. A kittypet court de {PRONOUN/app1/object}, terrified le echoing voice.",
+        "exp": 20,
+        "weight": 20,
+        "outsider_rep": -2
+      }
+    ]
+  }
+]

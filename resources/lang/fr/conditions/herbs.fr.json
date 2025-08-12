@@ -1,0 +1,108 @@
+{
+  "fr": {
+    "herb_used": "m_c était given %{herb} as traitement pour %{condition}. %{effect}",
+    "mortality_down": "{PRONOUN/m_c/subject/CAP} sera moins likely mourir.",
+    "duration_down": "{PRONOUN/m_c/subject/CAP} va guérir sooner.",
+    "risks_down": "le risks associated avec {PRONOUN/m_c/poss} état sont lowered.",
+    "elder_leaves": {
+      "one": "fagot feuilles sureau",
+      "many": "fagot feuilles sureaus"
+    },
+    "cobwebs": {
+      "one": "toile d'araignée",
+      "many": "toiles d'araignée"
+    },
+    "daisy": {
+      "one": "pâquerette",
+      "many": "daisies"
+    },
+    "horsetail": {
+      "one": "prêle bouquet",
+      "many": "prêle bouquets"
+    },
+    "juniper": {
+      "one": "genévrier bunch",
+      "many": "genévrier bunches"
+    },
+    "lungwort": {
+      "one": "pulmonaire",
+      "many": "pulmonaire"
+    },
+    "mallow": {
+      "one": "mauve",
+      "many": "mauve"
+    },
+    "marigold": {
+      "one": "souci",
+      "many": "souci"
+    },
+    "moss": {
+      "one": "mousse bouquet",
+      "many": "mousse bouquets"
+    },
+    "oak_leaves": {
+      "one": "fagots feuilles chêne",
+      "many": "fagots feuilles chêne"
+    },
+    "ragwort": {
+      "one": "séneçon",
+      "many": "séneçon"
+    },
+    "raspberry": {
+      "one": "framboise grappe",
+      "many": "framboise grappes"
+    },
+    "tansy": {
+      "one": "tanaisie",
+      "many": "tanaisie"
+    },
+    "thyme": {
+      "one": "thym fagot",
+      "many": "thym fagots"
+    },
+    "wild_garlic": {
+      "one": "ail sauvage",
+      "many": "ail sauvage"
+    },
+    "dandelion": {
+      "one": "pissenlit",
+      "many": "dandelions"
+    },
+    "mullein": {
+      "one": "molène",
+      "many": "molène"
+    },
+    "rosemary": {
+      "one": "romarin bouquet",
+      "many": "romarin bouquets"
+    },
+    "burdock": {
+      "one": "bardane root",
+      "many": "bardane roots"
+    },
+    "blackberry": {
+      "one": "mûre grappe",
+      "many": "mûre grappes"
+    },
+    "betony": {
+      "one": "bétoine",
+      "many": "bétoine"
+    },
+    "goldenrod": {
+      "one": "verge d'or",
+      "many": "verge d'or"
+    },
+    "poppy": {
+      "one": "dose graine pavot",
+      "many": "doses graines pavot"
+    },
+    "plantain": {
+      "one": "bouquet plantain",
+      "many": "bouquet plantains"
+    },
+    "catmint": {
+      "one": "tas d'herbe chat",
+      "many": "tas d'herbe chat"
+    }
+  }
+}

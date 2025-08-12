@@ -1,0 +1,422 @@
+[
+  {
+    "id": "comfort_inc_low1",
+    "intensity": "bas",
+    "interactions": [
+      "m_c finds a bit fluff ce smells aimer r_c et adds il à {PRONOUN/m_c/poss} nid.",
+      "m_c has a friendly chat avec r_c ce feuilles eux both feeling heureux.",
+      "r_c's laugh reminds m_c someone {PRONOUN/m_c/subject} {VERB/m_c/miss/misses}.",
+      "m_c overhears r_c humming a comforting tune.",
+      "r_c a apporté m_c quelques dry bedding.",
+      "r_c lets m_c grab a piece gibier bon premier",
+      "m_c avait a bon rêve propos r_c.",
+      "m_c remembers quelque chose agréable ce r_c a fait",
+      "m_c sees a joli fleur dans r_c's nid.",
+      "m_c a entendu a histoire propos quelque chose kind r_c a fait"
+    ]
+  },
+  {
+    "id": "comfort_inc_low2",
+    "intensity": "bas",
+    "interactions": [
+      "m_c quickly apologizes après bumping into r_c. Ils have a petit laugh propos il",
+      "m_c a été spending temps avec r_c lately.",
+      "m_c shares a joke propos a neighboring clan avec r_c.",
+      "m_c reassures r_c propos quelque chose ce was bothering {PRONOUN/r_c/object}.",
+      "m_c likes s'asseoir near r_c pendant conversations.",
+      "m_c et r_c souvent regarder chaque other et smile knowingly propos quelque chose",
+      "m_c et r_c enjoy le pluie together.",
+      "r_c gives advice m_c. It's ne... pas bon advice, mais m_c appreciates le effort.",
+      "r_c gives m_c quelque chose ce {PRONOUN/m_c/subject} dropped.",
+      "m_c learns ce r_c is effrayé thunder, trop",
+      "m_c et r_c boire le même puddle.",
+      "m_c et r_c faire chaque other laugh."
+    ],
+    "reaction_random_cat": {
+      "comfort": "increase"
+    }
+  },
+  {
+    "id": "comfort_inc_low3",
+    "intensity": "bas",
+    "interactions": [
+      "m_c is asking r_c vérification {PRONOUN/m_c/object} pour ticks.",
+      "m_c tells r_c stories propos former Clanmates pendant que being checked pour ticks.",
+      "m_c appreciates r_c's diligence quand checking {PRONOUN/m_c/object} pour ticks.",
+      "r_c knows juste le correct herbe soothe m_c's aching bones.",
+      "r_c is toujours donc patient quand m_c approaches {PRONOUN/r_c/object} avec douleur",
+      "m_c is heureux voir r_c is le chat qui is helping {PRONOUN/m_c/object} aujourd'hui"
+    ],
+    "main_status_constraint": [
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "médecine apprenti",
+      "médiateur apprenti"
+    ]
+  },
+  {
+    "id": "comfort_inc_med1",
+    "interactions": [
+      "r_c helps m_c pick burrs en dehors de {PRONOUN/m_c/poss} fur.",
+      "m_c notices ce r_c apporté {PRONOUN/m_c/object} a grand piece proie.",
+      "r_c is le seulement one qui gets m_c's joke.",
+      "m_c overhears quelque chose propos r_c ce {PRONOUN/m_c/subject} peut relate à",
+      "m_c calms bas quand realizing r_c is nearby.",
+      "r_c's advice is plus helpful que m_c expected.",
+      "r_c motivates m_c faire quelque chose difficult.",
+      "r_c ne fait pas laugh quand m_c fait quelque chose embarrassing.",
+      "r_c ne fait pas judge m_c pour being anxious propos a mauvais rêve",
+      "Quand m_c gets blessé, r_c is le premier demander si {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} okay.",
+      "Un issue becomes benign quand m_c remembers r_c's advice."
+    ]
+  },
+  {
+    "id": "comfort_inc_med2",
+    "interactions": [
+      "m_c has snuggled haut against r_c.",
+      "m_c chats avec r_c propos de {PRONOUN/r_c/poss} jour",
+      "m_c basks dans le soleil avec r_c.",
+      "m_c juste a dit r_c a hilarious joke.",
+      "m_c settles near r_c manger {PRONOUN/m_c/poss} gibier bon.",
+      "m_c donne un coup de tête rassurant à r_c.",
+      "r_c gently woke haut m_c ce matin",
+      "m_c fait quelque chose courageux avec r_c's support.",
+      "m_c et r_c cuddle pendant a storm.",
+      "r_c saves le funniest jokes pour m_c.",
+      "m_c et r_c perk haut happily quand ils voir chaque other.",
+      "Le clan hears m_c et r_c laughing together across le camp",
+      "m_c et r_c partager petit secrets propos themselves."
+    ],
+    "reaction_random_cat": {
+      "comfort": "increase"
+    }
+  },
+  {
+    "id": "comfort_inc_med3",
+    "interactions": [
+      "m_c is partage le latest gossip {PRONOUN/m_c/subject} entendu au-dessus le frontière avec r_c.",
+      "m_c tells r_c {PRONOUN/m_c/subject}'ll save {PRONOUN/r_c/object} a piece gibier bon.",
+      "m_c playfully teases r_c pour missing a catch.",
+      "m_c gives r_c quelques feathers le oiseau {PRONOUN/m_c/subject} attrapé line {PRONOUN/r_c/poss} nid.",
+      "m_c runs greet r_c quand {PRONOUN/r_c/subject} {VERB/r_c/return/returns} a patrouille.",
+      "m_c asks be sur a patrouille avec r_c.",
+      "m_c et r_c vu quelque chose hilarious pendant a patrouille et ne peut pas stop giggling propos il",
+      "Le clan notices m_c et r_c partager patrouilles plus souvent",
+      "Pendant a chasse patrouille, m_c et r_c partager a piece proie ce is trop petit apporter dos camp",
+      "m_c et r_c mark le même spot le frontière en tant que sign friendship. Gross.",
+      "m_c et r_c obtenir a petit giggly éteint quelques mysterious herbes ils trouvé sur a patrouille.",
+      "m_c is delighted be working avec r_c aujourd'hui"
+    ],
+    "main_status_constraint": [
+      "apprenti",
+      "guerrier",
+      "lieutenant",
+      "chef"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "guerrier",
+      "lieutenant",
+      "chef"
+    ],
+    "reaction_random_cat": {
+      "comfort": "increase"
+    }
+  },
+  {
+    "id": "comfort_inc_med4",
+    "interactions": [
+      "r_c is listening m_c's woes.",
+      "r_c is listening m_c's troubles.",
+      "r_c toujours knows quoi say comfort m_c.",
+      "m_c is surpris ce r_c is donc quick comfort {PRONOUN/m_c/object}.",
+      "m_c is réconforté par comment intently r_c listens à {PRONOUN/m_c/object} complaints.",
+      "r_c noticed m_c was struggling, et offered help {PRONOUN/m_c/object}."
+    ],
+    "random_trait_constraint": [
+      "compatissant",
+      "aimer",
+      "thoughtful"
+    ]
+  },
+  {
+    "id": "comfort_inc_med5",
+    "interactions": [
+      "r_c a donné m_c {PRONOUN/m_c/poss} favorite piece proie.",
+      "r_c est en train d'être quite considerate avec m_c.",
+      "r_c pris temps en dehors de {PRONOUN/r_c/poss} jour help m_c avec a difficult task.",
+      "r_c saved extra nest bedding pour m_c.",
+      "r_c apporté m_c et other Clanmates chaud bedding pour a froid nuit.",
+      "r_c complimented m_c sur quelque chose nobody else a fait",
+      "r_c pris le temps help m_c work travers a technique {PRONOUN/m_c/subject} {VERB/m_c/are/is} struggling avec"
+    ],
+    "random_trait_constraint": [
+      "thoughtful"
+    ],
+    "main_status_constraint": [
+      "apprenti",
+      "guérisseur apprenti",
+      "médiateur apprenti",
+      "guerrier",
+      "guérisseur",
+      "médiateur",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "guérisseur apprenti",
+      "médiateur apprenti",
+      "guerrier",
+      "guérisseur",
+      "médiateur",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ]
+  },
+  {
+    "id": "comfort_inc_med6",
+    "interactions": [
+      "r_c curled around m_c partager warmth.",
+      "r_c lets m_c have le dernier piece gibier bon.",
+      "r_c is listening m_c's problems.",
+      "r_c complimented m_c sur quelque chose nobody else a fait",
+      "r_c gives m_c le coziest piece nid material {PRONOUN/r_c/subject} {VERB/r_c/have/has}.",
+      "m_c likes quelque chose r_c has, donc r_c tells {PRONOUN/m_c/object} keep il",
+      "r_c gives m_c un item {PRONOUN/m_c/subject} peut aimer"
+    ],
+    "random_trait_constraint": [
+      "compatissant"
+    ]
+  },
+  {
+    "id": "comfort_inc_med7",
+    "interactions": [
+      "m_c is observe le shooting étoiles avec r_c.",
+      "r_c lets m_c cry sur {PRONOUN/r_c/subject} depuis un moment",
+      "r_c stays avec m_c jusqu'à {PRONOUN/m_c/subject} automne asleep.",
+      "As m_c tells r_c a long histoire {PRONOUN/r_c/subject} {VERB/r_c/ask/asks} interesting, engaged questions."
+    ],
+    "random_trait_constraint": [
+      "calm"
+    ]
+  },
+  {
+    "id": "comfort_inc_med8",
+    "interactions": [
+      "r_c calmly explains chasse techniques m_c encore pour le fourth temps aujourd'hui",
+      "r_c helps m_c avec a tedious task et il fait le whole jour a lot easier."
+    ],
+    "random_trait_constraint": [
+      "calm"
+    ],
+    "main_status_constraint": [
+      "apprenti",
+      "guerrier",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "guerrier",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ]
+  },
+  {
+    "id": "comfortable_kit_inc_med1",
+    "interactions": [
+      "m_c wants snuggle avec r_c.",
+      "m_c lets r_c groom {PRONOUN/m_c/object} messy fur.",
+      "r_c teaches m_c comment manger politely."
+    ],
+    "main_status_constraint": [
+      "chaton"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "guérisseur apprenti",
+      "médiateur apprenti",
+      "guerrier",
+      "guérisseur",
+      "médiateur",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ]
+  },
+  {
+    "id": "comfortable_kit_inc_med2",
+    "interactions": [
+      "m_c wants snuggle avec r_c.",
+      "m_c hides somewhere avec r_c, giggling together propos quelque chose",
+      "r_c lets m_c stalk {PRONOUN/r_c/poss} tail, pretending ne... pas voir {PRONOUN/m_c/object}.",
+      "m_c mimics quelques le formation techniques r_c is doing.",
+      "m_c is hiding sous a buisson r_c, mais {PRONOUN/m_c/subject} ne peut pas stop giggling."
+    ],
+    "main_status_constraint": [
+      "chaton"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "guérisseur apprenti",
+      "médiateur apprenti",
+      "guerrier",
+      "guérisseur",
+      "médiateur",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ],
+    "reaction_random_cat": {
+      "like": "increase"
+    }
+  },
+  {
+    "id": "comfortable_kit_inc_med3",
+    "interactions": [
+      "m_c spent le whole jour playing {PRONOUN/m_c/poss} favorite games avec r_c.",
+      "m_c avait a friendly argument avec r_c propos which proie tastes le meilleur",
+      "m_c fait r_c {PRONOUN/m_c/poss} lieutenant dans a game de KittenClan.",
+      "m_c et r_c jouer a prank sur un older chat together.",
+      "Le clan looks tout au-dessus pour m_c et r_c et trouver en dehors ils have a secret hiding lieu",
+      "m_c et r_c are playing KittenClan. r_c's dying a hundred diseases, mais m_c is le meilleur guérisseur ever.",
+      "m_c et r_c spend le whole jour playing hide-n-seek.",
+      "m_c takes a nap avec r_c Après long jour playing moss-ball."
+    ],
+    "main_status_constraint": [
+      "chaton"
+    ],
+    "random_status_constraint": [
+      "chaton"
+    ],
+    "reaction_random_cat": {
+      "like": "increase",
+      "comfort": "increase"
+    },
+    "also_influences": {
+      "like": "increase"
+    }
+  },
+  {
+    "id": "comfortable_kit_odd1",
+    "interactions": [
+      "m_c chomps sur r_c's ear.",
+      "m_c won't stop copying tout r_c fait",
+      "m_c asks r_c où chatons venir de",
+      "m_c asks r_c innocent mais invasive questions.",
+      "m_c is demanding r_c's attention."
+    ],
+    "main_status_constraint": [
+      "chaton"
+    ],
+    "reaction_random_cat": {
+      "like": "decrease:",
+      "comfort": "decrease"
+    }
+  },
+  {
+    "id": "comfort_med_inc_medium1",
+    "interactions": [
+      "m_c thanks r_c pour checking quand {PRONOUN/r_c/subject} {VERB/r_c/ask/asks} si {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} feeling alright.",
+      "m_c drops into le médecine tanière demander r_c si {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} eaten yet.",
+      "m_c brings r_c a piece gibier bon Après long jour guérison work.",
+      "m_c helps r_c fix nests dans le médecine tanière.",
+      "m_c lets r_c vent à {PRONOUN/m_c/object} propos le difficulties en tant que healer.",
+      "Après rough storm gets into le médecine tanière, m_c helps r_c pick haut herbes"
+    ],
+    "main_status_constraint": [
+      "apprenti",
+      "guérisseur apprenti",
+      "médiateur apprenti",
+      "guerrier",
+      "guérisseur",
+      "médiateur",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "guérisseur",
+      "guérisseur apprenti"
+    ],
+    "reaction_random_cat": {
+      "comfort": "increase",
+      "trust": "increase"
+    }
+  },
+  {
+    "id": "comfort_inc_high1",
+    "intensity": "haut",
+    "interactions": [
+      "m_c appreciates comment r_c toujours seems demander comment {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} doing.",
+      "r_c's words comfort mean plus m_c que {PRONOUN/r_c/subject} {VERB/r_c/know/knows}.",
+      "m_c gets excellent advice r_c propos quelque chose {PRONOUN/m_c/subject} avait been worrying propos de",
+      "r_c says quelque chose très sincere et comforting m_c.",
+      "m_c peut dire r_c worries propos de {PRONOUN/m_c/poss} health et sécurité.",
+      "m_c overhears r_c saying quelque chose agréable propos de {PRONOUN/m_c/object}.",
+      "m_c a avait un(e) lot bon rêves propos r_c lately.",
+      "Whenever r_c's nom is mentioned, m_c relaxes.",
+      "m_c's Clanmates remarque ce {PRONOUN/m_c/subject} {VERB/m_c/talk/talks} a lot propos r_c.",
+      "r_c compliments m_c sur quelque chose {PRONOUN/m_c/subject} {VERB/m_c/were/was} self-conscious propos de",
+      "m_c associates {PRONOUN/m_c/poss} favorite smell avec r_c."
+    ]
+  },
+  {
+    "id": "comfort_inc_high2",
+    "intensity": "haut",
+    "interactions": [
+      "m_c is partage tongues avec r_c.",
+      "m_c offers toiletter a hard-à-reach lieu pour r_c, qui thanks {PRONOUN/m_c/object} earnestly.",
+      "m_c et r_c spend a peu minutes complimenting one another.",
+      "m_c spends le jour helping around le camp avec r_c.",
+      "m_c et r_c gossip propos drama nobody else knows.",
+      "m_c talks r_c propos a mutual ami ils have both been worrying propos de",
+      "m_c asks r_c regarder a petit cut sur {PRONOUN/m_c/poss} leg.",
+      "Après quelque chose happens, m_c et r_c trouver comfort dans one another's company."
+    ],
+    "reaction_random_cat": {
+      "comfort": "increase"
+    }
+  },
+  {
+    "id": "comfort_inc_high3",
+    "intensity": "haut",
+    "interactions": [
+      "m_c estime le plus aimer {PRONOUN/m_c/self} quand {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} around r_c.",
+      "m_c pourrait recognize r_c juste par le sound de {PRONOUN/r_c/poss} patte steps.",
+      "m_c finds paix dans r_c's company où il ne peut pas be trouvé anywhere else.",
+      "Quand m_c panics propos quelque chose {PRONOUN/m_c/subject} {VERB/m_c/think/thinks} r_c sentir mieux",
+      "m_c wakes haut r_c chaque matin donc they're haut together.",
+      "m_c et r_c partager leur proie avec one another chaque jour.",
+      "m_c et r_c have multiple inside jokes avec one another."
+    ],
+    "relationship_constraint": [
+      "relates_to"
+    ]
+  },
+  {
+    "id": "comfort_inc_high4",
+    "intensity": "haut",
+    "interactions": [
+      "m_c helps r_c work travers quelque chose difficult ce est arrivé à {PRONOUN/r_c/object}.",
+      "m_c comforts r_c Après terrible cauchemar",
+      "Quand r_c gets malade pour a peu days, m_c brings {PRONOUN/r_c/object} yummy proie et nid bedding.",
+      "r_c knows secrets propos m_c ce {PRONOUN/m_c/subject} {VERB/m_c/haven't/hasn't} raconté anyone else.",
+      "m_c toujours goes r_c premier quand {PRONOUN/m_c/subject} needs advice."
+    ],
+    "relationship_constraint": [
+      "relates_to"
+    ],
+    "reaction_random_cat": {
+      "comfort": "increase",
+      "trust": "increase"
+    }
+  }
+]

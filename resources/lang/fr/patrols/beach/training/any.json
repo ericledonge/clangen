@@ -1,0 +1,3468 @@
+[
+  {
+    "patrol_id": "bch_train_session1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "bch_train_session1",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "La patrouille veut hold un(e) formation session pour app1. ils/elles decide focus sur comment meilleur navigate le/la/les rocky tide pools.",
+    "decline_text": "ils/elles decide focus sur patrolling la territoire instead. Formation peut wait pour another jour",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "app1 écoute carefully as p_l explains où trouver le meilleur proie dans le rich waters le pools.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "app1 picks haut le instruction quickly et est soon hopping pool pool, picking en dehors le tasty morsels eux/elles.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "par le/la end de La patrouille, s_c est easily poissoning gibier en dehors le/la/les pools sans un(e) ounce hesitation dans {PRONOUN/s_c/poss} movements.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "adventurous",
+          "bold",
+          "confident",
+          "daring",
+          "ambitious"
+        ],
+        "can_have_stat": [
+          "app"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 essaie remember le differences entre le creatures within le pools mais échoue retain n'importe le information.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "s_c struggles prendre le lesson sérieusement, et finalement le formation session ends tôt avec non real progrès a fait",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "troublesome",
+          "playful"
+        ],
+        "can_have_stat": [
+          "app"
+        ]
+      },
+      {
+        "text": "app1 pokes autour dans le pools pour potential nourriture Ouch! Oops, que was a sea urchin. app1 limps le whole façon maison",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "minor_injury"
+            ],
+            "scars": [
+              "QUILLCHUNK"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu spiked par a sea urchin pendant que formation as un apprenti"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_stuck1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "bch_train_stuck",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Trailing behind La patrouille, le/la/les dune {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} crossing shifts beneath r_c's paws. {PRONOUN/r_c/subject/CAP} {VERB/r_c/look/looks} autour wildly pour sûr footing - juste as le/la/les sable caves dans beneath {PRONOUN/r_c/object} et le/la/les monde va dark.",
+    "decline_text": "Thankfully, {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} sur le edge le obstruction et {VERB/r_c/wriggle/wriggles} {PRONOUN/r_c/poss} façon clear.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "{PRONOUN/r_c/poss/CAP} Clanmates venir running à {PRONOUN/r_c/poss} ychouettes, et r_c est soon freed, shaken mais unharmed. La patrouille settles bas as everyone comforts chaque other.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l digs travers le sable helping r_c clear il loin enough pour le other chat scramble libre",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Sans letting {PRONOUN/r_c/object} panic, s_c carefully assesses le/la/les collapsed dune trapping {PRONOUN/s_c/poss} Clanmate. {PRONOUN/s_c/subject/CAP} {VERB/s_c/point/points} en dehors stable footing pour La patrouille dig {PRONOUN/r_c/object} en dehors au-dessus de, et r_c est recovered, scared mais okay.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Creeping dans as proche as possible s_c purrs à {PRONOUN/s_c/poss} Clanmate, keeping {PRONOUN/r_c/object} calm as la patrouille carefully digs bas à {PRONOUN/r_c/object}.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "La patrouille works tout jour libre r_c et obtient rien else done.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "As s_c rarely a patience pour other chats {PRONOUN/s_c/subject} {VERB/s_c/tell/tells} r_c harshly que {PRONOUN/s_c/subject} {VERB/s_c/don't/doesn't} have temps pour quelques souris-brain qui un(e) obtenu stuck, making r_c resentful as {PRONOUN/s_c/subject} {VERB/s_c/dig/digs} {PRONOUN/r_c/object} en dehors le sable",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful"
+        ]
+      },
+      {
+        "text": "Mal et wheezing, r_c entend La patrouille panicking as {PRONOUN/r_c/subject} {VERB/r_c/drift/drifts} à StarClan.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "m_c carries a scar being trapped sur patrouille",
+          "reg_death": "m_c tragically died après being trapped sur patrouille",
+          "lead_death": "died après being trapped sur patrouille"
+        }
+      },
+      {
+        "text": "La patrouille finalement manages rescue r_c, mais {PRONOUN/r_c/subject} {VERB/r_c/need/needs} be helped au camp battered et blessé(e).",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "blunt_force_injury"
+            ],
+            "scars": [
+              "CHEEK"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c carries a scar being trapped sur patrouille",
+          "reg_death": "m_c tragically died après being trapped sur patrouille",
+          "lead_death": "died après being trapped sur patrouille"
+        }
+      },
+      {
+        "text": "La patrouille peut't help r_c dans temps et as r_c commence drift éteint à StarClan, le/la/les eyes s_c glint malecampagnolntly. était ceci/cela...? r_c doesn't avoir un(e) chance finish {PRONOUN/r_c/poss} dernier a pensé",
+        "exp": 0,
+        "weight": 10,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "vengeful"
+        ],
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "m_c carries a scar being trapped sur patrouille",
+          "reg_death": "m_c tragically died après being trapped sur patrouille",
+          "lead_death": "died après being trapped sur patrouille"
+        }
+      },
+      {
+        "text": "même though r_c a fait il en dehors {PRONOUN/r_c/subject} {VERB/r_c/swear/swears} someone pushed {PRONOUN/r_c/object}, et {VERB/r_c/blame/blames} s_c. s_c nie il et dit ils/elles devrait obtenir r_c au camp obtenir {PRONOUN/r_c/poss} blessure a regardé à",
+        "exp": 0,
+        "weight": 10,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "vengeful"
+        ],
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "blunt_force_injury"
+            ],
+            "scars": [
+              "CHEEK"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c carries a scar being trapped sur patrouille",
+          "reg_death": "m_c tragically died après being trapped sur patrouille",
+          "lead_death": "died après being trapped sur patrouille"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_stuck2",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "bch_train_stuck",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "As r_c trails behind p_l, le dune {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} crossing shifts beneath r_c's paws. {PRONOUN/r_c/subject/CAP} {VERB/r_c/look/looks} autour wildly pour sûr footing - juste as le sable caves dans beneath {PRONOUN/r_c/object} et le monde va dark.",
+    "decline_text": "Thankfully, {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} sur le edge le obstruction et {VERB/r_c/wriggle/wriggles} {PRONOUN/r_c/poss} façon clear.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "p_l vient running à {PRONOUN/r_c/poss} ychouettes, et r_c is soon freed, shaken mais unharmed. Le chats settle bas as ils/elles comfort chaque other.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l digs travers le loose sable helping r_c clear il loin enough pour le other chat scramble libre",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Sans letting {PRONOUN/r_c/object} panic, s_c carefully assesses le collapsed dune trapping {PRONOUN/s_c/poss} Clanmate. {PRONOUN/s_c/subject/CAP} {VERB/s_c/find/finds} stable footing dig {PRONOUN/r_c/object} en dehors au-dessus de, et r_c is recovered, scared mais okay.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Creeping dans as proche as possible s_c purrs r_c, keeping {PRONOUN/r_c/object} calm as {PRONOUN/s_c/subject} carefully {VERB/s_c/dig/digs} bas à {PRONOUN/r_c/object}. r_c blinks haut à {PRONOUN/s_c/object}, holding sur à {PRONOUN/s_c/poss} presence dans le scary situation.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l works tout jour libre r_c et obtient rien else done.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "As s_c rarely a patience pour other chats {PRONOUN/s_c/subject} {VERB/s_c/tell/tells} r_c harshly que {PRONOUN/s_c/subject} {VERB/s_c/don't/doesn't} have temps pour quelques souris-brain qui un(e) obtenu stuck, making r_c resentful as {PRONOUN/s_c/subject} {VERB/s_c/dig/digs} {PRONOUN/r_c/object} en dehors le sable",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Mal et wheezing, r_c entend p_l panicking as {PRONOUN/r_c/subject} {VERB/r_c/drift/drifts} à StarClan.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "m_c carries a scar being trapped sur patrouille",
+          "reg_death": "m_c tragically died après being trapped sur patrouille",
+          "lead_death": "died après being trapped sur patrouille"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "p_l finalement manages rescue r_c, mais {PRONOUN/r_c/subject} {VERB/r_c/need/needs} be helped au camp battered et injured.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "blunt_force_injury"
+            ],
+            "scars": [
+              "LEFTEAR"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c carries a scar being trapped sur patrouille",
+          "reg_death": "m_c tragically died après being trapped sur patrouille",
+          "lead_death": "died après being trapped sur patrouille"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "p_l",
+              "p_l",
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille",
+              "r_c",
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_stuck3",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "bch_train_stuck",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "As r_c trails behind p_l, le dune {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} crossing shifts beneath r_c's paws. {PRONOUN/r_c/subject/CAP} {VERB/r_c/look/looks} autour wildly pour sûr footing - juste as le sable caves dans beneath {PRONOUN/r_c/object} et le monde va dark.",
+    "decline_text": "Thankfully, {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} sur le edge le obstruction et {VERB/r_c/wriggle/wriggles} {PRONOUN/r_c/poss} façon clear.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "p_l vient running à {PRONOUN/r_c/poss} ychouettes, et r_c is soon freed, shaken mais unharmed. r_c has jamais noticed comment fort p_l is avant",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l digs travers le loose soil, helping r_c clear il loin enough pour le other chat scramble libre r_c admire comment smart p_l is.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Sans letting {PRONOUN/r_c/object} panic, s_c carefully assesses le collapsed dune trapping {PRONOUN/s_c/poss} Clanmate. {PRONOUN/s_c/subject/CAP} {VERB/s_c/find/finds} stable footing dig {PRONOUN/r_c/object} en dehors au-dessus de, et r_c is recovered, scared mais okay. r_c finds {PRONOUN/r_c/self} seeing s_c dans a différent light.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,2"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Creeping dans as proche as possible s_c purrs r_c, keeping {PRONOUN/r_c/object} calm as {PRONOUN/s_c/subject} carefully {VERB/s_c/dig/digs} bas à {PRONOUN/r_c/object}. r_c blinks haut à {PRONOUN/s_c/object}, holding sur à {PRONOUN/s_c/poss} presence dans le scary situation.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "s_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l works tout jour libre r_c et obtient rien else done.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "As s_c rarely a patience pour other chats {PRONOUN/s_c/subject} {VERB/s_c/tell/tells} r_c harshly que {PRONOUN/s_c/subject} {VERB/s_c/don't/doesn't} have temps pour quelques souris-brain qui un(e) obtenu stuck, making r_c resentful as {PRONOUN/s_c/subject} {VERB/s_c/dig/digs} {PRONOUN/r_c/object} en dehors le sable",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Mal et wheezing, r_c entend p_l panicking as {PRONOUN/r_c/subject} {VERB/r_c/drift/drifts} à StarClan.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "m_c carries a scar being trapped sur patrouille",
+          "reg_death": "m_c tragically died après being trapped sur patrouille",
+          "lead_death": "died après being trapped sur patrouille"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "p_l finalement manages rescue r_c, mais {PRONOUN/r_c/subject} {VERB/r_c/need/needs} be helped au camp battered et injured.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "blunt_force_injury"
+            ],
+            "scars": [
+              "LEFTEAR"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c carries a scar being trapped sur patrouille",
+          "reg_death": "m_c tragically died après being trapped sur patrouille",
+          "lead_death": "died après being trapped sur patrouille"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_stuck4",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "bch_train_stuck",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "r_c is formation seul en dehors sur le coast quand suddenly, le dune {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} standing sur shifts beneath {PRONOUN/r_c/poss} paws. {PRONOUN/r_c/subject/CAP} {VERB/r_c/look/looks} autour wildly pour sûr footing - juste as le sable caves dans beneath {PRONOUN/r_c/object} et le monde va dark.",
+    "decline_text": "Thankfully, {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} sur le edge le obstruction et {VERB/r_c/wriggle/wriggles} {PRONOUN/r_c/poss} façon clear.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "r_c spends le entire jour carefully working {PRONOUN/r_c/poss} façon libre et obtient rien else done, mais au moins {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} unharmed.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "s_c essaie remain calm, clawing sable loin de {PRONOUN/s_c/poss} muzzle si/tellement {PRONOUN/s_c/subject} peut breathe. As le shock wears éteint {PRONOUN/s_c/subject} {VERB/s_c/realize/realizes} le sable seems thinner sur one side de {PRONOUN/s_c/poss} corps avec a surge energy, {PRONOUN/s_c/subject} {VERB/s_c/burst/bursts} travers le faible point, terrified et caked dans damp sable {PRONOUN/s_c/subject/CAP} peut have a nouveau/nouvelle cauchemar prendre retour avec {PRONOUN/s_c/object}, mais au moins {PRONOUN/s_c/subject}{VERB/s_c/'re/'s} vivant",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c essaie {PRONOUN/r_c/poss} meilleur mais unfortunately, {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} seulement able work {PRONOUN/r_c/poss} tête libre {PRONOUN/r_c/subject/CAP} {VERB/r_c/ychouette/ychouettes} jusqu'à {PRONOUN/r_c/poss} voice is hoarse et {PRONOUN/r_c/poss} throat is sore, et a patrouille passes par après sunhigh has venir et gone libre leur hapless Clanmate.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Mal et wheezing, r_c fait {PRONOUN/r_c/poss} meilleur hang sur et wait pour a patrouille mais {PRONOUN/r_c/subject} {VERB/r_c/succumb/succumbs} à {PRONOUN/r_c/poss} blessures et {VERB/r_c/drift/drifts} à StarClan seul.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "m_c carries a scar being trapped sur patrouille",
+          "reg_death": "m_c tragically died après being trapped sur patrouille",
+          "lead_death": "died après being trapped sur patrouille"
+        }
+      },
+      {
+        "text": "r_c finalement manages pull {PRONOUN/r_c/self} libre mais {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} wheezing et injured. It's tout {PRONOUN/r_c/subject} peut faire trouver quelques beach herbe un abri dans travers le nuit en dehors sur le shore, jusqu'à a patrouille finds {PRONOUN/r_c/object} le suivant matin et aide {PRONOUN/r_c/object} le guérisseur/guérisseuse den.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "blunt_force_injury"
+            ],
+            "scars": [
+              "ONE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c carries a scar being trapped sur patrouille",
+          "reg_death": "m_c tragically died après being trapped sur patrouille",
+          "lead_death": "died après being trapped sur patrouille"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_soloapp1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_train_soloapp",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c tête en dehors le long de le coast seul, mais maybe un apprenti shouldn't essayer faire a patrouille en solitaire",
+    "decline_text": "r_c turns au camp décidant que c'est une a mauvais idée",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "À au moins c'est une a bon chance apprendre la territoire r_c tête éteint map en dehors a champ sable dunes {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} toujours a trouvé confusing.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "r_c clambers au-dessus a rise dans le sol et stumbles across a tiny, sparkling waterfall!",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "Il y a rien worry propos s_c pads avec confiance travers c_n territoire assured de {PRONOUN/s_c/poss} sécurité par le force c_n frontières.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ],
+        "can_have_stat": [
+          "app"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c obtient a perdu dans la territoire et doesn't apprendre n'importe quoi",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "s_c shivers a petit imagining quoi pourrait be en dehors là Non definitely ne... pas {PRONOUN/s_c/subject/CAP} {VERB/s_c/turn/turns} autour et {VERB/s_c/slink/slinks} straight au camp",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "insecure",
+          "lonesome",
+          "nervous"
+        ],
+        "can_have_stat": [
+          "app"
+        ]
+      },
+      {
+        "text": "Le apprenti wanders le long de obliviously et slips, tumbling correct bas dans a rocky pool. Bruised et sore, r_c has report le guérisseur/guérisseuse den quand {PRONOUN/r_c/subject} {VERB/r_c/return/returns} camp",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "minor_injury"
+            ],
+            "scars": [
+              "RIGHTEAR"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu injured as un apprenti pendant que exploring seul."
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_solo2",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_train_solo",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c tête en dehors le long de le coast seul, voulant explore et have quelques temps à {PRONOUN/r_c/self}.",
+    "decline_text": "r_c turns au camp après getting quelques bon sea air, décidant que {PRONOUN/r_c/poss} duties have venir premier",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "r_c tête éteint map en dehors a champ sable dunes {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} toujours a trouvé confusing. Chasser combattre driving éteint predators - il tout requires knchouetteedge de {PRONOUN/r_c/poss} maison turf. It's toujours worth making sûr {PRONOUN/r_c/poss} mental map is haut date.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "r_c rounds a corner et stumbles across a tiny, sparkling waterfall!",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c rounds a corner et stumbles across a tiny, sparkling waterfall! Further investigation montre que il emerges un également tiny printemps et s_c purrs. ceci/cela reliable source bon eau pourrait be important pendant times drought.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ]
+      },
+      {
+        "text": "s_c pads avec confiance travers c_n territoire Il y a a particular peace dans exploring {PRONOUN/s_c/poss} beloved maison {PRONOUN/s_c/poss} ears pricked haut curiously whenever {PRONOUN/s_c/subject} {VERB/s_c/spot/spots} comment le saisons et weather have reshaped il depuis {PRONOUN/s_c/subject} dernier passed ceci/cela façon",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c obtient a perdu dans la territoire Somehow.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "s_c shivers a petit thinking le dangers solo patrouilles Non definitely ne... pas {PRONOUN/s_c/subject/CAP} {VERB/s_c/turn/turns} autour et {VERB/s_c/slink/slinks} straight au camp",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "insecure",
+          "lonesome",
+          "nervous"
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_solo3",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_train_solo",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "deputy": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c tête en dehors le long de le coast seul, voulant explore et have quelques temps à {PRONOUN/r_c/self}.",
+    "decline_text": "r_c turns au camp après getting quelques bon sea air, décidant que {PRONOUN/r_c/poss} duties have venir premier",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "r_c tête éteint map en dehors a champ sable dunes {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} toujours a trouvé confusing. Chasser combattre driving éteint predators - il tout requires knchouetteedge de {PRONOUN/r_c/poss} maison turf. It's toujours worth making sûr {PRONOUN/r_c/poss} mental map is haut date. Il estime aimer work though, et il isn't le peaceful break {PRONOUN/r_c/subject} hoped pour.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "r_c rounds a corner et stumbles across a tiny, sparkling waterfall! Purring, {PRONOUN/r_c/subject} {VERB/r_c/take/takes} le opportunity pour a moment peace, relaxing et enjoying le view.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c rounds a corner et stumbles across a tiny, sparkling waterfall! Further investigation montre son origin is un également tiny printemps et s_c purrs. ceci/cela reliable source bon eau pourrait be important pendant times drought, et son discovery aide ease one le beaucoup worries sur le lieutenant's mind.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ]
+      },
+      {
+        "text": "s_c pads avec confiance travers c_n territoire Il y a a particular peace dans exploring {PRONOUN/s_c/poss} beloved maison {PRONOUN/s_c/poss} ears pricked haut curiously whenever {PRONOUN/s_c/subject} {VERB/s_c/spot/spots} comment le saisons et weather have reshaped il depuis {PRONOUN/s_c/subject} dernier passed ceci/cela façon",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c obtient a perdu dans la territoire Somehow. {PRONOUN/r_c/poss/CAP} pelt is burning avec honte par le temps {PRONOUN/r_c/subject} enfin {VERB/r_c/return/returns}, sneaking retour à {PRONOUN/r_c/poss} den avoid n'importe embarrassing questions.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "s_c wavers dans {PRONOUN/s_c/poss} decision. {PRONOUN/s_c/subject/CAP} {VERB/s_c/have/has} si/tellement beaucoup work faire et si/tellement beaucoup other choses demanding {PRONOUN/s_c/poss} temps Non definitely ne... pas {PRONOUN/s_c/subject/CAP} {VERB/s_c/turn/turns} autour et {VERB/s_c/march/marches} straight au camp",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "insecure",
+          "lonesome",
+          "nervous"
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_solo4",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_train_solo",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "leader": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "r_c tête en dehors le long de le coast seul, voulant explore et have quelques temps à {PRONOUN/r_c/self}.",
+    "decline_text": "r_c turns au camp après getting quelques bon sea air, décidant que {PRONOUN/r_c/poss} duties have venir premier",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "r_c tête éteint map en dehors a champ sable dunes {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} toujours a trouvé confusing. Chasser combattre driving éteint predators - il tout requires knchouetteedge de {PRONOUN/r_c/poss} maison turf. It's toujours worth making sûr {PRONOUN/r_c/poss} mental map is haut date. Il estime aimer work though, et il isn't le peaceful break {PRONOUN/r_c/subject} hoped pour.",
+        "exp": 20,
+        "weight": 20
+      },
+      {
+        "text": "r_c rounds a corner et stumbles across a tiny, sparkling waterfall! Purring, {PRONOUN/r_c/subject} {VERB/r_c/take/takes} le opportunity pour a moment peace, relaxing et enjoying le view.",
+        "exp": 20,
+        "weight": 5
+      },
+      {
+        "text": "s_c rounds a corner et stumbles across a tiny, sparkling waterfall! Further investigation montre son origin is un également tiny printemps et s_c purrs. ceci/cela reliable source bon eau pourrait be important pendant times drought, et son discovery aide ease one le beaucoup worries sur le chef's mind.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ]
+      },
+      {
+        "text": "s_c pads avec confiance travers c_n territoire Il y a a particular peace dans exploring {PRONOUN/s_c/poss} beloved maison {PRONOUN/s_c/poss} ears pricked haut curiously whenever {PRONOUN/s_c/subject} {VERB/s_c/spot/spots} comment le saisons et weather have reshaped il depuis {PRONOUN/s_c/subject} dernier passed ceci/cela façon",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c obtient a perdu dans la territoire Somehow. {PRONOUN/r_c/poss/CAP} pelt is burning avec honte par le temps {PRONOUN/r_c/subject} enfin {VERB/r_c/return/returns}, sneaking retour à {PRONOUN/r_c/poss} den avoid n'importe embarrassing questions.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "s_c wavers dans {PRONOUN/s_c/poss} decision. {PRONOUN/s_c/subject/CAP} {VERB/s_c/have/has} si/tellement beaucoup work faire et si/tellement beaucoup other choses demanding {PRONOUN/s_c/poss} temps Non definitely ne... pas {PRONOUN/s_c/subject/CAP} {VERB/s_c/turn/turns} autour et {VERB/s_c/march/marches} straight au camp",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "insecure",
+          "lonesome",
+          "nervous"
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_octopus1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "bch_train_octopus",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l prend app1 en dehors voir a grand octopus a patrouille spotted dans one c_n's rockpools.",
+    "decline_text": "quand ils/elles obtenir là ils can't trouver il et le lesson échoue.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "app1 observe le massive creature le tides have washed dans avec wide eyes, tail twitching avec excitement. p_l points en dehors le hooked beak comme le octopus waves a lazy tentacle ever si/tellement temptingly juste en dessous de le surface le eau",
+        "exp": 15,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l points en dehors le hooked beak as le octopus waves a lazy tentacle ever si/tellement temptingly juste en dessous de le surface le eau app1 flinches backwards as le creature suddenly lunges Après petit poisson. Once le poisson has disappeared dans le suddenly frightening beak, le octopus va retour swaying aimer harmless kelp.",
+        "exp": 15,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c points en dehors le dangers le creature, explaining comment quelques c_n stories dire a Dark Forêt chat qui a essayé escape dans le ocean, seulement be cursed par StarClan dans becoming a monster avec legs sprouting chaque claw. comme app1 observe le octopus contort itself, plus liquid que animal, {PRONOUN/app1/subject} peut voir comment il pourrait be a sea chat",
+        "exp": 15,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 maintains que octopus are proie ne... pas opponents ou weird transformed mort chats ou n'importe quoi aimer que, juste proie p_l can't obtenir {PRONOUN/app1/object} prendre le formation session sérieusement.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_octopus2",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "bch_train_octopus",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l prend app1 en dehors voir a grand octopus a patrouille spotted dans one c_n's rockpools.",
+    "decline_text": "quand ils/elles obtenir là ils can't trouver il et le lesson échoue.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "app1 observe le massive creature le tides have washed dans avec wide eyes, tail twitching avec excitement. p_l points en dehors le hooked beak comme le octopus waves a lazy tentacle ever si/tellement temptingly juste en dessous de le surface le eau",
+        "exp": 15,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l points en dehors le hooked beak as le octopus waves a lazy tentacle ever si/tellement temptingly juste en dessous de le surface le eau app1 flinches backwards as le creature suddenly lunges Après petit poisson. Once le poisson has disappeared dans le suddenly frightening beak, le octopus va retour swaying aimer harmless kelp.",
+        "exp": 15,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c points en dehors le dangers le creature, showing app1 exactement comment le octopus a non direction que il can't bouger son limbs, as le octopus sways autour dans le rockpool waiting pour le tides libre il It's dangereux s_c teaches, et app1 wouldn't be able predict comment il peut bouger dans un(e) combat quelque chose be prudent de.",
+        "exp": 15,
+        "weight": 20,
+        "stat_skill": [
+          "TEACHER,1"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 cannot believe que le octopus peut fit dans le tiny crevice que p_l points en dehors et commence un argument propos il",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_octopus3",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "bch_train_octopus",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        2,
+        2
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l prend eux en dehors voir a grand octopus a patrouille spotted dans one c_n's rockpools.",
+    "decline_text": "quand ils/elles obtenir là ils can't trouver il et le lesson échoue.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "app1 et app2 watch le massive creature le tides have washed dans avec wide eyes, tails twitching avec excitement. p_l points en dehors le hooked beak comme le octopus waves a lazy tentacle ever si/tellement temptingly juste en dessous de le surface le eau",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l points en dehors le hooked beak as le octopus waves a lazy tentacle ever si/tellement temptingly juste en dessous de le surface le eau app1 flinches backwards et app2's pelt puffs haut as le creature suddenly lunges Après poisson. Once le poisson has disappeared dans le suddenly frightening beak, le octopus va retour swaying aimer harmless kelp.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c points en dehors le dangers le creature, explaining comment quelques c_n stories dire a Dark Forêt chat qui a essayé escape dans le ocean, seulement be cursed par StarClan dans a monster avec legs sprouting chaque claw. app1 et app2 watch le octopus contort itself, plus liquid que animal, et ils peut voir comment il pourrait be a sea chat",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 maintains que octopus are proie ne... pas opponents ou weird transformed mort chats ou n'importe quoi aimer que, juste proie p_l can't obtenir {PRONOUN/app1/object} prendre le formation session sérieusement. {PRONOUN/app1/subject/CAP} {VERB/app1/distract/distracts} app2 as well, et finalement p_l has donner haut sur enseignement",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_octopus4",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "bch_train_octopus",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        2,
+        2
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l prend eux en dehors voir a grand octopus a patrouille spotted dans one c_n's rockpools.",
+    "decline_text": "quand ils/elles obtenir là ils can't trouver il et le lesson échoue.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "app1 et app2 watch le massive creature le tides have washed dans avec wide eyes, tails twitching avec excitement. p_l points en dehors le hooked beak comme le octopus waves a lazy tentacle ever si/tellement temptingly juste en dessous de le surface le eau",
+        "exp": 15,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l points en dehors le hooked beak as le octopus waves a lazy tentacle ever si/tellement temptingly juste en dessous de le surface le eau app1 flinches backwards et app2's pelt puffs haut as le creature suddenly lunges Après poisson. Once le poisson has disappeared dans le suddenly frightening beak, le octopus va retour swaying aimer harmless kelp.",
+        "exp": 15,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c points en dehors le dangers le creature, showing app1 exactement comment le octopus a non direction que il can't bouger son limbs, as le octopus sways autour dans le rockpool waiting pour le tides libre il It's dangereux s_c teaches, et app2 wouldn't be able predict comment il peut bouger dans un(e) combat quelque chose be prudent de.",
+        "exp": 15,
+        "weight": 20,
+        "stat_skill": [
+          "TEACHER,1"
+        ],
+        "can_have_stat": [
+          "adult"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 cannot believe que le octopus peut fit dans le tiny crevice que p_l points en dehors et commence un argument propos il app2 sides avec p_l, et non one learns n'importe quoi dans le squabbling.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_stormwaves1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "rom_two_apps",
+      "romance"
+    ],
+    "patrol_art": "bch_train_stormwaves",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        2,
+        2
+      ]
+    },
+    "weight": 20,
+    "intro_text": "It's storming dans c_n's territoire aujourd'hui et app1 waits pour app2 haut sur one le cliffs.",
+    "decline_text": "Le apprentices are called au camp deal avec un elder's wet bedding.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "app2 picks {PRONOUN/app2/poss} façon haut le cliff chemin asking quoi app1 voulait montrer {PRONOUN/app2/object}. app1 brings {PRONOUN/app2/object} a point où le vent hits le land, et app2 halète, observe le gigantic waves breaking against le cliff. It's thrilling, a petit scary, et très bon",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Quand app2 arrive, app1 montre {PRONOUN/app2/object} le aperçoivent {PRONOUN/app1/subject}{VERB/app1/'ve/'s} a trouvé où le apprentices peut voir le gigantic storm waves breaking against le land. Both eux/elles gasp quand a lightning bolt strikes le sea, throwing le monde dans black et white. Le apprentices huddle against chaque other, warmed par le other's pelt.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "app2 rounds le top le cliff et voit s_c, asking pourquoi s_c voulait rencontrer là Stuttering mais determined, s_c explains que {PRONOUN/s_c/subject} wondered si, possibly, maybe, app2 voudrait aimer hang en dehors juste le two eux/elles? app2 regarde loin avec a purr et mumbles a soft oui le sol suddenly unable faire œil contact. ils/elles watch le storm together, quietly thrilled.",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ],
+        "can_have_stat": [
+          "app1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app2 rounds le top le cliff, et seeing app1, asks pourquoi app1 voulait rencontrer là app1 stutters en dehors quelques nonsense propos chasser et alors court éteint dans le pluie",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_stormwaves2",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "rom_two_apps",
+      "romance"
+    ],
+    "patrol_art": "bch_train_stormwaves",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        2,
+        2
+      ]
+    },
+    "weight": 20,
+    "intro_text": "It's storming dans c_n's territoire aujourd'hui et app1 waits pour app2 haut sur one le cliffs.",
+    "decline_text": "Le apprentices are called au camp deal avec un elder's wet bedding.",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "app2 picks {PRONOUN/app2/poss} façon haut le cliff chemin asking quoi app1 voulait montrer {PRONOUN/app2/object}. app1 brings {PRONOUN/app2/object} a point où le vent hits le land, et app2 halète, observe le gigantic waves breaking against le cliff. It's thrilling, a petit scary, et très bon",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Quand app2 arrive, app1 montre {PRONOUN/app2/object} le aperçoivent {PRONOUN/app1/subject}{VERB/app1/'ve/'s} a trouvé où le apprentices peut voir le gigantic storm waves breaking against le land. Both eux/elles gasp quand a lightning bolt strikes le sea, throwing le monde dans black et white. Le apprentices huddle against chaque other, warmed par le other's pelt.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "app2 rounds le top le cliff et voit s_c, asking pourquoi s_c voulait rencontrer là Stuttering mais determined, s_c explains que {PRONOUN/s_c/subject} wondered si, possibly, maybe, app2 voudrait aimer hang en dehors juste le two eux/elles? app2 regarde loin avec a purr et mumbles a soft oui le sol suddenly unable faire œil contact. ils/elles watch le storm together, quietly thrilled.",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ],
+        "can_have_stat": [
+          "app1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app2 refuse venir haut le cliff pendant que it's si/tellement stormy, et app1 donne haut sur {PRONOUN/app1/poss} idée disappointed {PRONOUN/app1/subject} didn't obtenir spend temps avec app2.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_shellhunt1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "rom_two_apps",
+      "romance"
+    ],
+    "patrol_art": "hunt_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        2,
+        2
+      ]
+    },
+    "weight": 20,
+    "intro_text": "app1 et app2 wander sur a sandy beach près camp",
+    "decline_text": "Le apprentices are called au camp help watch camp",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "app2 drapes {PRONOUN/app1/object} avec a bunch seaweed et proclame {PRONOUN/app1/subject} {VERB/app1/are/is} clothed aimer a Twoleg. {PRONOUN/app1/subject/CAP} {VERB/app1/chase/chases} après app2, who's ne... pas comme keen obtenir seaweed slime tout au-dessus {PRONOUN/app2/self}, et le two jeune chats jouer sur le sûr sands tout après-midi",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "app1 trouve un/une gigantic, flawless shell que washed haut sur le beach avec dernier night's tide et convoque app2 au-dessus Both apprentices startle backwards quand a hermit crab commence scurrying loin eux/elles. {PRONOUN/app1/subject/CAP} {VERB/app1/chase/chases} il shouting joyeusement, eyes wide et silly. Le hermit crab has wait jusqu'à {PRONOUN/app1/subject} enfin {VERB/app1/get/gets} bored faire son escape.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "app1 trouve un/une shell avec a brilliant internal sheen. Picking il haut {PRONOUN/app1/subject} timidement {VERB/app1/present/presents} il app2, wondering si app2 pourrait aimer il pour {PRONOUN/app2/poss} nest. Blushing le tips de {PRONOUN/app2/poss} ears, app2 accepte {PRONOUN/app1/poss} gift.",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "lonesome",
+          "loyal",
+          "charismatic"
+        ],
+        "can_have_stat": [
+          "app"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 essaie donner app2 a shell, mais {PRONOUN/app2/subject} {VERB/app2/do/does}n't vouloir il et le crestfallen app1 slinks éteint",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_sunset1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "gen_train_sunset",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l approaches r_c, asking si {PRONOUN/r_c/subject} wouldn't mind showing p_l {PRONOUN/r_c/poss} chasser techniques et perhaps doing quelques formation avec {PRONOUN/p_l/object}?",
+    "decline_text": "r_c declines gently, explaining ce {PRONOUN/r_c/subject} {VERB/r_c/have/has} trop beaucoup work faire",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Le chats aller en dehors together dans le tard le jour as le gulls fly maison roost. r_c va travers {PRONOUN/r_c/poss} tricks, showing p_l comment {PRONOUN/r_c/subject} {VERB/r_c/use/uses} le direction le soleil avoid casting a shadow sur pools as {PRONOUN/r_c/subject} {VERB/r_c/poisson/poissones}. p_l observe avec eyes que r_c remarque are a bit aussi/trop admiring pour what's juste a petit trick. {PRONOUN/r_c/subject/CAP} {VERB/r_c/smirk/smirks}, showing éteint a petit",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "It's a long mais satisfying formation session, et both chats have ample opportunity test themselves et work sur leur compétences Il ends avec eux/elles both sitting sur a petit outlook, observe le soleil aller bas et catching le dernier son rays sur leur pelts. r_c voit p_l observe {PRONOUN/r_c/object} instead le soleil et sourit.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c is a fantastic hunter, et p_l isn't shy propos telling {PRONOUN/s_c/object} si/tellement. {PRONOUN/s_c/subject/CAP} {VERB/s_c/blush/blushes} mais {VERB/s_c/work/works} travers il showing p_l comment utiliser le scraps vieux corbeaufood le gibier pile attract crabs et poisson dans le rockpools en dehors leur hidey-holes.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,3"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l marvels le opportunity have s_c's temps à {PRONOUN/p_l/self}. s_c is such a popular chat si/tellement amicalement et fun be around, et yet quand le formation session draws a proche sous le setting soleil s_c regarde surpris be a dit si/tellement.",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c aperçoit p_l looking à {PRONOUN/r_c/object} a petit bit aussi/trop admiringly et ends le formation session tôt avec a diplomatic et completely fait(e)-up excuse.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_sunset2",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "gen_train_sunset",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l approaches r_c, asking si {PRONOUN/r_c/subject} wouldn't mind showing p_l {PRONOUN/r_c/poss} chasser techniques et perhaps doing quelques formation avec {PRONOUN/p_l/object}?",
+    "decline_text": "r_c declines gently, explaining ce {PRONOUN/r_c/subject} {VERB/r_c/have/has} trop beaucoup work faire",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "Le chats aller en dehors together dans le tard le jour as le gulls fly maison roost. r_c va travers {PRONOUN/r_c/poss} tricks, showing p_l comment {PRONOUN/r_c/subject} {VERB/r_c/use/uses} le direction le soleil avoid casting a shadow sur pools as {PRONOUN/r_c/subject} {VERB/r_c/poisson/poissones}. p_l observe avec eyes que r_c remarque are a bit aussi/trop admiring pour what's juste a petit trick. {PRONOUN/r_c/subject/CAP} {VERB/r_c/smirk/smirks}, showing éteint a petit",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "It's a long mais satisfying formation session, et both chats have ample opportunity test themselves et work sur leur compétences Il ends avec eux/elles both sitting sur a petit outlook, observe le soleil aller bas et catching le dernier son rays sur leur pelts. r_c voit p_l observe {PRONOUN/r_c/object} instead le soleil et sourit.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c is a fantastic hunter, et p_l isn't shy propos telling {PRONOUN/s_c/object} si/tellement. {PRONOUN/s_c/subject/CAP} {VERB/s_c/blush/blushes} mais {VERB/s_c/work/works} travers il showing p_l comment utiliser le scraps vieux corbeaufood le gibier pile attract crabs et poisson dans le rockpools en dehors leur hidey-holes.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "HUNTER,3"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l marvels le opportunity have s_c's temps à {PRONOUN/p_l/self}. s_c is such a popular chat si/tellement amicalement et fun be around, et yet quand le formation session draws a proche sous le setting soleil s_c regarde surpris be a dit si/tellement.",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c essaie, mais both le chats are trop fatigué Après long day's work et end haut snapping chaque other. It's rien serious, mais both agree prendre quelques temps bon éteint",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_biolumin1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "train_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As p_l et r_c wander across le beach avec seulement le étoiles light leur façon ils/elles remarque sparkles light où le waves break upon le shore.",
+    "decline_text": "A petit freaked en dehors le guerriers aller fetch a médecine chat interpret ce omen pour eux",
+    "chance_of_success": 60,
+    "success_outcomes": [
+      {
+        "text": "r_c pokes curiously one le petit lights, bringing {PRONOUN/r_c/poss} visage bas il It's a tiny crab, moins que le width one de {PRONOUN/r_c/poss} claws! Il fascinates {PRONOUN/r_c/object} et p_l, et ils/elles spend hours sur le beach, lapping haut mouthfuls light crabs et crushing eux/elles entre leur teeth, laughing avec chaque other comme leur mouths commencer glowing aussi/trop.",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Stunned, le chats s'asseoir retour et watch as le waves apporter ripples light. It's a breathless, magical scene, et r_c leans against p_l, leur pelts keeping chaque other chaud as ils/elles prendre dans le magic le sea.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "As ils/elles watch, silencieux et patient, plus et plus le sea commence venir vivant avec tiny, glittering creatures dancing autour dans le eau avec non words other que le occasional silencieux gasp, p_l et s_c spend hours observe le magic le sea swirl, dip, et undulate, leur hearts plein wonder.",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "calm",
+          "prudent",
+          "insecure",
+          "lonesome",
+          "loyal",
+          "nervous",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "can_have_stat": [
+          "r_c",
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "ils/elles continuer sur leur façon ne... pas stopping voir le sights.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_arguingromance1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "train_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "As p_l pads travers le dunes près camp cherchant a bon lieu pour a sable bath avant {PRONOUN/p_l/subject} {VERB/p_l/begin/begins} {PRONOUN/p_l/poss} formation {PRONOUN/p_l/subject} {VERB/p_l/round/rounds} a corner et {VERB/p_l/find/finds} r_c doing le même chose p_l allows {PRONOUN/p_l/self} a sigh avant {PRONOUN/p_l/subject} {VERB/p_l/join/joins} {PRONOUN/r_c/object}. Pendant que Clanmates va faire mieux formation together, r_c juste rubs {PRONOUN/p_l/object} le faux façon",
+    "decline_text": "...It's fine s'entraîner somewhere else, p_l decides. {PRONOUN/p_l/subject/CAP} {VERB/p_l/don't/doesn't} vraiment vouloir interact avec r_c.",
+    "chance_of_success": 60,
+    "relationship_constraint": [
+      "dislikes"
+    ],
+    "success_outcomes": [
+      {
+        "text": "r_c montre {PRONOUN/p_l/object} a stunningly successful bouger {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} been working sur rapidly change directions dans deep dry sable et p_l can't let {PRONOUN/p_l/self} regarder mauvais dans comparison, showing éteint {PRONOUN/p_l/poss} battle-backflip avec a smug smirk.",
+        "exp": 15,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "romance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "r_c montre éteint comment far {PRONOUN/r_c/subject} peut pounce, donc p_l montre éteint comment rapide {PRONOUN/p_l/subject} peut courir donc r_c montre éteint comment sharp {PRONOUN/r_c/poss} claws are, donc p_l montre éteint comment shiny {PRONOUN/p_l/poss} pelt is, donc r_c montre éteint comment long {PRONOUN/r_c/poss} legs are, donc p_l montre éteint comment bon {PRONOUN/p_l/poss} scars are - ce va sur tout après-midi",
+        "exp": 15,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "romance"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Both guerriers are stiffly polite avec chaque other, et it's a boring et completely unproductive après-midi though maybe r_c isn't quite le thorn dans {PRONOUN/p_l/poss} paw p_l a pensé {PRONOUN/r_c/subject} {VERB/r_c/were/was}.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "romance"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_training_dolphinlore1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "train_general_intro",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        2,
+        2
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l voit a pod dolphins nage dans le distance et considers il a bon apprentissage opportunity pour le apprentices.",
+    "decline_text": "Le weather is turning rough, et p_l fait le decision enseigner le apprentices propos le dolphins another jour",
+    "chance_of_success": 75,
+    "success_outcomes": [
+      {
+        "text": "p_l dit a mournful et haunting tale tout le chats que were swept en dehors sea et drowned avant le dolphins a pris pity sur one eux/elles. Le tiny white et red chat que was saved a fait le premier traditions et bonds avec le dolphins, et both le clan et le dolphins wept leur death quand il est venu",
+        "exp": 5,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l dit le apprentices propos le red et white chat que was saved par le dolphins. ils/elles managed keep afloat long enough pour eux/elles be saved par relaxing leur entire corps et floating sur le waves.",
+        "exp": 5,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "un(e) sudden storm cuts éteint p_l's words, et la patrouille sprints au camp obtenir chaud et dry.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_nessie1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "halloween"
+    ],
+    "patrol_art": "nessie_INTRO",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 15,
+    "intro_text": "As le chats bouger le long de le shoreline, ils spot quelque chose massive moving beneath le eau",
+    "decline_text": "Le chats are feeling remarkably incurious aujourd'hui",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "It's Nessie! La patrouille trotte haut exchanging un(e) agréable souris pour un(e) agréable deep-water poisson, trading le/la/les respective delicacies que sont difficile pour le/la/les other obtain.",
+        "exp": 0,
+        "weight": 20,
+        "prey": [
+          "petit"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "La patrouille est si/tellement wrapped haut en essayant de work en dehors quoi/que le/la/les creature est que r_c topples dans le/la/les eau Il solves le/la/les mystery though, as Nessie propels r_c retour onto le/la/les shoreline avec one gentle, immense flipper.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_frogman1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "halloween"
+    ],
+    "patrol_art": "loveland_frog_INTRO",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "chance_of_success": 50,
+    "relationship_constraint": [],
+    "pl_skill_constraint": [],
+    "intro_text": "p_l waves r_c au-dessus avec {PRONOUN/p_l/poss} tail. What's <i>that</i>?!",
+    "decline_text": "r_c isn't intéressé(e), et la patrouille continues sur leur façon",
+    "success_outcomes": [
+      {
+        "text": "le/la/les massive grenouille-Twoleg creeps haut le/la/les rochers lent(e) et unnatural. La patrouille observe, breathless, jusqu'à it's en dehors sight. Well, p_l huffs. peut-être toads grow bigger que {PRONOUN/p_l/subject} a pensé Terrifying.",
+        "exp": 0,
+        "weight": 20
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Frozen, le chats watch le massive lumbering grenouille, le size a Twoleg et juste as bipedal. Il halts et, aimer le rumble thunder, issues a massive croak que creaks aimer cracking wood. Tout r_c peut faire is shiver.",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "shock",
+              "non_lethal"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_ottercreationmyth_storylocked1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "train_general_intro",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,1"
+    ],
+    "intro_text": "As La patrouille prend un(e) break bask, p_l begins un(e) histoire Once upon un(e) temps beaucoup saisons ago, là était un(e) fort sleek-furred guerrier/guerrière, pour que nage était easier que walking...",
+    "decline_text": "un(e) histoire est agréable mais La patrouille un(e) obtenir retour leur formation le/la/les repos va wait pour another temps",
+    "success_outcomes": [
+      {
+        "text": "ils/elles slipped dans le ocean feed leur clan encore et encore et chaque fois ils/elles avait partir le eau leur heart broke a petit plus Eventually, ils/elles didn't partir tout leur fur grew fluffy et buoyant, et maintenant le sea loutre flotte, heureux et fulfilled avec le oceanic monde",
+        "exp": 40,
+        "weight": 20,
+        "art": "gen_hunt_fish",
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "As r_c settles bas eagerly pour le tale, {PRONOUN/r_c/subject} {VERB/r_c/feel/estime} a spike douleur dans {PRONOUN/r_c/poss} paw pad et {VERB/r_c/yelp/yelps}. {PRONOUN/r_c/subject/CAP} {VERB/r_c/have/has} report le guérisseur/guérisseuse den, mais p_l reassures {PRONOUN/r_c/object} que {PRONOUN/p_l/subject}'ll wait dire ceci/cela tale jusqu'à r_c peut entendre il",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "petit cut"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c a obtenu a petit cut pendant que en dehors formation which a est parti un(e) scar.",
+          "reg_death": "m_c died complications a petit cut.",
+          "lead_death": "de complications a petit cut"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_foxdawn_lorelocked1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_story",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        2,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "tradition,1"
+    ],
+    "intro_text": "p_l remarque app1 automne awkwardly encore et convoque a halt le lesson, saying ils/elles tout avoir besoin catch leur breath. Instead, p_l va dire le apprentices propos le Fox Guerrier - have ils/elles a entendu ceci/cela piece de clan history?",
+    "decline_text": "app1, surly et embarrassed, stalks éteint loin le formation grounds avant p_l peut offer le comfort de {PRONOUN/p_l/poss} histoire",
+    "success_outcomes": [
+      {
+        "text": "Le Fox Guerrier was ne... pas le biggest, ou fastest, ou strongest son clan A renard a pris son œil a dog weakened son leg, et frostbite almost a pris son vie yet il a pris eux/elles tout sans a flinch, jamais backing bas Son seulement wish was shield son clan quelques say il encore sneaks bas de StarClan défendre c_n sur occasion - a true guerrier jamais forgotten.",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_hunt_vision",
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance",
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 can't s'asseoir encore et listen p_l's histoire ne... pas quand {PRONOUN/app1/poss} ego's smarting de {PRONOUN/app1/poss} failures. p_l doesn't push il instead letting app1 aller et courir éteint {PRONOUN/app1/poss} energy - there'll be temps enough pour listening another jour et app1's persistence is as Fox guerrier-like as anyone pourrait wish.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": true,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_mauifishing_storylocked1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "bch_train_session1",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        2,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,1"
+    ],
+    "intro_text": "Après poissoning lesson, le apprentices regarder soggy et sorry pour themselves. p_l waves {PRONOUN/p_l/poss} tail suggest ils/elles stop pour a moment et prendre a break. Après tout même Maowi avait work difficile poisson!",
+    "decline_text": "Prendre un(e) break turns dans ending la patrouille tôt",
+    "success_outcomes": [
+      {
+        "text": "Le formidable legend Maowi was once a jeune apprenti p_l commence le histoire qui est allé en dehors poissoning avec son older, déjà grown siblings. ils/elles avait non faith dans lui mais éloquence a formidable karakia donner StarClan's blessing son claws, il won a stingray le ocean que stretched horizon horizon et est devenu c_n's territoire",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_bord_story",
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance",
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l essaie commencer a histoire entertain le apprentices, mais ils/elles're fatigué et sullen, et don't appreciate being a dit le magical poissoning talents a Stars-blessed chat quand ils/elles're finding il si/tellement difficile apprendre themselves.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1",
+              "app2"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_mauislowingthesun_storylocked1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_story",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,1"
+    ],
+    "intro_text": "Le soleil splashes orange, yellow, et gold across le sea où il rencontre le horizon. Le seagulls call dans le distance, rising sur le dernier thermals le jour as p_l begins le myth de Comment Maowi Slowed Le Soleil",
+    "decline_text": "un(e) histoire est agréable mais La patrouille un(e) obtenir au camp le/la/les repos va wait pour another temps",
+    "success_outcomes": [
+      {
+        "text": "Once, le soleil raced across le ciel chaque jour seulement lasting a single catnap. Le formidable Maowi, alongside son siblings, said a karakia à StarClan demander pour leur help dans combattre le soleil ils/elles pinned le formidable flaming soleil dans a burrow, clawing il jusqu'à il a donné dans et promised lent et c'est une pourquoi le soleil donne haut son race dans leaf-bare et slows le jour bringing saison verte",
+        "exp": 40,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance",
+              "aimer"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l obtient distracted par le glory le sunset et perd le words {PRONOUN/p_l/subject} {VERB/p_l/were/was} forming. Ah well.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "bch_train_themoonandthetides_storylorelocked1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_story",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 30,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "tradition,1",
+      "récit,1"
+    ],
+    "intro_text": "Le heartbeat le tides, dans et en dehors aimer breathing, pourrait premier sembler connected le esprit le land, p_l dit. mais que's faux",
+    "decline_text": "Non one seems intéressé(e) dans p_l's histoire",
+    "success_outcomes": [
+      {
+        "text": "Though ils/elles wash au-dessus le land, le tides are connected le lune p_l meows. À nuit ceci/cela devient obvious - le nouveau/nouvelle lune et le plein lune both produce printemps tides unusual force et chaque si/tellement souvent, si le lune is displeased, a printemps tide gains twice le height et force producing a king tide.",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_hunt_vision",
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance",
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Apprentissage propos le tides is boring - shoving chaque other dans le eau maintenant <i>que's</i> formation p_l is ne... pas pleased.",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_train_soggykitty_mad_warrior",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  }
+]

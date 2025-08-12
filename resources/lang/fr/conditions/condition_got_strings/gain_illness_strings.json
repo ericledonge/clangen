@@ -1,0 +1,49 @@
+{
+  "running nose": [
+    "m_c s'est réveillé avec un running nez.",
+    "m_c a été sniffling constamment.",
+    "m_c un un running nez."
+  ],
+  "stomachache": [
+    "m_c un un mal ventre.",
+    "m_c's ventre a été upset toute la journée."
+  ],
+  "fleas:": [
+    "m_c semble a attrapé quelques puces.",
+    "m_c a été scratching et itching toute la journée, il seems {PRONOUN/m_c/subject} {VERB/m_c/have/has} puces."
+  ],
+  "heat exhaustion": [
+    "m_c a passé trop temps en en dehors dans le soleil {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} a attrapé épuisement dû la chaleur."
+  ],
+  "heat stroke": [
+    "m_c a passé trop temps en en dehors dans le soleil {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} a attrapé coup chaleur."
+  ],
+  "kittencough": [
+    "m_c a attrapé toux du chaton.",
+    "m_c est malade toux du chaton."
+  ],
+  "whitecough": [
+    "m_c a attrapé toux blanche.",
+    "m_c est malade toux blanche."
+  ],
+  "greencough": [
+    "m_c a attrapé toux verte.",
+    "m_c est malade toux verte."
+  ],
+  "yellowcough": [
+    "m_c a attrapé toux jaune.",
+    "m_c est malade toux jaune."
+  ],
+  "malnourished": [
+    "m_c est devenu malnutri.",
+    "Lack gibier bon un est parti m_c malnutri."
+  ],
+  "starving": [
+    "m_c est affamé."
+  ],
+  "tick illness": [
+    "r_c s'inquiète pour m_c, cherchant n'importe quel têtes tique un apprenti pourrait avoir est parti mais {PRONOUN/r_c/subject} ne peut que trouver un distinctive rash. m_c sait ce que il means- maladie la tique.",
+    "m_c's cœur se serre as {PRONOUN/m_c/poss} fourrure starts tombent. le apprentices a dû missed un tick- r_c confirme que c'est maladie la tique.",
+    "m_c se plaint un nouveau rash, se tait quand r_c finds un tête tique. {PRONOUN/m_c/subject/CAP} un maladie la tique."
+  ]
+}

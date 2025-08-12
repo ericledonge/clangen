@@ -1,0 +1,115 @@
+[
+  {
+    "patrol_id": "wtlnd_train_greenleaf_humidhot1",
+    "biome": [
+      "wetlands"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "fst_hunt_heat",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        2,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "relationship_constraint": [
+      "not_mates"
+    ],
+    "intro_text": "ceci/cela heat est juste oppressive. La patrouille donne haut sur bataille formation le/la/les humidity blankets le/la/les wetlands, thick, suffocating, sapping leur force as sûrement as un(e) viper's bite.",
+    "decline_text": "temps aller retour maison et wait il en dehors",
+    "success_outcomes": [
+      {
+        "text": "La patrouille staggers vers le/la/les nearest pond et flops dans il - ne... pas chasse solely pour le/la/les bon eau r_c swipes eau vers p_l et {PRONOUN/p_l/subject} {VERB/p_l/laugh/laughs}, welcoming il et returning le/la/les favour. là's rien aimer nage dans saison verte et La patrouille devolves dans un(e) splash-fight.",
+        "exp": 20,
+        "weight": 10,
+        "art": "gen_train_soggykitty_happy_warrior",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "comfort"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "La patrouille staggers vers le/la/les nearest pond et flops dans il - ne... pas chasse solely pour le/la/les bon eau r_c swipes eau vers p_l et PRONOUN/p_l/subject} {VERB/p_l/laugh/laughs}, welcoming il et returning le/la/les favour, batting retour dans splash-fight. le/la/les reste de La patrouille fades loin le/la/les two eux/elles sont dans leur own petit monde",
+        "exp": 20,
+        "weight": 10,
+        "art": "fst_train_newleafmatesonadates_70locked1",
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort",
+              "romance"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "It's a long walk maison et ne... pas a pleasant one. ils/elles probably devrait have drunk plus eau avant going en dehors s'entraîner ou ne... pas gone en dehors tout",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "multi"
+            ],
+            "injuries": [
+              "dehydrated"
+            ],
+            "scars": []
+          }
+        ],
+        "history_text": {
+          "reg_death": "m_c a obtenu dehydrated formation sous le chaud saison verte soleil et il eventually sapped {PRONOUN/m_c/poss} vie de {PRONOUN/m_c/object}.",
+          "lead_death": "a obtenu dehydrated formation sous le chaud saison verte soleil et il eventually sapped {PRONOUN/m_c/poss} vie de {PRONOUN/m_c/object}"
+        }
+      }
+    ]
+  }
+]

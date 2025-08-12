@@ -1,0 +1,14 @@
+{
+  "fr": {
+    "heading": "Choisir des parents adoptifs pour m_c",
+    "info": "Si un chat est ajouté comme parent adoptif, il sera affiché sur la page famille et considéré comme un parent partie entière. Les parents adoptifs et biologiques seront traités la même manière ; ceci s'applique aussi aux frères et sœurs.",
+    "help_tooltip": "Les parents adoptifs d'un chat sont définis automatiquement sa naissance. Tous les chats qui sont les compagnons des parents au moment la naissance sont considérés comme parents adoptifs. Pour être un parent adoptif possible le chat doit être de 14 lunes plus âgé que l'enfant.",
+    "potential": "Parents Potentiels",
+    "adoptive": "Parents Adoptifs",
+    "birth": "Parents Biologiques",
+    "mates_current_parents": "Compagnons des parents actuels",
+    "unrelated": "Pas lien parenté proche",
+    "set_parent": "Définir parent adoptif",
+    "unset_parent": "Retirer parent adoptif"
+  }
+}

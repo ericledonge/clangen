@@ -1,0 +1,341 @@
+[
+  {
+    "id": "gen_leader",
+    "thoughts": [
+      "Est espérer pour un sign de clan des Étoiles",
+      "Est espérer ce {PRONOUN/m_c/subject} {VERB/m_c/are/is} leading {PRONOUN/m_c/poss} clan well",
+      "Est inquiet propos de clan relations",
+      "Pense combat strategies",
+      "Almost a perdu un vie récemment",
+      "Est counting comment beaucoup vies {PRONOUN/m_c/subject} {VERB/m_c/have/has} est parti",
+      "Pense quoi say le Cueillette",
+      "Est questioning {PRONOUN/m_c/poss} ability lead",
+      "Est dreading le clan réunion {PRONOUN/m_c/subject} doit call plus tard aujourd'hui",
+      "Est finding le responsabilité chefship be quite le heavy burden",
+      "Est se sent blessed par clan des Étoiles ce lune",
+      "Pense forming un alliance",
+      "Est making un solemn vow protect {PRONOUN/m_c/poss} camarades de clan",
+      "Called un important clan réunion récemment",
+      "Pense {PRONOUN/m_c/subject} {VERB/m_c/have/has} been hearing le voices de clan des Étoiles chats...",
+      "Est pondering récents rêves {PRONOUN/m_c/subject} {VERB/m_c/have/has} avait perhaps de clan des Étoiles?",
+      "récemment called un clan réunion, mais forgot quoi say",
+      "Pense nouveau ways care pour le clan",
+      "Est se demande quoi le clan thinks de {PRONOUN/m_c/poss} chefship",
+      "Est fier le façon le clan Est handling choses récemment",
+      "Promises prendre care le clan avec {PRONOUN/m_c/poss} vies",
+      "Est busy planning en en dehors priorities toute la journée"
+    ]
+  },
+  {
+    "id": "leader_DF",
+    "thoughts": [
+      "Pense {PRONOUN/m_c/subject} {VERB/m_c/have/has} been hearing le voices de Forêt Sombre chats...",
+      "Est pondering récents rêves {PRONOUN/m_c/subject} {VERB/m_c/have/has} avait perhaps le Forêt Sombre?"
+    ],
+    "random_living_status": [
+      "darkforest"
+    ]
+  },
+  {
+    "id": "leader_alive_kits",
+    "thoughts": [
+      "Has récemment picked haut le odeur mischievous chatons dans {PRONOUN/m_c/poss} den...",
+      "Est pondering le suivant mentors pour le chatons le clan",
+      "Pense propos qui devrait mentorer nouveau apprentis",
+      "Bats un balle mousse en arrière r_c quand il hits {PRONOUN/m_c/object}, chuckling le wide-eyed chaton",
+      "Est looking sur le chatons, pleased le clan Est thriving",
+      "Est visiting le nursery vérification sur le chatons, le futur le clan"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "leader_alive_apprentices",
+    "thoughts": [
+      "Est assessing quelques apprentis",
+      "Est satisfied ce r_c Est doing well dans {PRONOUN/r_c/poss} entraînement",
+      "Est personnellement observing r_c son entraînement aujourd'hui",
+      "Est having un serious discussion avec r_c propos being un guerrier soon",
+      "Est se demande si r_c Est prêt pour le responsabilité being un guerrier",
+      "Est asking r_c si {PRONOUN/r_c/subject} {VERB/r_c/are/is} prêt pour un assessment"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "leader_alive_deputy",
+    "thoughts": [
+      "Essaie set un bon example pour le lieutenant",
+      "A été laissant {PRONOUN/m_c/poss} lieutenant call le shots récemment et Est fier de {PRONOUN/r_c/poss} initiative",
+      "Needs talk r_c propos quelque chose",
+      "Veut aller sur patrouille avec r_c donc ils peut ont un chat",
+      "Est reconnaissant pour r_c's support",
+      "Est se demande si r_c va faire un bon travail après {PRONOUN/m_c/object}",
+      "Est enseignement r_c propos le petit details being un chef",
+      "Est faire confiance r_c prendre care quelque chose important"
+    ],
+    "random_status_constraint": [
+      "lieutenant"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "ambitious_leader",
+    "thoughts": [
+      "Considers expanding le frontières",
+      "fait sûr tous chats sont combat prêt"
+    ],
+    "main_trait_constraint": [
+      "ambitious"
+    ]
+  },
+  {
+    "id": "bold_leader",
+    "thoughts": [
+      "Considers expanding le frontières",
+      "Se sent confident ce le clan admire {PRONOUN/m_c/object}"
+    ],
+    "main_trait_constraint": [
+      "bold"
+    ]
+  },
+  {
+    "id": "bloodthirsty_leader",
+    "thoughts": [
+      "Encourages guerriers commencer fights sur frontière patrouilles",
+      "Est debating si {PRONOUN/m_c/subject} devrait declare un war avec autre clan",
+      "Est se demande si {PRONOUN/m_c/subject} pourrait hold apprenti cérémonies 2 lunes earlier",
+      "Espère postpone le retirement de {PRONOUN/m_c/poss} camarades de clan",
+      "Demande le guérisseurs ont un stock mortberries à {PRONOUN/m_c/poss} disposal",
+      "Doesn't understand clan des Étoiles's resentment towards {PRONOUN/m_c/object}",
+      "Pense prendre chatons autre clan",
+      "Encourages guerriers destroy autre Clans herbe médicinale supplies",
+      "Demands le guerriers s's'entraîner avec leur claws unsheathed",
+      "Considers exiling anciens maintenant sur",
+      "Pense propos driving en en dehors un opposing clan",
+      "Glares sur le clan le chef's den",
+      "Est slashing un 'disloyal' guerrier",
+      "Swears le clan Est plotting against {PRONOUN/m_c/object}"
+    ],
+    "main_trait_constraint": [
+      "bloodthirsty"
+    ]
+  },
+  {
+    "id": "calm_leader",
+    "thoughts": [
+      "Stays composed quand un chat comes à {PRONOUN/m_c/object} dans un panic",
+      "Regarde sur tous le chats"
+    ],
+    "main_trait_constraint": [
+      "calm"
+    ]
+  },
+  {
+    "id": "careful_leader",
+    "thoughts": [
+      "Reminds un patrouille ne... pas stray sur le frontière"
+    ],
+    "main_trait_constraint": [
+      "prudent"
+    ]
+  },
+  {
+    "id": "charismatic_leader",
+    "thoughts": [
+      "Gives un particularly rousing speech un clan réunion",
+      "Se sent confident ce le clan admire {PRONOUN/m_c/object}"
+    ],
+    "main_trait_constraint": [
+      "charismatic"
+    ]
+  },
+  {
+    "id": "childish_leader",
+    "thoughts": [
+      "Pranks r_c par switching {PRONOUN/r_c/poss} gibier bon avec crow-food"
+    ],
+    "main_trait_constraint": [
+      "childish"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "cold_leader",
+    "thoughts": [
+      "Rolls {PRONOUN/m_c/poss} eyes quand r_c suggests partage leur gibier bon avec autre Clans"
+    ],
+    "main_trait_constraint": [
+      "froid"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "insecure_leader",
+    "thoughts": [
+      "Pense {PRONOUN/m_c/subject} {VERB/m_c/don't/doesn't} deserve clan des Étoiles's blessing de 9 vies",
+      "Wonders si chats aimer {PRONOUN/m_c/object} as un chef"
+    ],
+    "main_trait_constraint": [
+      "insecure"
+    ]
+  },
+  {
+    "id": "strange_leader",
+    "thoughts": [
+      "Non pensées tête vide",
+      "Insists ce {PRONOUN/m_c/subject} received ten vies instead neuf",
+      "Has un crazed regarder dans {PRONOUN/m_c/poss} eyes",
+      "Wonders comment beaucoup chats voudrait agree changing le clan's nom"
+    ],
+    "main_trait_constraint": [
+      "strange"
+    ]
+  },
+  {
+    "id": "leader_meanie_deputy_meanie",
+    "thoughts": [
+      "Est pleased avec r_c's ruthless treatment le guerriers",
+      "Est sparring violently avec r_c, les deux drawing sang",
+      "Shows r_c comment lead avec peur et demand respect",
+      "Tells r_c prendre care n'importe disloyal guerriers",
+      "Trusts r_c continuer keep le clan dans line",
+      "Threatens drag r_c le Forêt Sombre avec {PRONOUN/m_c/object}",
+      "Est enseignement r_c comment rat en en dehors spies et dissenting guerriers",
+      "Shows r_c comment control avec douleur et suffering"
+    ],
+    "random_status_constraint": [
+      "lieutenant"
+    ],
+    "random_living_status": [
+      "living"
+    ],
+    "main_trait_constraint": [
+      "bloodthirsty",
+      "fierce",
+      "froid",
+      "vengeful"
+    ],
+    "random_trait_constraint": [
+      "bloodthirsty",
+      "fierce",
+      "froid",
+      "vengeful"
+    ]
+  },
+  {
+    "id": "leader_meanie_med_meanie",
+    "thoughts": [
+      "Est pleased ce r_c Est withholding herbes médicinales le weaker chats",
+      "Instructs r_c let un malade chat die",
+      "Est telling r_c faire un poultice avec mortberries",
+      "Tells r_c fake un sign de clan des Étoiles prepare le clan pour war",
+      "Est pleased avec having un like-minded guérisseur aimer r_c",
+      "Est écoute r_c explain le pointlessness treating faible ou ancien chats"
+    ],
+    "random_status_constraint": [
+      "médecine chat"
+    ],
+    "random_living_status": [
+      "living"
+    ],
+    "main_trait_constraint": [
+      "bloodthirsty",
+      "fierce",
+      "froid",
+      "vengeful"
+    ],
+    "random_trait_constraint": [
+      "bloodthirsty",
+      "fierce",
+      "froid",
+      "vengeful"
+    ]
+  },
+  {
+    "id": "leader_nice_deputy_meanie",
+    "thoughts": [
+      "Est se demande si {PRONOUN/m_c/subject} a fait un mistake par appointing r_c",
+      "Est en essayant de pour enseigner r_c lead avec kindness",
+      "Est doing tous {PRONOUN/m_c/subject} peut faire r_c un mieux chat",
+      "Est startled par r_c's aggressiveness",
+      "Est arguing avec r_c propos comment treat 'weaker' members le clan",
+      "Est se demande si r_c A été sneaking autour",
+      "Est afraid r_c pourrait be plotting against {PRONOUN/m_c/object}",
+      "Est shaken après chatching r_c enseignement le guerriers un killing blow"
+    ],
+    "main_trait_constraint": [
+      "righteous",
+      "compatissant",
+      "wise",
+      "responsable"
+    ],
+    "random_status_constraint": [
+      "lieutenant"
+    ],
+    "random_living_status": [
+      "living"
+    ],
+    "random_trait_constraint": [
+      "bloodthirsty",
+      "fierce",
+      "froid",
+      "vengeful"
+    ]
+  },
+  {
+    "id": "gen_former_kittypet_leader",
+    "thoughts": [
+      "Est fier comment loin de {PRONOUN/m_c/subject} {verb/__PLACEHOLDER_2__/have/has} venir de {PRONOUN/m_c/poss} chat domestique vie",
+      "Voudrait jamais wish return à {PRONOUN/m_c/poss} ancien chat domestique vie",
+      "Est heureux prove clan des Étoiles's confiance dans {PRONOUN/m_c/poss} chefship",
+      "Carefully practices le words chaque cérémonie dans {PRONOUN/m_c/poss} den",
+      "Regarde en arrière sur {PRONOUN/m_c/poss} vie as un chat domestique, amazed comment différent choses sont maintenant",
+      "Pense propos prendre dans quelques chats domestiques as apprentis",
+      "Wonders si {PRONOUN/m_c/poss} ancien Bipèdes voudrait even recognize {PRONOUN/m_c/object}",
+      "Wonders si nouveau chatons va be a dit de {PRONOUN/m_c/poss} past"
+    ],
+    "main_backstory_constraint": [
+      "kittypet1",
+      "kittypet2",
+      "kittypet3",
+      "kittypet4",
+      "refugee3",
+      "tragedy_survivor3",
+      "guided1"
+    ],
+    "main_status_constraint": [
+      "chef"
+    ]
+  },
+  {
+    "id": "leader_to_newborn",
+    "thoughts": [
+      "Believes c_n Est thriving avec le birth le nouveau litter",
+      "Se sent plus pressure protect c_n après réunion le nouveau litter",
+      "accueille le nouveau litter le clan",
+      "convoque un clan réunion announce le nouveau litter",
+      "Déjà considers qui pourrait mentorer r_c"
+    ],
+    "main_status_constraint": [
+      "chef"
+    ],
+    "random_age_constraint": [
+      "newborn"
+    ]
+  }
+]

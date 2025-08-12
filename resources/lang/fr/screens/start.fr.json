@@ -1,0 +1,10 @@
+{
+  "fr": {
+    "content_warning": "Avertissement : Ce jeu contient des représentations légères gore, violence canonique typique et maltraitance animale.",
+    "tooltip_twitter": "Découvrez notre Twitter !",
+    "tooltip_tumblr": "Découvrez notre Tumblr !",
+    "tooltip_discord": "Rejoignez notre Discord !",
+    "error_text": "Il y a eu une erreur lors du chargement du jeu : %{error}%{traceback}",
+    "error_gethelp": "Veuillez rejoindre le serveur Discord et demander un support technique. Nous serons heureux vous aider ! Veuillez inclure le message d'erreur et la trace ci-dessous (si disponible).<br><a href=\"https://discord.gg/clangen\">Discord</a>"
+  }
+}

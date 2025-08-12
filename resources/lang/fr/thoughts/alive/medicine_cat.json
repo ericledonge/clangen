@@ -1,0 +1,690 @@
+[
+  {
+    "id": "med_cat_gen",
+    "thoughts": [
+      "Est looking pour herbes médicinales",
+      "Est organizing le herbe médicinale réserves",
+      "Est drying quelques herbes médicinales",
+      "Est interpreting un présage",
+      "Est interpreting un prophétie",
+      "Espère pour un message de clan des Étoiles soon",
+      "Est se sent stressed prendre care le clan",
+      "Est tending quelques growing herbes médicinales",
+      "Est making nouveau nests",
+      "Souhaite {PRONOUN/m_c/subject} avait un extra set pattes",
+      "Est reciting le names herbes médicinales aloud",
+      "Was startled awake dans le wee hours par un vivid rêve",
+      "Est running bas sur souris bile",
+      "Prévoit aller en en dehors cueillette herbes médicinales aujourd'hui",
+      "Est looking forward le half-lune réunion",
+      "Est struggling remember tous le names herbes médicinales",
+      "A fait un mess le herbes médicinales et Est panicking",
+      "A été hearing le voices de clan des Étoiles chats...",
+      "Has le foul taste bitter herbes médicinales dans {PRONOUN/m_c/poss} mouth",
+      "Wonders si {PRONOUN/m_c/subject} pourrait borrow quelques chatmint le autre Clans",
+      "Est heureux ce {PRONOUN/m_c/subject} chose vie as un guérisseur",
+      "Est fier de {PRONOUN/m_c/poss} ability care pour {PRONOUN/m_c/poss} camarades de clan"
+    ]
+  },
+  {
+    "id": "med_cat_alive_young",
+    "thoughts": [
+      "Pense prendre sur un nouveau apprenti"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "kitten"
+    ]
+  },
+  {
+    "id": "adventurous_medicine_cat",
+    "thoughts": [
+      "tête en en dehors de clan territoire regarder pour nouveau herbes médicinales",
+      "Purposefully plants herbes médicinales dans hard-à-reach areas",
+      "Explore unclaimed lands pendant que searching pour herbes médicinales",
+      "Climbs un arbre cueillir alder bark instead clawing le trunk",
+      "Pense propos visiting clan des Étoiles juste explore leur chasse grounds",
+      "Uses extra herbes médicinales juste aller cueillir plus"
+    ],
+    "main_trait_constraint": [
+      "adventurous"
+    ]
+  },
+  {
+    "id": "adventurous_medicine_cat_to_lead",
+    "thoughts": [
+      "Helps le chef avec {PRONOUN/r_c/poss} duties",
+      "Begs le chef donner {PRONOUN/m_c/object} le bounciest chaton as {PRONOUN/m_c/poss} apprenti"
+    ],
+    "main_trait_constraint": [
+      "adventurous"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ]
+  },
+  {
+    "id": "adventurous_medicine_cat_kit",
+    "thoughts": [
+      "Est showing le chatons herbes médicinales par prendre eux sur adventures dans le territoire",
+      "Propose pour aider le queens avec blaireau rides pour le chatons"
+    ],
+    "main_trait_constraint": [
+      "adventurous"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ]
+  },
+  {
+    "id": "adventurous_medicine_cat_to_deputy",
+    "thoughts": [
+      "Demande le lieutenant aller sur patrouille"
+    ],
+    "main_trait_constraint": [
+      "adventurous"
+    ],
+    "random_status_constraint": [
+      "lieutenant"
+    ]
+  },
+  {
+    "id": "ambitious_medicine_cat",
+    "thoughts": [
+      "Insists sur prendre sur plus tasks",
+      "Spends tous jour cueillette herbes médicinales",
+      "Ne peut pas wait jusqu'à ce que clan des Étoiles sends un présage",
+      "Veut trouver un nouveau remède pour un maladie"
+    ],
+    "main_trait_constraint": [
+      "ambitious"
+    ]
+  },
+  {
+    "id": "bloodthirsty_medicine_cat",
+    "thoughts": [
+      "Est cueillette mortberries",
+      "A été disappearing un lot récemment",
+      "Insists seulement sur treating chats qui avoir besoin il",
+      "Est ripping quelques feuilles shreds",
+      "Debates becoming un guerrier",
+      "Gives le faux herbes médicinales un guerrier sur purpose",
+      "Souhaite {PRONOUN/m_c/subject} {VERB/m_c/weren't/wasn't} confined ce vie",
+      "Est stocking haut sur mortberries",
+      "Est stocking haut sur yew berries",
+      "Est stocking haut sur nightshade",
+      "Est stocking haut sur watermint",
+      "Mettre herbes médicinales dans gibier donner chats stomachaches",
+      "Refused treat anyone aujourd'hui",
+      "Est upset ce {PRONOUN/m_c/subject} Ne peut pas combat alongside le guerriers",
+      "Souhaite pour se battre alongside le guerriers",
+      "Pense {PRONOUN/m_c/subject}'d be un amazing chef",
+      "Ignores le bas herbe médicinale stocks et practices combat moves instead"
+    ],
+    "main_trait_constraint": [
+      "bloodthirsty"
+    ]
+  },
+  {
+    "id": "bloodthirsty_medicine_cat_to_lead",
+    "thoughts": [
+      "Talks le chef propos war"
+    ],
+    "main_trait_constraint": [
+      "bloodthirsty"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ]
+  },
+  {
+    "id": "bold_medicine_cat",
+    "thoughts": [
+      "Decides essayer un nouveau herbe médicinale as treatment pour un blessure"
+    ],
+    "main_trait_constraint": [
+      "bold"
+    ]
+  },
+  {
+    "id": "calm_medicine_cat",
+    "thoughts": [
+      "Stays composed quand treating un severe blessure"
+    ],
+    "main_trait_constraint": [
+      "calm"
+    ]
+  },
+  {
+    "id": "calm_medicine_cat_apprentice",
+    "thoughts": [
+      "Calms bas un apprenti qui Est panicking sur {PRONOUN/r_c/poss} minor blessure"
+    ],
+    "main_trait_constraint": [
+      "calm"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ]
+  },
+  {
+    "id": "careful_medicine_cat",
+    "thoughts": [
+      "Counts et re-counts le poppy seeds",
+      "fait sûr none le herbes médicinales obtenir mixed haut"
+    ],
+    "main_trait_constraint": [
+      "prudent"
+    ]
+  },
+  {
+    "id": "charismatic_medicine_cat",
+    "thoughts": [
+      "Est doing {PRONOUN/m_c/poss} quotidiennes checkup sur l'anciens",
+      "Est pense juste le correct façon demander autre clan's guérisseur pour herbes médicinales"
+    ],
+    "main_trait_constraint": [
+      "charismatic"
+    ]
+  },
+  {
+    "id": "childish_medicine_cat",
+    "thoughts": [
+      "Bounces excitedly le half-lune réunion",
+      "Plays avec quelques wind-swept chatmint"
+    ],
+    "main_trait_constraint": [
+      "childish"
+    ]
+  },
+  {
+    "id": "cold_medicine_cat",
+    "thoughts": [
+      "Grumbles quand un guerrier Demande pour herbes médicinales pour un simple bellyache",
+      "Has mieux choses faire que pull splinters en en dehors pattes"
+    ],
+    "main_trait_constraint": [
+      "froid"
+    ]
+  },
+  {
+    "id": "compassionate_medicine_cat",
+    "thoughts": [
+      "Works long dans le nuit prendre care le clan",
+      "Helps un guerrier regain leur force",
+      "Declines pour manger quand gibier Est bas"
+    ],
+    "main_trait_constraint": [
+      "compatissant"
+    ]
+  },
+  {
+    "id": "compassionate_medicine_cat_to_apprentice",
+    "thoughts": [
+      "Écoute l'apprentis complain propos leur entraînement"
+    ],
+    "main_trait_constraint": [
+      "compatissant"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "médecine chat apprenti",
+      "mediator apprenti"
+    ]
+  },
+  {
+    "id": "confident_medicine_cat",
+    "thoughts": [
+      "Est fier de {PRONOUN/m_c/poss} ability care pour {PRONOUN/m_c/poss} camarades de clan",
+      "Fait ne... pas doubt {PRONOUN/m_c/self} pendant que treating un chat"
+    ],
+    "main_trait_constraint": [
+      "confident"
+    ]
+  },
+  {
+    "id": "daring_medicine_cat",
+    "thoughts": [
+      "Steals chatmint un Bipède garden"
+    ],
+    "main_trait_constraint": [
+      "daring"
+    ]
+  },
+  {
+    "id": "faithful_medicine_cat",
+    "thoughts": [
+      "A été hearing le voices de clan des Étoiles chats..."
+    ],
+    "main_trait_constraint": [
+      "faithful"
+    ]
+  },
+  {
+    "id": "fierce_medicine_cat",
+    "thoughts": [
+      "Insists sur joining combat entraînement once un lune"
+    ],
+    "main_trait_constraint": [
+      "fierce"
+    ]
+  },
+  {
+    "id": "insecure_medicine_cat",
+    "thoughts": [
+      "Pense ce {PRONOUN/m_c/subject} {VERB/m_c/don't/doesn't} deserve {PRONOUN/m_c/poss} plein nom"
+    ],
+    "main_trait_constraint": [
+      "insecure"
+    ]
+  },
+  {
+    "id": "lonesome_medicine_cat",
+    "thoughts": [
+      "Souhaite {PRONOUN/m_c/poss} camarades de clan pourrait understand {PRONOUN/m_c/poss} struggles",
+      "Souhaite là étaient plus guérisseurs dans le clan",
+      "Wonders pourquoi le guerriers won't partager gibier avec {PRONOUN/m_c/object}",
+      "Souhaite {PRONOUN/m_c/subject} pourrait faire amis avec someone",
+      "Souhaite le guerriers shared un interest dans herbes médicinales",
+      "Souhaite pour un apprenti, as {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} un bit lonely",
+      "Hasn't talked n'importe guerriers pour un peu days"
+    ],
+    "main_trait_constraint": [
+      "lonesome"
+    ]
+  },
+  {
+    "id": "lonesome_medicine_cat_to_lead",
+    "thoughts": [
+      "Veut talk le chef propos having un nouveau apprenti"
+    ],
+    "main_trait_constraint": [
+      "lonesome"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ]
+  },
+  {
+    "id": "loving_medicine_cat",
+    "thoughts": [
+      "Regarde sur quelques nouveau-né chatons"
+    ],
+    "main_trait_constraint": [
+      "aimer"
+    ],
+    "random_status_constraint": [
+      "newborn"
+    ]
+  },
+  {
+    "id": "loyal_medicine_cat",
+    "thoughts": [
+      "Refuses partager gossip le half-lune réunion",
+      "Refuses donner autre clan's guérisseur quelques herbes médicinales"
+    ],
+    "main_trait_constraint": [
+      "loyal"
+    ]
+  },
+  {
+    "id": "nervous_medicine_cat",
+    "thoughts": [
+      "Re-counts le amount chatmint dans {PRONOUN/m_c/poss} réserves"
+    ],
+    "main_trait_constraint": [
+      "nervous"
+    ]
+  },
+  {
+    "id": "playful_medicine_cat",
+    "thoughts": [
+      "Keeps {PRONOUN/m_c/poss} patients distracted avec silly games pendant que {PRONOUN/m_c/subject} {VERB/m_c/treat/treats} eux"
+    ],
+    "main_trait_constraint": [
+      "playful"
+    ]
+  },
+  {
+    "id": "playful_medicine_cat_to_kits",
+    "thoughts": [
+      "Excitedly teaches le chatons propos basic herbes médicinales",
+      "Indulges le chatons as ils jouer hide et seek autour le guérisseur den."
+    ],
+    "main_trait_constraint": [
+      "playful"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ]
+  },
+  {
+    "id": "responsible_medicine_cat",
+    "thoughts": [
+      "Ensures ce tous de {PRONOUN/m_c/poss} duties sont taken care de",
+      "Ignores le rumbling dans {PRONOUN/m_c/poss} stomach dans favor treating chats"
+    ],
+    "main_trait_constraint": [
+      "responsable"
+    ]
+  },
+  {
+    "id": "righteous_medicine_cat",
+    "thoughts": [
+      "Gives herbes médicinales un injured solitaire"
+    ],
+    "main_trait_constraint": [
+      "righteous"
+    ]
+  },
+  {
+    "id": "shameless_medicine_cat",
+    "thoughts": [
+      "Refuses groom {PRONOUN/m_c/self}"
+    ],
+    "main_trait_constraint": [
+      "shameless"
+    ]
+  },
+  {
+    "id": "sneaky_medicine_cat",
+    "thoughts": [
+      "Seems be hiding quelque chose dans le médecine {PRONOUN/m_c/subject} {VERB/m_c/give/gives} le chef"
+    ],
+    "main_trait_constraint": [
+      "sneaky"
+    ]
+  },
+  {
+    "id": "strange_medicine_cat",
+    "thoughts": [
+      "Insists everyone manger chamomile feuilles lunehigh",
+      "Sleeps dans le middle le clearing",
+      "Regarde dazed",
+      "Regarde le ciel tous nuit sans acknowledging n'importe autre chat"
+    ],
+    "main_trait_constraint": [
+      "strange"
+    ]
+  },
+  {
+    "id": "strange_medicine_cat_to_kit",
+    "thoughts": [
+      "Hisses le chatons randomly"
+    ],
+    "main_trait_constraint": [
+      "strange"
+    ],
+    "random_status_constraint": [
+      "newborn",
+      "kitten"
+    ]
+  },
+  {
+    "id": "strict_medicine_cat",
+    "thoughts": [
+      "Forbids anyone disturbing {PRONOUN/m_c/object} quand working"
+    ],
+    "main_trait_constraint": [
+      "strict"
+    ]
+  },
+  {
+    "id": "thoughtful_medicine_cat",
+    "thoughts": [
+      "Realizes quoi un présage pourrait mean"
+    ],
+    "main_trait_constraint": [
+      "thoughtful"
+    ]
+  },
+  {
+    "id": "troublesome_medicine_cat",
+    "thoughts": [
+      "Mixes haut herbes médicinales"
+    ],
+    "main_trait_constraint": [
+      "troublesome"
+    ]
+  },
+  {
+    "id": "vengeful_medicine_cat",
+    "thoughts": [
+      "Refuses treat un chat ce once bullied {PRONOUN/m_c/object}"
+    ],
+    "main_trait_constraint": [
+      "vengeful"
+    ]
+  },
+  {
+    "id": "wise_medicine_cat",
+    "thoughts": [
+      "Tells un ancient tale propos de clan des Étoiles"
+    ],
+    "main_trait_constraint": [
+      "wise"
+    ]
+  },
+  {
+    "id": "med_cat_dead_SC_gen",
+    "thoughts": [
+      "Souhaite {PRONOUN/m_c/subject} pourrait visit r_c dans clan des Étoiles",
+      "Was given un prophétie par r_c",
+      "Was sent un présage par r_c",
+      "Est rêveing propos r_c qui gives {PRONOUN/m_c/object} un message",
+      "Est visited par r_c",
+      "Senses r_c Est nearby",
+      "A vu r_c dans un rêve, warning {PRONOUN/m_c/object} propos de... quelque chose",
+      "Est asking pour guidance r_c",
+      "Est se demande desperately pourquoi r_c wasn't là quand {PRONOUN/m_c/subject} avait besoin {PRONOUN/r_c/object}",
+      "Est sûr ce {PRONOUN/m_c/subject} a vu r_c appear dans le forêt aujourd'hui... pourquoi"
+    ],
+    "main_status_constraint": [
+      "médecine chat",
+      "médecine chat apprenti"
+    ],
+    "random_living_status": [
+      "starclan"
+    ]
+  },
+  {
+    "id": "med_cat_dead_DF_gen",
+    "thoughts": [
+      "Est visited par r_c",
+      "Senses r_c Est nearby",
+      "A pensé {PRONOUN/m_c/subject} a entendu un bas rumbling derrière {PRONOUN/m_c/object}, mais rien était là",
+      "Received un ominous et dark message r_c",
+      "A été hearing le voices de Forêt Sombre chats...",
+      "Debates whether ou ne... pas demander r_c pour guidance, knowing où {PRONOUN/r_c/subject} {VERB/r_c/are/is}"
+    ],
+    "random_living_status": [
+      "darkforest"
+    ]
+  },
+  {
+    "id": "former_kittypet_medcat",
+    "thoughts": [
+      "Uses connaissance de {PRONOUN/m_c/poss} temps avec Bipèdes improve un guérison method",
+      "Wonders quoi {PRONOUN/m_c/poss} ancien vet voudrait faire pour greencough",
+      "Est annoyed par clan gossip surrounding {PRONOUN/m_c/poss} past et {PRONOUN/m_c/poss} connection à clan des Étoiles",
+      "Sait un grand garden dans le Twolegplace pour cueillette chatmint",
+      "Souhaite {PRONOUN/m_c/subject} pourrait obtenir {PRONOUN/m_c/poss} pattes sur le wrappings le vet uses",
+      "Wonders si there's un façon develop un immunizing poultice"
+    ],
+    "main_backstory_constraint": [
+      "kittypet1",
+      "kittypet2",
+      "kittypet3",
+      "kittypet4",
+      "refugee3",
+      "tragedy_survivor3",
+      "guided1"
+    ],
+    "main_status_constraint": [
+      "médecine chat"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "med_cat_to_mild_injury_gen",
+    "thoughts": [
+      "Est looking après r_c's minor blessure",
+      "Checks dans sur r_c's blessure juste be prudent"
+    ],
+    "has_injuries": {
+      "r_c": [
+        "bruises",
+        "cracked pads",
+        "sore",
+        "scrapes",
+        "petit cut",
+        "tick bites",
+        "torn ear"
+      ]
+    }
+  },
+  {
+    "id": "med_cat_to_mid_injury_gen",
+    "thoughts": [
+      "Est observing r_c's blessure closely",
+      "S'assure que r_c Est guérison correctly",
+      "Est concerned propos r_c's blessure"
+    ],
+    "has_injuries": {
+      "r_c": [
+        "claw-wound",
+        "bite-wound",
+        "chat bite",
+        "beak bite",
+        "snake bite",
+        "rat bite",
+        "dislocated joint",
+        "sprain",
+        "quilled par a porcupine",
+        "torn pelt"
+      ]
+    }
+  },
+  {
+    "id": "med_cat_to_major_injury_gen",
+    "thoughts": [
+      "Est working constantly guérir r_c's blessure",
+      "Prays à clan des Étoiles guérir r_c",
+      "Regarde r_c travers le nuit",
+      "Fait {PRONOUN/m_c/poss} meilleur ease r_c's douleur",
+      "Est inquiet propos r_c's blessure",
+      "Wonders si là Est quelque chose nouveau {PRONOUN/m_c/subject} pourrait essayer pour r_c's blessure"
+    ],
+    "has_injuries": {
+      "r_c": [
+        "cassé jaw",
+        "cassé retour",
+        "cassé bone",
+        "mangled leg",
+        "mangled tail",
+        "tête damage",
+        "severe burn",
+        "severe headache"
+      ]
+    }
+  },
+  {
+    "id": "med_cat_to_mild_illness_gen",
+    "thoughts": [
+      "Keeps un watchful œil sur r_c's maladie",
+      "Est hopeful ce r_c va recover soon",
+      "Reassures r_c ce {PRONOUN/r_c/subject} va overcome {PRONOUN/r_c/poss} maladie"
+    ],
+    "has_injuries": {
+      "r_c": [
+        "running nose",
+        "whitecough",
+        "stomachache"
+      ]
+    }
+  },
+  {
+    "id": "med_cat_to_major_illness_gen",
+    "thoughts": [
+      "Est inquiet propos r_c's worsening condition",
+      "Est prepping pour r_c's treatment",
+      "Est asking clan des Étoiles pour help treating r_c",
+      "Begs clan des Étoiles remède r_c"
+    ],
+    "has_injuries": {
+      "r_c": [
+        "heat stroke",
+        "a festering blessure",
+        "carrionplace maladie",
+        "un infected blessure",
+        "redcough",
+        "kittencough",
+        "poisoned"
+      ]
+    }
+  },
+  {
+    "id": "med_cat_to_coughs_gen",
+    "thoughts": [
+      "Begs clan des Étoiles remède r_c",
+      "Est keeping r_c loin autre chats",
+      "Est inquiet propos r_c's cough spreading",
+      "Isn't sûr si {PRONOUN/m_c/subject} peut handle un outbreak",
+      "Bristles dans peur le sound un nearby cough"
+    ],
+    "has_injuries": {
+      "r_c": [
+        "greencough",
+        "yellowcough"
+      ]
+    }
+  },
+  {
+    "id": "med_cat_to_pregnant_gen",
+    "thoughts": [
+      "Est lightly se sent r_c's belly pour comment beaucoup chatons {PRONOUN/r_c/subject} pourrait have",
+      "Est preparing pour r_c's upcoming chatonting",
+      "Est checking sur r_c encore beaucoup r_c's annoyance",
+      "fait sûr ce r_c Est ne... pas pushing {PRONOUN/r_c/self} trop loin pendant pregnancy",
+      "Reminds r_c prendre light walks autour camp encourage un easier chatonting"
+    ],
+    "has_injuries": {
+      "r_c": [
+        "pregnant"
+      ]
+    }
+  },
+  {
+    "id": "med_cat_to_newborn",
+    "thoughts": [
+      "Checks sur r_c",
+      "Checks sur le nouveau litter",
+      "Brings soaked moss le nursery pour le nouveau litter"
+    ],
+    "main_status_constraint": [
+      "médecine chat"
+    ],
+    "random_age_constraint": [
+      "newborn"
+    ]
+  },
+  {
+    "id": "med_cat_to_new_parent",
+    "thoughts": [
+      "Checks dans sur r_c",
+      "Brings r_c raspberry pour aider {PRONOUN/r_c/poss} recovery",
+      "Sleeps dans le nursery après le birth",
+      "Reassures r_c ce {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} doing un fine travail"
+    ],
+    "main_status_constraint": [
+      "médecine chat"
+    ],
+    "has_injuries": {
+      "r_c": [
+        "recovering birth"
+      ]
+    }
+  }
+]

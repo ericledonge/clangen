@@ -1,0 +1,16 @@
+{
+  "fr": {
+    "general": "paramètres généraux",
+    "general_info": "Changez les paramètres généraux votre jeu ici. Plus paramètres sont disponibles dans la page des paramètres votre clan",
+    "audio": "paramètres audio",
+    "audio_info": "Changez les paramètres pour l'audio du jeu ici.",
+    "music_volume": "Volume la Musique :",
+    "sfx_volume": "Volume des Effets Sonores :",
+    "info": "info",
+    "language": "langue",
+    "language_info": "Changez la langue du jeu ici. Ceci est actuellement en cours développement.",
+    "lang_english": "anglais",
+    "lang_spanish": "espagnol",
+    "lang_german": "allemand"
+  }
+}

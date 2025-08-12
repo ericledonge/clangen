@@ -1,0 +1,244 @@
+[
+  {
+    "patrol_id": "dst_med_discussion1_greenleaf",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        -1,
+        -1
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l et r_c tête en dehors chercher herbes discussing le latest news. ils/elles tread carefully, searching methodically. Saison verte has peu herbes est parti pour eux/elles cueillir",
+    "decline_text": "Il seems aimer quelques mischievous chat has gotten dans le herbe storage et ils/elles have sort il tout au-dessus encore",
+    "chance_of_success": 20,
+    "success_outcomes": [
+      {
+        "text": "Ils have a bon discussion pendant que foraging parmi le dunes et manage venir haut avec several ideas discuss avec c_n's leadership.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Carefully plucking quelques herbes ils/elles discuss le latest signs de StarClan et ponder quoi faire propos eux/elles. ils/elles manage penser haut quelques tentative plans et return camp discuss eux/elles avec le chef et lieutenant.",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "ils/elles fail interpret n'importe signs, et sont aussi/trop irritated avec chaque other discuss n'importe other news. Furthermore, neither chat manages cueillir n'importe quoi le trip cut court par le chaud soleil",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "dst_med_dwindleherbsgathering_greenleaf1",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l et r_c prendre a regarder leur supply herbes et decide combine leur efforts dans searching pour plus Two pose trained eyes are mieux que one!",
+    "decline_text": "Unfortunately ils/elles are interrupted par a chat claiming ils/elles have un emergency. Runny terre is ne... pas un emergency. Ugh.",
+    "chance_of_success": 20,
+    "success_outcomes": [
+      {
+        "text": "p_l et r_c decide search dans le slot canyons, où le deep clefts peut yet harbor eau et plant vie It's a mark both leur compétence et expérience ce ils/elles return maison avec herbes pour c_n, scavenged le impossible heat.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l et r_c decide sur a petit amicalement competition - one guérisseur/guérisseuse another, aimer tout ceux silly bets le guerriers faire propos chasser proie ils/elles reunite quand le soleil is going bas et walk dans camp purring et playfully shoving chaque other avec both leur mouths plein herbes",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Both p_l et r_c are tense et il montre. même though il devrait ne... pas be ceci/cela difficile trouver n'importe herbes ils/elles fail trouver même a single one. ils/elles return camp frustrated et irritated avec chaque other.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Even though là devrait be beaucoup herbes ils fail trouver n'importe quoi p_l blames r_c pour distracting eux et ils obtenir dans a huge argument.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  }
+]

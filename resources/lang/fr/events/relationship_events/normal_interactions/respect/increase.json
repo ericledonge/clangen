@@ -1,0 +1,643 @@
+[
+  {
+    "id": "admire_inc_low1",
+    "intensity": "bas",
+    "interactions": [
+      "m_c a vu r_c being considerate.",
+      "m_c noticed r_c is doing {PRONOUN/r_c/poss} meilleur aujourd'hui",
+      "m_c appreciates r_c's helpful attitude.",
+      "m_c was flattered par r_c's politeness ce matin.",
+      "m_c sees a glimmer determination dans r_c's yeux.",
+      "m_c is motivated par r_c's grand smile.",
+      "r_c's bon matin m_c meant a lot à {PRONOUN/m_c/object}.",
+      "m_c peut dire comment courageux r_c est en train d'être propos quelque chose important",
+      "m_c thinks r_c is a bon singer."
+    ]
+  },
+  {
+    "id": "admire_inc_low2",
+    "intensity": "bas",
+    "interactions": [
+      "m_c is impressionné par r_c helping others aujourd'hui",
+      "m_c sees r_c help a Clanmate obtenir unstuck quelques brambles.",
+      "m_c notices ce r_c is fixing a damaged partie le camp sans being demandé.",
+      "Quand tucking dans pour le nuit, m_c vu ce r_c réparé {PRONOUN/m_c/poss} nid.",
+      "Après le Assemblée, m_c notices ce r_c is making sûr everyone a obtenu maison"
+    ],
+    "main_status_constraint": [
+      "apprenti",
+      "guérisseur apprenti",
+      "médiateur apprenti",
+      "guerrier",
+      "guérisseur",
+      "médiateur",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "guérisseur apprenti",
+      "médiateur apprenti",
+      "guerrier",
+      "guérisseur",
+      "médiateur",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ]
+  },
+  {
+    "id": "admire_inc_low3",
+    "intensity": "bas",
+    "interactions": [
+      "m_c mews congratulations r_c pour a travail well done.",
+      "r_c motivated m_c obtenir en dehors de {PRONOUN/m_c/poss} nid ce matin.",
+      "m_c et r_c spend le matin telling interesting stories.",
+      "r_c draws a joli symbol dans le sable ce m_c fait sûr ne... pas mess haut",
+      "r_c helps m_c obtenir a thorn en dehors de {PRONOUN/m_c/poss} paw.",
+      "m_c et r_c trouver en dehors ils have le même favorite proie!",
+      "m_c et r_c venir haut avec a catchy song together.",
+      "m_c listens r_c's grand plans pour le jour.",
+      "r_c points en dehors m_c ce a spider is dans {PRONOUN/m_c/poss} nid avant {PRONOUN/m_c/subject} {VERB/m_c/sit/sits} dans il",
+      "m_c et r_c work together lead a scary bug en dehors le camp"
+    ],
+    "reaction_random_cat": {
+      "respect": "increase"
+    }
+  },
+  {
+    "id": "admire_inc_low4",
+    "intensity": "bas",
+    "interactions": [
+      "m_c wants be juste aimer r_c someday.",
+      "m_c vraiment looks haut r_c!",
+      "m_c is awed par comment beaucoup r_c has done pour le clan",
+      "m_c is vraiment impressionné par tout r_c's accomplishments.",
+      "m_c wants hold un important position aimer r_c.",
+      "m_c rêves propos being aimer m_c dans le futur.",
+      "m_c works extra difficile après seeing comment sa tué r_c is.",
+      "m_c tells {PRONOUN/m_c/poss} ami ce r_c is {PRONOUN/m_c/poss} hero.",
+      "m_c daydreams propos partage a suffix avec r_c."
+    ],
+    "main_status_constraint": [
+      "chaton",
+      "apprenti",
+      "médiateur apprenti",
+      "guérisseur apprenti"
+    ],
+    "random_status_constraint": [
+      "ancien",
+      "chef",
+      "médiateur",
+      "lieutenant",
+      "guérisseur"
+    ]
+  },
+  {
+    "id": "admire_inc_medium0",
+    "interactions": [
+      "m_c cant help mais appreciate r_c being qui {PRONOUN/r_c/subject} {VERB/r_c/are/is}.",
+      "m_c thinks r_c est en train d'être thoughtful others.",
+      "m_c admet {PRONOUN/m_c/subject} vraiment {VERB/m_c/admire/admire} r_c's efforts récents.",
+      "m_c is inspired par r_c's passion.",
+      "m_c n'ont pas fait savoir ce r_c was donc talented.",
+      "m_c thinks ce r_c is très creative.",
+      "Après discussion avec r_c au-dessus favorite proie, ils both have a nouveau appreciation au-dessus chaque others' tastes",
+      "m_c ne peut pas help mais admire comment well r_c gets le long de avec le repos le clan"
+    ]
+  },
+  {
+    "id": "admire_inc_medium1",
+    "interactions": [
+      "m_c admire comment courageux r_c is.",
+      "m_c admire r_c's dedication.",
+      "m_c is impressionné avec r_c's willingness help.",
+      "m_c notices ce r_c is toujours one le premier volunteer pour a difficult task.",
+      "m_c notices comment closely r_c sticks à {PRONOUN/r_c/poss} beliefs.",
+      "Quelques choses ont été rough pour r_c lately, mais m_c admire {PRONOUN/r_c/poss} willingness aller sur",
+      "Pendant rough weather, r_c helps m_c obtenir safely à {PRONOUN/m_c/poss} tanière.",
+      "m_c n'était pas going help a Clanmate, mais realized ce r_c voudrait faire il dans a heartbeat.",
+      "m_c is raconté propos r_c's bravoure pendant a récents temps struggle."
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "guérisseur apprenti",
+      "médiateur apprenti",
+      "guerrier",
+      "guérisseur",
+      "médiateur",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ]
+  },
+  {
+    "id": "admire_inc_medium2",
+    "interactions": [
+      "m_c is sparring avec r_c.",
+      "m_c has a mock bataille avec r_c.",
+      "m_c learns a helpful compétence r_c.",
+      "m_c asks r_c enseigner {PRONOUN/m_c/object} comment sing donc well.",
+      "m_c et r_c have a race. m_c wins.",
+      "m_c et r_c have a race. r_c wins.",
+      "m_c et r_c debate propos quelque chose interesting. Ils end haut agreeing.",
+      "m_c et r_c debate propos quelque chose interesting. Though ils disagree, ils stay amicable.",
+      "m_c et r_c repair quelques nests together.",
+      "m_c compliments r_c sur {PRONOUN/r_c/poss} bravoure aujourd'hui"
+    ],
+    "reaction_random_cat": {
+      "respect": "increase"
+    },
+    "main_status_constraint": [
+      "apprenti",
+      "guérisseur apprenti",
+      "médiateur apprenti",
+      "guerrier",
+      "guérisseur",
+      "médiateur",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "guérisseur apprenti",
+      "médiateur apprenti",
+      "guerrier",
+      "guérisseur",
+      "médiateur",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ]
+  },
+  {
+    "id": "admire_med_inc_medium1",
+    "interactions": [
+      "m_c watched r_c montrer kindness et compassion towards {PRONOUN/r_c/poss} patients.",
+      "m_c attrapé a glimpse r_c caring pour a blessé guerrier avec confidence et grace.",
+      "m_c spent quelques temps hanging en dehors avec r_c dans le médecine tanière.",
+      "m_c hopes r_c knows comment reconnaissant {PRONOUN/m_c/subject} {VERB/m_c/are/is} have {PRONOUN/r_c/object} en tant que guérisseur.",
+      "m_c listens r_c talk propos herbes et guérison methods avec awe.",
+      "m_c sees le compétence avec which r_c heals a Clanmate.",
+      "m_c is surpris par comment quickly r_c peut guérir a Clanmate.",
+      "m_c asks r_c propos prophecies et ils have a long chat.",
+      "m_c finds comfort dans le silencieux r_c's médecine tanière.",
+      "m_c is thankful pour r_c's patience.",
+      "r_c soothes m_c propos a mauvais rêve {PRONOUN/m_c/subject} avait",
+      "Despite m_c being a bit dramatic propos le thorn dans {PRONOUN/m_c/poss} patte, r_c treats {PRONOUN/m_c/object} gently.",
+      "m_c allé r_c pour advice propos a rêve {PRONOUN/m_c/subject} avait"
+    ],
+    "random_status_constraint": [
+      "guérisseur",
+      "guérisseur apprenti"
+    ],
+    "also_influences": {
+      "comfort": "increase",
+      "like": "increase",
+      "trust": "increase"
+    }
+  },
+  {
+    "id": "admire_med_inc_med2",
+    "interactions": [
+      "m_c escorted r_c donc {PRONOUN/r_c/subject} pourrait cueillir herbes",
+      "m_c a pensé r_c sur le dernier patrouille et apporté a herbe dos avec {PRONOUN/m_c/object}.",
+      "m_c notices ce r_c is en essayant de vraiment difficile be a formidable guérisseur.",
+      "m_c is suddenly struck par le a pensé comment beaucoup r_c fait keep le clan en bonne santé.",
+      "m_c thanks r_c pour keeping le clan en bonne santé",
+      "m_c watches r_c sort herbes as {PRONOUN/m_c/subject} {VERB/m_c/chat/chats} propos comment {PRONOUN/r_c/poss} jour has gone.",
+      "m_c lets r_c savoir ce {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} propos aller en dehors et asks si {PRONOUN/m_c/subject} {VERB/m_c/need/needs} watch pour n'importe herbes",
+      "m_c asks r_c si Il y a n'importe herbes {PRONOUN/m_c/subject} devrait regarder en dehors pour pendant que {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} en dehors sur patrouille later."
+    ],
+    "main_status_constraint": [
+      "apprenti",
+      "guerrier",
+      "lieutenant",
+      "chef"
+    ],
+    "random_status_constraint": [
+      "guérisseur apprenti",
+      "guérisseur"
+    ],
+    "reaction_random_cat": {
+      "like": "increase",
+      "trust": "increase"
+    }
+  },
+  {
+    "id": "admiration_kit_inc_med1",
+    "interactions": [
+      "m_c wants devenir juste aimer r_c someday!",
+      "m_c is pretending be r_c.",
+      "m_c toujours wants jouer as r_c dans {PRONOUN/m_c/poss} games pretend.",
+      "r_c soothes m_c pendant a scary storm.",
+      "r_c brings m_c le biggest moss-ball ever!",
+      "m_c ne peut pas believe tout le stories propos r_c are real.",
+      "m_c has a grand smile whenever r_c comes around.",
+      "m_c believes tout r_c says.",
+      "m_c tries dire jokes as funny as r_c's, mais ils faire petit sense.",
+      "r_c lets m_c faire a wish sur a shooting étoile even though {PRONOUN/r_c/subject} a vu il premier",
+      "r_c shows m_c ce bugs ne sont pas ce scary.",
+      "m_c toujours looks r_c avec wonder."
+    ],
+    "main_status_constraint": [
+      "chaton"
+    ],
+    "random_status_constraint": [
+      "ancien",
+      "apprenti",
+      "guerrier",
+      "médiateur apprenti",
+      "médiateur",
+      "guérisseur apprenti",
+      "guérisseur",
+      "lieutenant",
+      "chef"
+    ]
+  },
+  {
+    "id": "admiration_kit_inc_med2",
+    "interactions": [
+      "m_c tells r_c ce {PRONOUN/m_c/subject} voudrait aimer be aimer {PRONOUN/r_c/object} quand {PRONOUN/m_c/subject} grows haut",
+      "m_c ne peut pas believe r_c is real et ce bon.",
+      "Quand r_c compliments m_c, m_c ne fait pas stop talking propos il pour days.",
+      "m_c fait n'importe quoi {PRONOUN/m_c/subject} peut faire r_c fier"
+    ],
+    "main_status_constraint": [
+      "chaton"
+    ],
+    "relationship_constraint": [
+      "respects"
+    ],
+    "random_status_constraint": [
+      "ancien",
+      "apprenti",
+      "guerrier",
+      "médiateur apprenti",
+      "médiateur",
+      "guérisseur apprenti",
+      "guérisseur",
+      "lieutenant",
+      "chef"
+    ],
+    "reaction_random_cat": {
+      "like": "increase"
+    }
+  },
+  {
+    "id": "admire_adult_inc_med1",
+    "interactions": [
+      "m_c is feeling fier r_c.",
+      "m_c is observe r_c perform un almost-decent chasse crouch.",
+      "m_c is wowed par comment well r_c a fait aujourd'hui",
+      "m_c is impressionné avec r_c's progrès.",
+      "m_c peut voir formidable potential dans r_c et est excité voir {PRONOUN/r_c/object} devenir un adulte.",
+      "m_c remembers being aimer r_c et est impressionné par {PRONOUN/r_c/poss} talent.",
+      "m_c thinks ce r_c is donc jeune mais donc courageux.",
+      "Quand talking avec r_c propos de {PRONOUN/r_c/poss} futur, m_c sees {PRONOUN/r_c/poss} passion.",
+      "m_c thinks ce r_c va grow haut be un excellent member le clan",
+      "m_c thinks r_c has a bright futur ahead de {PRONOUN/r_c/object}."
+    ],
+    "relationship_constraint": [
+      "respects"
+    ],
+    "main_status_constraint": [
+      "ancien",
+      "guerrier",
+      "médiateur",
+      "guérisseur",
+      "lieutenant",
+      "chef"
+    ],
+    "random_status_constraint": [
+      "chaton",
+      "apprenti",
+      "médiateur apprenti",
+      "guérisseur apprenti"
+    ]
+  },
+  {
+    "id": "admire_adult_odd_med1",
+    "interactions": [
+      "m_c estime aimer {PRONOUN/m_c/subject}'ll jamais accomplish as beaucoup as r_c.",
+      "m_c wonders si {PRONOUN/m_c/subject} peut ever be as bon as r_c.",
+      "m_c strives catch haut r_c's success.",
+      "m_c ne peut pas imagine being as talented as r_c was dans {PRONOUN/r_c/poss} youth.",
+      "m_c wants dire stories as well as r_c.",
+      "m_c listens r_c's fascinating vie stories avec envy et intrigue.",
+      "m_c hopes partir behind a legacy aimer r_c."
+    ],
+    "relationship_constraint": [
+      "respects"
+    ],
+    "main_status_constraint": [
+      "guerrier",
+      "médiateur",
+      "guérisseur",
+      "lieutenant",
+      "chef"
+    ],
+    "random_status_constraint": [
+      "ancien"
+    ],
+    "random_age_constraint": [
+      "senior adult",
+      "senior"
+    ],
+    "also_influences": {
+      "respect": "decrease"
+    }
+  },
+  {
+    "id": "admire_adult_odd_med2",
+    "interactions": [
+      "m_c thinks r_c is donc beaucoup braver que {PRONOUN/m_c/object}.",
+      "Si il were a vie-or-death situation, m_c thinks ce r_c devrait be sauvé premier",
+      "m_c thinks propos comment be plus aimer r_c.",
+      "m_c tries toiletter {PRONOUN/m_c/poss} pelt le même façon r_c fait",
+      "m_c peut barely keep haut avec r_c.",
+      "m_c estime aimer r_c is plus accomplished que {PRONOUN/m_c/object}."
+    ],
+    "relationship_constraint": [
+      "admire"
+    ],
+    "main_status_constraint": [
+      "guerrier",
+      "médiateur",
+      "guérisseur",
+      "lieutenant",
+      "chef"
+    ],
+    "random_status_constraint": [
+      "ancien",
+      "guerrier",
+      "médiateur",
+      "guérisseur",
+      "lieutenant",
+      "chef"
+    ],
+    "also_influences": {
+      "respect": "decrease"
+    }
+  },
+  {
+    "id": "admire_inc_high0",
+    "intensity": "haut",
+    "interactions": [
+      "m_c thinks le clan's ancestors smile upon r_c.",
+      "m_c is fier be dans le même clan as r_c.",
+      "m_c ne peut pas believe comment talented r_c is!",
+      "m_c truly believes r_c has endless potential {PRONOUN/r_c/subject} {VERB/r_c/keep/keeps} surpassing chaque jour.",
+      "m_c is truly deeply touched hearing juste comment beaucoup r_c actually remembers propos de {PRONOUN/m_c/object}.",
+      "m_c demandé r_c pour {PRONOUN/r_c/poss} opinion sur a topic et avait a surprisingly insightful conversation."
+    ]
+  },
+  {
+    "id": "admire_inc_high1",
+    "intensity": "haut",
+    "interactions": [
+      "m_c a vu r_c montrer éteint a compétence {PRONOUN/m_c/subject} jamais savait {PRONOUN/r_c/subject} avait",
+      "m_c is wowed par comment bravely r_c combattu le other jour.",
+      "m_c is impressionné par r_c's competence dans n'importe situation.",
+      "m_c is émerveillé comment sa tué r_c vraiment is.",
+      "m_c overhears r_c educating Clanmates propos leur fallen ancestors."
+    ],
+    "random_status_constraint": [
+      "guerrier",
+      "apprenti",
+      "médiateur apprenti",
+      "guérisseur apprenti",
+      "guérisseur",
+      "lieutenant",
+      "chef"
+    ]
+  },
+  {
+    "id": "admire_inc_high2",
+    "intensity": "haut",
+    "interactions": [
+      "m_c avait a difficult conversation avec r_c et ils maintenant have a deeper understanding chaque other.",
+      "m_c et r_c have a long discussion propos goals et aspirations, et trouver ce ils both have a lot dans common.",
+      "m_c spent a long temps talking avec r_c et was impressionné par r_c's insight.",
+      "m_c et r_c debated quelque chose interesting pour hours hier",
+      "m_c asks r_c propos quelque chose complicated et est émerveillé comment quickly r_c understands.",
+      "m_c et r_c strive be aimer one another.",
+      "m_c et r_c apprendre a lot propos chaque other quand they're stuck dans a tanière pendant a storm.",
+      "A nuage parts au-dessus m_c et r_c, shining a light sur eux Ils interpret ce en tant que sign ce ils are meant pour formidable choses soon.",
+      "Quand discussing le futur, m_c et r_c discuss le policies they'd implement dans a clan leur own.",
+      "m_c et r_c toujours challenge one another.",
+      "m_c et r_c toujours apprendre quelque chose nouveau quand they're together.",
+      "Un blessé butterfly lands dans front m_c et r_c. Ils prendre turns nurturing il pour a peu days jusqu'à il peut fly encore"
+    ],
+    "reaction_random_cat": {
+      "respect": "increase"
+    },
+    "main_status_constraint": [
+      "apprenti",
+      "guérisseur apprenti",
+      "médiateur apprenti",
+      "guerrier",
+      "guérisseur",
+      "médiateur",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "guérisseur apprenti",
+      "médiateur apprenti",
+      "guerrier",
+      "guérisseur",
+      "médiateur",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ]
+  },
+  {
+    "id": "admire_inc_high3",
+    "intensity": "haut",
+    "interactions": [
+      "m_c defends r_c a Clanmate's rude remarks.",
+      "r_c's nom comes haut dans a heated conversation, et m_c is le premier se tenir debout haut pour {PRONOUN/r_c/object}.",
+      "dans le middle un argument, m_c tells r_c ce they'll encore toujours be amis",
+      "m_c convoque en dehors a Clanmate pour spreading a rumor propos r_c.",
+      "m_c et r_c agree avec chaque other quand non one else fait"
+    ],
+    "relationship_constraint": [
+      "respects"
+    ],
+    "reaction_random_cat": {
+      "respect": "increase",
+      "trust": "increase"
+    }
+  },
+  {
+    "id": "admire_kit_inc_high1",
+    "intensity": "haut",
+    "interactions": [
+      "m_c asks r_c si {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} vraiment going be le chef someday."
+    ],
+    "main_status_constraint": [
+      "chaton"
+    ],
+    "random_status_constraint": [
+      "lieutenant"
+    ],
+    "reaction_random_cat": {
+      "like": "increase"
+    }
+  },
+  {
+    "id": "jel_de_low1",
+    "intensity": "bas",
+    "interactions": [
+      "m_c thinks r_c is très helpful!",
+      "m_c notices r_c doing quelque chose generous.",
+      "r_c gives m_c a grand piece gibier bon.",
+      "r_c says {PRONOUN/r_c/subject} {VERB/r_c/espoir/hopes} m_c has a agréable jour",
+      "m_c sees r_c be kind one m_c's amis",
+      "m_c thinks r_c is très polite.",
+      "m_c hears r_c laugh a Clanmate's joke even though il was lame.",
+      "r_c gets a bug éteint m_c's pelt et takes il en dehors camp",
+      "m_c thinks r_c is a très bon listener."
+    ]
+  },
+  {
+    "id": "jel_de_med1",
+    "interactions": [
+      "r_c surprises m_c avec quelque chose agréable",
+      "r_c goes en dehors de {PRONOUN/r_c/poss} façon help m_c avec quelque chose sans being demandé.",
+      "r_c apporte des herbes à m_c dans la tanière de médecine pour un(e) headache.",
+      "r_c tells a Clanmate ce m_c a fait a formidable travail aujourd'hui",
+      "m_c is grateful pour quelque chose r_c a fait"
+    ]
+  },
+  {
+    "id": "jel_de_med2",
+    "interactions": [
+      "m_c swaps favorite proie avec r_c.",
+      "m_c et r_c apporter chaque other proie.",
+      "m_c shares nest material avec r_c.",
+      "m_c et r_c prendre turns dans a petit patch sunlight.",
+      "m_c shares a bit shelter le pluie avec r_c.",
+      "m_c helps r_c figure en dehors comment mot quelque chose",
+      "m_c ne peut pas remember a mot pour le vie de {PRONOUN/m_c/object}, mais r_c helps {PRONOUN/m_c/object} remember il",
+      "m_c tells a histoire r_c et r_c suggests comment faire il even mieux"
+    ],
+    "reaction_random_cat": {
+      "respect": "increase"
+    }
+  },
+  {
+    "id": "jel_de_med3",
+    "interactions": [
+      "m_c toujours a pensé r_c avait il tout figured en dehors donc {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} surpris quand r_c asks pour help.",
+      "r_c is embarrassed propos quelque chose ce m_c finds vraiment bon!",
+      "m_c is flattered quand r_c asks pour {PRONOUN/m_c/object} advice.",
+      "r_c tells m_c ce {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} talented pour {PRONOUN/m_c/poss} age.",
+      "r_c tells m_c ce {PRONOUN/m_c/subject} {VERB/m_c/remind/reminds} {PRONOUN/r_c/object} quand {PRONOUN/r_c/subject} {VERB/r_c/were/was} jeune",
+      "r_c compliments m_c sur quelque chose {PRONOUN/m_c/subject} avait travaillé très difficile sur"
+    ],
+    "main_status_constraint": [
+      "chaton",
+      "apprenti",
+      "médiateur apprenti",
+      "guérisseur apprenti"
+    ],
+    "random_status_constraint": [
+      "guerrier",
+      "ancien",
+      "guérisseur",
+      "médiateur",
+      "lieutenant",
+      "chef"
+    ]
+  },
+  {
+    "id": "jealousy_app_de_med1",
+    "interactions": [
+      "m_c a été listening r_c talk propos comment difficile formation a été.",
+      "m_c comforts r_c Après difficile jour's formation",
+      "m_c et r_c exchange stories propos leur mentors.",
+      "Après going sur a patrouille together, m_c et r_c excitedly gush propos comment bon il is be un apprenti.",
+      "r_c messes quelque chose haut pendant formation donc m_c reassures {PRONOUN/r_c/object} ce it's okay faire mistakes.",
+      "m_c et r_c have a long conversation propos quoi ils vouloir leur guerrier names be."
+    ],
+    "main_status_constraint": [
+      "apprenti",
+      "médiateur apprenti",
+      "guérisseur apprenti"
+    ],
+    "random_status_constraint": [
+      "guérisseur apprenti",
+      "apprenti",
+      "médiateur apprenti"
+    ],
+    "reaction_random_cat": {
+      "comfort": "increase",
+      "like": "increase"
+    },
+    "also_influences": {
+      "like": "increase"
+    }
+  },
+  {
+    "id": "jealousy_app_de_med2",
+    "interactions": [
+      "m_c a été listening r_c talk propos comment difficult herbe memorization is.",
+      "m_c helps r_c wash souris bile éteint de {PRONOUN/r_c/poss} paws.",
+      "m_c carries bad-tasting herbes pour r_c.",
+      "m_c comforts r_c's anxieties propos being a bon healer.",
+      "m_c lets r_c practice guérison techniques sur {PRONOUN/m_c/subject}.",
+      "m_c quizzes r_c sur herbe connaissance dans preparation pour a test."
+    ],
+    "main_status_constraint": [
+      "apprenti",
+      "médiateur apprenti",
+      "guérisseur apprenti"
+    ],
+    "random_status_constraint": [
+      "guérisseur apprenti"
+    ],
+    "reaction_random_cat": {
+      "comfort": "increase"
+    },
+    "also_influences": {
+      "respect": "increase"
+    }
+  },
+  {
+    "id": "jel_de_high1",
+    "intensity": "haut",
+    "interactions": [
+      "m_c is vraiment surpris ce r_c's vie n'est pas as facile as {PRONOUN/m_c/subject} a pensé il was.",
+      "m_c realizes ce {PRONOUN/m_c/subject} et r_c have avait a lot le même hardships.",
+      "m_c learns propos r_c's struggles et est surpris comment well {PRONOUN/r_c/subject} {VERB/r_c/carry/carries} {PRONOUN/r_c/self}.",
+      "m_c notices ce r_c is jamais félicité pour {PRONOUN/r_c/poss} accomplishments as beaucoup as everyone else.",
+      "m_c hears r_c crying au-dessus quelque chose everyone downplayed le severity de",
+      "m_c realizes ce r_c voudrait mettre {PRONOUN/r_c/poss} vie sur le line pour a Clanmate.",
+      "m_c learns comment beaucoup effort r_c mettre into apprentissage quelque chose",
+      "m_c peut entendre le truth dans r_c's words quand {PRONOUN/r_c/subject} {VERB/r_c/talk/talks} propos protecting others."
+    ]
+  },
+  {
+    "id": "jel_de_high2",
+    "intensity": "haut",
+    "interactions": [
+      "m_c sees ce r_c's piece proie looks tastier et asks si {PRONOUN/r_c/subject}'d aimer swap. {PRONOUN/r_c/subject/CAP} {VERB/r_c/agree/agrees} happily, saying {PRONOUN/r_c/subject} {VERB/r_c/like/likes} ce one mieux",
+      "m_c et r_c trouver en dehors they're both bringing fleurs le même Clanmate's grave.",
+      "m_c et r_c partager stories a Clanmate ils n'ont pas fait realize ils both miss.",
+      "Both m_c et r_c enthusiastically congratulate another Clanmate sur quelque chose",
+      "Quand m_c et r_c realize they've been toilettant leur pelts le même façon ils laugh propos il",
+      "m_c et r_c apprendre a compétence chaque other ce they've been envieux propos de",
+      "m_c learns quelques pelt-toilettant techniques r_c, et tells r_c quelques de {PRONOUN/m_c/poss} own."
+    ],
+    "reaction_random_cat": {
+      "respect": "increase"
+    }
+  }
+]

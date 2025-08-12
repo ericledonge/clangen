@@ -1,0 +1,879 @@
+[
+  {
+    "patrol_id": "mtn_bord_trackrogue1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_trackrogue",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Pendant que sur patrouille r_c remarque un unfamiliar odeur. quelque chose has est parti odeur marks sur le faux side le frontière",
+    "decline_text": "{PRONOUN/r_c/subject/CAP} {VERB/r_c/decide/decides} ne... pas investigate.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Le odeur leads a trespassing rogue. r_c court bas le scree slope voir what's haut avec eux/elles, mais le rogue turns et flees c_n territoire",
+        "exp": 10,
+        "weight": 20
+      },
+      {
+        "text": "r_c suit le odeur a set pawprints dans a muddy gully près du/de la frontière Il regarde aimer a renard cub doit have wandered travers ceci/cela section le frontière recently, mais it's ne... pas a threat.",
+        "exp": 10,
+        "weight": 5
+      },
+      {
+        "text": "Le odeur leads a trespassing rogue. s_c pose haut a trap, using un unstable slope au-dessus de le/la chat commencer a rockslide. {PRONOUN/s_c/subject/CAP} {VERB/s_c/ychouette/ychouettes} a warning et le rogue scrambles en dehors le façon - {PRONOUN/s_c/subject} {VERB/s_c/want/wants} scare eux/elles, ne... pas kill eux/elles. Le trespasser tient compte l'avertissement et partie le mountains.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ]
+      },
+      {
+        "text": "Le odeur leads a trespassing rogue. s_c bondit éteint a rocky outcrop onto le rogue et easily overwhelms le lone chat {PRONOUN/s_c/subject/CAP} {VERB/s_c/accept/accepts} le rogue's surrender graciously et {VERB/s_c/escort/escorts} eux/elles en dehors c_n territoire",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,1"
+        ]
+      },
+      {
+        "text": "audacieusement, s_c suit le odeur a trespassing rogue et confronts eux/elles, pointing en dehors le clearly-marked frontière which le rogue a crossed. de {PRONOUN/s_c/poss} perch sur a haut rocher au-dessus de le rogue, {PRONOUN/s_c/subject} {VERB/s_c/listen/listens} le rogue stutter en dehors un explanation et un(e) quick apology, unimpressionné et confident dans {PRONOUN/s_c/poss} own force",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "vengeful",
+          "adventurous",
+          "bold",
+          "charismatic",
+          "confident",
+          "daring",
+          "righteous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le strange odeur leads a stinky dogwood arbre newly dans bloom... r_c huffs avec embarrassment, suddenly grateful {PRONOUN/r_c/subject} {VERB/r_c/are/is} seul.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Le odeur leads a trespassing rogue. s_c essaie set haut a trap par starting a rockslide, mais {PRONOUN/s_c/subject} {VERB/s_c/are/is}n't as smart as {PRONOUN/s_c/subject} {VERB/s_c/think/thinks} {PRONOUN/s_c/subject} {VERB/s_c/are/is}. Le trap échoue, et le rogue wanders sur.",
+        "exp": 0,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ]
+      },
+      {
+        "text": "suivi le trail avec {PRONOUN/r_c/poss} nose le sol r_c doesn't voir le blow que tue {PRONOUN/r_c/object}.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par un invading rogue.",
+          "reg_death": "m_c was killed par un invading rogue.",
+          "lead_death": "{VERB/m_c/were/was} killed par un invading rogue"
+        }
+      },
+      {
+        "text": "suivi le trail avec {PRONOUN/r_c/poss} nose le sol r_c doesn't voir le blow coming. {PRONOUN/r_c/subject/CAP} {VERB/r_c/haul/hauls} {PRONOUN/r_c/self} à {PRONOUN/r_c/poss} feet, spitting avec outrage, mais le rogue que a fait il a déjà un(e) tourné et courir",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "BRIDGE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par un invading rogue.",
+          "reg_death": "m_c was killed par un invading rogue.",
+          "lead_death": "{VERB/m_c/were/was} killed par un invading rogue"
+        }
+      },
+      {
+        "text": "Le odeur leads a trespassing rogue. s_c lance {PRONOUN/s_c/self} le rogue, hissing furieusement, mais c'est une one battle-hardened trespasser, et s_c isn't as bon a fighter as {PRONOUN/s_c/subject} voudrait aimer penser Le rogue escapes {PRONOUN/s_c/poss} grasp et court éteint further dans c_n territoire",
+        "exp": 0,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,1"
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_bord_trackrogue2",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_trackrogue",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que sur patrouille app1 remarque un unfamiliar odeur. quelque chose has est parti odeur marks sur le faux side le frontière",
+    "decline_text": "{PRONOUN/app1/subject/CAP} {VERB/app1/decide/decides} ne... pas investigate.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Le odeur leads a trespassing rogue. app1 court bas le scree slope voir what's haut avec eux/elles, mais le rogue turns et flees c_n territoire Well, ils/elles probably weren't super amicalement alors app1 assumes.",
+        "exp": 10,
+        "weight": 20
+      },
+      {
+        "text": "audacieusement, s_c suit le odeur a trespassing rogue et confronts eux/elles. Fur puffed mais ears pricked forward curiously, {PRONOUN/s_c/subject} {VERB/s_c/ask/asks} quoi le rogue is doing dans c_n territoire Il seems embarrass le other chat qui marche éteint dans a huff retour au-dessus le frontière",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful",
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ],
+        "can_have_stat": [
+          "app"
+        ]
+      },
+      {
+        "text": "app1 soon réalise que underneath le strange odeur, là are pawprints que smell c_n. Someone doit have wandered travers ceci/cela section le frontière recently. dans fait {PRONOUN/app1/subject}{VERB/app1/'re/'s} joli sûr c'est une {PRONOUN/app1/poss} mentorer's odeur. et {PRONOUN/app1/poss} mentorer a été hinting {PRONOUN/app1/subject}'ll have un assessment soon.",
+        "exp": 10,
+        "weight": 5
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le strange odeur leads a stinky dogwood arbre newly dans bloom... app1 huffs avec embarrassment, suddenly grateful {PRONOUN/app1/subject} {VERB/app1/are/is} seul. {PRONOUN/app1/subject/CAP} {VERB/app1/don't/doesn't} vouloir regarder dumb dans front other chats",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "suivi le trail avec {PRONOUN/r_c/poss} nose le sol app1 doesn't voir le blow que tue {PRONOUN/app1/object}.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par un invading rogue.",
+          "reg_death": "m_c was killed par un invading rogue.",
+          "lead_death": "{VERB/m_c/were/was} killed par un invading rogue"
+        }
+      },
+      {
+        "text": "suivi le trail avec {PRONOUN/app1/poss} nose le sol app1 doesn't voir le blow coming. {PRONOUN/app1/subject/CAP} {VERB/app1/haul/hauls} {PRONOUN/app1/self} à {PRONOUN/app1/poss} feet, squealing avec douleur et {VERB/app1/run/runs} pour maison",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "BRIDGE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par un invading rogue.",
+          "reg_death": "m_c was killed par un invading rogue.",
+          "lead_death": "{VERB/m_c/were/was} killed par un invading rogue"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_bord_trackrogue3",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_trackrogue",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que sur patrouille r_c remarque un unfamiliar odeur. quelque chose has est parti odeur marks sur le faux side le frontière",
+    "decline_text": "{PRONOUN/r_c/subject/CAP} {VERB/r_c/decide/decides} ne... pas investigate.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "le/la/les odeur leads un(e) trespassing rogue. La patrouille court bas le/la/les scree pente voir quoi/que's haut avec eux/elles, mais le/la/les rogue turns et flees c_n territoire.",
+        "exp": 10,
+        "weight": 20
+      },
+      {
+        "text": "r_c suit le odeur a set pawprints dans a muddy gully près du/de la frontière Il regarde aimer a renard cub doit have wandered travers ceci/cela section le frontière recently, mais it's ne... pas a threat.",
+        "exp": 10,
+        "weight": 5
+      },
+      {
+        "text": "Le odeur leads a trespassing rogue. s_c pose haut a trap, using un unstable slope au-dessus de le/la chat commencer a rockslide. {PRONOUN/s_c/subject/CAP} a warning et le rogue scrambles en dehors le façon - {PRONOUN/s_c/subject} {VERB/s_c/want/wants} scare eux/elles, ne... pas kill eux/elles. Le trespasser tient compte l'avertissement et partie le mountains.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Le odeur leads a trespassing rogue. s_c bondit éteint a rocky outcrop onto le rogue et easily overwhelms le lone chat {PRONOUN/s_c/subject/CAP} {VERB/s_c/accept/accepts} le rogue's surrender graciously et {VERB/s_c/escort/escorts} eux/elles en dehors c_n territoire",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,1"
+        ]
+      },
+      {
+        "text": "audacieusement, s_c suit le odeur a trespassing rogue et confronts eux/elles, pointing en dehors le clearly-marked frontière which le rogue a crossed. de {PRONOUN/s_c/poss} perch sur a haut rocher au-dessus de le rogue, {PRONOUN/s_c/subject} {VERB/s_c/listen/listens} le rogue stutter en dehors un explanation et un(e) quick apology, unimpressionné et confident dans {PRONOUN/s_c/poss} own force",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "vengeful",
+          "adventurous",
+          "bold",
+          "charismatic",
+          "confident",
+          "daring",
+          "righteous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le strange odeur leads a stinky dogwood arbre newly dans bloom... r_c huffs avec embarrassment, suddenly grateful que {PRONOUN/r_c/poss} patrouille is si/tellement petit Fewer eyes observe que embarrassing moment",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Le pawprints lead a trespassing rogue. s_c essaie set haut a trap par starting a rockslide, mais {PRONOUN/s_c/subject} {VERB/s_c/are/is}n't as smart as {PRONOUN/s_c/subject} {VERB/s_c/think/thinks} {PRONOUN/s_c/subject} {VERB/s_c/are/is}. Le trap échoue, et le rogue wanders sur.",
+        "exp": 0,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ]
+      },
+      {
+        "text": "Le odeur leads a trespassing rogue. s_c lance {PRONOUN/s_c/self} le rogue, hissing furieusement, mais c'est une one battle-hardened trespasser, et s_c isn't as bon a fighter as {PRONOUN/s_c/subject} voudrait aimer penser Le rogue escapes {PRONOUN/s_c/poss} grasp et court éteint further dans c_n territoire",
+        "exp": 0,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "suivi le trail avec {PRONOUN/r_c/poss} nose le sol r_c doesn't voir le blow coming. {PRONOUN/r_c/subject/CAP} {VERB/r_c/haul/hauls} {PRONOUN/r_c/self} à {PRONOUN/r_c/poss} feet, spitting avec outrage, mais le rogue que a fait il a déjà un(e) tourné et courir de La patrouille.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "BRIDGE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par un invading rogue."
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_bord_trackrogue4",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_trackrogue",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que sur patrouille app1 remarque un unfamiliar odeur. quelque chose has est parti odeur marks sur le faux side le frontière",
+    "decline_text": "{PRONOUN/app1/subject/CAP} {VERB/app1/decide/decides} ne... pas investigate.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "le/la/les odeur leads un(e) trespassing rogue. La patrouille court bas le/la/les scree pente voir quoi/que's haut avec eux/elles, mais le/la/les rogue turns et flees c_n territoire.",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "app1 soon réalise que underneath le strange odeur, là are pawprints que smell c_n. Someone doit have wandered travers ceci/cela section le frontière recently. dans fait {PRONOUN/app1/subject}{VERB/app1/'re/'s} joli sûr c'est une {PRONOUN/app1/poss} mentorer's odeur. et {PRONOUN/app1/poss} mentorer a été hinting {PRONOUN/app1/subject}'ll have un assessment soon.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le strange odeur leads a stinky dogwood arbre newly dans bloom... app1 huffs avec embarrassment, suddenly grateful que {PRONOUN/app1/poss} patrouille is si/tellement petit Fewer eyes observe que embarrassing moment {PRONOUN/app1/subject/CAP} {VERB/app1/don't/doesn't} don't vouloir regarder dumb dans front other chats",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "audacieusement, s_c suit le odeur a trespassing rogue et confronts eux/elles. Fur puffed mais ears pricked forward curiously, {PRONOUN/s_c/subject} {VERB/s_c/ask/asks} quoi le rogue is doing dans c_n territoire Il seems embarrass le other chat qui marche éteint dans a huff retour au-dessus le frontière",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful",
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ],
+        "can_have_stat": [
+          "app"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "suivi le trail avec {PRONOUN/app1/poss} nose le sol app1 doesn't voir le blow coming. {PRONOUN/app1/subject/CAP} {VERB/app1/haul/hauls} {PRONOUN/app1/self} à {PRONOUN/app1/poss} feet, squealing avec douleur et {VERB/app1/run/runs} pour maison",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "SNOUT"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par un invading rogue."
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_bord_trackrogue5",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_trackrogue",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Pendant que sur patrouille r_c remarque un unfamiliar odeur. quelque chose has est parti odeur marks sur le faux side le frontière",
+    "decline_text": "{PRONOUN/r_c/subject/CAP} {VERB/r_c/decide/decides} decide ne... pas investigate.",
+    "chance_of_success": 20,
+    "success_outcomes": [
+      {
+        "text": "le/la/les odeur leads un(e) trespassing rogue. La patrouille court bas le/la/les scree pente voir quoi/que's haut avec eux/elles, mais le/la/les rogue turns et flees c_n territoire.",
+        "exp": 10,
+        "weight": 20
+      },
+      {
+        "text": "r_c suit le odeur a set pawprints dans a muddy gully près du/de la frontière Il regarde aimer a renard cub doit have wandered travers ceci/cela section le frontière recently, mais it's ne... pas a threat.",
+        "exp": 10,
+        "weight": 5
+      },
+      {
+        "text": "Le odeur leads a trespassing rogue. s_c bondit éteint a rocky outcrop onto le rogue et easily overwhelms le lone chat {PRONOUN/s_c/subject/CAP} {VERB/s_c/accept/accepts} le rogue's surrender graciously et {VERB/s_c/escort/escorts} eux/elles en dehors c_n territoire",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,1"
+        ]
+      },
+      {
+        "text": "Le odeur leads a trespassing rogue. s_c pose haut a trap, using un unstable slope au-dessus de le/la chat commencer a rockslide. {PRONOUN/s_c/subject/CAP} {VERB/s_c/ychouette/ychouettes} a warning et le rogue scrambles en dehors le façon - {PRONOUN/s_c/subject} {VERB/s_c/want/wants} scare eux/elles, ne... pas kill eux/elles. Le intruder partie le mountains, et s_c's patrouille is impressionné par {PRONOUN/s_c/poss} cunning.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "audacieusement, s_c suit le odeur a trespassing rogue et confronts eux/elles, pointing en dehors le clearly-marked frontière which le rogue a crossed. de {PRONOUN/s_c/poss} perch sur a haut rocher au-dessus de le rogue, {PRONOUN/s_c/subject} listen le rogue stutter en dehors un explanation et un(e) quick apology, unimpressionné et confident dans {PRONOUN/s_c/poss} own force",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "vengeful",
+          "adventurous",
+          "bold",
+          "charismatic",
+          "confident",
+          "daring",
+          "righteous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le strange odeur leads a stinky dogwood arbre newly dans bloom... r_c huffs avec embarrassment et can't rencontrer le eyes le reste de La patrouille.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Le odeur leads a trespassing rogue. s_c lance {PRONOUN/s_c/self} le rogue avant p_l donne le signal, hissing furieusement, mais c'est une one battle-hardened trespasser, et s_c isn't as bon a fighter as {PRONOUN/s_c/subject} voudrait aimer penser Le rogue escapes {PRONOUN/s_c/poss} grasp et court éteint further dans c_n territoire s_c scrambles à {PRONOUN/s_c/poss} paws, le judgmental stares de La patrouille accrochées à {PRONOUN/s_c/poss} pelt.",
+        "exp": 0,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Le pawprints lead a trespassing rogue. s_c essaie set haut a trap par starting a rockslide, mais {PRONOUN/s_c/subject} {VERB/s_c/are/is}n't as smart as {PRONOUN/s_c/subject} {VERB/s_c/think/thinks} {PRONOUN/s_c/subject} {VERB/s_c/are/is}. Le trap échoue, et le rogue wanders sur.",
+        "exp": 0,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_bord_trackrogue6",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_trackrogue",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que sur patrouille r_c remarque un unfamiliar odeur. quelque chose has est parti odeur marks sur le faux side le frontière",
+    "decline_text": "{PRONOUN/r_c/subject/CAP} {VERB/r_c/decide/decides} ne... pas investigate.",
+    "chance_of_success": 20,
+    "success_outcomes": [
+      {
+        "text": "le/la/les odeur leads un(e) trespassing rogue. La patrouille court bas le/la/les scree pente voir quoi/que's haut avec eux/elles, mais le/la/les rogue turns et flees c_n territoire.",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "app1 soon réalise que underneath le strange odeur, là are pawprints que smell c_n. Someone doit have wandered travers ceci/cela section le frontière recently. dans fait {PRONOUN/app1/subject}{VERB/app1/'re/'s} joli sûr c'est une {PRONOUN/app1/poss} mentorer's odeur. et {PRONOUN/app1/poss} mentorer a été hinting {PRONOUN/app1/subject}'ll have un assessment soon.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "le/la/les strange odeur leads un(e) stinky dogwood arbre newly dans bloom... app1 huffs avec embarrassment et peut't rencontrer le/la/les eyes le/la/les reste de La patrouille. {PRONOUN/app1/subject/CAP} {VERB/app1/don't/doesn't} vouloir regarder dumb dans front other chats",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "audacieusement, s_c suit le odeur a trespassing rogue et confronts eux/elles. Fur puffed mais ears pricked forward curiously, {PRONOUN/s_c/subject} {VERB/s_c/ask/asks} quoi le rogue is doing dans c_n territoire Il seems embarrass le other chat qui marche éteint dans a huff retour au-dessus le frontière",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful",
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ],
+        "can_have_stat": [
+          "app"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "mtn_bord_shortswim1",
+    "biome": [
+      "mountainous"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_shortswim",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "r_c regarde le petit ruisseau {PRONOUN/r_c/subject} {VERB/r_c/have/has} cross continuer sur mark le frontière et {VERB/r_c/debate/debates} si {PRONOUN/r_c/subject} devrait stop pour a quick swim bon éteint",
+    "decline_text": "r_c décide continuer avec La patrouille instead.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "{PRONOUN/r_c/subject/CAP} {VERB/r_c/stop/stops} swim pour quelques instants et {VERB/r_c/feel/estime} rejuvenated, cooled, et prêt continuer",
+        "exp": 5,
+        "weight": 20
+      },
+      {
+        "text": "{PRONOUN/r_c/subject/CAP} {VERB/r_c/stick/sticks} à {PRONOUN/r_c/poss} task, although instead leaping le petit ruisseau r_c wades travers il Le eau cools {PRONOUN/r_c/poss} paws agréablement.",
+        "exp": 5,
+        "weight": 20,
+        "stat_trait": [
+          "responsable",
+          "thoughtful",
+          "loyal",
+          "righteous",
+          "froid",
+          "strict"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "{PRONOUN/r_c/subject/CAP} {VERB/r_c/get/gets} distracted pendant que splashing dans le eau r_c swears {PRONOUN/r_c/subject} a vu a poisson, mais il derails {PRONOUN/r_c/poss} frontière patrouille completely, et {PRONOUN/r_c/subject} {VERB/r_c/get/gets} rien done.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "gen_dead_kitten",
+    "thoughts": [
+      "Isn't a utilisé le froid",
+      "Wonders pourquoi it's donc dark",
+      "Veut someone pour jouer avec",
+      "Wonders pourquoi tous le chats autour {PRONOUN/m_c/object} sont donc en colère",
+      "Se sent hopeless, ne... pas understanding quoi {PRONOUN/m_c/subject} a fait faux",
+      "Closes {PRONOUN/m_c/poss} eyes, espérer voir le étoiles once they're opened",
+      "Est terrified le shadows surrounding {PRONOUN/m_c/object}",
+      "Se sent as si {PRONOUN/m_c/subject} {VERB/m_c/have/has} been abandoned"
+    ]
+  },
+  {
+    "id": "dead_kit_to_dead_other_kit",
+    "thoughts": [
+      "Huddled haut proche r_c",
+      "Est comforting r_c malgré {PRONOUN/m_c/poss} own peur",
+      "Est being comforted par r_c"
+    ],
+    "random_living_status": [
+      "darkforest"
+    ],
+    "random_age_constraint": [
+      "kitten"
+    ]
+  },
+  {
+    "id": "dead_kit_to_dead_parent",
+    "thoughts": [
+      "Est upset avec r_c pour leaving {PRONOUN/m_c/object} le dark",
+      "Wonders pourquoi étoiles brillent dans r_c's fur et ne... pas {PRONOUN/m_c/inposs}"
+    ],
+    "relationship_constraint": [
+      "child/parent"
+    ],
+    "random_living_status": [
+      "starclan"
+    ]
+  }
+]

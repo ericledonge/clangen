@@ -1,0 +1,14 @@
+[
+  {
+    "id": "general_rogue_dead_thoughts",
+    "thoughts": [
+      "Growls viciously n'importe quoi ce moves",
+      "Ignores le douleur dans {PRONOUN/m_c/poss} belly",
+      "Pense propos comment {PRONOUN/m_c/subject}'d kill pour quelques gibier correct maintenant",
+      "Hisses le muck squelching beneath {PRONOUN/m_c/poss} toes"
+    ],
+    "main_status_constraint": [
+      "rogue"
+    ]
+  }
+]

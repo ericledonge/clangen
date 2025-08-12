@@ -1,0 +1,71 @@
+[
+  {
+    "patrol_id": "bch_bord_flashflood_tide1",
+    "biome": [
+      "beach"
+    ],
+    "season": [
+      "leaf-fall"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "As r_c crosses a beach, shivering avec le froid {PRONOUN/r_c/subject} {VERB/r_c/hear/hears} a creaking, rushing sound, aimer a wave - mais en dehors sync avec le ocean.",
+    "decline_text": "r_c decides tête retour tôt",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "r_c bondit forward, dashing le other side le beach et haut onto le rochers {PRONOUN/r_c/subject/CAP} {VERB/r_c/font/fait} il dans temps watch le beach obtenir a perdu sous a tide eau inland.",
+        "exp": 20,
+        "weight": 20,
+        "prey": [
+          "grand"
+        ]
+      },
+      {
+        "text": "s_c scrambles retour le façon {PRONOUN/s_c/subject} est venu et observe le beach disappear sous a flood eau Il partie behind a changed landscape, tons debris - et a grand mort sheep. s_c pounces sur le opportunity scavenge.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,3"
+        ],
+        "prey": [
+          "grand"
+        ]
+      },
+      {
+        "text": "s_c shrieks le strange sound, paws digging dans le sable as {PRONOUN/s_c/subject} {VERB/s_c/turn/turns} et {VERB/s_c/run/runs} pour maison {PRONOUN/s_c/subject/CAP} {VERB/s_c/are/is} proven correct quand le beach disappears sous a flood eau inland. {PRONOUN/s_c/poss/CAP} caution saved {PRONOUN/s_c/poss} vie",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "prudent",
+          "insecure",
+          "nervous"
+        ],
+        "prey": [
+          "grand"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c is dans le middle le beach quand le flood hits {PRONOUN/r_c/object}. Freezing eau rushes inland, sweeping {PRONOUN/r_c/object} straight en dehors sea die dans le froid ocean.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "reg_death": "m_c was swept en dehors sea par a flood.",
+          "lead_death": "{VERB/m_c/were/was} swept en dehors sea par a flood"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,151 @@
+{
+  "general": {
+    "body": [
+      "r_c nuzzles against le fourrure de {PRONOUN/r_c/poss} mort enfant {PRONOUN/r_c/poss} chaton, {PRONOUN/r_c/poss} m_c, et estime as though le monde has ended.",
+      "Non parent wants outlive leur enfant et r_c wails au-dessus m_c's corps",
+      "r_c lays suivant m_c's corps numb le monde around {PRONOUN/r_c/object}.",
+      "r_c estime as though {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} living travers a cauchemar m_c, {PRONOUN/r_c/poss} chaton, ne peut pas vraiment be mort",
+      "Quand r_c hears le news m_c's death, {PRONOUN/r_c/subject} {VERB/r_c/collapse/collapses} et {VERB/r_c/wail/wails} as though {PRONOUN/r_c/poss} own vie was ending.",
+      "m_c avait such a bright futur ahead de {PRONOUN/m_c/object}. r_c peut encore entendre {PRONOUN/m_c/object} talking propos de {PRONOUN/m_c/poss} rêves peut encore picture {PRONOUN/m_c/object} running travers c_n's territoire, et savoir ce m_c va jamais obtenir le chance fulfill ce",
+      "r_c chokes dos wails et tears, en essayant de obtenir le end le histoire {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} been telling propos m_c's days dans le nursery. {PRONOUN/r_c/subject/CAP} peut faire ce {PRONOUN/r_c/subject} peut faire sûr m_c is honored à {PRONOUN/m_c/poss} vigil, even si r_c ne peut pas faire n'importe quoi else pour {PRONOUN/m_c/object}."
+    ],
+    "no_body": [
+      "r_c estime as though {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} living travers a cauchemar m_c, {PRONOUN/r_c/poss} chaton, ne peut pas vraiment be mort",
+      "Quand r_c hears le news m_c's death, {PRONOUN/r_c/subject} {VERB/r_c/collapse/collapses} et {VERB/r_c/wail/wails} as though {PRONOUN/r_c/poss} own vie was ending.",
+      "m_c avait such a bright futur ahead de {PRONOUN/m_c/object}. r_c peut encore entendre {PRONOUN/m_c/object} talking propos de {PRONOUN/m_c/poss} rêves peut encore picture {PRONOUN/m_c/object} running travers c_n's territoire, et savoir ce m_c va jamais obtenir le chance fulfill ce",
+      "r_c chokes dos wails et tears, en essayant de obtenir le end le histoire {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} been telling propos m_c's days dans le nursery. {PRONOUN/r_c/subject/CAP} peut faire ce {PRONOUN/r_c/subject} peut faire sûr m_c is honored à {PRONOUN/m_c/poss} vigil, even si r_c ne peut pas faire n'importe quoi else pour {PRONOUN/m_c/object}."
+    ]
+  },
+  "adventurous": {
+    "body": [],
+    "no_body": []
+  },
+  "altruistic": {
+    "body": [],
+    "no_body": []
+  },
+  "ambitious": {
+    "body": [],
+    "no_body": []
+  },
+  "bloodthirsty": {
+    "body": [],
+    "no_body": []
+  },
+  "bold": {
+    "body": [],
+    "no_body": []
+  },
+  "calm": {
+    "body": [],
+    "no_body": []
+  },
+  "careful": {
+    "body": [],
+    "no_body": []
+  },
+  "charismatic": {
+    "body": [],
+    "no_body": []
+  },
+  "childish": {
+    "body": [],
+    "no_body": []
+  },
+  "cold": {
+    "body": [],
+    "no_body": []
+  },
+  "compassionate": {
+    "body": [],
+    "no_body": []
+  },
+  "confident": {
+    "body": [],
+    "no_body": []
+  },
+  "daring": {
+    "body": [],
+    "no_body": []
+  },
+  "empathetic": {
+    "body": [],
+    "no_body": []
+  },
+  "faithful": {
+    "body": [],
+    "no_body": []
+  },
+  "fierce": {
+    "body": [],
+    "no_body": []
+  },
+  "insecure": {
+    "body": [],
+    "no_body": []
+  },
+  "lonesome": {
+    "body": [],
+    "no_body": []
+  },
+  "loving": {
+    "body": [],
+    "no_body": []
+  },
+  "loyal": {
+    "body": [],
+    "no_body": []
+  },
+  "nervous": {
+    "body": [],
+    "no_body": []
+  },
+  "patient": {
+    "body": [],
+    "no_body": []
+  },
+  "playful": {
+    "body": [],
+    "no_body": []
+  },
+  "responsible": {
+    "body": [],
+    "no_body": []
+  },
+  "righteous": {
+    "body": [],
+    "no_body": []
+  },
+  "shameless": {
+    "body": [],
+    "no_body": []
+  },
+  "sneaky": {
+    "body": [],
+    "no_body": []
+  },
+  "strange": {
+    "body": [],
+    "no_body": []
+  },
+  "strict": {
+    "body": [],
+    "no_body": []
+  },
+  "thoughtful": {
+    "body": [],
+    "no_body": []
+  },
+  "troublesome": {
+    "body": [],
+    "no_body": []
+  },
+  "vengeful": {
+    "body": [],
+    "no_body": []
+  },
+  "wise": {
+    "body": [],
+    "no_body": []
+  }
+}

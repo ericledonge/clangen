@@ -1,0 +1,29 @@
+[
+  {
+    "id": "general_formerclancat_thoughts",
+    "thoughts": [
+      "Pense propos de {PRONOUN/m_c/poss} former camarades de clan forlornly",
+      "Wonders si clan des Étoiles encore watches sur {PRONOUN/m_c/object}",
+      "Wonders si {PRONOUN/m_c/subject} pourrait commencer {PRONOUN/m_c/poss} own clan",
+      "Pense wistfully propos le Code du Guerrier",
+      "Est glad pour {PRONOUN/m_c/poss} sharp chasse compétences",
+      "Souhaite {PRONOUN/m_c/subject} avait autre chats pour aider protect {PRONOUN/m_c/object}",
+      "Rêves dormir dans un crowded den"
+    ]
+  },
+  {
+    "id": "formerclancat_tragedy_thoughts",
+    "thoughts": [
+      "Wonders quoi est arrivé à {PRONOUN/m_c/poss} camarades de clan",
+      "Wakes haut shaking après un cauchemar",
+      "Wonders si there's n'importe quoi est parti de {PRONOUN/m_c/poss} ancien clan",
+      "Manque de {PRONOUN/m_c/poss} famille",
+      "Souhaite {PRONOUN/m_c/subject} pourrait ont helped {PRONOUN/m_c/poss} clan plus"
+    ],
+    "backstory_constraint": {
+      "m_c": [
+        "tragedy_survivor1"
+      ]
+    }
+  }
+]

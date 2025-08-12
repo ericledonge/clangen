@@ -1,0 +1,25 @@
+{
+  "fr": {
+    "promote_leader": "promote chef",
+    "blurb_leader": "%{nom} is le <b>chef</b> de %{clan}clan. Le guardianship tout clan chats a été entrusted eux par StarClan. le chef is le highest authority dans le clan le chef holds clan meetings, determines mentors pour nouveau apprentices, et names nouveau guerriers À help eux protect le clan StarClan has given eux neuf vies. Ils typically prendre le suffix étoile",
+    "promote_deputy": "promote lieutenant",
+    "blurb_deputy": "%{nom} is %{clan}clan's <b>lieutenant</b>. le lieutenant est le second dans la hiérarchie, juste en dessous du chef Il conseille le chef et organise les patrouilles quotidiennes en plus de ses devoirs normaux de guerrier. Typiquement, un lieutenant est personnellement nommé par le chef actuel Comme dicté par le Code du Guerrier, tous les lieutenants doivent s'entraîner au moins un apprenti avant leur nomination. le lieutenant succède au chef s'il meurt ou prend sa retraite.",
+    "switch_warrior": "switch guerrier",
+    "blurb_warrior": "%{nom} is a <b>guerrier</b>. Guerriers are adult chats qui feed et protect leur clan Ils are trained chasse et combat dans addition le ways le Code du Guerrier. Guerriers are essential le survival a clan et habituellement faire haut le bulk son members.",
+    "retire": "retraite",
+    "blurb_elder": "%{nom} is un <b>elder</b>. Ils have spent beaucoup moons serving leur clan et have earned beaucoup moons repos Anciens are essential passing bas le oral tradition le clan Parfois chats peut retraite due disability ou blessure Whatever le circumstance leur retirement, anciens are held dans haut esteem dans le clan et toujours manger avant guerriers et médecine chats",
+    "switch_medicine_cat": "switch médecine chat",
+    "blurb_medicine_cat": "%{nom} is a <b>medicine cat</b>. Médecine chats are le healers le clan Ils treat blessures et illnesses avec herbal remedies. Unlike guerriers médecine chats are ne... pas expected chasse et combat pour le clan dans addition leur guérison duties, médecine chats aussi have a spécial connection à StarClan. Chaque half-moon, ils travel leur clan's holy lieu commune avec StarClan.",
+    "switch_mediator": "switch mediator",
+    "blurb_mediator": "%{nom} is a <b>mediator</b>. Mediators are ne... pas typically required chasse ou combat pour le clan Rather, mediators are charged avec handling disagreements entre Clanmates et disputes entre Clans Quelques mediators s'entraîner comme apprentices serve leur clan pendant que others peut choose devenir mediators later dans vie",
+    "switch_app": "switch guerrier apprenti",
+    "blurb_apprentice": "%{nom} is un <b>apprenti(e)</b>, dans formation devenir a guerrier Chatons peut be a fait guerrier apprentices six lunes age, où ils va apprendre comment chasse et combat pour leur clan Typically, le formation un apprenti is entrusted a single guerrier - leur mentorer. À build character, apprentices are souvent assigned le unpleasant et grunt tasks de clan vie Apprentices habituellement prendre le suffix \"-paw\", represent le chemin leur paws prendre towards adulthood.",
+    "switch_medcat_app": "switch médecine chat apprenti",
+    "blurb_medcat_app": "%{nom} is a <b>medicine chat apprenti(e)</b>, formation devenir a plein médecine chat Chatons peut be a fait médecine chat apprentices six lunes age, où ils va apprendre comment guérir leur Clanmates et commune avec StarClan. Médecine chat apprentices are typically chosen pour leur interest dans guérison et/or leur connecting à StarClan. Apprentices habituellement prendre le suffix \"-paw\", represent le chemin leur paws prendre towards adulthood.",
+    "switch_mediator_app": "switch mediator apprenti",
+    "blurb_mediator_app": "%{nom} is a <b>mediator apprenti(e)</b>, formation devenir a plein mediator. Mediators are dans charge handling disagreements both within le clan et entre Clans Mediator apprentices are souvent chosen pour leur quick thinking et steady personality. Apprentices habituellement prendre le suffix \"-paw\", represent le chemin leur paws prendre towards adulthood.",
+    "blurb_kitten": "%{nom} is a <b>kitten</b>. Tout chats below le age six lunes are considered chatons Chatons are prohibited leaving camp dans order protect eux le dangers le wild. Although ils don't have n'importe official duties dans le clan ils are expected apprendre le legends et traditions leur clan Ils are protected par chaque chat dans le clan et toujours manger premier Chatons habituellement prendre le suffix \"-kit\".",
+    "blurb_newborn": "%{nom} is a <b>newborn kitten</b>. Tout chats below le age six lunes are considered chatons Chatons are prohibited leaving camp dans order protect eux le dangers le wild. Although ils don't have n'importe official duties dans le clan ils are expected apprendre le legends et traditions leur clan Ils are protected par chaque chat dans le clan et toujours manger premier Chatons habituellement prendre le suffix \"-kit\".",
+    "blurb_unknown": "%{nom} has un unknown rank. I guess ils vouloir faire leur own façon dans vie"
+  }
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "general_kittypet_thoughts",
+    "thoughts": [
+      "Engages dans loaf mode",
+      "Cuddles avec {PRONOUN/m_c/poss} housefolk",
+      "Begs pour nourriture de {PRONOUN/m_c/poss} housefolk",
+      "Est sunning dans {PRONOUN/m_c/poss} yard",
+      "Est se reposer sur un fence",
+      "Almost forgot le façon maison",
+      "Was taken le vet récemment",
+      "Est looking le forêt dayrêveing propos chasse un souris",
+      "Chasse pour un gift pour {PRONOUN/m_c/poss} housefolk",
+      "Failed pour attraper gibier avec {PRONOUN/m_c/poss} poor crouch",
+      "Est running loin un clan chat",
+      "Est hiding un dog",
+      "Est being friendly avec {PRONOUN/m_c/poss} housefolk's dog",
+      "Est peering un poisson tank",
+      "Est looking pour trouble",
+      "Est meowing à {PRONOUN/m_c/poss} housefolk pour attention",
+      "Est tangled haut dans un grand ball yarn",
+      "Est stretching sur {PRONOUN/m_c/poss} scratching post",
+      "Souhaite {PRONOUN/m_c/poss} housefolk cared plus propos de {PRONOUN/m_c/object}",
+      "A vu guerriers passing par {PRONOUN/m_c/poss} housefolk's den",
+      "Est hanging avec {PRONOUN/m_c/poss} housefolk",
+      "Est playing avec le housefolk's chatons",
+      "Est enjoying un agréable meal",
+      "Est en essayant de escape bath temps",
+      "A entendu stories propos le nearby Clans",
+      "Est dormir sous le porch",
+      "Est dormir dans un loaf position sur le bed",
+      "Regarde le clan chats afar",
+      "Est meowing be let dans",
+      "Est écoute frightening stories propos wild chats",
+      "Est meowing à {PRONOUN/m_c/poss} housefolk",
+      "Veut aller outside",
+      "Plays avec un ball yarn",
+      "Has le zoomies",
+      "Souhaite ce {PRONOUN/m_c/subject} pourrait aller outside plus",
+      "Est looking en en dehors le window",
+      "Essaie pour attraper un fly",
+      "Est manger quelques scraps ce étaient dropped sur le floor",
+      "Lays dans {PRONOUN/m_c/poss} bed",
+      "A obtenu stuck sous le couch",
+      "Est en essayant de bark un dog",
+      "Chases un mysterious red dot",
+      "A été est parti dans un room avec le door fermé",
+      "Managed escape {PRONOUN/m_c/poss} den",
+      "Est enjoying quelques temps outside",
+      "Wonders si ce Est le vie pour {PRONOUN/m_c/object}",
+      "A entendu un scary histoire propos le Clans",
+      "Wonders quoi le Clans sont aimer",
+      "Souhaite là étaient plus chats living avec {PRONOUN/m_c/object}",
+      "A obtenu effrayé après hearing stories propos le clan chats",
+      "A vu un strange orange-furred chat domestique crawling propos dans le thickets",
+      "Was combattre avec {PRONOUN/m_c/self} dans un mirror",
+      "Wonders si gibier bon Est mieux que {PRONOUN/m_c/poss} wet nourriture",
+      "A entendu propos un strange clan dans le alleyways dans le housefolk city",
+      "Est fier de {PRONOUN/m_c/poss} grand belly",
+      "Lounges sur {PRONOUN/m_c/poss} fence, looking le wild beyond",
+      "Ne peut pas sembler scratch un certain spot sur {PRONOUN/m_c/poss} neck thanks à {PRONOUN/m_c/poss} collar",
+      "Juste a vu un flaming ball dans le ciel",
+      "Bit {PRONOUN/m_c/poss} housefolk qui a essayé pet {PRONOUN/m_c/object}",
+      "Est throwing un hissy fit le vet",
+      "Doesn't vouloir aller le vet",
+      "Est hiding sous le bed",
+      "Est lying propos whether {PRONOUN/m_c/subject} {VERB/m_c/have/has} been fed",
+      "Est stuck avec un cone honte",
+      "Est showing {PRONOUN/m_c/poss} belly à {PRONOUN/m_c/poss} housefolk... mais it's un trap",
+      "Est showing {PRONOUN/m_c/poss} belly à {PRONOUN/m_c/poss} housefolk et it's ne... pas un trap",
+      "Avait un weird rêve récemment et wonders quoi il means",
+      "Was naughty, mais {PRONOUN/m_c/poss} housefolk Ne peut pas stay mad à {PRONOUN/m_c/object}",
+      "Est getting yelled pour being naughty",
+      "Doesn't understand pourquoi {PRONOUN/m_c/poss} housefolk sont mad à {PRONOUN/m_c/object}",
+      "A obtenu locked en en dehors pour le nuit"
+    ]
+  },
+  {
+    "id": "kittypet_kitten_and_adolescent_thoughts",
+    "thoughts": [
+      "Est actuellement en essayant de figure en en dehors comment pour attraper un oiseau",
+      "Plays avec un crinkly ball",
+      "Plays avec un toy souris",
+      "Regarde en en dehors le window le oiseaux",
+      "Chatters le oiseaux outside",
+      "Wonders si {PRONOUN/m_c/subject} pourrait survive dans le wild",
+      "Essaie regarder cute pour le housefolk's chatons",
+      "Mumbles dans annoyance quand {PRONOUN/m_c/poss} housefolk won't let {PRONOUN/m_c/object} aller outside",
+      "Wonders si {PRONOUN/m_c/poss} littermates sont nearby"
+    ],
+    "main_age_constraint": [
+      "kitten",
+      "adolescent"
+    ]
+  },
+  {
+    "id": "kittypet_adolescent_thoughts",
+    "thoughts": [
+      "Est hogging le bed de {PRONOUN/m_c/poss} siblings",
+      "Pense {PRONOUN/m_c/poss} nouveau collar Est uncomfortable",
+      "Est playing avec un nouveau toy {PRONOUN/m_c/poss} housefolk a obtenu {PRONOUN/m_c/object}"
+    ],
+    "main_age_constraint": [
+      "adolescent"
+    ]
+  },
+  {
+    "id": "kittypet_adult_thoughts",
+    "thoughts": [
+      "Est meowing pour nourriture",
+      "Was wandering dans le en arrièreyard quand un strange noise effrayé {PRONOUN/m_c/object} en arrière inside",
+      "Est parti {PRONOUN/m_c/poss} den aller scratch haut ce arbre {PRONOUN/m_c/subject} avait been eyeing",
+      "Est glad {PRONOUN/m_c/poss} housefolk collar {PRONOUN/m_c/object} sur un leash pour marcher {PRONOUN/m_c/object} outside",
+      "Est wandering dans {PRONOUN/m_c/poss} neighborhood"
+    ],
+    "main_age_constraint": [
+      "jeune adult",
+      "adult",
+      "senior adult"
+    ]
+  },
+  {
+    "id": "kittypet_senior_thoughts",
+    "thoughts": [
+      "Est enjoying le soleil sur {PRONOUN/m_c/poss} en arrière",
+      "Est glad ce {PRONOUN/m_c/poss} housefolk ont taken care de {PRONOUN/m_c/object} pour donc long",
+      "Souhaite {PRONOUN/m_c/subject} avait as beaucoup energy as le younger maison chats",
+      "Smiles le nouveau younger chaton {PRONOUN/m_c/poss} housefolk a obtenu",
+      "Est inquiet si {PRONOUN/m_c/poss} housefolk voudrait be triste quand {PRONOUN/m_c/subject} {VERB/m_c/are/is} gone",
+      "Est snoring par un chaud hearth",
+      "Est having un rough temps escalade {PRONOUN/m_c/poss} fence",
+      "Wonders quoi voudrait ont est arrivé si {PRONOUN/m_c/subject} est parti be un solitaire un younger age",
+      "A pris {PRONOUN/m_c/poss} temps escalade sur {PRONOUN/m_c/poss} fence",
+      "Shakes {PRONOUN/m_c/poss} tête quand {PRONOUN/m_c/subject} {VERB/m_c/spot/spots} un froid queen et leur chatons"
+    ],
+    "main_age_constraint": [
+      "senior"
+    ]
+  },
+  {
+    "id": "kittypet_shameless_thoughts",
+    "thoughts": [
+      "Stole nourriture le deuxième {PRONOUN/m_c/poss} housefolk a tourné leur tête",
+      "Est dormir dans le dog's bed",
+      "Est inside un Bipède den that's ne... pas {PRONOUN/m_c/inposs}",
+      "Est pretending be un affamé solitaire obtenir plus nourriture"
+    ],
+    "main_trait_constraint": [
+      "shameless"
+    ]
+  }
+]

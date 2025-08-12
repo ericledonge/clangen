@@ -1,0 +1,415 @@
+[
+  {
+    "id": "warrior_gen_alive_kits",
+    "thoughts": [
+      "Surveille les chatons",
+      "Permet contrecœur aux chatons jouer avec {PRONOUN/m_c/poss} queue",
+      "A été entraîné jouer la balle mousse avec les chatons",
+      "Se fait supplier par r_c pour enseigner {PRONOUN/r_c/object} un peu moves",
+      "S'est retrouvé surveiller r_c toute la journée",
+      "Fait semblant mourir théâtralement après que r_c vainc {PRONOUN/m_c/object}",
+      "Doit faire semblant d'être un guerrier capturé pour r_c pour ses jeux",
+      "Fait semblant d'être un grand guerrier maléfique pour r_c",
+      "A donné une promenade sur le dos r_c, et se fait maintenant supplier par d'autres chatons faire pareil"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "warrior_gen_alive_apprentice",
+    "thoughts": [
+      "Has l'apprentis très engaged dans un très très tall tale"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "warrior_gen_deputy",
+    "thoughts": [
+      "Veut be chosen as le nouveau lieutenant"
+    ],
+    "random_status_constraint": [
+      "lieutenant"
+    ]
+  },
+  {
+    "id": "gen_older_warrior",
+    "thoughts": [
+      "Essaie set un bon example pour younger chats"
+    ],
+    "main_age_constraint": [
+      "senior",
+      "senior adult",
+      "adult"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "warrior_gen_medicine_cat",
+    "thoughts": [
+      "Prévoit pour visiter le guérisseur",
+      "Est helping escort le guérisseur cueillir herbes médicinales"
+    ],
+    "random_status_constraint": [
+      "médecine chat"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "warrior_gen_warrior",
+    "thoughts": [
+      "S'entraîne au combat avec des camarades de clan",
+      "Veut critiquer r_c's les techniques combat",
+      "Veut complimenter r_c's les techniques combat"
+    ],
+    "random_status_constraint": [
+      "guerrier"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "ambitious_forest_warrior",
+    "biome": [
+      "forêt"
+    ],
+    "thoughts": [
+      "Souhaite {PRONOUN/m_c/poss} pelt voudrait tourner silver as le lune, juste aimer le wolves"
+    ],
+    "main_trait_constraint": [
+      "ambitious"
+    ]
+  },
+  {
+    "id": "ambitious_warrior",
+    "thoughts": [
+      "Est boasting loudly propos having defeated un ennemi guerrier sur patrouille l'autre jour",
+      "S'est assuré réveiller haut tôt volunteer pour le aube patrouille",
+      "A été chatching le le plus gibier sur le latest chasse patrouilles",
+      "A été prendre sur extra patrouilles récemment",
+      "Sucks haut le chef et lieutenant par offering lead chaque patrouille",
+      "Se a rencontré en tête chatch five pieces gibier bon aujourd'hui",
+      "Évalue comment {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} going sharpen haut {PRONOUN/m_c/poss} combat compétences",
+      "Essaie emulate le chef's corps language quand talking younger chats",
+      "Se sent inadequate propos being rien plus que un ordinary guerrier",
+      "Sait {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} un shoo-dans pour lieutenant"
+    ],
+    "main_trait_constraint": [
+      "ambitious"
+    ]
+  },
+  {
+    "id": "careful_warrior",
+    "thoughts": [
+      "Est dutifully standing guard outside camp",
+      "Est going en arrière vérification sur un ancien renard burrow {PRONOUN/m_c/subject} discovered hier, juste be sûr",
+      "Coaches autre guerriers prendre un plus guarded stance pour leur technique"
+    ],
+    "main_trait_constraint": [
+      "prudent"
+    ]
+  },
+  {
+    "id": "careful_warrior_to_deputy",
+    "thoughts": [
+      "Demande le lieutenant propos sending en en dehors quelques plus chasse patrouilles - juste be sûr"
+    ],
+    "main_trait_constraint": [
+      "prudent"
+    ],
+    "random_status_constraint": [
+      "lieutenant"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "childish_warrior",
+    "thoughts": [
+      "Est whining propos de clan duties",
+      "Splashes dans un puddle eau pendant un patrouille",
+      "Jumps autour pendant que sur patrouille",
+      "Est complaining propos being sent sur aube patrouille"
+    ],
+    "main_trait_constraint": [
+      "childish"
+    ]
+  },
+  {
+    "id": "compassionate_warrior",
+    "thoughts": [
+      "Patiently waits pour un lapin venir en en dehors son burrow, eventually chatching il",
+      "A proposé walk le front le patrouille",
+      "A proposé stick {PRONOUN/m_c/poss} nose dans un blaireau sett vérification si le blaireau Est encore là",
+      "A proposé stick {PRONOUN/m_c/poss} nose dans un renard den vérification si le renard Est encore là",
+      "S'est porté volontaire pour extra patrouilles",
+      "S'est porté volontaire pour extra duties",
+      "S'est porté volontaire pour monter la garde du camp",
+      "Partage le meilleur chasse spots avec le autre guerriers",
+      "Fait {PRONOUN/m_c/poss} camarades de clan chores avec un smile sur {PRONOUN/m_c/poss} visage"
+    ],
+    "main_trait_constraint": [
+      "compatissant"
+    ]
+  },
+  {
+    "id": "compassionate_warrior_to_living_apprentices",
+    "thoughts": [
+      "Takes r_c sa lieu dans le aube patrouille donc {PRONOUN/r_c/subject} peut dormir dans un petit"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ],
+    "main_trait_constraint": [
+      "compatissant"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "daring_warrior",
+    "thoughts": [
+      "Est challenging n'importe camarade de clan {PRONOUN/m_c/subject} peut un sparring match... avec minimal recruiting success",
+      "Est challenging quelques camarades de clan un sparring match, two-sur-one!",
+      "Batted un serpent sur un patrouille récemment et fled",
+      "Est walking le long de le edge un très tall cliff",
+      "A récemment évité un monstre sur le Chemin du Tonnerre par le skin de {PRONOUN/m_c/poss} teeth!",
+      "Défie un camarade de clan un friendly spar"
+    ],
+    "main_trait_constraint": [
+      "daring"
+    ]
+  },
+  {
+    "id": "fierce_warrior",
+    "thoughts": [
+      "Est showing éteint {PRONOUN/m_c/poss} combat moves",
+      "A proposé lead un frontière patrouille aujourd'hui",
+      "A été waiting pour un war be declared",
+      "Doesn't understand pourquoi le autre guerriers sont hesitant pour s's'entraîner avec {PRONOUN/m_c/object}"
+    ],
+    "main_trait_constraint": [
+      "fierce"
+    ]
+  },
+  {
+    "id": "fierce_warrior_to_living_deputy",
+    "thoughts": [
+      "Was récemment chastised par le lieutenant pour reckless behavior en en dehors sur patrouille"
+    ],
+    "random_status_constraint": [
+      "lieutenant"
+    ],
+    "main_trait_constraint": [
+      "fierce"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "fierce_warrior_to_living_medcat",
+    "thoughts": [
+      "Est asking le guérisseur pour herbes médicinales ce peut help {PRONOUN/m_c/object} dans combat"
+    ],
+    "random_status_constraint": [
+      "médecine chat",
+      "médecine chat apprenti"
+    ],
+    "main_trait_constraint": [
+      "fierce"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "fierce_warrior_to_living_apprentices",
+    "thoughts": [
+      "Est arguing pour plus combat entraînement pour l'apprentis"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ],
+    "main_trait_constraint": [
+      "fierce"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "loyal_warrior_to_leader",
+    "thoughts": [
+      "Est écoute le chef intently",
+      "Est telling le chef details propos de {PRONOUN/m_c/poss} récents patrouille",
+      "A écouté le chef ses ordres récemment, malgré {PRONOUN/m_c/poss} own doubts",
+      "A proclamé {PRONOUN/m_c/poss} loyauté inébranlable le chef",
+      "Est suspicious un camarade de clan qui questions leur chef"
+    ],
+    "main_trait_constraint": [
+      "loyal"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "loyal_warrior_to_deputy",
+    "thoughts": [
+      "Est écoute le lieutenant intently",
+      "Est telling le lieutenant details propos de {PRONOUN/m_c/poss} récents patrouille",
+      "Est offering constructive criticism le lieutenant"
+    ],
+    "main_trait_constraint": [
+      "loyal"
+    ],
+    "random_status_constraint": [
+      "lieutenant"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "responsible_warrior",
+    "thoughts": [
+      "S'assure que {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} un fait tous ses {PRONOUN/m_c/poss} devoirs quotidiens",
+      "Propose diriger la prochaine patrouille",
+      "Se porte volontaire pour diriger une patrouille"
+    ],
+    "main_trait_constraint": [
+      "responsable"
+    ]
+  },
+  {
+    "id": "righteous_warrior",
+    "thoughts": [
+      "Est refusing follow le lieutenant's récents orders cause de {PRONOUN/m_c/poss} sa propre morale"
+    ],
+    "main_trait_constraint": [
+      "righteous"
+    ],
+    "random_status_constraint": [
+      "lieutenant"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "strict_warrior",
+    "thoughts": [
+      "Est conducting un rather séance d'entraînement rigoureuse pour le younger guerriers",
+      "Tire fierté comment bien organisées {PRONOUN/m_c/poss} patrouilles sont toujours"
+    ],
+    "main_trait_constraint": [
+      "strict"
+    ]
+  },
+  {
+    "id": "troublesome_warrior",
+    "thoughts": [
+      "Ate un souris pendant que en en dehors sur patrouille"
+    ],
+    "main_trait_constraint": [
+      "troublesome"
+    ]
+  },
+  {
+    "id": "troublesome_warrior_to_deputy",
+    "thoughts": [
+      "Est being lectured yet encore par le lieutenant"
+    ],
+    "main_trait_constraint": [
+      "troublesome"
+    ],
+    "random_status_constraint": [
+      "lieutenant"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "warrior_parent_alive_kits",
+    "thoughts": [
+      "Joue avec enthousiasme avec r_c, laissant {PRONOUN/r_c/object} gagner chaque fois",
+      "Est woken haut par r_c sautant sur {PRONOUN/m_c/object}, suppliant pour quelque chose",
+      "Fait la toilette r_c propre et rend {PRONOUN/r_c/object} présentable",
+      "Porte r_c la nurserie parce que {PRONOUN/r_c/subject} il s'est endormi",
+      "Est scolding r_c pour avoir failli être imprudent",
+      "Espère {PRONOUN/m_c/poss} chatons ne font pas trop bêtises",
+      "Est dans awe avec comment rapide r_c Est growing"
+    ],
+    "relationship_constraint": [
+      "parent/child"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "warrior_formerly_a_loner_alive_kits",
+    "thoughts": [
+      "Est telling le chatons propos de {PRONOUN/m_c/poss} days as un solitaire",
+      "Se fait supplier par r_c dire {PRONOUN/r_c/object} propos quoi being un solitaire était aimer"
+    ],
+    "main_backstory_constraint": [
+      "loner1",
+      "loner2",
+      "refugee2",
+      "refugee5",
+      "tragedy_survivor4",
+      "guided3"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "warrior_formerly_a_rogue_alive_kits",
+    "thoughts": [
+      "Est telling le chatons propos de {PRONOUN/m_c/poss} days as un chat errant",
+      "Se fait supplier par r_c dire {PRONOUN/r_c/object} plus quoi being un chat errant était aimer"
+    ],
+    "main_backstory_constraint": [
+      "rogue1",
+      "rogue2",
+      "rogue3",
+      "refugee4",
+      "tragedy_survivor2",
+      "guided2"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  }
+]

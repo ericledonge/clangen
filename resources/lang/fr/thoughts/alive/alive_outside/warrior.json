@@ -1,0 +1,23 @@
+[
+  {
+    "id": "lost_warrior_thoughts",
+    "thoughts": [
+      "espère que le clan's chatons sont doing well",
+      "Manque le warmth le guerriers' den",
+      "Espère {PRONOUN/m_c/poss} amis c_n sont doing okay",
+      "Rêves propos chasse pour {PRONOUN/m_c/poss} clan"
+    ]
+  },
+  {
+    "id": "lost_warrior_to_apprentices",
+    "thoughts": [
+      "Wonders si l'apprentis le clan sont maintenant guerriers"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  }
+]

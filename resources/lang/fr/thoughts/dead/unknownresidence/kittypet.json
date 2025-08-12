@@ -1,0 +1,14 @@
+[
+  {
+    "id": "general_kittypet_dead_thoughts",
+    "thoughts": [
+      "Visits {PRONOUN/m_c/poss} housefolk faire sûr they're okay",
+      "Hangs autour {PRONOUN/m_c/poss} ancien maison hesitant partir il",
+      "Regarde sur {PRONOUN/m_c/poss} housefolk as ils dormir",
+      "Regarde {PRONOUN/m_c/poss} housefolk's nouveau chat avec interest"
+    ],
+    "main_status_constraint": [
+      "kittypet"
+    ]
+  }
+]

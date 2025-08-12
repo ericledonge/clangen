@@ -1,0 +1,183 @@
+[
+  {
+    "event_id": "bch_new_cat_saviour_drowning1",
+    "location": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c wandered en dehors camp seulement venir dos avec a stranger. Après explaining comment m_c sauvé {PRONOUN/n_c:0/poss} vie le nouveau chat introduces {PRONOUN/n_c:0/self} comme n_c:0, et asks join c_n.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "old_name",
+        "loner",
+        "backstory:refugee2, refugee5, tragedy_survivor4",
+        "status:guerrier"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "comfort"
+        ],
+        "amount": 10
+      },
+      {
+        "cats_from": [
+          "n_c:0"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "bch_new_cat_saviour_drowning2",
+    "location": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c comes dos camp avec a sodden chaton dans {PRONOUN/m_c/poss} jaws, explaining ce {PRONOUN/m_c/subject} spotted {PRONOUN/n_c:0/object} floundering dans le eau - non parents dans sight - et ne pouvait pas juste partir le petit scrap die.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "loner",
+        "backstory:orphaned6",
+        "status:chaton"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "comfort",
+          "aimer"
+        ],
+        "amount": 10
+      }
+    ],
+    "outsider": {
+      "current_rep": [
+        "neutral",
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "bch_new_cat_abandoned_kit1",
+    "location": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "Après going pour a walk, m_c returns camp avec a petit chaton, explaining ce {PRONOUN/m_c/subject} trouvé {PRONOUN/n_c:0/object} abandoned, tucked loin sous a rocky ledge.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "backstory:abandoned1",
+        "status:chaton"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "comfort"
+        ],
+        "amount": 10
+      },
+      {
+        "cats_from": [
+          "n_c:0"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ],
+    "outsider": {
+      "current_rep": [
+        "neutral",
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  }
+]

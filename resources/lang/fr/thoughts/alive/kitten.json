@@ -1,0 +1,861 @@
+[
+  {
+    "id": "gen_kit",
+    "thoughts": [
+      "Plays balle mousse par {PRONOUN/m_c/self}",
+      "Wonders qui {PRONOUN/m_c/poss} mentorer va be",
+      "Veut prendre un nap",
+      "Essaie sneak en en dehors camp",
+      "Est rolling autour sur le sol",
+      "Poursuit {PRONOUN/m_c/poss} queue",
+      "Est playing avec un stick",
+      "Est nerveux pour {PRONOUN/m_c/poss} apprenti cérémonie",
+      "Est excité pour {PRONOUN/m_c/poss} apprenti cérémonie",
+      "Est effrayé après having un cauchemar",
+      "Veut snuggle",
+      "Est bouncing autour dans excitement",
+      "Whines propos being affamé",
+      "Est whining pour milk",
+      "Est whimpering dans {PRONOUN/m_c/poss} dormir",
+      "Est en essayant de growl menacingly",
+      "Est adamantly refusing prendre {PRONOUN/m_c/poss} nap",
+      "Est batting pebbles travers le camp clearing",
+      "Est crying après rough-housing trop difficile avec le older chats",
+      "Est regretting manger le bug ce {PRONOUN/m_c/subject} caught",
+      "récemment a pris un tumble éteint un log",
+      "Est busy mastering un combat bouger {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} performing incorrectly",
+      "Est hatching un plan sneak en en dehors camp et jouer",
+      "Est running aimer un whirlwind autour le camp",
+      "Est pretending be le clan chef",
+      "Doesn't vouloir grow haut yet...",
+      "A obtenu dans trouble pour bringing thorns dans le nest",
+      "Chasse bugs",
+      "Est hiding dans le nursery",
+      "Has tiny petit pattes",
+      "Est extra fluffy aujourd'hui",
+      "Rêves propos being un guerrier",
+      "Est frightened après hearing un scary histoire",
+      "Veut be grand someday",
+      "Veut ont fun",
+      "Est playing pretend",
+      "Est going travers un angsty phase, beaucoup à {PRONOUN/m_c/poss} camarades de clan chagrin",
+      "Est combattre dormir et failing",
+      "Knocked {PRONOUN/m_c/self} sur avec un sneeze",
+      "Veut un blaireau ride",
+      "Falls asleep dans l'anciens' den pendant que écoute un histoire",
+      "Wonders quoi {PRONOUN/m_c/poss} nom de guerrier va be",
+      "Veut join le chasse patrouille mais Ne peut pas",
+      "Est apprentissage comment utiliser {PRONOUN/m_c/poss} claws",
+      "A essayé escalade r_c",
+      "Est manger herbe pretending be gibier",
+      "Starts whining quand r_c ignores {PRONOUN/m_c/object}",
+      "Ne peut pas wait be un guerrier",
+      "Pricked {PRONOUN/m_c/self} sur le brambles protecting camp",
+      "Pounces sur un shred moss",
+      "Est se demande si {PRONOUN/m_c/subject} voudrait be un bon swimmer"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "kit_to_kit",
+    "thoughts": [
+      "Est telling sur r_c pour escalade un bit trop haut",
+      "Est telling sur r_c pour doing quelque chose mauvais",
+      "Est inviting r_c pour jouer",
+      "Doesn't vouloir pour jouer avec r_c",
+      "Est pretending be gibier pour r_c pour chasser et chase"
+    ],
+    "main_status_constraint": [
+      "kitten"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "kit_older_cats",
+    "thoughts": [
+      "Est asking older chats comment chatons sont né",
+      "Souhaite autre chats voudrait stop babying {PRONOUN/m_c/object}",
+      "Est hiding autre chats",
+      "Est annoying older chats",
+      "Est asking le older chats propos comment chatons sont a fait",
+      "Est getting un blaireau ride r_c",
+      "Regarde r_c work",
+      "Est pestering r_c pour un blaireau ride",
+      "Est pestering older chats pour jouer avec {PRONOUN/m_c/object}"
+    ],
+    "random_age_constraint": [
+      "adolescent",
+      "jeune adult",
+      "adult",
+      "senior adult",
+      "senior"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "kit_alive_med_cat",
+    "thoughts": [
+      "Refuses pour manger le herbes médicinales le guérisseur un given {PRONOUN/m_c/object} pour {PRONOUN/m_c/poss} tummy",
+      "Hides dans le guérisseur's herbe médicinale réserves",
+      "Est asking le guérisseur propos de clan des Étoiles",
+      "Est asking le guérisseur pourquoi tous le herbes médicinales ont be stinky et gross",
+      "Veut follow le guérisseur everywhere",
+      "Est asking r_c quoi chaque herbe médicinale fait mais isn't retaining un mot il",
+      "Veut follow le guérisseur everywhere",
+      "Won't stay encore pendant que r_c Essaie treat {PRONOUN/m_c/object}"
+    ],
+    "random_status_constraint": [
+      "médecine chat",
+      "médecine chat apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "kit_alive_elder",
+    "thoughts": [
+      "Was nipped sur le rump par un ancien pour being naughty",
+      "Was hissed par r_c pour being trop noisy",
+      "Demande r_c quoi il Est aimer be donc vieux",
+      "Espère r_c un a nouveau histoire dire {PRONOUN/m_c/object}",
+      "Espère {PRONOUN/m_c/subject} {VERB/m_c/don't/doesn't} obtenir as grumpy as r_c quand {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} vieux"
+    ],
+    "random_status_constraint": [
+      "ancien"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "gen_greenleaf_kit",
+    "thoughts": [
+      "Est whining propos le heat",
+      "Est buzzing après swallowing un cicada"
+    ],
+    "season": [
+      "Saison verte"
+    ],
+    "main_status_constraint": [
+      "kitten"
+    ]
+  },
+  {
+    "id": "gen_leafbare_kit",
+    "thoughts": [
+      "Est whining propos le froid",
+      "Est whining propos having caught frostbite, malgré having juste stepped outside"
+    ],
+    "season": [
+      "Leaf-bare"
+    ],
+    "main_status_constraint": [
+      "kitten"
+    ]
+  },
+  {
+    "id": "attention-seeker_kit",
+    "thoughts": [
+      "Wakes r_c dans le middle le nuit demander un question propos snails",
+      "Wakes haut tôt say hello le aube patrouille",
+      "Follows r_c autour donc closely ce {PRONOUN/m_c/subject} {VERB/m_c/step/steps} sur {PRONOUN/r_c/poss} patte",
+      "Says hello r_c au moins 10 times dans un row, jusqu'à ce que {PRONOUN/r_c/subject} finalement {VERB/r_c/say/says} hello en arrière",
+      "Est showing everyone le bug {PRONOUN/m_c/subject} caught earlier",
+      "Est dans r_c's façon encore",
+      "Yowls loudly dans le middle le clearing pour absolutely non reason",
+      "Begs pour vie-saving herbes médicinales remède {PRONOUN/m_c/poss} minor scrape",
+      "Est calling un clan réunion, avant r_c rudely interrupts {PRONOUN/m_c/object}",
+      "Est demanding r_c's attention even though {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} busy",
+      "Est waiting par le camp entrance voir quoi le patrouille brings en arrière"
+    ],
+    "main_trait_constraint": [
+      "attention-seeker"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "guarding_kit",
+    "thoughts": [
+      "Guards le gibier bon pile faire sûr chaque camarade de clan seulement takes one piece",
+      "Demands be allowed guard camp",
+      "Veut guard le nursery"
+    ],
+    "main_trait_constraint": [
+      "attention-seeker",
+      "bossy",
+      "bullying",
+      "fearless",
+      "noisy",
+      "troublesome"
+    ]
+  },
+  {
+    "id": "tattletale_kit",
+    "thoughts": [
+      "Est telling sur r_c pour quelque chose m_c était a dit {PRONOUN/m_c/subject} couldn't faire"
+    ],
+    "main_trait_constraint": [
+      "attention-seeker",
+      "bossy",
+      "know-it-all",
+      "noisy",
+      "troublesome"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "médecine chat apprenti",
+      "mediator apprenti",
+      "guerrier",
+      "médecine chat",
+      "mediator",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ]
+  },
+  {
+    "id": "bossy_kit",
+    "thoughts": [
+      "Ne peut pas wait be lieutenant donc {PRONOUN/m_c/subject} peut assign patrouilles",
+      "Tells r_c pour attraper {PRONOUN/m_c/object} quelques bon gibier",
+      "Veut be chef donc everyone va ont listen à {PRONOUN/m_c/object} tous le temps",
+      "Tells r_c change le bedding dans le nursery",
+      "Tells r_c pour jouer avec {PRONOUN/m_c/object}",
+      "Est mad non one va listen à {PRONOUN/m_c/object}",
+      "Est dans trouble pour ordering chats autour encore",
+      "Jamais says please ou thank tu",
+      "Est rushing r_c",
+      "Tells r_c hurry haut déjà"
+    ],
+    "main_trait_constraint": [
+      "bossy"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "bouncy_kit",
+    "thoughts": [
+      "Est pretending be un lapin et hopping propos de",
+      "Est pawing r_c's queue derrière {PRONOUN/r_c/object}",
+      "Veut pour jouer forever",
+      "Est running circles autour r_c",
+      "Est en essayant de pour attraper {PRONOUN/m_c/poss} queue",
+      "Vows jamais prendre autre nap",
+      "Est racing autour le camp encore et encore",
+      "Est running dans circles",
+      "Veut r_c voir comment rapide {PRONOUN/m_c/subject} peut courir",
+      "Veut r_c voir comment loin de {PRONOUN/m_c/subject} peut jump",
+      "Veut race avec r_c",
+      "Doesn't aimer naps",
+      "Claims {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} le fastest chat ever",
+      "Pense {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} faster que un lapin",
+      "Est begging r_c pour jouer avec {PRONOUN/m_c/object}",
+      "Pounced sur r_c",
+      "Runs en en dehors energy pour several seconds... alors hops en arrière haut fully re-energized!",
+      "Nips r_c, alors runs loin giggling",
+      "Est en essayant de climb r_c"
+    ],
+    "main_trait_constraint": [
+      "bouncy"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "bullying_kit",
+    "thoughts": [
+      "Knocks sur r_c",
+      "fait fun r_c's insecurities",
+      "Est making un mean visage r_c",
+      "Says r_c Est boring et non fun",
+      "Teases r_c tous jour long",
+      "convoque r_c stinky",
+      "Nips r_c",
+      "Pense prendre r_c's gibier bon",
+      "Est en essayant de regarder tough",
+      "Says chats domestiques Ne peut pas be real guerriers",
+      "Says r_c's 'real' parents étaient chats errants",
+      "Est starting rumors propos r_c",
+      "Tells r_c ce nobody likes {PRONOUN/r_c/object}",
+      "Est scratching tout {PRONOUN/m_c/subject} peut obtenir {PRONOUN/m_c/poss} claws sur",
+      "Est making r_c pretend be gibier pour {PRONOUN/m_c/object} pour chasser",
+      "Pounced sur r_c",
+      "Est dans temps en en dehors"
+    ],
+    "main_trait_constraint": [
+      "bullying"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "bullying_kit_to_other",
+    "thoughts": [
+      "Knocks sur r_c",
+      "Shoved r_c en en dehors le nest",
+      "Est scolding autre chaton"
+    ],
+    "main_trait_constraint": [
+      "bullying"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "charming_kit",
+    "thoughts": [
+      "Est rolling autour cutely pendant que guerriers regarder upon {PRONOUN/m_c/object}",
+      "Est rubbing haut against le guerriers' legs",
+      "Est espérer le patrouille va venir en arrière avec un spécial gift pour {PRONOUN/m_c/object} aimer usual",
+      "Est en essayant de purr {PRONOUN/m_c/poss} façon en en dehors trouble avec le guérisseur",
+      "Est absolutely adorable",
+      "Est purring softly",
+      "Est waiting patiently pour {PRONOUN/m_c/poss} tourner",
+      "Est toujours sur {PRONOUN/m_c/poss} meilleur behavior",
+      "Likes pour aider others",
+      "Veut be everyone's ami",
+      "Est asking r_c propos de {PRONOUN/r_c/poss} jour",
+      "Est squeaky propre"
+    ],
+    "main_trait_constraint": [
+      "charming"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "daydreamer_kit",
+    "thoughts": [
+      "Pense {PRONOUN/m_c/subject} a vu un clan des Étoiles chat dans {PRONOUN/m_c/poss} rêves",
+      "Est mesmerized par le nuit ciel",
+      "Pense {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} le chef de {PRONOUN/m_c/poss} own clan",
+      "Bosses autour imaginary chats as lieutenant",
+      "Wonders quoi il voudrait be aimer be chef",
+      "Sorts blades herbe aimer un guérisseur voudrait",
+      "Stares dans rien dans particular",
+      "fait haut un tale sur le spot pour le autre chatons",
+      "Est annoying l'anciens pour plus tales",
+      "Wonders quoi l'ancient Clans étaient aimer",
+      "Wonders quoi il voudrait be aimer vivre dans un différent clan",
+      "Est pretending be un Bipède chaton",
+      "Veut r_c pretend be {PRONOUN/m_c/poss} apprenti",
+      "Est pretending be un rocher",
+      "Est going everywhere en arrièrewards aujourd'hui",
+      "Demande r_c si {PRONOUN/r_c/subject} aimer dayrêve trop",
+      "Est telling r_c autre histoire et another, et another, et...",
+      "Wonders quoi il voudrait be aimer ont un poisson pour un queue",
+      "Veut pour apprendre tout {PRONOUN/m_c/subject} peut et plus",
+      "Tells le meilleur stories"
+    ],
+    "main_trait_constraint": [
+      "daydreamer"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "fearless_kit",
+    "thoughts": [
+      "Est attempting pounce sur le queue r_c",
+      "Essaie sneak en en dehors camp avec un patrouille",
+      "Est boldly walking en en dehors camp",
+      "Est demanding others spar avec {PRONOUN/m_c/object}",
+      "Est prendre le biggest piece gibier bon",
+      "Demands be sur le suivant frontière patrouille",
+      "Isn't effrayé n'importe quoi",
+      "Est escalade façon trop haut",
+      "Est telling autre chats ce {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} le lieutenant maintenant",
+      "Veut taste un toad",
+      "Pense {PRONOUN/m_c/subject} peut outsmart un renard",
+      "Est sûr {PRONOUN/m_c/subject} pourrait combat un blaireau",
+      "Sticks {PRONOUN/m_c/poss} patte dans un ancien serpent hole",
+      "Est playing avec un mort serpent",
+      "Isn't afraid le dark tout"
+    ],
+    "main_trait_constraint": [
+      "fearless"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "fearless_kit_to_apprentice",
+    "thoughts": [
+      "Picks un combat avec un apprenti donc {PRONOUN/m_c/subject} peut montrer {PRONOUN/m_c/poss} compétences"
+    ],
+    "main_trait_constraint": [
+      "fearless"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "fearless_kit_to_leader",
+    "thoughts": [
+      "Est en essayant de challenge le chef mais isn't being taken très seriously",
+      "Est sneaking dans le chef's nest"
+    ],
+    "main_trait_constraint": [
+      "fearless"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "impulsive_kit",
+    "thoughts": [
+      "Est streaking travers le clearing",
+      "Est stuck dans un arbre encore",
+      "Est complaining un tummyache après manger trop beaucoup",
+      "Est awfully proche getting un nip sur le rump pour misbehaving",
+      "Est waiting pour un opportunity sprint en en dehors sight",
+      "Est fatigué waiting be un apprenti",
+      "Doesn't penser twice propos n'importe quoi",
+      "Speaks sans pense et gets scolded pour being rude",
+      "Doesn't ont temps listen rules",
+      "Est rushing éteint sans écoute encore",
+      "Demande pour forgiveness, ne... pas permission",
+      "Isn't écoute tout",
+      "Wasn't paying attention et tripped",
+      "Ate un bug",
+      "Has Donc beaucoup energy",
+      "Est zooming autour",
+      "Pounced sur r_c",
+      "Est practicing {PRONOUN/m_c/poss} pounce sur r_c's queue",
+      "Est complaining un tummyache après sneaking dans le guérisseur's herbe médicinale storage et manger quelques burdock",
+      "Picked haut quelque chose nobody else a obtenu un bon regarder et Est maintenant running several chats",
+      "Est pretending be un souris et en essayant de obtenir others chase {PRONOUN/m_c/object}",
+      "Nips r_c et runs loin giggling",
+      "Rearranges tous le herbes médicinales as un prank"
+    ],
+    "main_trait_constraint": [
+      "impulsive"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "know-it-all_kit",
+    "thoughts": [
+      "Has déjà learned le chasserer's crouch",
+      "Doesn't avoir besoin r_c dire {PRONOUN/m_c/object} n'importe quoi",
+      "Tells r_c un fait propos snails, et another, et another...",
+      "Est able nom 20 kinds oiseau",
+      "Memorized le Code du Guerrier ages ago",
+      "Corrects r_c sur quelque chose trivial",
+      "Swears {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} jamais EVER, faux propos de N'importe quoi",
+      "Est reciting facts propos différent kinds beetles dans le middle camp",
+      "Tells r_c ce {PRONOUN/r_c/subject} devrait vraiment savoir plus propos différent kinds moss par maintenant",
+      "Est shocked r_c doesn't savoir plus propos slugs",
+      "Est practicing identifying différent types feuilles",
+      "Pense {PRONOUN/m_c/subject} {VERB/m_c/are/is} smarter que r_c"
+    ],
+    "main_trait_constraint": [
+      "know-it-all"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "noisy_kit",
+    "thoughts": [
+      "Est practicing un mighty roar",
+      "Yowls as loudly as {PRONOUN/m_c/subject} peut",
+      "Défie r_c un yowl-off",
+      "Loudly explains pourquoi being silencieux Est super boring",
+      "Meow meow meow meow meow meow meow meow meow meow meow meow",
+      "Was a demandé beaucoup times please, please be silencieux",
+      "Est purring loudly",
+      "Wakes r_c un perfectly bon nap avec {PRONOUN/m_c/poss} incessant mewling",
+      "Doesn't savoir pourquoi everyone Veut be silencieux tous le temps Non fun!",
+      "Wakes haut tôt sing avec le oiseaux",
+      "Est practicing oiseau convoque",
+      "Est screaming parce que {PRONOUN/m_c/subject} peut",
+      "Est being a dit be silencieux encore"
+    ],
+    "main_trait_constraint": [
+      "noisy"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "noisy_kit_to_elder",
+    "thoughts": [
+      "A demandé r_c pour un histoire mais keeps interrupting {PRONOUN/r_c/object}"
+    ],
+    "main_trait_constraint": [
+      "noisy"
+    ],
+    "random_status_constraint": [
+      "ancien"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "polite_kit",
+    "thoughts": [
+      "Toujours says please et thank tu",
+      "S'assure que ne... pas be dans anyone's façon",
+      "Demande r_c si {PRONOUN/m_c/subject} peut help avec quelque chose",
+      "Est keeping {PRONOUN/m_c/poss} fur agréable et propre",
+      "Voudrait jamais rêve being dans trouble",
+      "Est silencieux quand autre chats sont talking",
+      "Est being très patient aujourd'hui",
+      "Veut toujours faire le correct chose",
+      "Est extra silencieux pendant clan meetings... even though {PRONOUN/m_c/subject} devrait be dans le nursery",
+      "Est helping propre en en dehors le nursery",
+      "Est tidying haut shreds ancien moss"
+    ],
+    "main_trait_constraint": [
+      "polite"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "quiet_kit",
+    "thoughts": [
+      "Est trop bon playing hide et seek",
+      "Est a demandé speak haut",
+      "Plays quietly avec un feather dans front le nursery seul",
+      "Est très excité pour {PRONOUN/m_c/poss} nap",
+      "Doesn't ont beaucoup say",
+      "Est heureux being seul parfois",
+      "Pense r_c Est trop bruyant",
+      "Mews quietly à {PRONOUN/m_c/self}",
+      "Doesn't faire un sound aujourd'hui",
+      "Est acting très shy",
+      "Plays par {PRONOUN/m_c/self}",
+      "Est yawning encore",
+      "Hides derrière r_c",
+      "Doesn't vouloir pour jouer correct maintenant",
+      "Est très sleepy",
+      "Doesn't aimer yowl",
+      "Finds somewhere comfy nap",
+      "Was forgotten propos de...",
+      "Est se sent peace sitting seul regarde le autre chatons jouer",
+      "Doesn't vouloir pour jouer",
+      "Est saying sorry pour being bruyant quand {PRONOUN/m_c/subject} barely even spoke haut"
+    ],
+    "main_trait_constraint": [
+      "silencieux"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "self-conscious_kit",
+    "thoughts": [
+      "Doesn't penser {PRONOUN/m_c/subject} va ever be un apprenti",
+      "Pense r_c doesn't aimer {PRONOUN/m_c/object}",
+      "Est trop shy aller le gibier bon pile seul",
+      "Hides sheepishly derrière r_c",
+      "Est afraid autre chats va penser {PRONOUN/m_c/subject} {VERB/m_c/are/is} silly",
+      "Doesn't vouloir be un apprenti pour peur disappointing le clan",
+      "Hates making mistakes",
+      "Est afraid being dans le façon",
+      "Stays le edges camp avoid getting taken par un hawk",
+      "Est intimidated par le guerriers",
+      "Est en essayant de be courageux",
+      "Est inquiet propos making mistakes"
+    ],
+    "main_trait_constraint": [
+      "self-conscious"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "shy_kit",
+    "thoughts": [
+      "Se sent seul",
+      "Souhaite {PRONOUN/m_c/subject} avait amis",
+      "Veut someone talk à",
+      "Doesn't understand pourquoi {PRONOUN/m_c/subject} {VERB/m_c/are/is} toujours est parti en en dehors",
+      "Espère faire un ami aujourd'hui",
+      "Est talking quelques bugs",
+      "Est sitting tous seul",
+      "Veut be amis avec r_c mais doesn't savoir comment",
+      "Wonders quoi it's aimer be un solitaire",
+      "Veut stay dans {PRONOUN/m_c/poss} nest aujourd'hui",
+      "A pensé propos talking r_c mais changed {PRONOUN/m_c/poss} mind",
+      "Regarde chats aller propos leur jour"
+    ],
+    "main_trait_constraint": [
+      "shy"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "skittish_kit",
+    "thoughts": [
+      "Was startled par un croaking frog",
+      "Est doing {PRONOUN/m_c/poss} meilleur ne... pas obtenir stepped sur",
+      "Est en essayant de stop {PRONOUN/m_c/poss} pattes shaking",
+      "Est nerveux propos leaving {PRONOUN/m_c/poss} siblings",
+      "Doesn't vouloir be un apprenti yet",
+      "Pense comment nerveux {PRONOUN/m_c/subject} {VERB/m_c/are/is}",
+      "Est s'inquiète propos de {PRONOUN/m_c/poss} famille et amis",
+      "Est en essayant de be courageux",
+      "Est inquiet propos making mistakes",
+      "Est se sent shaky",
+      "Est inquiet ce {PRONOUN/m_c/subject} won't faire un bon enough travail",
+      "Est en essayant de ne... pas shake avec nerves",
+      "Est en essayant de stay calm",
+      "Veut stay dans {PRONOUN/m_c/poss} den un petit longer",
+      "Est reminding {PRONOUN/m_c/self} ce il va be okay",
+      "Est effrayé r_c",
+      "récemment jumped le sight de {PRONOUN/m_c/poss} own shadow",
+      "Est having trouble falling asleep",
+      "Est crying quietly",
+      "Est trop dépassé récemment",
+      "Est hiding everyone",
+      "Est inquiet propos r_c",
+      "Has tears dans {PRONOUN/m_c/poss} eyes",
+      "Jamais Veut partir le camp quand {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} older",
+      "Demande r_c si it's sûr",
+      "Est checking sur r_c",
+      "Espère là Est enough gibier bon pour chaque chat",
+      "Has un lot sur {PRONOUN/m_c/poss} mind",
+      "Waits par le camp entrance pour r_c venir en arrière sûr",
+      "Est intimidated par le guerriers",
+      "Est scrambling hide un bruyant noise",
+      "Doesn't vouloir pour jouer",
+      "Stays le edges camp avoid getting taken par un hawk",
+      "Est creeped en en dehors par le faces le gibier sur le bon kill pile"
+    ],
+    "main_trait_constraint": [
+      "skittish"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "sweet_kit",
+    "thoughts": [
+      "Est pretending be le guérisseur",
+      "Plucks feathers un gibier bon oiseau add nests",
+      "Propose partir camp collect moss, mais Ne peut pas parce que {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} un chaton",
+      "Compliments un older chat sur comment leur fur looks aujourd'hui",
+      "Veut pour aider others",
+      "Est donc très cute",
+      "Has un cute petit nose",
+      "Twitches {PRONOUN/m_c/poss} whiskers",
+      "Est checking sur autre chats",
+      "Veut r_c be heureux",
+      "Purrs tous jour long",
+      "Has soft pattes",
+      "Wouldn't mal un fly",
+      "Wonders comment r_c Est se sent aujourd'hui",
+      "Cheers r_c sur",
+      "Est le cutest chaton dans le clan",
+      "Loves be helpful",
+      "Est tidying haut le nursery",
+      "Picks fleurs et Propose eux anyone qui va prendre eux",
+      "Est asking chats comment ils sont doing",
+      "Practices {PRONOUN/m_c/poss} grooming sur r_c",
+      "Propose quoi {PRONOUN/m_c/subject} {VERB/m_c/have/has} r_c",
+      "Est écoute r_c's problems earnestly",
+      "Veut be as helpful as possible",
+      "Est helping r_c sentir mieux"
+    ],
+    "main_trait_constraint": [
+      "sweet"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "unruly_kit",
+    "thoughts": [
+      "Pense propos mischief",
+      "Wonders quoi trouble {PRONOUN/m_c/subject} peut create",
+      "Wonders propos le unknown",
+      "Est planning be naughty",
+      "Pense being dans trouble",
+      "Est en essayant de obtenir en en dehors trouble",
+      "Est scrambling le guérisseur's herbes médicinales",
+      "Est pense comment cause trouble",
+      "Prévoit annoy un ancien",
+      "Est en essayant de très difficile regarder innocent",
+      "Pense play-combat avec {PRONOUN/m_c/poss} littermates",
+      "Est putting thorns dans r_c's bedding",
+      "Pense stealing herbes médicinales le guérisseur den",
+      "Est sneaking en en dehors camp",
+      "Est saying mauvais words",
+      "Est tripping autre chats",
+      "Jumps en en dehors un hiding spot, startling r_c",
+      "Est prendre le bedding autre chats nests",
+      "Est haut non bon encore",
+      "Splashes autour dans un puddle, getting r_c tous wet",
+      "Est ne... pas allowed partir le nursery pour le repos le jour après pranking r_c",
+      "Essaie scare r_c",
+      "Est covered dans boue",
+      "A essayé sneak en en dehors camp la nuit dernière mais a obtenu caught",
+      "Sneakily nips r_c et runs loin"
+    ],
+    "main_trait_constraint": [
+      "unruly"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "kit_med_parent",
+    "thoughts": [
+      "Est visiting le guérisseur den voir {PRONOUN/m_c/poss} parent, r_c",
+      "Est se demande pourquoi r_c est devenu un guérisseur et ne... pas un guerrier",
+      "Wonders si {PRONOUN/m_c/subject}'ll receive prophéties aimer r_c",
+      "Est pretending be r_c",
+      "Regarde r_c work",
+      "Est enseignement le autre chatons propos herbes médicinales",
+      "Wonders si {PRONOUN/m_c/subject} devrait be un guérisseur aimer r_c"
+    ],
+    "random_status_constraint": [
+      "médecine chat"
+    ],
+    "relationship_constraint": [
+      "child/parent"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "kit_dead_kit",
+    "thoughts": [
+      "Est se demande si r_c voudrait ont been {PRONOUN/m_c/poss} ami"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ],
+    "relationship_constraint": [
+      "strangers"
+    ],
+    "random_living_status": [
+      "starclan"
+    ]
+  },
+  {
+    "id": "kit_dead_kit2",
+    "thoughts": [
+      "Est manque seeing r_c dans le nursery",
+      "Est asking quand r_c Est coming en arrière",
+      "Est promising grow haut grand et fort pour r_c",
+      "Est dormir où r_c a utilisé pour dormir",
+      "Est allé demander r_c pour jouer seulement remember {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} gone...",
+      "Est crying pour r_c",
+      "Doesn't understand pourquoi r_c won't réveiller haut"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ],
+    "random_living_status": [
+      "starclan"
+    ]
+  },
+  {
+    "id": "kittencough_gen",
+    "thoughts": [
+      "Veut pour jouer mais Ne peut pas stop coughing",
+      "Est unusually willing nap",
+      "Est trembling après un coughing fit",
+      "Est rattling quand breathing",
+      "Juste Veut stay dans {PRONOUN/m_c/poss} nest"
+    ],
+    "has_injuries": {
+      "m_c": [
+        "kittencough"
+      ]
+    }
+  },
+  {
+    "id": "kit_to_pregnant_cat",
+    "thoughts": [
+      "Veut r_c let {PRONOUN/m_c/object} nom one le chatons",
+      "Ne peut pas wait pour r_c's chatons be ici donc ils peut jouer together",
+      "Est asking r_c question après question propos being pregnant",
+      "Demande r_c si {PRONOUN/r_c/subject}'ll ont twelve chatons depuis {PRONOUN/r_c/poss} belly Est donc grand"
+    ],
+    "has_injuries": {
+      "r_c": [
+        "pregnant"
+      ]
+    }
+  },
+  {
+    "id": "kit_to_newborn",
+    "thoughts": [
+      "Demande quand r_c va be grand enough pour jouer avec",
+      "Essaie donner r_c un juicy piece gibier",
+      "Gives r_c {PRONOUN/m_c/poss} favorite feather",
+      "Gives r_c {PRONOUN/m_c/poss} favorite petal",
+      "Gives r_c {PRONOUN/m_c/poss} favorite rocher",
+      "Gives r_c {PRONOUN/m_c/poss} favorite stick",
+      "Says r_c Est trop petit partager toys avec",
+      "Ne peut pas wait pour r_c grow haut",
+      "Teases r_c pour being donc petit",
+      "Isn't allowed wrestle r_c",
+      "Advises r_c sur le meilleur parts le nursery",
+      "Refuses believe {PRONOUN/m_c/subject} {VERB/m_c/were/was} ever as petit as r_c",
+      "Demande quand r_c va commencer manger solid gibier",
+      "Wonders quoi kind camarade de clan r_c va devenir",
+      "Veut r_c be {PRONOUN/m_c/poss} apprenti",
+      "Was sent en en dehors le nursery pour being trop rowdy autour le nouveau litter"
+    ],
+    "main_status_constraint": [
+      "kitten"
+    ],
+    "random_age_constraint": [
+      "newborn"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  }
+]

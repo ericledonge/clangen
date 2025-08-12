@@ -1,0 +1,847 @@
+[
+  {
+    "patrol_id": "Gen_bord_balancing_boringborder",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_dog",
+    "min_cats": 1,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 5,
+    "intro_text": "p_l tête en dehors mark c_n's frontières",
+    "decline_text": "p_l decides ne... pas mark leur frontières.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "p_l avec succès marks c_n's frontières",
+        "exp": 5,
+        "weight": 20,
+        "art": "gen_otherclan_mates_date"
+      },
+      {
+        "text": "p_l manages mark le frontières efficiently, coming maison earlier que expected.",
+        "exp": 5,
+        "weight": 20
+      },
+      {
+        "text": "p_l sent quelques proie catching il p_l has a quick snack.",
+        "exp": 5,
+        "weight": 20
+      },
+      {
+        "text": "A boring task habituellement et aujourd'hui was non différent",
+        "exp": 5,
+        "weight": 20
+      },
+      {
+        "text": "p_l wishes pour quelque chose intéressant(e) arriver mais non là was rien ease p_l's boredom as {PRONOUN/p_l/subject} mark le frontières.",
+        "exp": 5,
+        "weight": 20
+      },
+      {
+        "text": "p_l is pleased have a peaceful patrouille avec non threats visage",
+        "exp": 5,
+        "weight": 20
+      },
+      {
+        "text": "p_l finishes marking le frontières glad be able aller retour et repos {PRONOUN/p_l/poss} paws.",
+        "exp": 5,
+        "weight": 20
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l ends La patrouille tôt feeling aussi/trop lazy mark le/la/les repos le/la/les frontière",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "p_l commence daydreaming, et ends haut marking dans le faux lieu au moins il wasn't dans o_c_n's territoire",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "A boring task, et one p_l hates.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Getting distracted pendant que marking, p_l ends haut prendre several plus hours que avait besoin mark le frontière",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "p_l marks le faux area, making plus work pour others fix {PRONOUN/p_l/poss} mistake.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "Gen_bord_balancing_scent",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 5,
+    "intro_text": "p_l part en patrouiller les frontières de pour c_n, mais sent quelque chose le long des frontières.",
+    "decline_text": "p_l decides ne... pas investigate le odeur.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "p_l identifies le odeur as proie Rien be concerned au-dessus",
+        "exp": 5,
+        "weight": 20
+      },
+      {
+        "text": "p_l identifies le odeur en tant que passing predator, mais il seems have a bougé sur.",
+        "exp": 5,
+        "weight": 20
+      },
+      {
+        "text": "Le odeur leads p_l a nearby patch herbes avec espoir le herbes are useful le clans healer.",
+        "exp": 5,
+        "weight": 15,
+        "herbs": [
+          "tansy"
+        ]
+      },
+      {
+        "text": "p_l detects le odeur a fellow Clanmate, possibly sur a patrouille en solitaire leur own, mais il was rien worry propos de",
+        "exp": 5,
+        "weight": 20
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l can't identify le odeur, et return au camp report il",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "p_l struggles identify le faint odeur et decides return camp pour assistance.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Despite p_l's efforts, {PRONOUN/p_l/subject} cannot discern le source le odeur et retourne au camp report il",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Le odeur seems vanish suddenly, leaving p_l puzzled et unable track il further.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "A sudden gust vent disperses le odeur avant p_l peut investigate further... leaving {PRONOUN/p_l/object} unsure si il was a trespasser, a threat, ou quelque chose harmless.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "Gen_bord_balancing_tracks",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_trackrogue",
+    "min_cats": 1,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 5,
+    "intro_text": "p_l part en patrouiller les frontières de pour c_n mais aperçoit quelques traque.",
+    "decline_text": "p_l decides ne... pas investigate le traque.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "p_l identifies le traque as belonging quelques proie",
+        "exp": 5,
+        "weight": 20
+      },
+      {
+        "text": "Le traque lead p_l a nearby red berry bush. p_l bouge sur, noting il bas inform le guérisseur/guérisseuse.",
+        "exp": 5,
+        "weight": 20
+      },
+      {
+        "text": "p_l identifies le traque as belonging a fellow Clanmate.",
+        "exp": 5,
+        "weight": 20
+      },
+      {
+        "text": "p_l identifies le traque as belonging two-legs, et p_l decides tête au camp inform le others.",
+        "exp": 5,
+        "weight": 20
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l can't identify le traque, et sont forced return camp report il",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Despite p_l efforts, {PRONOUN/p_l/subject} can't identify le traque, et reports il au camp",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Le traque are obscured par récents rainfall, making il impossible pour p_l determine leur origin.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Le traque lead p_l un area trop dangereux navigate, forcing p_l abandon {PRONOUN/p_l/poss} investigation.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "Gen_bord_balancing_markings",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 5,
+    "intro_text": "p_l part en patrouiller les frontières de pour c_n, et remarque que quelques leur markings avait been disturbed.",
+    "decline_text": "p_l decides ne... pas investigate le markings.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Upon closer inspection, il was juste remarking a Clanmate.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Le scratches didn't match n'importe chats paws, ce was pour certain, et p_l retourne au camp report il alert n'importe threats.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Upon investigation, p_l finds que le disturbed markings were caused par a loner, though le intruder is long gone par maintenant",
+        "exp": 0,
+        "weight": 20
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Despite {PRONOUN/p_l/poss} efforts, p_l couldn't identify quoi avait disturbed le frontière markings, leaving {PRONOUN/p_l/object} perplexed as {PRONOUN/p_l/subject} return camp",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Le disturbance dans le markings reste a mystery p_l, et quand {PRONOUN/p_l/subject} reports le incident, extra patrouilles are assigned monitor pour n'importe further disruptions.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_kittybat",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "halloween"
+    ],
+    "patrol_art": "kittybat_INTRO",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "sur frontière patrouille La patrouille trouve un/une chat domestique's odeur. suivi le/la/les (extrêmement) obvious sounds distress, p_l leads La patrouille bas un(e) chat domestique, haplessly wedged entre un(e) couple rochers Wailing pathetically, ils/elles cry que leur wing est stuck!",
+    "decline_text": "It's beyond c_n's frontière it's ne... pas c_n's problème",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Chats don't normalement venir avec wings, beaucoup moins chauve-souris ones, et La patrouille flinches retour le/la/les foreign stranger. mais unnatural ou ne... pas le/la/les stranger's encore stuck, et avec un(e) deep breath, p_l orders eux/elles forward libre un(e) fellow chat... ish... chose",
+        "exp": 15,
+        "weight": 20,
+        "outsider_rep": 1
+      },
+      {
+        "text": "Frankly, extra limbs ou ne... pas (chauve-souris wings, que - ceci/cela'll faire un(e) formidable histoire au camp La patrouille a besoin obtenir ceci/cela plump crying ball fur retour leur Twolegs. le/la/les monde va manger ceci/cela chat domestique vivant si ils/elles don't help eux/elles.",
+        "exp": 15,
+        "weight": 10,
+        "outsider_rep": 1
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Falling au-dessus paws waving helplessly dans le/la/les air et somehow making le/la/les situation <i>même worse</i>, La patrouille passes le/la/les souris-brained chat domestique par, leaving eux/elles leur stupidity pendant que ils/elles focus sur leur actual task.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "Swaggering haut p_l essaie intimidate le kittypet. Mais pendant que le chat is easily avec succès frightened, ce doesn't faire eux n'importe moins stuck dans lieu et eventually le patrouiller les frontières de is forced help set eux libre si seulement donc ils peut partir c_n",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "Hissing, p_l bowls le kittypet au-dessus et avec a ripping sound, le bat wing detaches leur retour Le plump cat's crying increases dans volume comme ils flee. p_l brings le trophy au camp boast.",
+        "exp": 15,
+        "weight": 20,
+        "outsider_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_border_pumpkineyes",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "leaf-fall"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "halloween"
+    ],
+    "patrol_art": "pumpkineyes_INTRO",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "La patrouille est heading en dehors vérification le/la/les frontières, quand p_l dit {PRONOUN/p_l/subject} {VERB/p_l/see/sees} strange glowing eyes dans le/la/les distance.",
+    "decline_text": "r_c soupire et dit p_l ce {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} juste seeing choses Il y a rien en dehors là correct",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "La patrouille prudemment tête dans le/la/les direction le/la/les strange, motionless eyes. le/la/les chats voir un(e) eerie visage avec glowing eyes dans le/la/les distance, baring son fangs et smelling smoke. p_l creeps haut le/la/les visage trouver que il belongs un(e) pumpkin! Spooked, r_c suggests heading au camp report ceci/cela bizarre finding le clan p_l agrees, ne... pas voulant be près ceci/cela... chose n'importe longer.",
+        "exp": 10,
+        "weight": 20
+      },
+      {
+        "text": "La patrouille prudemment tête dans le/la/les direction le/la/les strange, motionless eyes. quand p_l se rapproche {PRONOUN/p_l/subject} {VERB/p_l/are/is} dépassé avec le/la/les odeur de Twolegs et smoke. Upon closer inspection, il seems que ces foolish Twoleg chatons sont en essayant de set fire un(e) pumpkin avec un(e) unsettling hollow visage p_l et r_c charger le/la/les Twoleg chatons hissing, spitting, et doing leur meilleur scare eux/elles éteint Thankfully le/la/les chatons scatter avant ils/elles set le/la/les pumpkin ablaze.",
+        "exp": 10,
+        "weight": 5
+      },
+      {
+        "text": "As La patrouille tête dans le/la/les direction le/la/les sinister glare strange, motionless eyes, le/la/les odeur smoke creeps haut sur La patrouille. s_c darts forward, finding le/la/les smoke odeur coming un(e) odd pumpkin avec quelques sort de... visage Thinking rapidement {PRONOUN/s_c/subject} {VERB/s_c/scratch/scratches} terre dans le/la/les holes sur le/la/les pumpkin, extinguishing le/la/les petit flames. La patrouille est est parti wondering quoi/que dans le/la/les nom de StarClan ils/elles're looking à.",
+        "exp": 15,
+        "weight": 10,
+        "stat_trait": [
+          "thoughtful",
+          "prudent",
+          "cunning",
+          "responsable",
+          "wise"
+        ],
+        "stat_skill": [
+          "CLEVER,1",
+          "INSIGHTFUL,1",
+          "SENSE,1"
+        ]
+      },
+      {
+        "text": "La patrouille nervously tête vers le/la/les unblinking eyes, unsure quoi/que ment ahead. As le/la/les strange object vient dans view, s_c lets en dehors un(e) mrrow laughter! {PRONOUN/s_c/subject/CAP} {VERB/s_c/explain/explains} que ceci/cela est un(e) Twoleg ritual performed autour le/la/les commencer leaf-bare. p_l est glad avoir un(e) chat avec s_c's understanding de Twolegs sur ceci/cela patrouille avec ceci/cela knchouetteedge, unneeded panic était sûrement avoided!",
+        "exp": 15,
+        "weight": 10,
+        "stat_skill": [
+          "KITTYPET,0",
+          "LONER,0"
+        ],
+        "can_have_stat": [
+          "r_c"
+        ]
+      },
+      {
+        "text": "La patrouille nervously tête vers le/la/les unblinking eyes, unsure quoi/que ment ahead. As le/la/les strange object vient dans view, s_c begins bristle avec unease. {PRONOUN/s_c/subject/CAP} peut voir strange, mist-like Twolegs floating autour le/la/les glowing, unblinking visage a... pumpkin? le/la/les figures approach s_c, et courir leur froid fur-less paws travers {PRONOUN/s_c/subject} fur. s_c peut peine entendre r_c asking {PRONOUN/s_c/object} pourquoi {PRONOUN/s_c/subject}{VERB/s_c/'re/'s} frozen dans lieu",
+        "exp": 20,
+        "weight": 10,
+        "stat_skill": [
+          "GHOST,1"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "La patrouille prudemment tête dans le/la/les direction le/la/les strange, motionless eyes. As ils/elles obtenir closer quoi/que seems be quelques sort pumpkin, un(e) groupe de Twoleg chatons springs en dehors nowhere et poursuit le/la/les frightened chats éteint La patrouille court jusqu'à le/la/les Twolegs stop suivi. Panting et defeated, ils/elles return camp sans beaucoup information propos le/la/les strange visage",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "As r_c slchouettey creeps vers le disturbing visage s_c huffs avec frustration. Tail lashing, s_c convoque r_c a souris-heart et stomps dans le direction le unblinking eyes sans a shred peur s_c rolls {PRONOUN/s_c/poss} eyes et knocks au-dessus le harmless pumpkin, ignoring le strange visage et le smell smoke wafting autour il",
+        "exp": 5,
+        "weight": 20,
+        "stat_trait": [
+          "bloodthirsty",
+          "froid",
+          "strict",
+          "grumpy",
+          "fierce"
+        ]
+      },
+      {
+        "text": "As r_c slchouettey creeps vers le/la/les disturbing visage s_c recklessly darts forward obtenir un(e) closer regarder {PRONOUN/s_c/subject/CAP} {VERB/s_c/crash/crashes} dans quelques strange pumpkin, knocking il au-dessus et obscuring son eerie visage La patrouille tête maison sans beaucoup est parti investigate remercie s_c's antics.",
+        "exp": 5,
+        "weight": 20,
+        "stat_trait": [
+          "troublesome",
+          "childish",
+          "playful",
+          "shameless"
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_trickortreat",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "leaf-fall"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "halloween"
+    ],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "La patrouille stumbles upon un(e) strange scene près un(e) Twolegplace: Twoleg chatons traveling den den dans colorful pelts.",
+    "decline_text": "La patrouille décide it's meilleur ne... pas interfere avec ce/cette/ceci peculiar ritual.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "r_c, being ever si/tellement curious, décide voir si {PRONOUN/r_c/subject} peut decipher le/la/les meaning behind ceci/cela Twoleg ritual. Après quelques temps {PRONOUN/r_c/subject} {VERB/r_c/realize/realizes} it's quelques kind amicalement exchange. chaque fois le/la/les Twoleg chatons aller le/la/les den, ils/elles receive un(e) bit proie le/la/les older Twolegs. La patrouille prend note et continues sur leur façon amused par le/la/les Twolegs' strange customs.",
+        "exp": 10,
+        "weight": 20
+      },
+      {
+        "text": "r_c prudemment s'approche du/de la Twoleg chatons intrigued par leur colorful pelts. r_c's surprise, one le tiny Twolegs offers {PRONOUN/r_c/object} a strange, shiny object. Il doesn't smell exactement aimer proie mais r_c decides prendre il retour le camp pour further investigation.",
+        "exp": 10,
+        "weight": 20
+      },
+      {
+        "text": "r_c décide mimic le/la/les petit Twolegs. Approaching un(e) larger Twoleg den, {PRONOUN/r_c/subject} {VERB/r_c/meow/meows} doucement le/la/les entrance. le/la/les Twoleg que opens le/la/les entrance seems amused et hands r_c un(e) morsel nourriture La patrouille apporte il au camp pour further investigation.",
+        "exp": 10,
+        "weight": 20
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c, being ever si/tellement curious, decides voir si {PRONOUN/r_c/subject} peut decipher le meaning behind ceci/cela Twoleg ritual. However, après quelques temps {PRONOUN/r_c/subject} {VERB/r_c/give/gives} haut concluding que it's juste another strange Twoleg custom que clan chats va jamais understand.",
+        "exp": 0,
+        "weight": 10
+      },
+      {
+        "text": "La patrouille attempts obtenir closer le/la/les Twoleg chatons mais leur presence causes panic parmi le/la/les petit creatures. le/la/les larger Twolegs nearby sembler agitated, waving leur paws et stomping around. le/la/les chats rapidement retreat avoid causing further disruption.",
+        "exp": 0,
+        "weight": 10
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_scarecrow",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "halloween"
+    ],
+    "patrol_art": "scarecrow_INTRO",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "sur le/la/les outskirts la territoire, La patrouille rencontre un(e) tall, motionless Twoleg rooted dans le/la/les middle un(e) champ.",
+    "decline_text": "La patrouille doesn't vouloir risk going près ceci/cela strange Twoleg et rapidement tête au camp report le/la/les odd sighting.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "r_c hesitantly s'approche du/de la Twoleg, fur hérissé et sur guard. Il doesn't appear remarque {PRONOUN/r_c/object} yet. Paw par paw, r_c inches forward, mais realizes quelque chose seems éteint Is ceci/cela Twoleg... même vivant Après quick investigation, r_c finds hay sticking en dehors le Twoleg's pelt. Comment odd. r_c reports retour avec {PRONOUN/r_c/poss} findings.",
+        "exp": 10,
+        "weight": 20
+      },
+      {
+        "text": "s_c sneaks haut behind le Twoleg. avec a mighty roar, s_c bondit onto son retour et {PRONOUN/s_c/poss} momentum sends le Twoleg falling le sol avec a giant thump.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,0"
+        ]
+      },
+      {
+        "text": "s_c s'arrête La patrouille, narrowing {PRONOUN/s_c/poss} eyes. que isn't un(e) Twoleg! {PRONOUN/s_c/subject/CAP} est venu across one avant pendant {PRONOUN/s_c/object} temps outside le clan It's a 'scarecorbeau', {PRONOUN/s_c/subject} {VERB/s_c/explain/explains}, meant protect le/la/les Twoleg fields harm. La patrouille continues sur leur façon donner le/la/les scarecorbeau un(e) un grand détour.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "ROGUE,0",
+          "LONER,0"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "La patrouille décide prendre non chances et a rencontré en lieu une embuscade autour le/la/les Twoleg. ils/elles wait... et wait... mais le/la/les Twoleg fait non movements attaque enfin, r_c remarque que le/la/les Twoleg isn't même un(e) Twoleg tout ils/elles wasted tout que temps pour rien",
+        "exp": 0,
+        "weight": 10
+      },
+      {
+        "text": "s_c sneaks haut behind le Twoleg. avec a mighty roar, s_c bondit onto son retour et {PRONOUN/s_c/poss} momentum sends both eux/elles le sol s_c ends haut covered dans hay, {PRONOUN/s_c/poss} claws sunk dans a harmless scarecorbeau.",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,0"
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "gen_bord_dislike",
+    "biome": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_train_argueWW",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "warrior": [
+        2,
+        2
+      ]
+    },
+    "weight": 20,
+    "chance_of_success": 50,
+    "relationship_constraint": [
+      "dislikes"
+    ],
+    "intro_text": "p_l et r_c ont été bickering non-stop le entire temps ils/elles've been patrolling.",
+    "decline_text": "Unable work together, le two return camp",
+    "success_outcomes": [
+      {
+        "text": "Despite le bickering, le two manage patrouille le frontière sans incident.",
+        "exp": 10,
+        "weight": 20
+      },
+      {
+        "text": "À one point pendant le bickering, le two commencer venir a mieux understanding chaque other, resulting dans eux forging quelques respect pour chaque other.",
+        "exp": 10,
+        "weight": 10,
+        "art": "gen_train_talkingWW",
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "respect"
+            ],
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "text": "p_l et r_c ont été bickering le entire matin mais quand {PRONOUN/p_l/subject} {VERB/p_l/spot/spots} le shadow a rogue falling sur r_c, {PRONOUN/p_l/subject} {VERB/p_l/react/reacts} sans a pensé leaping forward, claws ripping dans le enemy's retour et flipping eux/elles éteint r_c avec a ferocious snarl. r_c is badly injured, mais va vivre thanks p_l dragging {PRONOUN/r_c/object} au camp",
+        "exp": 10,
+        "weight": 5,
+        "art": "gen_battle_rogue_warrior",
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury",
+              "battle_injury"
+            ]
+          }
+        ],
+        "history_text": {
+          "reg_death": "m_c died de {PRONOUN/r_c/poss} blessures Après combat avec a rogue.",
+          "scar": "m_c was scarred dans a combat avec a rogue."
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "text": "s_c can't resist le temptation faire pointed remarks {PRONOUN/s_c/subject} {VERB/s_c/know/knows} are hurtful r_c. mais quand r_c commence crying, {PRONOUN/s_c/poss} pelt prickles avec honte et {PRONOUN/s_c/subject} awkwardly apologize.",
+        "exp": 10,
+        "weight": 10,
+        "can_have_stat": [
+          "p_l"
+        ],
+        "stat_trait": [
+          "troublesome",
+          "fierce",
+          "bloodthirsty",
+          "froid",
+          "childish",
+          "shameless",
+          "vengeful",
+          "arrogant",
+          "competitive",
+          "grumpy",
+          "cunning",
+          "oblivious",
+          "rebellious"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "comfort"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "As s_c pounces sur a bug, r_c can't help mais snap que c'est une exactement quoi {PRONOUN/r_c/subject} dislikes propos s_c. s_c retorts que r_c a besoin apprendre lighten haut et enjoy vie r_c dit que {PRONOUN/r_c/subject} {VERB/r_c/do/does} savoir comment have fun, et s_c dit prove il resulting dans un impromptu contest voir qui peut catch le le plus bugs.",
+        "exp": 10,
+        "weight": 10,
+        "art": "fst_hunt_fun3",
+        "can_have_stat": [
+          "p_l"
+        ],
+        "stat_trait": [
+          "flamboyant",
+          "strange",
+          "playful",
+          "childish"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Le bickering obtient be trop beaucoup et r_c storms au camp irritated.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Pendant que ils are bickering, r_c trips, et p_l snickers, earning r_c's ire.",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "minor_injury"
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "As le duo are patrolling, ils/elles are ambushed par a rogue! r_c is badly injured et succumbs le blessures quand p_l flees, leaving {PRONOUN/r_c/object} behind.",
+        "exp": 0,
+        "weight": 5,
+        "art": "gen_dead_cat",
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "reg_death": "m_c succumbed blessure après being ambushed par a rogue et abandoned sur patrouille",
+          "lead_death": "succumbed blessure après being ambushed et abandoned"
+        }
+      },
+      {
+        "text": "s_c peut't resist le/la/les temptation faire pointed remarks {PRONOUN/s_c/subject} {VERB/s_c/know/knows} sont hurtful r_c. mais quand un(e) verbal barb coule aussi/trop deep et r_c commence crying, s_c lashes leur tail, snapping r_c focus sur patrolling. r_c court éteint leaving s_c finish La patrouille seul.",
+        "exp": 0,
+        "weight": 10,
+        "can_have_stat": [
+          "p_l"
+        ],
+        "stat_trait": [
+          "troublesome",
+          "fierce",
+          "bloodthirsty",
+          "froid",
+          "childish",
+          "shameless",
+          "vengeful",
+          "arrogant",
+          "competitive",
+          "grumpy",
+          "cunning",
+          "oblivious",
+          "rebellious"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "As s_c pounces sur a bug, r_c can't help mais snap que c'est une exactement quoi {PRONOUN/r_c/subject} dislikes propos s_c. s_c retorts que r_c a besoin apprendre lighten haut et enjoy vie r_c dit que {PRONOUN/r_c/subject} {VERB/r_c/do/does} savoir comment have fun, et s_c dit prove il mais r_c dit que {PRONOUN/r_c/subject} {VERB/r_c/don't/doesn't} have prove n'importe quoi s_c.",
+        "exp": 0,
+        "weight": 10,
+        "can_have_stat": [
+          "p_l"
+        ],
+        "stat_trait": [
+          "flamboyant",
+          "strange",
+          "playful",
+          "childish"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  }
+]

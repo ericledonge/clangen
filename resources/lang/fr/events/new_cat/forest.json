@@ -1,0 +1,108 @@
+[
+  {
+    "event_id": "fst_new_cat_lost_kitten1",
+    "location": [
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c revenu camp avec a chaton tottering behind {PRONOUN/m_c/object}, et explains ce {PRONOUN/m_c/subject} trouvé {PRONOUN/n_c:0/object} wandering - perdu - around le forêt, non parent dans sight.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "backstory:abandoned1, abandoned4",
+        "age:chaton"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "comfort",
+          "aimer"
+        ],
+        "amount": 10
+      }
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "fst_new_cat_lost_kitten2",
+    "location": [
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c trouvé un abandoned chaton wandering around le forêt et takes {PRONOUN/n_c:0/object} dos camp Though c_n n'est pas heureux propos il m_c persuades eux let n_c:0 stay dans le clan",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "compatissant",
+        "aimer",
+        "responsable",
+        "thoughtful"
+      ]
+    },
+    "new_cat": [
+      [
+        "backstory:abandoned1, abandoned4",
+        "age:chaton"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "comfort",
+          "aimer"
+        ],
+        "amount": 10
+      }
+    ],
+    "outsider": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": 1
+    }
+  }
+]

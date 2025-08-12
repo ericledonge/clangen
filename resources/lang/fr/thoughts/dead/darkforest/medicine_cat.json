@@ -1,0 +1,30 @@
+[
+  {
+    "id": "dark_forest_medcat_to_living_other_medcat",
+    "thoughts": [
+      "Est indichating le closest bush mortberries r_c",
+      "Est deliberately whispering contradicting herbes médicinales r_c donc {PRONOUN/r_c/subject} va faire un mistake",
+      "Veut switch le places herbes médicinales sont stored dans donc r_c va accidentally poison un camarade de clan"
+    ],
+    "random_status_constraint": [
+      "médecine chat",
+      "médecine chat apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "dark_forest_medcat_to_living_medcat_apprentice",
+    "thoughts": [
+      "Espère r_c va follow le chemin {PRONOUN/m_c/subject} a pris",
+      "Est en essayant de pour enseigner r_c poisonous herbes médicinales dans {PRONOUN/r_c/poss} rêves"
+    ],
+    "random_status_constraint": [
+      "médecine chat apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  }
+]

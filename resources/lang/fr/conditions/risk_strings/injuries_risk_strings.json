@@ -1,0 +1,198 @@
+{
+  "claw-wound": {
+    "an infected wound": [
+      "r_c fusses au-dessus le plaie avec un foul-smelling herbal poultice. m_c hopes it'll combat éteint le infection growing dans {PRONOUN/m_c/poss} claw-plaie.",
+      "m_c itches uncomfortably, wishing {PRONOUN/m_c/poss} plaie aurait proche en haut et guérir déjà. Instead, il semble be getting pire."
+    ]
+  },
+  "bite-wound": {
+    "an infected wound": [
+      "le morsure plaie ressent chaud - m_c winces as r_c cleans il It's becoming infected.",
+      "m_c's peau est starting ressentir feverish around le area de {PRONOUN/m_c/poss} plaie. Il looks un bit pire que il a fait hier"
+    ]
+  },
+  "cat bite": {
+    "an infected wound": [
+      "le chat morsure ressent chaud - m_c winces as r_c cleans il It's becoming infected.",
+      "m_c's peau est starting ressentir feverish around le area de {PRONOUN/m_c/poss} plaie. Il looks un bit pire que il a fait hier"
+    ]
+  },
+  "beak bite": {
+    "an infected wound": [
+      "le beak plaie ressent chaud - m_c winces as r_c cleans il It's becoming infected.",
+      "m_c's peau est starting ressentir feverish around le area de {PRONOUN/m_c/poss} plaie. Il looks un bit pire que il a fait hier"
+    ]
+  },
+  "snake bite": {
+    "an infected wound": [
+      "r_c mutters quelque chose propos plantain as m_c carefully licks around {PRONOUN/m_c/poss} snake morsure plaie. It's ne... pas guérison aimer il devrait.",
+      "Though le plantain feuilles sembler être doing leur travail guérison le toxins, m_c's plaie un a commencé ressentir chaud au touch."
+    ]
+  },
+  "rat bite": {
+    "an infected wound": [
+      "r_c talks as {PRONOUN/r_c/subject} {VERB/r_c/apply/applies} un strange paste m_c's rat morsure. {PRONOUN/r_c/subject/CAP} {VERB/r_c/tell/tells} {PRONOUN/m_c/object} qui ceci sera un quotidiennes routine parce que it's becoming infected.",
+      "Il seems inevitable qui tous rat bites sont nasty, donc m_c isn't vraiment surpris quand {PRONOUN/m_c/inposs} starts montrer signs infection."
+    ],
+    "a festering wound": [
+      "le inquiet regarder dans r_c's eyes as {PRONOUN/r_c/subject} {VERB/r_c/examine/examines} m_c's acrid rat morsure fait {PRONOUN/m_c/poss} heart sink.",
+      "m_c tries ignore le smell coming du site de {PRONOUN/m_c/poss} festering rat morsure."
+    ]
+  },
+  "tick bites": {
+    "an infected wound": [
+      "r_c sighs et tries gently extract le tête du tick qui était est parti behind quand le insect était plucked éteint m_c. avec qui contaminant, le peu tick morsure est devenu infected.",
+      "le tick sur m_c était est parti pour far aussi long le area est maintenant swollen et chaud - definite signs infection."
+    ],
+    "tick fever": [
+      "r_c s'inquiète pour m_c, cherchant n'importe quel têtes tique un apprenti pourrait avoir est parti mais {PRONOUN/r_c/subject} ne peut que trouver un distinctive rash. m_c sait ce que il means- fièvre des tiques.",
+      "m_c's cœur se serre as {PRONOUN/m_c/poss} fourrure starts tombent. le apprentices a dû missed un tick- r_c confirme que c'est fièvre des tiques.",
+      "m_c se plaint un nouveau rash, se tait quand r_c finds un tête tique. {PRONOUN/m_c/subject/CAP} un fièvre des tiques."
+    ]
+  },
+  "broken jaw": {
+    "an infected wound": [
+      "un meat paste pour getting nourriture et eau into m_c's stomach, un herbe paste combat le infection growing dans {PRONOUN/m_c/poss} cassé jaw... r_c wracks {PRONOUN/r_c/poss} brain pour n'importe quoi else qui pourrait help {PRONOUN/r_c/poss} patient.",
+      "m_c drifts dans et en en dehors consciousness as un infection grows dans {PRONOUN/m_c/poss} cassé jaw."
+    ]
+  },
+  "broken bone": {
+    "an infected wound": [
+      "malgré le enforced nest repos et comment tightly {PRONOUN/m_c/poss} os cassé est bound, m_c's blessure est beginning regarder concerning r_c. {PRONOUN/r_c/subject/CAP}{VERB/r_c/'ve/'s} déjà begun plan quoi faire si le infection progresses n'importe quel further.",
+      "là semble be un infection growing dans m_c's os cassé."
+    ]
+  },
+  "mangled leg": {
+    "an infected wound": [
+      "r_c wonders si {PRONOUN/r_c/subject} pourrait avoir besoin consult avec un médicament chat another clan m_c's mangled patte est devenu infected et swollen - et {PRONOUN/r_c/subject} {VERB/r_c/need/needs} plus ideas.",
+      "As si le blessure wasn't mauvais enough, le peau around m_c's mangled patte un a commencé swell et sentir feverish."
+    ]
+  },
+  "mangled tail": {
+    "an infected wound": [
+      "m_c's poor mangled queue est swollen et chaud au touch: r_c searches le herbe réserves pour ceux-là qui combat infection.",
+      "As si le blessure wasn't mauvais enough, le peau sur m_c's mangled queue un a commencé swell et sentir feverish."
+    ]
+  },
+  "cracked pads": {
+    "an infected wound": [
+      "r_c spreads le dernier du salve sur m_c's cracked et swollen pads, sternly telling {PRONOUN/m_c/object} rester éteint {PRONOUN/m_c/poss} paws moins que {PRONOUN/m_c/subject}'d aimer le infection obtenir n'importe quel pire.",
+      "m_c swears {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} been washing {PRONOUN/m_c/poss} cracked pads, mais ils encore sembler avoir est devenu infected."
+    ]
+  },
+  "scrapes": {
+    "an infected wound": [
+      "m_c hangs {PRONOUN/m_c/poss} tête, embarrassed. {PRONOUN/m_c/subject/CAP} a pensé {PRONOUN/m_c/subject} pourrait obtenir loin avec ne... pas cleaning {PRONOUN/m_c/poss} scrapes depuis que they're such minor blessures mais maintenant le peau est irritated et infected - et r_c est clearly judging {PRONOUN/m_c/object} pour ne... pas prendre care de {PRONOUN/m_c/self}.",
+      "le scrapes m_c avait a attrapé semblait minor premier, mais even le smallest blessures peut obtenir infected."
+    ]
+  },
+  "small cut": {
+    "an infected wound": [
+      "r_c takes un closer regarder m_c's peu coupure, concern sur {PRONOUN/r_c/poss} visage Il seems le coupure wasn't a gardé propre enough et est devenu infected.",
+      "plutôt que guérison, le petit coupure m_c a obtenu est devenu en colère et painful. {PRONOUN/m_c/subject/CAP} {VERB/m_c/worry/worries} qui il pourrait be infected."
+    ]
+  },
+  "torn pelt": {
+    "an infected wound": [
+      "r_c juices herbes au-dessus m_c's torn pelt. Il devrait help m_c combat éteint le minor infection qui's developing là.",
+      "le tears dans m_c's pelt sembler avoir est devenu inflamed. It's la plupart likely un infection."
+    ]
+  },
+  "torn ear": {
+    "an infected wound": [
+      "r_c examines {PRONOUN/m_c/poss} oreille as m_c keeps twitching il involuntarily. le area est swollen et irritated, probablement un infection developing du tear.",
+      "m_c's torn oreille est devenu inflamed et itchy. It's la plupart likely infected."
+    ]
+  },
+  "frostbite": {
+    "running nose": [
+      "It's minor compared au frostbite, mais r_c remembers apporter le long de herbes pour m_c's running nez quand {PRONOUN/r_c/subject} {VERB/r_c/go/goes} vérifier en haut sur {PRONOUN/m_c/object}.",
+      "As si frostbite wasn't un grand enough worry, m_c un aussi a développé un running nez.",
+      "m_c était en en dehors dans le froid far aussi long pendant que le frostbite est le biggest concern, un running nez isn't un bon sign either."
+    ]
+  },
+  "recovering from birth": {
+    "an infected wound": [
+      "r_c gently asks m_c tourner au-dessus et winces quand {PRONOUN/m_c/subject} {VERB/m_c/do/does}. le strain naissance isn't guérison as r_c avait hoped il pourrait: instead, le area looks swollen et painful.",
+      "m_c tries ne... pas hiss as {PRONOUN/m_c/poss} litter suckles. {PRONOUN/m_c/subject/CAP} {VERB/m_c/love/loves} eux {PRONOUN/m_c/subject} {VERB/m_c/do/does}, mais donner naissance était donc painful et le area ressent swollen et infected maintenant."
+    ]
+  },
+  "water in their lungs": {
+    "running nose": [
+      "quelques du eau m_c inhaled semble be draining de {PRONOUN/m_c/poss} nez ainsi que coming en haut dans ceux-là hacking coughs. r_c puts {PRONOUN/m_c/object} sur nest repos aider {PRONOUN/m_c/object} recover.",
+      "le long de avec un bit coughing, m_c un a développé un runny nez du eau dans {PRONOUN/m_c/poss} lungs."
+    ],
+    "whitecough": [
+      "m_c hasn't managed avoid toux blanche, r_c tells {PRONOUN/m_c/object}. le eau {PRONOUN/m_c/subject} inhaled a dû been carrying maladie avec il {PRONOUN/m_c/subject/CAP}{VERB/m_c/'re/'s} confined camp pendant que {PRONOUN/m_c/subject} {VERB/m_c/recover/recovers}.",
+      "m_c's hacking n'a plus semble be juste du eau {PRONOUN/m_c/subject} inhaled. Il a dû progressed into toux blanche.",
+      "avec {PRONOUN/m_c/poss} lungs déjà weakened par le eau encore dans eux m_c est unable combat éteint le toux blanche qui finds {PRONOUN/m_c/object}."
+    ]
+  },
+  "burn": {
+    "an infected wound": [
+      "le flesh m_c's brûlure est far aussi chaud r_c applies un salve essayer et help combat éteint le developing infection.",
+      "m_c a été feeling feverish. {PRONOUN/m_c/poss/CAP} brûlure looks un bit discolored, il doit be developing un infection."
+    ]
+  },
+  "severe burn": {
+    "an infected wound": [
+      "It's difficile dire avec such un grave brûlure, mais r_c est maintenant certain que dans addition au brûlure damage, m_c est carrying un infection dans le tissue comme well.",
+      "m_c a été feeling feverish. {PRONOUN/m_c/poss/CAP} brûlure looks discolored et swollen: il doit be developing un infection."
+    ]
+  },
+  "shock": {
+    "lingering shock": [
+      "r_c gives m_c le graines pavot {PRONOUN/m_c/subject} {VERB/m_c/ask/asks} pour aider {PRONOUN/m_c/object} dormir mais il s'inquiète {PRONOUN/r_c/object} qui m_c's shock un lingered donc long",
+      "m_c wakes encore another cauchemar feeling adrenaline rush travers {PRONOUN/m_c/poss} veins as {PRONOUN/m_c/subject} {VERB/m_c/try/tries} ne... pas bolt. Il ressent aimer days depuis que {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} been able dormir travers le nuit et it's wearing {PRONOUN/m_c/object} en bas."
+    ]
+  },
+  "shivering": {
+    "frostbite": [
+      "r_c massages m_c's patte pads, cherchant signs qui sang flow est returning eux ceci un définitivement crossed le line into frostbite.",
+      "m_c says qui {PRONOUN/m_c/poss} extremities sentir aimer they're being pricked par claws. Numbness bientôt follows, both un sign frostbite.",
+      "le peau sur m_c's extremities est worryingly black et blue. One de {PRONOUN/m_c/poss} Clanmates spends quelques temps licking au froid bits peau, mais ils sembler être frostbitten."
+    ]
+  },
+  "dehydrated": {
+    "heat exhaustion": [
+      "r_c un managed obtenir quelques eau into m_c, mais {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} showing signs confusion et fatigue - clear indications de épuisement dû la chaleur.",
+      "m_c pants, helplessly searching pour un cooler lieu lie et nap. {PRONOUN/m_c/subject/CAP} {VERB/m_c/feel/estime} utterly épuisé par ceci heat."
+    ]
+  },
+  "damaged eyes": {
+    "an infected wound": [
+      "r_c drips le juice herbes into m_c's damaged eyes, ne... pas paying n'importe quel attention à {PRONOUN/m_c/poss} protests. ceci infection needs être stopped avant il goes n'importe quel further.",
+      "m_c can't ouvert {PRONOUN/m_c/poss} eyes pour le gonflement et crust qui un accumulated. Hopefully ceci infection doesn't spread."
+    ]
+  },
+  "quilled by a porcupine": {
+    "an infected wound": [
+      "r_c était prudent quand removing le quills m_c's visage mais unfortunately infection encore a trouvé son façon dans.",
+      "le blessures est parti behind sur m_c par le porcupine quills ont est devenu infected.",
+      "m_c est distraught trouver qui infection un set dans sur {PRONOUN/m_c/poss} quill blessures"
+    ]
+  },
+  "poisoned": {
+    "redcough": [
+      "r_c watches as le inevitable happens et m_c begins toux et choke sur {PRONOUN/m_c/poss} own sang le end est coming quickly pour {PRONOUN/m_c/object}.",
+      "m_c a été est parti faible et barely responsive du poison et maintenant {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} begun toux en haut sang qui can't be un bon sign.",
+      "m_c hacks et sputters sur {PRONOUN/m_c/poss} own sang {PRONOUN/m_c/subject/CAP} {VERB/m_c/know/knows} le end est bientôt."
+    ]
+  },
+  "broken back": {
+    "an infected wound": [
+      "r_c fait {PRONOUN/r_c/poss} le meilleur further prop en haut m_c's corps {PRONOUN/r_c/subject/CAP} {VERB/r_c/feel/estime} growing concern au rancid smell coming du cassé et twisted partie m_c's dos.",
+      "m_c peut smell le infection de {PRONOUN/m_c/poss} dos et ressent le fièvre coming au-dessus {PRONOUN/m_c/self}. ceci blessure ressent moins survivable par le jour"
+    ]
+  },
+  "head damage": {
+    "headache": [
+      "r_c prepares un soothing mix herbes pour m_c, qui a été complaining tête douleur après {PRONOUN/m_c/poss} blessure.",
+      "m_c awakes avec un dull, throbbing douleur dans {PRONOUN/m_c/poss} tête. {PRONOUN/m_c/poss/CAP} tête blessure doesn't appear être guérison comme {PRONOUN/m_c/subject} hoped."
+    ],
+    "severe headache": [
+      "m_c yowls avec douleur, begging r_c pour des relief. le damage à {PRONOUN/m_c/poss} tête a dû been grave cause such painful headaches.",
+      "m_c can't focus sur n'importe quoi mais le searing douleur dans {PRONOUN/m_c/poss} tête. {PRONOUN/m_c/poss/CAP} tête blessure a dû rattled quelque chose deep dans {PRONOUN/m_c/poss} skull."
+    ]
+  }
+}

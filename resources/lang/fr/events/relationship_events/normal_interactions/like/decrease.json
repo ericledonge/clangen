@@ -1,0 +1,670 @@
+[
+  {
+    "id": "platonic_de_low1",
+    "intensity": "bas",
+    "interactions": [
+      "m_c thinks r_c n'est pas très considerate others.",
+      "m_c gets a petit irritated seeing r_c ignore a mess dans camp",
+      "r_c accidentally donné m_c a piece gibier bon {PRONOUN/m_c/subject} n'ont pas fait aimer",
+      "r_c ne fait pas sembler très concerned quand m_c complains propos quelque chose aching.",
+      "m_c estime aimer r_c n'était pas listening à {PRONOUN/m_c/object}.",
+      "r_c n'ont pas fait mettre a lot a pensé into un réponse pour m_c's question",
+      "m_c ne fait pas voir pourquoi r_c is upset propos quelque chose trivial.",
+      "r_c yawns pendant que m_c is en essayant de dire {PRONOUN/r_c/object} quelque chose",
+      "m_c asks pour le dernier r_c's gibier bon, mais r_c says non",
+      "r_c won't help m_c fix {PRONOUN/m_c/poss} nest."
+    ]
+  },
+  {
+    "id": "platonic_de_low2",
+    "intensity": "bas",
+    "interactions": [
+      "m_c et r_c have un argument propos qui devrait obtenir a joli feather, et end haut destroying il dans leur combat.",
+      "m_c has drawn le ire r_c par deliberately prendre le dernier de {PRONOUN/r_c/poss} favorite nesting materials pour {PRONOUN/m_c/self}.",
+      "m_c et r_c keep talking au-dessus chaque other sur accident.",
+      "Après m_c tidies haut un area, r_c accidentally messes il haut encore",
+      "m_c confesses quelque chose r_c, mais realizes {PRONOUN/r_c/subject} ne peut pas relate tout",
+      "Quand m_c gets a petit blessé, r_c giggles avant asking si {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} okay.",
+      "m_c tells r_c talk a petit quieter.",
+      "m_c keeps asking r_c explain a joke, mais r_c juste says ce m_c avait be là",
+      "m_c stretched dans front r_c. r_c n'ont pas fait obtenir a formidable view.",
+      "r_c demandé m_c cover {PRONOUN/m_c/poss} bouche pendant que {PRONOUN/m_c/subject} {VERB/m_c/cough/coughs}, donc m_c coughed sur {PRONOUN/r_c/object} en dehors spite."
+    ],
+    "reaction_random_cat": {
+      "like": "decrease"
+    }
+  },
+  {
+    "id": "platonic_de_med1",
+    "intensity": "medium",
+    "interactions": [
+      "m_c caught r_c complaining propos de {PRONOUN/m_c/object} behind {PRONOUN/m_c/poss} retour",
+      "r_c insulted m_c's looks behind {PRONOUN/m_c/poss} dos et a pensé m_c n'ont pas fait entendre il",
+      "m_c notices comment rude r_c est en train d'être a Clanmate.",
+      "m_c is surpris par le hurtful choses r_c peut say dans un argument.",
+      "r_c accuses m_c lying propos quelque chose m_c has non reason lie propos de",
+      "m_c is blessé par one r_c's pranks, mais r_c ne fait pas sembler believe {PRONOUN/m_c/object}.",
+      "m_c thinks ce r_c is acting overly dramatic lately.",
+      "r_c won't donner haut a chaud sunny spot pour m_c, ne... pas even pour a minute",
+      "m_c keeps telling r_c stop saying a joke, mais r_c ne fait pas prendre {PRONOUN/m_c/poss} request seriously.",
+      "m_c is baffled par quelque chose r_c says propos religion.",
+      "r_c fait a crude remark propos le clan m_c."
+    ]
+  },
+  {
+    "id": "platonic_de_med2",
+    "interactions": [
+      "m_c is annoyed ce {PRONOUN/m_c/subject} {VERB/m_c/have/has} pull ticks éteint r_c aujourd'hui",
+      "m_c ne fait pas aimer being bossed around par r_c juste parce que {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} jeune",
+      "m_c is ennuyé par r_c's stories.",
+      "m_c wishes ce r_c voudrait talk a petit faster.",
+      "m_c is malade replacing r_c's stinky bedding."
+    ],
+    "main_status_constraint": [
+      "apprenti"
+    ],
+    "random_status_constraint": [
+      "ancien"
+    ]
+  },
+  {
+    "id": "platonic_de_med3",
+    "interactions": [
+      "r_c fait sûr m_c is suivi le Code du Guerrier.",
+      "r_c snaps m_c pour making a joke propos le clan",
+      "r_c has a combat avec m_c propos what's correct"
+    ],
+    "random_trait_constraint": [
+      "righteous"
+    ]
+  },
+  {
+    "id": "platonic_de_med4",
+    "interactions": [
+      "r_c is ne... pas backing bas dans un argument avec m_c.",
+      "r_c is getting trop violent dans un argument avec m_c.",
+      "r_c is saying quelques harsh choses m_c pendant a disagreement.",
+      "m_c is taken aback par quelques le cruel choses r_c is saying à {PRONOUN/m_c/object}."
+    ],
+    "random_trait_constraint": [
+      "fierce",
+      "bloodthirsty",
+      "vengeful",
+      "froid"
+    ]
+  },
+  {
+    "id": "platonic_de_high1",
+    "intensity": "haut",
+    "interactions": [
+      "m_c ne fait pas aimer comment r_c a été talking propos de {PRONOUN/m_c/poss} mentorer.",
+      "m_c wishes {PRONOUN/m_c/subject} avait r_c's mentorer instead.",
+      "m_c thinks ce r_c complains trop beaucoup propos de {PRONOUN/r_c/poss} formation",
+      "r_c ne voudra pas stop prendre haut donc beaucoup room dans le apprenti tanière nuit, et keeps kicking m_c.",
+      "m_c notices ce r_c ne fait pas prendre {PRONOUN/r_c/poss} formation as seriously as le other apprentis."
+    ],
+    "main_status_constraint": [
+      "apprenti",
+      "médiateur apprenti",
+      "guérisseur apprenti"
+    ],
+    "random_status_constraint": [
+      "guérisseur apprenti",
+      "apprenti",
+      "médiateur apprenti"
+    ]
+  },
+  {
+    "id": "platonic_de_high2",
+    "intensity": "haut",
+    "interactions": [
+      "m_c mocks r_c pour becoming a guérisseur apprenti instead a guerrier apprenti.",
+      "m_c mocks r_c pour smelling aimer gross herbes",
+      "m_c mocks r_c pour smelling aimer souris bile.",
+      "m_c keeps en essayant de quiz r_c sur herbes ce r_c ne fait pas savoir yet.",
+      "m_c looks bas sur r_c, parce que Il y a non façon {PRONOUN/r_c/subject} pourrait ever be a useful guérisseur.",
+      "m_c ne fait pas confiance r_c guérir {PRONOUN/m_c/object} blessures"
+    ],
+    "main_status_constraint": [
+      "apprenti"
+    ],
+    "random_status_constraint": [
+      "guérisseur apprenti"
+    ],
+    "reaction_random_cat": {
+      "like": "decrease"
+    }
+  },
+  {
+    "id": "platonic_de_high3",
+    "intensity": "haut",
+    "interactions": [
+      "m_c keeps leaving tout le boring apprenti tasks pour r_c faire par {PRONOUN/r_c/self}.",
+      "m_c tells r_c's mentorer ce {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} been sneaking en dehors camp sans permission.",
+      "m_c has a disagreement avec r_c au-dessus qui is le mieux hunter.",
+      "m_c tells r_c aller dos le nursery si {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} gonna keep acting aimer a chaton!",
+      "m_c's mentorer compliments r_c plus que leur own apprenti.",
+      "Le clan ne fait pas penser le friendly apprenti competition entre m_c et r_c is très friendly anymore.",
+      "m_c accuses r_c cheating; Il y a non façon {PRONOUN/r_c/subject} pourrait win donc beaucoup practice fights fairly."
+    ],
+    "main_status_constraint": [
+      "apprenti"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ],
+    "reaction_random_cat": {
+      "like": "decrease"
+    }
+  },
+  {
+    "id": "platonic_de_high_grumpymedcat1",
+    "intensity": "haut",
+    "interactions": [
+      "m_c snarls r_c pour coming trop proche le herbes",
+      "m_c shoos r_c loin ne... pas having temps pour curious petit chatons.",
+      "m_c tells r_c si {PRONOUN/r_c/subject} {VERB/r_c/don't/doesn't} stay loin le médecine tanière {PRONOUN/m_c/subject} va feed {PRONOUN/r_c/object} nasty tasting herbes"
+    ],
+    "main_status_constraint": [
+      "guérisseur",
+      "guérisseur apprenti"
+    ],
+    "main_trait_constraint": [
+      "froid",
+      "grumpy",
+      "fierce"
+    ],
+    "random_status_constraint": [
+      "chaton"
+    ],
+    "reaction_random_cat": {
+      "like": "decrease"
+    }
+  },
+  {
+    "id": "platonic_de_high4",
+    "intensity": "haut",
+    "interactions": [
+      "m_c estime betrayed par quelque chose r_c said.",
+      "m_c ne voudra pas dire le clan what's a fait {PRONOUN/m_c/object} donc upset avec r_c.",
+      "Après r_c says quelque chose seemingly innocent m_c sulks pour le repos le jour.",
+      "r_c's ego propos quelque chose irritates m_c.",
+      "m_c is reevaluating comment beaucoup {PRONOUN/m_c/subject} {VERB/m_c/value/values} r_c en tant que Clanmate.",
+      "r_c says quelque chose ce goes against m_c's morals.",
+      "m_c struggles accept r_c's différent opinion sur quelque chose",
+      "m_c ne fait pas aimer il quand r_c is tout talk et non action.",
+      "m_c takes a bout mauvais weather en tant que mauvais omen propos r_c.",
+      "m_c rêves propos quelque chose ce estime prophetic, et starts act strange around r_c.",
+      "m_c realizes comment beaucoup {PRONOUN/m_c/subject} {VERB/m_c/hate/hates} quelque chose propos r_c."
+    ]
+  },
+  {
+    "id": "platonic_de_high5",
+    "intensity": "haut",
+    "interactions": [
+      "r_c says quelque chose hateful m_c.",
+      "dans le middle a squabble, r_c says quelque chose m_c ce fait le whole clan gasp.",
+      "m_c keeps getting sur r_c pour a mauvais habit, et it's putting a rift entre eux",
+      "r_c ne fait pas respect m_c's personal space lately.",
+      "m_c snaps r_c partir {PRONOUN/m_c/object} seul.",
+      "m_c tries comfort r_c, mais r_c shoves {PRONOUN/m_c/object} loin",
+      "r_c a été getting sur m_c's nerves as tard",
+      "m_c mocks r_c pour quelque chose inconsequential.",
+      "m_c tells r_c quelque chose {PRONOUN/m_c/subject} {VERB/m_c/hate/hates} propos de {PRONOUN/r_c/object}.",
+      "Le clan watches m_c et r_c slowly perdre leur patience avec one another.",
+      "A Clanmate has comfort m_c quand r_c says quelque chose cruel."
+    ],
+    "reaction_random_cat": {
+      "like": "decrease"
+    }
+  },
+  {
+    "id": "dislike_inc_low1",
+    "intensity": "bas",
+    "interactions": [
+      "r_c bumped into m_c et n'ont pas fait even apologize!",
+      "r_c stepped sur m_c's patte et pretended ne... pas remarque.",
+      "m_c is grossed en dehors par quelque chose r_c a fait",
+      "m_c ne fait pas aimer le façon r_c interacts avec a Clanmate.",
+      "r_c says quelque chose dans passing ce m_c keeps getting travaillé haut propos de",
+      "m_c essayé explain quelque chose r_c, mais {PRONOUN/r_c/subject} juste n'ont pas fait understand.",
+      "r_c hit m_c sur le visage avec {PRONOUN/r_c/poss} queue pendant que passing par",
+      "m_c ne fait pas penser le object ce r_c demandé {PRONOUN/m_c/object} trouver is real.",
+      "m_c a obtenu tricked into doing one r_c's chores.",
+      "Quand m_c approached r_c, {PRONOUN/r_c/subject} a fait a weird visage",
+      "quelque chose bon happens m_c et le plus Clanmates congratulate {PRONOUN/m_c/object}, mais r_c ne fait pas say n'importe quoi tout"
+    ]
+  },
+  {
+    "id": "dislike_inc_low2",
+    "intensity": "bas",
+    "interactions": [
+      "m_c avait a disagreement avec r_c propos quelque chose ou other.",
+      "m_c et r_c disputé propos quelque chose trivial et neither eux s'est excusé.",
+      "m_c said quelque chose vraiment rude r_c.",
+      "m_c et r_c are arguing propos qui devrait prendre le blâme pour quelque chose trivial.",
+      "m_c n'ont pas fait dire r_c propos le feather stuck à {PRONOUN/r_c/poss} visage donc r_c spent le whole jour looking silly.",
+      "Quand m_c tells r_c propos a goal {PRONOUN/m_c/subject} {VERB/m_c/have/has}, r_c snickers il",
+      "r_c et m_c have a misunderstanding ce fait eux grumpy pour le repos le jour.",
+      "r_c takes le ensoleillé spot ce m_c was propos lay dans",
+      "m_c et r_c splash chaque other dans a puddle, mais il ne fait pas regarder playful...",
+      "m_c's feelings are blessé par quelque chose r_c dit, mais r_c's apology is half-hearted.",
+      "m_c loses dans a race against r_c et acts bitterly propos il"
+    ],
+    "reaction_random_cat": {
+      "like": "decrease"
+    }
+  },
+  {
+    "id": "dislike_inc_med1",
+    "intensity": [
+      "m_c wishes r_c voudrait prendre choses plus seriously.",
+      "m_c thinks r_c is acting childish lately.",
+      "m_c keeps complaining propos quelque chose r_c a fait",
+      "m_c considers spreading a rumor propos r_c.",
+      "m_c ne fait pas aimer r_c's sense humor.",
+      "m_c stiffens haut a petit whenever someone mentions r_c.",
+      "m_c is fatigué interacting avec r_c lately.",
+      "Après partage tongues, m_c washed éteint r_c's odeur de {PRONOUN/m_c/poss} pelt.",
+      "A Clanmate notices m_c mocking r_c behind {PRONOUN/r_c/poss} retour",
+      "Quand m_c needs someone faire {PRONOUN/m_c/object} a favor, {PRONOUN/m_c/subject} jamais {VERB/m_c/ask/asks} r_c premier"
+    ]
+  },
+  {
+    "id": "dislike_inc_med2",
+    "interactions": [
+      "m_c ignores r_c.",
+      "m_c avait a huge argument avec r_c.",
+      "m_c avait a spat avec r_c au-dessus a piece proie sur le gibier bon pile.",
+      "m_c et r_c faire fun one another, mais il sounds plus aimer insults que playful banter.",
+      "Le clan notices ce m_c et r_c toujours s'asseoir far loin one another.",
+      "m_c n'ont pas fait warn r_c propos a rocher sur le sol which caused r_c trip.",
+      "m_c claimed donner r_c a piece crowfood sur accident.",
+      "m_c spent le jour arguing avec r_c propos whether {PRONOUN/r_c/subject} stole quelque chose m_c.",
+      "m_c scoffed loudly one r_c's suggestions.",
+      "r_c keeps yawning pendant m_c's histoire",
+      "r_c flicked quelques sable au-dessus m_c's gibier bon pendant que {PRONOUN/m_c/subject} {VERB/m_c/were/was} manger"
+    ],
+    "reaction_random_cat": {
+      "like": "decrease"
+    }
+  },
+  {
+    "id": "dislike_inc_med3",
+    "interactions": [
+      "m_c avait a disagreement avec r_c pendant que sur patrouille earlier.",
+      "m_c stole r_c's catch correct en dehors sous {PRONOUN/r_c/poss} griffes.",
+      "m_c prays ce {PRONOUN/m_c/subject} {VERB/m_c/aren't/isn't} sur patrouille avec r_c demain",
+      "m_c sighs loudly chaque temps r_c fait n'importe quoi sur patrouille.",
+      "Pendant que sur a patrouille, m_c secretly pulled dos a branch et a fait il whop r_c dans le visage",
+      "m_c laughed r_c pour making a mistake sur a patrouille.",
+      "m_c ignored r_c's advice sur a patrouille et nearly a obtenu blessé parce que il",
+      "m_c et r_c ne pouvait pas agree which façon aller sur a patrouille et a obtenu maison tard",
+      "m_c claimed catch le proie ce r_c attrapé sur leur patrouille."
+    ],
+    "main_status_constraint": [
+      "apprenti",
+      "guerrier",
+      "lieutenant",
+      "chef"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "guerrier",
+      "lieutenant",
+      "chef"
+    ],
+    "reaction_random_cat": {
+      "like": "decrease"
+    }
+  },
+  {
+    "id": "dislike_inc_med4",
+    "interactions": [
+      "m_c is thinking propos comment r_c wronged {PRONOUN/m_c/object}.",
+      "m_c is observe r_c scornfully.",
+      "m_c daydreams propos getting retour r_c pour wronging {PRONOUN/m_c/object}.",
+      "m_c smiles quand r_c gets mal",
+      "m_c likes il quand r_c is grondé pour quelque chose",
+      "Le clan notices ce m_c's griffes unsheath quand r_c is nearby.",
+      "m_c is glaring daggers r_c."
+    ],
+    "main_trait_constraint": [
+      "vengeful",
+      "bloodthirsty"
+    ]
+  },
+  {
+    "id": "dislike_inc_med5",
+    "interactions": [
+      "r_c is asking m_c dire {PRONOUN/r_c/object} propos comment bon {PRONOUN/r_c/subject} {VERB/m_c/look/looks}.",
+      "r_c offends m_c avec {PRONOUN/r_c/poss} brutal honesty.",
+      "m_c is irritated par r_c's constant bragging.",
+      "r_c gets vraiment proche m_c's visage pendant que talking et grosses m_c en dehors avec {PRONOUN/r_c/poss} mauvais breath.",
+      "m_c tells r_c silencieux bas mais r_c ne fait pas listen.",
+      "r_c is boasting propos de {PRONOUN/r_c/poss} accomplishments m_c, mais m_c n'est pas impressionné."
+    ],
+    "random_trait_constraint": [
+      "shameless",
+      "bold"
+    ]
+  },
+  {
+    "id": "dislike_inc_med6",
+    "interactions": [
+      "r_c pulled a prank sur m_c.",
+      "r_c blamed m_c pour {PRONOUN/r_c/poss} own mistake.",
+      "m_c is fatigué tout le pranks r_c pulls sur {PRONOUN/m_c/object}.",
+      "m_c notices ce choses toujours aller faux quand r_c is around.",
+      "m_c starts toujours blâme r_c si quelque chose mauvais happens.",
+      "m_c thinks r_c is mauvais luck.",
+      "r_c won't stop bothering m_c."
+    ],
+    "random_trait_constraint": [
+      "troublesome"
+    ]
+  },
+  {
+    "id": "dislike_effect_other1",
+    "relationship_constraint": [
+      "hates"
+    ],
+    "interactions": [
+      "r_c is spreading a rumor propos m_c.",
+      "r_c is mocking m_c.",
+      "r_c is bragging propos being mieux que m_c.",
+      "r_c is belittling m_c's accomplishments.",
+      "r_c is toujours talking propos comment beaucoup {PRONOUN/r_c/subject} {VERB/r_c/dislike/dislikes} m_c.",
+      "r_c's amis are fatigué hearing propos tout le choses {PRONOUN/r_c/subject} {VERB/r_c/hate/hates} propos m_c.",
+      "Le clan is starting obtenir nervous propos comment beaucoup m_c et r_c dislike one another.",
+      "m_c et r_c argue et combat aimer it's dans leur sang faire donc",
+      "Le clan worries propos whether r_c voudrait help m_c si quelque chose allé faux",
+      "r_c is telling others propos comment terrible m_c peut vraiment be.",
+      "r_c feuilles as soon as m_c arrives et refuses be nearby."
+    ]
+  },
+  {
+    "id": "dislike_kit_inc_med1",
+    "interactions": [
+      "m_c trips au-dessus r_c.",
+      "m_c avait nip r_c sur le rump parce que {PRONOUN/r_c/subject} {VERB/r_c/were/was} being naughty.",
+      "m_c grogne r_c obtenir en dehors sous {PRONOUN/m_c/poss} pattes.",
+      "m_c snaps r_c's annoying antics.",
+      "m_c tells someone obtenir r_c loin de {PRONOUN/m_c/object}."
+    ],
+    "main_status_constraint": [
+      "ancien",
+      "apprenti",
+      "guerrier",
+      "médiateur apprenti",
+      "médiateur",
+      "guérisseur apprenti",
+      "guérisseur",
+      "lieutenant",
+      "chef"
+    ],
+    "random_status_constraint": [
+      "chaton"
+    ],
+    "reaction_random_cat": {
+      "like": "decrease"
+    }
+  },
+  {
+    "id": "dislike_dep_leader_inc_med1",
+    "interactions": [
+      "m_c punishes r_c avec extra work.",
+      "m_c divides r_c into extra patrouilles",
+      "m_c gives r_c a particularly difficile task, expecting {PRONOUN/r_c/object} fail.",
+      "m_c toujours tries avoid making r_c le chef a patrouille.",
+      "m_c scolds r_c aimer a chaton pour quelque chose trivial.",
+      "m_c says r_c sets a mauvais example a guerrier."
+    ],
+    "main_status_constraint": [
+      "lieutenant",
+      "chef"
+    ],
+    "random_status_constraint": [
+      "guerrier"
+    ],
+    "reaction_random_cat": {
+      "like": "decrease"
+    }
+  },
+  {
+    "id": "dislike_dep_leader_inc_med2",
+    "interactions": [
+      "m_c punishes r_c avec extra work.",
+      "m_c divides r_c into extra patrouilles",
+      "m_c gives r_c a particularly difficile task, expecting {PRONOUN/r_c/object} fail.",
+      "m_c threatens r_c avec jamais passing {PRONOUN/r_c/poss} assessment!",
+      "m_c tells other chats ce r_c is ne... pas doing well dans {PRONOUN/r_c/poss} formation",
+      "m_c scolds r_c aimer a chaton pour quelque chose trivial.",
+      "m_c says r_c sets a mauvais example a guerrier."
+    ],
+    "main_status_constraint": [
+      "lieutenant",
+      "chef"
+    ],
+    "random_status_constraint": [
+      "apprenti"
+    ],
+    "reaction_random_cat": {
+      "like": "decrease"
+    }
+  },
+  {
+    "id": "dislike_med_inc_med1",
+    "interactions": [
+      "m_c gives r_c bitter herbes sur purpose.",
+      "m_c snaps r_c pour seeking treatment pour quelque chose trivial et wasting {PRONOUN/m_c/poss} temps",
+      "m_c toujours tends r_c dernier",
+      "m_c ne fait pas warn r_c avant applying a stinging poultice.",
+      "Quand r_c comes m_c avec douleur m_c tells {PRONOUN/r_c/object} suck il haut",
+      "Quand r_c asks m_c pour advice propos a prophetic rêve m_c laughs {PRONOUN/r_c/object} loin",
+      "m_c claims accidentally have given r_c le faux herbe"
+    ],
+    "main_status_constraint": [
+      "guérisseur apprenti",
+      "guérisseur"
+    ],
+    "reaction_random_cat": {
+      "like": "decrease"
+    }
+  },
+  {
+    "id": "dislike_inc_high1",
+    "intensity": "haut",
+    "interactions": [
+      "m_c thinks r_c is annoying.",
+      "m_c can't se tenir debout being around r_c.",
+      "m_c daydreams propos r_c being exiled.",
+      "m_c thinks propos telling others ce r_c broke le code.",
+      "m_c finds fault dans tout r_c fait",
+      "m_c toujours assumes le le pire r_c.",
+      "A Clanmate claims ce m_c wants r_c mort",
+      "Le clan is très uncomfortable whenever m_c talks propos r_c.",
+      "m_c fait tout kinds faces whenever r_c is apporté haut dans conversation.",
+      "m_c sighs le mere mention r_c."
+    ]
+  },
+  {
+    "id": "dislike_inc_high2",
+    "intensity": "haut",
+    "interactions": [
+      "m_c avait a combat avec r_c.",
+      "m_c avait a heated argument avec r_c et dit quelques très hurtful choses",
+      "m_c et r_c nearly a obtenu dans a bloody combat si il n'étaient pas pour le intervention a Clanmate.",
+      "m_c et r_c are toujours backtalking chaque other.",
+      "m_c et r_c snarl one another au-dessus quelque chose trivial.",
+      "r_c raconté tout m_c's amis quelque chose embarrassing propos de {PRONOUN/m_c/object}.",
+      "m_c accuses r_c lying propos quelque chose important",
+      "Le clan ne peut pas believe le choses m_c et r_c say one another.",
+      "m_c insults one r_c's insecurities.",
+      "m_c a fait un extremely hurtful remark propos one r_c's amis juste spite r_c.",
+      "m_c argues avec r_c dans front other chats et reveals quelque chose embarrassing."
+    ],
+    "reaction_random_cat": {
+      "like": "decrease"
+    }
+  },
+  {
+    "id": "dislike_inc_high3",
+    "intensity": "haut",
+    "relationship_constraint": [
+      "hates"
+    ],
+    "interactions": [
+      "m_c shudders le sound r_c's voice.",
+      "m_c va faire n'importe quoi avoid being anywhere near r_c.",
+      "m_c hopes ce r_c feuilles camp et ne fait pas venir dos quelques jour.",
+      "m_c considers leaving r_c pour mort si quelque chose ever est arrivé à {PRONOUN/r_c/object}.",
+      "m_c ne fait pas believe r_c is capable doing n'importe quoi bon",
+      "m_c thinks le clan voudrait be mieux sans r_c dans il",
+      "m_c remembers seulement mauvais choses propos r_c.",
+      "m_c tells r_c's amis awful choses propos r_c.",
+      "m_c rêves propos r_c disappearing et wakes haut déçu ce il n'était pas real.",
+      "m_c rêves propos employing a rogue scar r_c... ou pire",
+      "m_c ne fait pas believe r_c is capable bon",
+      "m_c refuses faire n'importe work avec r_c."
+    ]
+  },
+  {
+    "id": "dislike_inc_high4",
+    "intensity": "haut",
+    "interactions": [
+      "m_c accuses r_c being a mauvais chef.",
+      "m_c accuses r_c ne... pas prendre care le clan",
+      "m_c thinks le clan voudrait be mieux si il n'était pas sous r_c's leadership.",
+      "m_c wants commencer un uprising against r_c.",
+      "m_c doesn't penser r_c deserves {PRONOUN/r_c/poss} neuf vies.",
+      "m_c tells {PRONOUN/m_c/poss} Clanmates ce r_c devrait be overthrown.",
+      "m_c accuses r_c being a mouthpiece le Forêt Sombre.",
+      "m_c says r_c fait a mockery past leaders' legacies.",
+      "m_c heckles r_c pendant meetings.",
+      "m_c accuses r_c ne... pas putting le clan premier"
+    ],
+    "relationship_constraint": [
+      "hates"
+    ],
+    "random_status_constraint": [
+      "chef"
+    ]
+  },
+  {
+    "id": "dislike_inc_high5",
+    "intensity": "haut",
+    "interactions": [
+      "m_c accuses r_c being a mauvais lieutenant.",
+      "m_c scoffs r_c's instructions.",
+      "m_c says ce r_c is such a mauvais lieutenant {PRONOUN/r_c/subject} devrait step bas"
+    ],
+    "relationship_constraint": [
+      "hates"
+    ],
+    "random_status_constraint": [
+      "lieutenant"
+    ],
+    "reaction_random_cat": {
+      "like": "decrease"
+    }
+  },
+  {
+    "id": "dislike_inc_high6",
+    "intensity": "haut",
+    "interactions": [
+      "m_c is scolding r_c.",
+      "m_c is bossing r_c around.",
+      "m_c convoque r_c a threat le sécurité le clan",
+      "m_c et r_c are arguing propos quelque chose important et risking le clan's sécurité.",
+      "m_c threatens r_c avec exile.",
+      "m_c fait r_c faire a tiring chore pour le repos le lune as punishment pour quelque chose minor.",
+      "m_c threatens donner r_c a terrible nom",
+      "m_c claims {PRONOUN/m_c/subject} spoke avec clan des Étoiles et entendu mauvais choses propos r_c."
+    ],
+    "main_status_constraint": [
+      "guérisseur",
+      "lieutenant",
+      "chef"
+    ],
+    "reaction_random_cat": {
+      "like": "decrease",
+      "comfort": "decrease",
+      "respect": "decrease",
+      "trust": "decrease"
+    }
+  },
+  {
+    "id": "dislike_inc_high7",
+    "intensity": "haut",
+    "interactions": [
+      "m_c thinks {PRONOUN/m_c/subject} devrait be lieutenant instead r_c.",
+      "m_c is fatigué r_c putting {PRONOUN/m_c/object} sur donc beaucoup patrouilles",
+      "m_c rolls {PRONOUN/m_c/poss} eyes whenever r_c assigns patrouilles",
+      "m_c tries convince other chats ce r_c devrait step bas being lieutenant."
+    ],
+    "relationship_constraint": [
+      "hates"
+    ],
+    "random_status_constraint": [
+      "lieutenant"
+    ],
+    "main_status_constraint": [
+      "apprenti",
+      "guerrier"
+    ],
+    "also_influences": {
+      "respect": "decrease"
+    }
+  },
+  {
+    "id": "dislike_kit_de_med1",
+    "interactions": [
+      "m_c sticks {PRONOUN/m_c/poss} tongue en dehors r_c.",
+      "m_c fait stinky faces r_c pour seemingly non reason.",
+      "m_c convoque r_c a stinky dirt-face.",
+      "m_c et r_c jouer hide et seek, mais r_c supposedly forgets regarder pour m_c pour hours."
+    ],
+    "main_status_constraint": [
+      "chaton"
+    ],
+    "reaction_random_cat": {
+      "like": "decrease"
+    }
+  },
+  {
+    "id": "dislike_kit_de_med2",
+    "interactions": [
+      "m_c essayé have a friendly discussion avec r_c propos quoi proie tastes meilleur mais il a tourné into un argument.",
+      "m_c et r_c toujours end haut arguing au-dessus quoi games jouer",
+      "m_c tells un older Clanmate ce r_c a fait quelque chose mauvais",
+      "m_c snitches sur r_c un older Clanmate.",
+      "m_c cries ce r_c blessé {PRONOUN/m_c/object}, mais is lying.",
+      "m_c is ne... pas playing fairly avec r_c!"
+    ],
+    "main_status_constraint": [
+      "chaton"
+    ],
+    "random_status_constraint": [
+      "chaton"
+    ],
+    "reaction_random_cat": {
+      "like": "decrease"
+    }
+  },
+  {
+    "id": "dislike_kit_inc_med3",
+    "interactions": [
+      "m_c whines ce r_c ne voudra pas jouer avec {PRONOUN/m_c/object}, even though {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} toujours around camp",
+      "m_c ne fait pas understand pourquoi r_c ne voudra pas let {PRONOUN/m_c/object} jouer dans le guérisseur tanière."
+    ],
+    "main_status_constraint": [
+      "chaton"
+    ],
+    "random_status_constraint": [
+      "ancien",
+      "médiateur apprenti",
+      "guérisseur apprenti"
+    ]
+  }
+]

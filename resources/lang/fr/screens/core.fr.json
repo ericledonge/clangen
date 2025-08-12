@@ -1,0 +1,19 @@
+{
+  "fr": {
+    "events": "Événements",
+    "camp": "Camp",
+    "cat_list": "Liste des Chats",
+    "patrol": "Patrouille",
+    "allegiances": "Allégeances",
+    "settings": "Paramètres",
+    "dens": "Tanières",
+    "warriors_den": "tanière des guerriers",
+    "leader_den": "tanière du chef",
+    "medicine_cat_den": "tanière du guérisseur",
+    "elders_den": "tanière des anciens",
+    "nursery": "pouponnière",
+    "clearing": "clairière",
+    "apprentices_den": "tanière des apprentis",
+    "dev_watermark": "Version Dev: %{ver}"
+  }
+}

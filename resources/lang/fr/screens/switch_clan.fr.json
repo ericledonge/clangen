@@ -1,0 +1,8 @@
+{
+  "fr": {
+    "current_clan": {
+      "zero": "Il n'y a actuellement aucun clan chargé.",
+      "one": "Le clan actuellement chargé est le clan %{clan} (id: %{clan_id})."
+    }
+  }
+}

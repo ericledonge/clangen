@@ -1,0 +1,669 @@
+[
+  {
+    "patrol_id": "wtlnd_med_soloripples1",
+    "biome": [
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l voit weird ripples sur le eau a puddle pendant que cueillette bon eau",
+    "decline_text": "p_l is dans a hurry et fait ne... pas stop regarder le ripples.",
+    "chance_of_success": 45,
+    "pl_skill_constraint": [
+      "PROPHET,1"
+    ],
+    "success_outcomes": [
+      {
+        "text": "As p_l regarde dans le puddle ils/elles are greeted par un intense vision. ils/elles drop quoi ils/elles are doing et race retour le camp dire et consult avec leur chef",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "ils/elles are greeted avec le vision a chat ils/elles avait failed save looking content et heureux dans StarClan saying ce ils/elles were ne... pas fault pour leur death. ils/elles sentir unburdened et peace après receiving que vision.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "ils/elles gaze dans le puddle seulement voir le weird ripples were caused par a feather falling sur le puddle. p_l estime disappointed parce que ils/elles vraiment pourrait have a utilisé quelques guidance de StarClan.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "wtlnd_med_herblocation1",
+    "biome": [
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l decides it's a bon opportunity montrer app1 où le le plus commonly avait besoin herbes are dans la territoire both sur même et uneven sol",
+    "decline_text": "As ils/elles voir app1's absent minded gaze ils/elles change leur mind. Maybe another jour quand app1 is plus focused et moins liable slip et automne éteint le montagne",
+    "chance_of_success": 65,
+    "success_outcomes": [
+      {
+        "text": "app1 is focused et attentive. p_l is confident que suivant temps là is un emergency, app1 va be able trouver ceux herbes both sur même et uneven sol sans eux/elles si avait besoin",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "As p_l is explaining pourquoi et où le herbes are growing app1 lets en dehors a shout. p_l's surprise ils/elles have a trouvé a previously unknown patch un uncommon herbe Stunned et filled avec fierté ce ils/elles a trouvé et recognized le herbe p_l promises eux/elles le premier pick gibier.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 is constantly distracted et running ahead beaucoup le frustration p_l. Evidently non nouveau/nouvelle knchouetteedge va be learned que jour",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "wtlnd_med_herblocation2",
+    "biome": [
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "app1 a été sent en dehors dans le swamps essayer trouver herbes seul.",
+    "decline_text": "Nervous et avec un eerie sound sur le vent scaring eux/elles, ils/elles decide aller au camp avec leur tail dragging behind eux/elles et essayer encore another jour",
+    "chance_of_success": 65,
+    "success_outcomes": [
+      {
+        "text": "app1 is focused et determined prove leur independence. ils/elles trouver le herbes easily, et apporter eux/elles au camp avec leur tête held haut haut non sweat, non stress, non fuss.",
+        "exp": 10,
+        "weight": 20
+      },
+      {
+        "text": "app1 va a connu herbe patch - mais le plant a died! ils/elles don't donner haut chasser autour dans la zone jusqu'à ils/elles trouver un(e) smaller overlooked bush que encore has partie sur il",
+        "exp": 10,
+        "weight": 5
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "app1 va a connu herbe patch - mais le plant has died! ils/elles donner haut et return camp feeling terrible.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "wtlnd_med_rescue1",
+    "biome": [
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [
+      "new_cat"
+    ],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que searching pour quelques specific herbes p_l is startled par weird sounds et chuchote sur le vent",
+    "decline_text": "Unnerved et unable discern si il is a sign de StarClan ou rien ils/elles aller retour c_n demander pour help et guidance.",
+    "chance_of_success": 35,
+    "success_outcomes": [
+      {
+        "text": "p_l, sûr que il is a sign de StarClan, suit le sounds et chuchote sur le vent et trouve un/une queen qui a perdu {PRONOUN/n_c:0/poss} vie dans a harsh kitting, {PRONOUN/n_c:0/poss} newborn chatons accrochées a corps que va jamais bouger encore p_l instantly wraps {PRONOUN/p_l/self} autour le chatons et orders r_c au camp trouver help et a queen willing nurse eux/elles.",
+        "exp": 10,
+        "weight": 20
+      },
+      {
+        "text": "p_l suit le strange sounds sur le vent et trouve un/une struggling queen avec {PRONOUN/n_c:0/poss} newborn chatons accrochées à {PRONOUN/n_c:0/object}. r_c sprints au camp trouver help pendant que p_l essaie faire le/la queen manger quelques strengthening herbes Thankful pour le help, le/la queen joins c_n avec {PRONOUN/n_c:0/poss} chatons",
+        "exp": 10,
+        "weight": 5,
+        "new_cat": [
+          [
+            "can_birth",
+            "age:has_kits"
+          ],
+          [
+            "litter",
+            "parent:0",
+            "status:newborn",
+            "backstory:outsider_roots2"
+          ]
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l suit le strange sounds sur le vent et finds le bodies a(n) unknown queen avec leur chatons slchouettey going froid r_c va au camp trouver help apporter leur bodies au camp payer respects et bury eux/elles.",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "null,",
+        "exp": 0,
+        "weight": 20,
+        "outsider_rep": -1
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "null,",
+        "exp": 10,
+        "weight": 20,
+        "outsider_rep": -2
+      }
+    ]
+  },
+  {
+    "patrol_id": "wtlnd_med_appfirstsign1",
+    "biome": [
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "medicine cat apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l is en dehors cueillir a peu herbes le behest leur mentorer. Le vent is gently rustling le vegetation as ils/elles pad le long de.",
+    "decline_text": "juste avant le apprenti peut partir leur mentorer convoque pour leur attention. Apparently, ils/elles have a différent task que's plus pressing.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "p_l is plucking quelques horsetail quand leur attention is suddenly grabbed par omen_list_sight/p_l. À le sight, le fur sur leur retour prickles slightly et ils peut entendre leur thundering heartbeat. ils/elles have dire leur mentorer propos ceci/cela sign correct loin",
+        "exp": 20,
+        "weight": 20
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l se sent pit dread beginning form dans leur belly. ils/elles forgot où trouver le herbe que leur mentorer voulait ils/elles odeur le air avec espoir, mais it's useless. ils/elles'll have swallow leur honte et return demander pour directions.",
+        "exp": 0,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "wtlnd_med_discussion1",
+    "biome": [
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "all apprentices": [
+        -1,
+        -1
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l et r_c tête dans le heart le swamp chercher herbes discussing le latest news.",
+    "decline_text": "Il seems aimer quelques mischievous chat has gotten dans le herbe storage et ils/elles have sort il tout au-dessus encore",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "Ils have a bon discussion pendant que foraging sous branches drooping avec lichen et manage venir haut avec several ideas discuss avec c_n's leadership.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Carefully plucking quelques herbes ils/elles discuss le latest signs de StarClan et ponder quoi faire propos eux/elles. ils/elles manage penser haut quelques tentative plans et return camp discuss eux/elles avec le chef et lieutenant.",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "ils/elles fail interpret n'importe signs, et sont aussi/trop irritated avec chaque other discuss n'importe other news. Furthermore, neither chat manages cueillir n'importe quoi le trip cut court par le discovery ominous Twoleg choses piled dans un abandoned, stinking heap.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "wtlnd_med_dwindleherbsgathering1",
+    "biome": [
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "herb_gathering"
+    ],
+    "tags": [],
+    "patrol_art": "med_general_intro",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        -1,
+        -1
+      ],
+      "medicine cat": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l et r_c prendre a regarder leur supply herbes et decide combine leur efforts dans searching pour plus Two pose trained eyes are mieux que one!",
+    "decline_text": "Unfortunately ils/elles are interrupted par a chat claiming ils/elles have un emergency. Runny terre is ne... pas un emergency. Ugh.",
+    "chance_of_success": 50,
+    "success_outcomes": [
+      {
+        "text": "p_l et r_c decide search sur a petit island drier sol que se lève juste slightly le swamp. As le soleil coule vers le horizon, ils/elles return avec leur mouths stuffed plein herbes prise le petit pocket plenty.",
+        "exp": 10,
+        "weight": 20,
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "p_l et r_c decide sur a petit amicalement competition - one guérisseur/guérisseuse another, aimer tout ceux silly bets le guerriers faire propos chasser proie ils/elles reunite quand le soleil is going bas et walk dans camp purring et playfully shoving chaque other avec both leur mouths plein herbes",
+        "exp": 10,
+        "weight": 5,
+        "herbs": [
+          "random_herbs"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Both p_l et r_c are tense et il montre. même though il devrait ne... pas be ceci/cela difficile trouver n'importe herbes ils/elles fail trouver même a single one. ils/elles return camp frustrated et irritated avec chaque other.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Even though là devrait be beaucoup herbes ils fail trouver n'importe quoi p_l blames r_c pour distracting eux et ils obtenir dans a huge argument.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  }
+]

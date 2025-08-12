@@ -1,0 +1,2905 @@
+{
+  "virtues": {
+    "comment": "Ce DICT Fait Rien - it's purely ici pour quick reference quelques possible virtues, tu are ne... pas constrained using ces nor devrait tu utiliser ces lists",
+    "queen_virtues": [
+      "affection",
+      "compassion",
+      "empathy",
+      "devoir",
+      "protection",
+      "fierté"
+    ],
+    "warrior_virtues": [
+      "acceptance",
+      "bravoure",
+      "certainty",
+      "clear judgment",
+      "confidence",
+      "courage",
+      "determination",
+      "endurance",
+      "sympathy",
+      "farsightedness",
+      "friendship",
+      "instincts",
+      "mercy",
+      "force",
+      "unity"
+    ],
+    "kit_virtues": [
+      "aventure",
+      "curiosity",
+      "forgiveness",
+      "espoir",
+      "perspective",
+      "protection"
+    ],
+    "app_virtues": [
+      "happiness",
+      "honesty",
+      "humor",
+      "justice",
+      "mentoring",
+      "confiance"
+    ],
+    "elder_virtues": [
+      "empathy",
+      "grace",
+      "humility",
+      "integrity",
+      "persistence",
+      "resilience"
+    ],
+    "med_cat_virtues": [
+      "clear sight",
+      "devotion",
+      "faith",
+      "guérison",
+      "patience",
+      "selflessness",
+      "sagesse"
+    ],
+    "prev_lead_virtues": [
+      "endurance dans le visage hardship",
+      "knowing quand combat et quand choose paix",
+      "leadership travers le darkest times",
+      "loyauté à {PRONOUN/m_c/poss} clan",
+      "le force overcome {PRONOUN/m_c/poss} fears",
+      "tireless energy"
+    ]
+  },
+  "intros": {
+    "default": {
+      "tags": [],
+      "lead_trait": [],
+      "text": [
+        "m_c partie pour parler avec le clan des Étoiles. {PRONOUN/m_c/subject/CAP} ferme {PRONOUN/m_c/poss} yeux et {VERB/m_c/are/is} immédiatement entouré par {PRONOUN/m_c/poss} proches, amis et camarades de clan qui sont décédés. Des étoiles brillent dans leurs pelages, et leurs yeux sont chaleureux alors qu'ils saluent le nouveau chef."
+      ]
+    },
+    "new_clan": {
+      "tags": [
+        "new_clan"
+      ],
+      "lead_trait": [],
+      "text": [
+        "As m_c rêves ce nuit, {PRONOUN/m_c/subject} {VERB/m_c/find/finds} {PRONOUN/m_c/self} walking le étoiles de Silverpelt, a ghostly landscape surrounding {PRONOUN/m_c/object} et a single, starry chat s'est assis within a clairière."
+      ]
+    },
+    "bloodthirsty": {
+      "tags": [],
+      "lead_trait": [
+        "bloodthirsty"
+      ],
+      "text": [
+        "m_c feuilles speak avec clan des Étoiles. {PRONOUN/m_c/subject/CAP} {VERB/m_c/close/closes} {PRONOUN/m_c/poss} yeux et {VERB/m_c/awaken/awakens} sous a vast, inky black ciel {PRONOUN/m_c/subject/CAP} {VERB/m_c/turn/turns} around voir a wary groupe chats approaching, étoiles dotting leur fourrure."
+      ]
+    }
+  },
+  "default_life": {
+    "text": "r_c approaches, dipping {PRONOUN/r_c/poss} tête dans greeting. \"I donner tu a vie pour [virtue].\" {PRONOUN/r_c/subject/CAP} {VERB/r_c/meow/meows}, avant slipping dos into le crowd.",
+    "virtue": [
+      "energy",
+      "force",
+      "sagesse"
+    ]
+  },
+  "lives": {
+    "only_guide": {
+      "tags": [
+        "new_clan",
+        "guide"
+      ],
+      "lead_trait": [],
+      "star_trait": [],
+      "rank": [],
+      "life_giving": [
+        {
+          "text": "Le starry chat approaches {PRONOUN/m_c/object} et although le chat is unfamiliar, leur réunion encore estime aimer a reunion avec un vieux ami mon nom is r_c. Tu rencontrer moi tonight, mais le chats sous ton care va tout rencontrer moi one jour quand ils join le étoiles Pour maintenant le chat presses {PRONOUN/r_c/poss} nez m_c's forehead, prendre ce gift, help tu [virtue].\"",
+          "virtue": [
+            "endure dans le visage hardship",
+            "savoir quand combat et quand choose paix",
+            "have le force overcome ton fears",
+            "lead avec tireless energy",
+            "voir le aube behind le darkness",
+            "trouver sagesse dans desperate times"
+          ]
+        }
+      ]
+    },
+    "unknown_ghosts": {
+      "tags": [
+        "unknown_blessing"
+      ],
+      "lead_trait": [],
+      "star_trait": [],
+      "rank": [],
+      "life_giving": [
+        {
+          "text": "Suddenly, le mist le edge le clairière takes shape. Dozens wispy, starry spirits emerge, quickly surrounding m_c. nous grant tu ton remaining [life_num] vies.\" Individually, chaque voice is distant, mais together, le force leur words shakes m_c à {PRONOUN/m_c/poss} core. utiliser eux well, avec notre blessing.\" Et dans a heartbeat, ils were gone.",
+          "virtue": []
+        }
+      ]
+    },
+    "benevolent_adult": {
+      "tags": [],
+      "lead_trait": [],
+      "star_trait": [
+        "faithful",
+        "aimer",
+        "responsable",
+        "thoughtful",
+        "wise",
+        "charismatic"
+      ],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c pads haut le nouveau chef, softly touching {PRONOUN/r_c/poss} nez m_c's tête. {PRONOUN/r_c/subject/CAP} {VERB/r_c/give/gives} a vie pour [virtue].",
+          "virtue": [
+            "affection",
+            "compassion",
+            "empathy",
+            "devoir",
+            "protection",
+            "fierté"
+          ]
+        }
+      ]
+    },
+    "parent": {
+      "tags": [
+        "leader_parent"
+      ],
+      "lead_trait": [],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "life_giving": [
+        {
+          "text": "m_c is breathless quand {PRONOUN/m_c/subject} {VERB/m_c/see/sees} r_c approach. Fierce fierté burns dans r_c's yeux as {PRONOUN/r_c/subject} {VERB/r_c/greet/greets} {PRONOUN/r_c/poss} enfant pressing {PRONOUN/r_c/poss} nez m_c's forehead et donner {PRONOUN/m_c/object} a vie pour [virtue].",
+          "virtue": [
+            "courage dans le visage hardship",
+            "unconditional amour",
+            "compassion",
+            "protection",
+            "endurance travers thick et thin",
+            "empathy",
+            "fierté",
+            "forgiveness"
+          ]
+        }
+      ]
+    },
+    "parent_exiled": {
+      "tags": [
+        "leader_parent"
+      ],
+      "lead_trait": [],
+      "star_trait": [],
+      "rank": [
+        "exiled"
+      ],
+      "life_giving": [
+        {
+          "text": "m_c is breathless quand {PRONOUN/m_c/subject} {VERB/m_c/see/sees} r_c approach. Fierce fierté et a bit culpabilité burns dans r_c's yeux as {PRONOUN/r_c/subject} {VERB/r_c/greet/greets} {PRONOUN/r_c/poss} enfant pressing {PRONOUN/r_c/poss} nez m_c's forehead et donner {PRONOUN/m_c/object} a vie pour [virtue]. {PRONOUN/r_c/subject/CAP} {VERB/r_c/whisper/whispers} a quick apology pour quoi {PRONOUN/r_c/subject}{VERB/m_c/see/sees}0 done, avant {PRONOUN/r_c/subject} {VERB/m_c/see/sees}2 et {VERB/m_c/see/sees}3 dos into le gloom.",
+          "virtue": [
+            "courage dans le visage hardship",
+            "unconditional amour",
+            "compassion",
+            "protection",
+            "endurance travers thick et thin",
+            "empathy",
+            "fierté",
+            "forgiveness"
+          ]
+        }
+      ]
+    },
+    "child": {
+      "tags": [
+        "leader_child"
+      ],
+      "lead_trait": [],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "life_giving": [
+        {
+          "text": "Il estime aimer a rêve quand r_c emerges le star-filled crowd. m_c peut barely se tenir debout {PRONOUN/m_c/poss} sol resisting le temptation courir forward et press into {PRONOUN/m_c/poss} chaton's fourrure. Amour shines dans r_c's yeux as {PRONOUN/r_c/subject} {VERB/r_c/give/gives} a vie pour [virtue].",
+          "virtue": [
+            "courage dans le visage hardship",
+            "unconditional amour",
+            "compassion",
+            "protection",
+            "endurance travers thick et thin",
+            "empathy",
+            "fierté",
+            "forgiveness"
+          ]
+        }
+      ]
+    },
+    "benevolent_adult_bloodthirsty_lead": {
+      "tags": [],
+      "lead_trait": [
+        "bloodthirsty"
+      ],
+      "star_trait": [
+        "faithful",
+        "aimer",
+        "responsable",
+        "thoughtful",
+        "wise",
+        "charismatic"
+      ],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c traque haut le nouveau chef, yeux burning avec unexpected ferocity. {PRONOUN/r_c/subject/CAP} {VERB/r_c/touch/touches} {PRONOUN/r_c/poss} nez m_c's tête, donner {PRONOUN/m_c/object} a vie pour [virtue]. m_c reels dos avec le emotion le vie ce courses travers {PRONOUN/m_c/object}.",
+          "virtue": [
+            "affection",
+            "compassion",
+            "empathy",
+            "devoir",
+            "protection",
+            "fierté"
+          ]
+        }
+      ]
+    },
+    "default_warrior": {
+      "tags": [],
+      "lead_trait": [],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c walks haut m_c, offering a vie pour [virtue]. {PRONOUN/r_c/subject/CAP} {VERB/r_c/smile/smiles} et {VERB/r_c/state/states} ce le clan va faire well sous m_c's leadership.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "r_c steps forward donner m_c a vie pour [virtue]. m_c grits {PRONOUN/m_c/poss} dents as le vie rushes into {PRONOUN/m_c/object}.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "r_c dips {PRONOUN/r_c/poss} tête dans greeting. Energy surges travers m_c's pelt as {PRONOUN/m_c/subject} {VERB/m_c/receive/receives} a vie pour [virtue]. {PRONOUN/r_c/subject/CAP} {VERB/r_c/reassure/reassures} m_c ce {PRONOUN/m_c/subject} {VERB/m_c/are/is} almost done.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "warrior_bloodthirsty_lead": {
+      "tags": [],
+      "lead_trait": [
+        "bloodthirsty"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c walks haut m_c, donner {PRONOUN/m_c/object} a vie pour [virtue]. {PRONOUN/r_c/subject/CAP} {VERB/r_c/pause/pauses}, alors {VERB/r_c/shake/shakes} {PRONOUN/r_c/poss} tête, heading dos into le ranks de clan des Étoiles.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "A nouveau chat approaches. r_c steps forward donner m_c a vie pour [virtue]. m_c hurle dans douleur as le vie rushes into {PRONOUN/m_c/object}.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "r_c approaches. Douleur surges travers m_c's pelt as {PRONOUN/m_c/subject} {VERB/m_c/receive/receives} a vie pour [virtue]. r_c watches dispassionately.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "adventurous_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "adventurous"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c presses {PRONOUN/r_c/poss} nez m_c's forehead, offering a vie pour [virtue]. Avant {PRONOUN/r_c/subject} {VERB/r_c/return/returns} le line de clan des Étoiles chats {PRONOUN/r_c/subject} {VERB/r_c/whisper/whispers} keep un œil sur c_n, ne... pas juste le horizons.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "Après donner a petit lecture sur le blessings et curses being donc open-minded quoi lies beyond le frontière, r_c happily gives m_c a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "adventurous_starclanwarrior": {
+      "tags": [],
+      "lead_trait": [],
+      "star_trait": [
+        "adventurous"
+      ],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c rushes haut m_c's side aimer a whirlwind, {PRONOUN/r_c/poss} fourrure sticking haut tout angles. {PRONOUN/r_c/subject/CAP} {VERB/r_c/give/gives} le nouveau chef a vie pour [virtue] avant dashing éteint into le crowd starlight.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "ambitious_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "ambitious"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c steps dans front m_c, a inquiet regarder crossing {PRONOUN/r_c/poss} visage pour a moment avant {PRONOUN/r_c/subject} {VERB/r_c/shake/shakes} {PRONOUN/r_c/poss} tête. {PRONOUN/r_c/subject/CAP} {VERB/r_c/press/presses} {PRONOUN/r_c/poss} muzzle against m_c's et {VERB/r_c/give/gives} a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "Avec a calm whisper ce m_c devrait keep {PRONOUN/m_c/poss} ambitions dans vérification et ne... pas perdre {PRONOUN/m_c/self} greed, r_c delivers a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "bold_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "bold"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "life_giving": [
+        {
+          "text": "Knowing ce c_n peut tread upon nouveau sol sous m_c's leadership, r_c carefully gives a vie pour [virtue] et urges caution avant being donc bold.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "r_c grunts en dehors a warning le nouveau chef ne... pas be donc thick-headed dans le futur. Bold action peut yield victory, mais voudrait le cost vie be worth il r_c lets le question sink dans après donner a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "r_c {VERB/r_c/give/gives} m_c a searching regarder hesitation crossing {PRONOUN/r_c/poss} visage avant {PRONOUN/r_c/subject} {VERB/r_c/place/places} {PRONOUN/r_c/poss} muzzle against m_c's tête. {PRONOUN/r_c/subject/CAP} {VERB/r_c/give/gives} a vie pour [virtue] et {VERB/r_c/step/steps} loin as quietly as {PRONOUN/r_c/subject} venu.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "calm_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "calm"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "life_giving": [
+        {
+          "text": "m_c, recognized pour {PRONOUN/m_c/poss} composure, greets r_c avec a courteous nod as {PRONOUN/r_c/subject} approaches. approbation alight dans {PRONOUN/r_c/poss} expression, r_c bestows upon m_c a vie pour [virtue]. comme il settles within {PRONOUN/m_c/object}, {PRONOUN/m_c/subject} {VERB/m_c/feel/estime} a subtle yet powerful shift within, one bon initiative.",
+          "virtue": [
+            "decisiveness",
+            "initiative",
+            "certainty",
+            "clear judgment",
+            "adaptability",
+            "inspiration",
+            "balance",
+            "engagement",
+            "cunning",
+            "protection",
+            "friendship",
+            "instincts",
+            "tireless energy",
+            "force",
+            "innovation"
+          ]
+        }
+      ]
+    },
+    "calm_starclanwarrior": {
+      "tags": [],
+      "lead_trait": [],
+      "star_trait": [
+        "calm"
+      ],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c approaches gracefully, {PRONOUN/r_c/poss} serene presence washing au-dessus m_c aimer bon rivière eau dans Saison-verte. dans le moment paix, r_c extends un offer: a vie infused avec le essence de [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "Soft footfalls herald r_c's approach as {PRONOUN/r_c/subject} gracefully {VERB/r_c/navigate/navigates} le hallowed sentier ce leads m_c. Countless lunes expérience brillent dans le depths de {PRONOUN/r_c/poss} tranquil gaze. {PRONOUN/r_c/subject/CAP} {VERB/r_c/approach/approaches}, offering a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "careful_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "prudent"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c steps forward m_c, holding {PRONOUN/m_c/poss} gaze. Pressing {PRONOUN/r_c/poss} muzzle against m_c's, {PRONOUN/r_c/subject} {VERB/r_c/nod/nods} et {VERB/r_c/grant/grants} {PRONOUN/m_c/object} a vie de [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "r_c peers m_c, witnessing le depths de {PRONOUN/m_c/poss} sagesse et calmness, aimer encore waters ce courir deep. Avec un approving nod, r_c offers {PRONOUN/m_c/object} a vie de [virtue], faire confiance ce m_c va lead le clan avec care.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "charismatic_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "charismatic"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c peut seulement espoir ce m_c uses {PRONOUN/m_c/poss} honeyed words et silver tongue well as {PRONOUN/r_c/subject} {VERB/r_c/give/gives} a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "r_c ne peut pas help mais wonder si m_c va utiliser {PRONOUN/m_c/poss} charm et popularity faire c_n a mieux clan ou pour {PRONOUN/m_c/poss} own selfish gain. Regardless, r_c bestows a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "childish_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "childish"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "life_giving": [
+        {
+          "text": "Là is quelques doubt dans r_c's yeux as {PRONOUN/r_c/subject} {VERB/r_c/consider/considers} le chat avant {PRONOUN/r_c/object}. Eventually, attempting stress le importance leadership, {PRONOUN/r_c/subject} {VERB/r_c/give/gives} a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "r_c ne peut pas help mais laugh le long de avec a petit joke m_c uses interrupt le stuffy, serious cérémonie, et {VERB/r_c/give/gives} {PRONOUN/m_c/object} a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "r_c greets m_c aimer un vieux ami pressing {PRONOUN/r_c/poss} nez à {PRONOUN/m_c/poss} forehead avec a wide grin. {PRONOUN/r_c/subject/CAP} {VERB/r_c/give/gives} a vie pour [virtue] et {VERB/r_c/walk/walks} loin dans beaucoup higher spirits.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "cold_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "froid"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c approaches m_c avec narrowed yeux, slightly unsettled par {PRONOUN/m_c/poss} aloofness. m_c is startled par le radiant warmth ce surges travers {PRONOUN/m_c/poss} poitrine comme {PRONOUN/m_c/object} {VERB/r_c/are/is} reçoit a vie pour [virtue]. Pour le premier temps dans a long pendant que a smile softens {PRONOUN/m_c/poss} froid demeanor.",
+          "virtue": [
+            "acceptance",
+            "empathy",
+            "kindness",
+            "understanding",
+            "warmth",
+            "patience",
+            "open-mindedness",
+            "respect",
+            "tolerance",
+            "forgiveness",
+            "friendship",
+            "respect",
+            "mercy",
+            "perspective",
+            "unity",
+            "benevolence"
+          ]
+        }
+      ]
+    },
+    "cold_starclanwarrior": {
+      "tags": [],
+      "lead_trait": [],
+      "star_trait": [
+        "froid"
+      ],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "Le air grows crisp et brittle as r_c, a chat connu pour {PRONOUN/r_c/poss} froid demeanor, draws near. avec a gaze as piercing comme le Saison-des-feuilles-nues lune, {PRONOUN/r_c/subject} {VERB/r_c/examine/examines} m_c avec caution, gifting a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "r_c steps forward avec indomitable force ce commands both respect et awe. {PRONOUN/r_c/subject/CAP} {VERB/r_c/offer/offers} a vie pour [virtue], mais {VERB/r_c/retreat/retreats} à {PRONOUN/r_c/poss} chilling solitude as swiftly comme {PRONOUN/r_c/subject} emerged.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "compassionate_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "compatissant"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "Le chats de clan des Étoiles are well aware m_c's compatissant nature. r_c steps forward et gives le nouveau chef a vie pour [virtue], whispering keep {PRONOUN/m_c/poss} heart pure et ouvert others.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "compassionate_starclanwarrior": {
+      "tags": [],
+      "lead_trait": [],
+      "star_trait": [
+        "compatissant"
+      ],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "Étoiles flicker dans r_c's fourrure et fierté lights {PRONOUN/r_c/poss} friendly gaze. {PRONOUN/r_c/subject/CAP} {VERB/r_c/give/gives} m_c a vie pour [virtue], le sensation aimer a chaud nid surrounded par aimé ones.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "r_c gently presses {PRONOUN/r_c/poss} nez against m_c et gives a vie pour [virtue]. {PRONOUN/r_c/subject/CAP} {VERB/r_c/wrap/wraps} {PRONOUN/r_c/poss} queue around m_c et {VERB/r_c/keep/keeps} a chaud gaze around le nouveau chef jusqu'à {PRONOUN/r_c/subject} enfin {VERB/r_c/step/steps} loin",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "confident_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "confident"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "Warning ce overconfidence peut be a lent et insidious killer, r_c gives m_c a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "r_c places {PRONOUN/r_c/poss} nez against m_c's tête, starlight shining dans {PRONOUN/r_c/poss} fourrure. {PRONOUN/r_c/poss/CAP} vie pour [virtue] estime aimer a rush energy, aimer m_c pourrait combat a pack wolves et rogues dans order protect c_n.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "daring_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "daring"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "Urging caution et care upon le sentier {PRONOUN/m_c/subject} {VERB/m_c/tread/treads}, r_c gives le nouveau chef a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "As r_c gives a vie pour [virtue], {PRONOUN/r_c/subject} {VERB/m_c/urge/urges} m_c keep {PRONOUN/m_c/poss} tête sur straight et remember sheathe {PRONOUN/r_c/poss} griffes.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "fierce_bloodthirsty_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "fierce",
+        "bloodthirsty"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "Ne... pas tout battles doit end dans death. Ne... pas tout problems peut be dealt avec griffes seul. r_c hopes ce m_c va remember ce comme le vie de [virtue] is given.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "r_c hesitates pour a moment a vision sang across m_c's griffes assaulting le clan des Étoiles cat's mind. Mais eventually, {PRONOUN/r_c/subject} {VERB/r_c/relent/relents} et gives a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "insecure_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "insecure"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c advances, gently nudging m_c correct {PRONOUN/m_c/poss} posture one ce emanates confidence et commands respect Seulement alors fait r_c grant a vie pour [virtue], espérer il va remind m_c de {PRONOUN/m_c/poss} worth et le faith c_n has dans {PRONOUN/m_c/object}.",
+          "virtue": [
+            "confidence",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "resilience",
+            "courage",
+            "assertiveness",
+            "clarity",
+            "patience",
+            "adaptability",
+            "mindfulness",
+            "instincts",
+            "sense",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "lonesome_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "lonesome"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c gazes le lonesome chef avec a deep sympathy comme {PRONOUN/r_c/subject} {VERB/r_c/approach/approaches}, sensing le weight de {PRONOUN/m_c/poss} solitude. m_c's yeux begin well haut en tant que vie pour [virtue] flows travers {PRONOUN/m_c/object}, a chaud embrace ce wards éteint le froid isolation, even si pour a brief moment",
+          "virtue": [
+            "gratitude",
+            "bravoure",
+            "confiance",
+            "affection",
+            "friendship",
+            "amour",
+            "determination",
+            "endurance",
+            "espoir",
+            "humor",
+            "certainty",
+            "devotion",
+            "guérison",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "loving_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "aimer"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c approaches m_c, nodding dans respect le nouveau chef. {PRONOUN/r_c/subject/CAP} {VERB/r_c/touch/touches} {PRONOUN/r_c/poss} nez m_c's forehead et grants a vie pour [virtue]. dans a parting whisper, r_c murmurs ce {PRONOUN/m_c/poss} aimer nature va shelter le clan dans dark times.",
+          "virtue": [
+            "compassion",
+            "empathy",
+            "devotion",
+            "friendship",
+            "forgiveness",
+            "happiness",
+            "espoir",
+            "kindness",
+            "sympathy",
+            "amour",
+            "offering deuxième chances",
+            "selflessness",
+            "mercy",
+            "force",
+            "unity",
+            "joy"
+          ]
+        },
+        {
+          "text": "Quoi a profound honneur il is grant a vie such a lovely guerrier. r_c cannot stop ronronnant as {PRONOUN/r_c/subject} {VERB/m_c/bestow/bestows} a vie pour [virtue] upon m_c.",
+          "virtue": [
+            "compassion",
+            "empathy",
+            "devotion",
+            "friendship",
+            "forgiveness",
+            "happiness",
+            "espoir",
+            "kindness",
+            "sympathy",
+            "amour",
+            "offering deuxième chances",
+            "selflessness",
+            "mercy",
+            "force",
+            "unity",
+            "joy"
+          ]
+        }
+      ]
+    },
+    "loving_starclanwarrior": {
+      "tags": [],
+      "lead_trait": [],
+      "star_trait": [
+        "aimer"
+      ],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "m_c's oreilles perk haut as {PRONOUN/m_c/subject} {VERB/m_c/begin/begins} entendre a deep, resonant rumbling. Reciprocating le intense ronronner, m_c gently donne un coup de tête à r_c, a guerrier connu pour le endless amour {PRONOUN/r_c/subject} {VERB/r_c/hold/holds} pour {PRONOUN/r_c/poss} clan A chaud, sweet feeling cascades au-dessus m_c comme {PRONOUN/m_c/subject} {VERB/m_c/receive/receives} a vie pour [virtue].",
+          "virtue": [
+            "compassion",
+            "empathy",
+            "devotion",
+            "friendship",
+            "forgiveness",
+            "happiness",
+            "espoir",
+            "kindness",
+            "sympathy",
+            "amour",
+            "offering deuxième chances",
+            "selflessness",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "r_c approaches avec {PRONOUN/r_c/poss} queue held haut nuzzling m_c en tant que chaud greeting. Avec a soothing ronronner, r_c offers words solace et support, granting {PRONOUN/m_c/object} a vie pour [virtue].",
+          "virtue": [
+            "compassion",
+            "empathy",
+            "devotion",
+            "friendship",
+            "forgiveness",
+            "happiness",
+            "espoir",
+            "kindness",
+            "sympathy",
+            "amour",
+            "offering deuxième chances",
+            "selflessness",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "loyal_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "loyal"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "m_c squares {PRONOUN/m_c/poss} shoulders, standing haut as straight as {PRONOUN/m_c/subject} peut as r_c approaches. r_c's moustaches twitch dans amusement as {PRONOUN/r_c/subject} {VERB/r_c/give/gives} a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "m_c notices r_c's pleased expression as {PRONOUN/r_c/subject} {VERB/r_c/trot/trots} haut {PRONOUN/r_c/subject/CAP} {VERB/r_c/give/gives} a vie pour [virtue] et {VERB/r_c/whisper/whispers} ce c_n is surely dans bon pattes.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "nervous_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "nervous"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "m_c tries keep {PRONOUN/m_c/poss} moustaches trembling as r_c pads forward. r_c looks à {PRONOUN/m_c/object} sympathetically avant pressing {PRONOUN/r_c/poss} nez m_c's tête, donner a vie pour [virtue]. {PRONOUN/r_c/subject/CAP} {VERB/r_c/tell/tells} {PRONOUN/m_c/object} ce {PRONOUN/m_c/poss} clan needs {PRONOUN/m_c/object} maintenant",
+          "virtue": [
+            "bravoure",
+            "certainty",
+            "confidence",
+            "courage",
+            "force"
+          ]
+        },
+        {
+          "text": "m_c peut barely rencontrer r_c's gaze as le starry chat approaches. {PRONOUN/m_c/poss/CAP} tête snaps haut as r_c mews à {PRONOUN/m_c/object} prendre heart dans le vie {PRONOUN/r_c/subject} {VERB/r_c/are/is} propos donner As r_c touches {PRONOUN/m_c/poss} forehead, a vie pour [virtue] surges travers {PRONOUN/m_c/object}, filling {PRONOUN/m_c/object} avec a resolve {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} jamais a senti avant",
+          "virtue": [
+            "bravoure",
+            "certainty",
+            "confidence",
+            "courage",
+            "force"
+          ]
+        },
+        {
+          "text": "queue flicking nervously, m_c watches le clan des Étoiles chat approach. r_c dips {PRONOUN/r_c/poss} tête et reassures m_c ce si {PRONOUN/m_c/subject} {VERB/m_c/weren't/wasn't} fit be chef, {PRONOUN/m_c/subject} ne voulait pas have a fait il ce far. m_c braces as {PRONOUN/m_c/subject} {VERB/m_c/receive/receives} a vie pour [virtue], espérer ce le starry chat is correct",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "instincts"
+          ]
+        }
+      ]
+    },
+    "playful_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "playful"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "Endeared par m_c's playful nature et chaton-like wonder le monde r_c happily gives le nouveau chef a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "pierre-faced, r_c bestows a vie pour [virtue] avec a lecture sur prendre choses plus seriously que m_c has dans le past.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "responsible_starclanwarrior": {
+      "tags": [],
+      "lead_trait": [],
+      "star_trait": [
+        "responsable"
+      ],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "m_c looks haut as r_c pads towards {PRONOUN/m_c/object}. r_c dips {PRONOUN/m_c/poss} tête et offers a vie pour [virtue]. {PRONOUN/r_c/subject/CAP} {VERB/r_c/remark/remarks} ce although {PRONOUN/m_c/poss} Clanmates peut push {PRONOUN/m_c/object} le très edge parfois a chef doit remain firm yet fair.",
+          "virtue": [
+            "patience",
+            "grace",
+            "judgment",
+            "justice"
+          ]
+        }
+      ]
+    },
+    "responsible_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "responsable"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "A bon breeze buffets m_c's fourrure as {PRONOUN/m_c/subject} {VERB/m_c/watch/watches} r_c approach. r_c gives a vie pour [virtue]. {PRONOUN/r_c/subject/CAP} add ce il peut sembler facile follow le Code du Guerrier, mais le Code ne fait pas toujours have le answers.",
+          "virtue": [
+            "faire confiance {PRONOUN/m_c/poss} instincts"
+          ]
+        }
+      ]
+    },
+    "righteous_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "righteous"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c approaches, dipping {PRONOUN/r_c/poss} tête dans greeting m_c. {PRONOUN/r_c/subject/CAP} {VERB/r_c/meow/meows} quelque chose propos ne... pas being afraid regarder beyond traditions. Alors {PRONOUN/r_c/subject} {VERB/r_c/touch/touches} {PRONOUN/r_c/poss} muzzle m_c's tête, making a bon energy fizz travers {PRONOUN/m_c/poss} corps Ce vie is pour [virtue], le starry chat tells m_c.",
+          "virtue": [
+            "curiosity",
+            "flexibility",
+            "adaptability",
+            "mercy"
+          ]
+        },
+        {
+          "text": "m_c suppresses {PRONOUN/m_c/poss} shivers excitement as r_c pads haut a petit smile sur {PRONOUN/r_c/poss} visage Le clan des Étoiles chat delicately touches {PRONOUN/r_c/poss} nez m_c's tête, murmuring ce ce vie is pour [virtue]. {PRONOUN/r_c/subject/CAP} {VERB/r_c/expect/expects} m_c utiliser il well.",
+          "virtue": [
+            "devotion",
+            "determination",
+            "honesty",
+            "justice"
+          ]
+        },
+        {
+          "text": "queue lashing excitedly, m_c dips {PRONOUN/m_c/poss} tête r_c as {PRONOUN/r_c/subject} {VERB/r_c/walk/walks} haut r_c returns le gesture et offers a vie pour [virtue]. {PRONOUN/r_c/subject/CAP} {VERB/r_c/add/adds} ce {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} ne... pas sûr {PRONOUN/m_c/subject} {VERB/m_c/need/needs} il mais il ne peut pas blessé.",
+          "virtue": [
+            "devotion",
+            "courage dans le visage hardship",
+            "honneur",
+            "certainty",
+            "decisiveness"
+          ]
+        }
+      ]
+    },
+    "shameless_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "shameless"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c winces a question m_c asks, queue bas avec second-griffe embarrassment. Nonetheless, {PRONOUN/r_c/subject} {VERB/r_c/give/gives} a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "m_c ignores le dubious glance r_c gives {PRONOUN/m_c/object} as {PRONOUN/m_c/subject} {VERB/m_c/push/pushes} travers le glittering crowd. Avec hesitation, r_c rasps {PRONOUN/r_c/poss} tongue across m_c's cheek dans le nom de [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "r_c pushes m_c avec a gentle patte, un amused ronronner starting haut dans {PRONOUN/r_c/poss} throat. m_c ne fait pas avoir besoin n'importe plus [virtue], mais r_c jokes et says ce quelques extra ne peut pas blessé.",
+          "virtue": [
+            "bravoure",
+            "certainty",
+            "confidence",
+            "courage",
+            "determination",
+            "boldness"
+          ]
+        }
+      ]
+    },
+    "sneaky_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "sneaky"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "m_c's breath catches dans {PRONOUN/m_c/poss} throat as r_c steps forward, feeling as though le divine guerrier peut voir correct travers {PRONOUN/m_c/object}. r_c holds m_c's gaze as {PRONOUN/r_c/subject} {VERB/r_c/give/gives} a vie pour [virtue], imploring {PRONOUN/m_c/object} embrace transparency dans {PRONOUN/m_c/poss} actions. Seulement alors va {PRONOUN/m_c/subject} earn le respect et loyauté c_n.",
+          "virtue": [
+            "honesty",
+            "integrity",
+            "sincerity",
+            "respect",
+            "accountability",
+            "openness",
+            "honneur",
+            "clarity",
+            "courage",
+            "confiance",
+            "humility",
+            "instincts",
+            "loyauté",
+            "gratitude",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "sneaky_starclanwarrior": {
+      "tags": [],
+      "lead_trait": [],
+      "star_trait": [
+        "sneaky"
+      ],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "yeux aglow avec mischief, r_c closes le distance, carrying a precious offering pour m_c; a vie imbued avec le virtue de [virtue]. Aimer a fleeting wisp smoke, r_c departs, leaving behind non trace de {PRONOUN/r_c/poss} enigmatic presence.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "A lone figure emerges, sleek et silent en tant que shadow. r_c advances m_c, oreilles twitching, attuned le symphony whispers ce surround {PRONOUN/r_c/subject}. Le chat conveys a vie pour [virtue], alors gracefully {VERB/r_c/retreat/retreats}.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "strange_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "strange"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "Quand r_c approaches, m_c's gaze is réparé sur quelque chose dans le misty distance. r_c a clear {PRONOUN/r_c/poss} throat multiple times avant le nouveau chef's gaze snaps dos à {PRONOUN/r_c/object}. Sighing, r_c gives {PRONOUN/m_c/object} un(e) vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "r_c et m_c sembler seulement watch one another as le vie pour [virtue] is given, le two deep dans a silent conversation avant le two aller leur separate ways.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "strict_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "strict"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier"
+      ],
+      "life_giving": [
+        {
+          "text": "Well aware m_c's unwavering nature, r_c speaks avec a calm yet purposeful tone comme {PRONOUN/r_c/subject} {VERB/r_c/grant/grants} a vie pour [virtue]. {PRONOUN/r_c/subject/CAP} {VERB/r_c/espoir/hopes} il va soften le edges m_c's jugement et help {PRONOUN/m_c/object} voir beyond le boundaries strict discipline.",
+          "virtue": [
+            "acceptance",
+            "flexibility",
+            "understanding",
+            "forgiveness",
+            "confiance",
+            "fairness",
+            "espoir",
+            "humility",
+            "sympathy",
+            "balance",
+            "tolerance",
+            "perspective",
+            "joy",
+            "leniency",
+            "unity",
+            "mercy",
+            "grace",
+            "gentleness"
+          ]
+        }
+      ]
+    },
+    "strict_starclanwarrior": {
+      "tags": [],
+      "lead_trait": [],
+      "star_trait": [
+        "strict"
+      ],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "m_c squares {PRONOUN/m_c/poss} jaw as r_c approaches, preparing receive another vie r_c gazes à {PRONOUN/m_c/object}, un intensity dans {PRONOUN/r_c/poss} yeux ce fait m_c vouloir shrink dos. r_c gives a vie pour [virtue], implying ce m_c pourrait utiliser il",
+          "virtue": [
+            "certainty",
+            "righteousness",
+            "confidence",
+            "pouvoir",
+            "engagement",
+            "determination",
+            "bravoure",
+            "clear judgment",
+            "decisiveness",
+            "integrity",
+            "justice"
+          ]
+        }
+      ]
+    },
+    "thoughtful_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "thoughtful"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "Valuing m_c's thoughtful nature, r_c hopes ce {PRONOUN/m_c/subject} va ne... pas let le stress leadership obtenir à {PRONOUN/m_c/object} as le clan des Étoiles chat gives a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "Urging m_c prendre {PRONOUN/r_c/poss} temps et chart en dehors c_n's futur carefully, r_c bestows a vie de [virtue] upon le nouveau chef.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "troublesome_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "troublesome"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c grits {PRONOUN/r_c/poss} dents ne... pas chide m_c aimer a chaton once plus propos de {PRONOUN/m_c/poss} troublesome ways, et gives {PRONOUN/m_c/object} a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "r_c encourages m_c stay en dehors trouble avant donner a vie pour [virtue]. m_c grins et refuses faire n'importe promises.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "vengeful_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "vengeful"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c approaches, {PRONOUN/r_c/poss} starry gaze unreadable. {PRONOUN/r_c/subject/CAP} {VERB/r_c/grant/grants} m_c a vie pour [virtue], urging {PRONOUN/m_c/object} remember ce a chef's greatest pouvoir is trouvé ne... pas dans fury, mais dans le courage forgive. Le vie blazes travers m_c's poitrine, mais soothing calm soon follows, easing {PRONOUN/m_c/poss} shaky breath.",
+          "virtue": [
+            "restraint",
+            "mercy",
+            "empathy",
+            "clear judgment",
+            "patience",
+            "sagesse",
+            "justice",
+            "sympathy",
+            "humility",
+            "paix",
+            "forgiveness",
+            "compassion",
+            "acceptance",
+            "grace",
+            "gentleness"
+          ]
+        },
+        {
+          "text": "avec a firm stance et un even expression, r_c gifts a vie pour [virtue]. m_c trembles comme le vie courses travers {PRONOUN/m_c/object}. r_c mumbles ce {PRONOUN/r_c/subject} devrait let ce vie guide {PRONOUN/m_c/poss} griffes remain sheathed quand revenge nuages {PRONOUN/m_c/poss} senses.",
+          "virtue": [
+            "restraint",
+            "mercy",
+            "empathy",
+            "clear judgment",
+            "patience",
+            "sagesse",
+            "justice",
+            "sympathy",
+            "humility",
+            "paix",
+            "forgiveness",
+            "clarity",
+            "compassion",
+            "acceptance",
+            "grace"
+          ]
+        }
+      ]
+    },
+    "wise_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "wise"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "ancien",
+        "guérisseur",
+        "médiateur",
+        "apprenti",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "Là is non doubt dans r_c's mind ce m_c va devenir a chef legend. Il is {PRONOUN/r_c/poss} pleasure donner le nouveau chef a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        },
+        {
+          "text": "Sagesse is a virtue ce is well valued dans clan des Étoiles. r_c hopes ce avec ce vie de [virtue], m_c peut trouver le courage et pouvoir be a formidable chef one jour.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "arrogant_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "arrogant"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "m_c holds {PRONOUN/m_c/poss} tête haut as r_c approaches. r_c looks mildly amused - ou is ce annoyance? Le starry chat offers m_c a vie pour [virtue], saying ce {PRONOUN/m_c/subject} pourrait definitely utiliser il m_c scoffs internally le implication.",
+          "virtue": [
+            "humility",
+            "honesty",
+            "honneur",
+            "integrity",
+            "selflessness",
+            "bon sense"
+          ]
+        }
+      ]
+    },
+    "competitive_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "competitive"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "Puffing en dehors {PRONOUN/r_c/poss} poitrine, r_c gives m_c a vie pour [virtue] et dares {PRONOUN/m_c/object} lift le nom c_n far au-dessus de le others!",
+          "virtue": [
+            "bravoure",
+            "certainty",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "instincts",
+            "force",
+            "unity",
+            "pouvoir",
+            "boldness",
+            "drive",
+            "ambition"
+          ]
+        }
+      ]
+    },
+    "flamboyant_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "flamboyant"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "m_c a toujours been connu pour {PRONOUN/m_c/poss} flair pour le dramatic, mais r_c hopes ce le nouveau chef va let ce devenir un asset rather que a bane. r_c gives le c_n chat un(e) vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "grumpy_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "grumpy"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "Despite r_c's meilleur efforts, m_c ne fait pas once crack a smile pendant le starry esprit's partie le cérémonie. r_c awkwardly gives a vie pour [virtue] avant leaving le grumpy chat behind.",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "rebellious_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "rebellious"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "Ne... pas tout de clan des Étoiles is as rigid as le Code quelques cling r_c hopes ce m_c va utiliser {PRONOUN/m_c/poss} rebellious nature faire c_n a mieux lieu as {PRONOUN/r_c/subject} {VERB/r_c/gives/give} a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "sincere_warrior": {
+      "tags": [],
+      "lead_trait": [
+        "sincere"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guerrier",
+        "lieutenant"
+      ],
+      "life_giving": [
+        {
+          "text": "Sincerity et honesty are prominent traits a clan des Étoiles chat r_c presses {PRONOUN/r_c/poss} nez against m_c et dans a serene voice, gives le nouveau chef a vie pour [virtue].",
+          "virtue": [
+            "acceptance",
+            "bravoure",
+            "certainty",
+            "clear judgment",
+            "confidence",
+            "courage",
+            "determination",
+            "endurance",
+            "sympathy",
+            "farsightedness",
+            "friendship",
+            "instincts",
+            "mercy",
+            "force",
+            "unity"
+          ]
+        }
+      ]
+    },
+    "default_kit": {
+      "tags": [],
+      "lead_trait": [],
+      "star_trait": [],
+      "rank": [
+        "kitten"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c bounds haut le nouveau chef, reaching haut sur {PRONOUN/r_c/poss} hind pattes donner {PRONOUN/m_c/object} a nouveau vie pour [virtue]. {PRONOUN/r_c/subject/CAP} {VERB/r_c/flick/flicks} {PRONOUN/r_c/poss} queue et {VERB/r_c/head/tête} dos faire room pour le suivant chat",
+          "virtue": [
+            "aventure",
+            "curiosity",
+            "forgiveness",
+            "espoir",
+            "perspective",
+            "protection",
+            "amour",
+            "gentleness"
+          ]
+        }
+      ]
+    },
+    "kit_bloodthirsty_lead": {
+      "tags": [],
+      "lead_trait": [
+        "bloodthirsty"
+      ],
+      "star_trait": [],
+      "rank": [
+        "kitten"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c hesitantly approaches le nouveau chef, reaching haut sur {PRONOUN/r_c/poss} hind pattes donner {PRONOUN/m_c/object} a nouveau vie pour [virtue]. {PRONOUN/r_c/subject/CAP} {VERB/r_c/lash/lashes} {PRONOUN/r_c/poss} queue et {VERB/r_c/head/tête} dos faire room pour le suivant chat",
+          "virtue": [
+            "aventure",
+            "curiosity",
+            "forgiveness",
+            "espoir",
+            "perspective",
+            "protection"
+          ]
+        }
+      ]
+    },
+    "loud_kit": {
+      "tags": [],
+      "lead_trait": [],
+      "star_trait": [
+        "bouncy",
+        "impulsive",
+        "noisy",
+        "troublesome",
+        "attention-seeker",
+        "daring"
+      ],
+      "rank": [
+        "kitten"
+      ],
+      "life_giving": [
+        {
+          "text": "A tiny chaton runs haut m_c, étoiles twinkling dans {PRONOUN/r_c/poss} yeux. r_c loudly et theatrically proclame qu\\'{PRONOUN/r_c/subject} sera donner m_c a vie pour [virtue] avant dashing dos dans line, looking très fier de {PRONOUN/r_c/self}.",
+          "virtue": [
+            "excitement",
+            "cheerfulness",
+            "optimism",
+            "friendship",
+            "espoir",
+            "confidence",
+            "fierté",
+            "courage",
+            "bravoure"
+          ]
+        }
+      ]
+    },
+    "kind_kit": {
+      "tags": [],
+      "lead_trait": [],
+      "star_trait": [
+        "polite",
+        "sweet",
+        "silencieux",
+        "insecure"
+      ],
+      "rank": [
+        "kitten"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c pads en dehors le line, a silencieux calm à {PRONOUN/r_c/object} despite {PRONOUN/r_c/poss} jeune age. {PRONOUN/r_c/subject/CAP} carefully {VERB/r_c/offer/offers} a vie pour [virtue], sounding as though {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} en essayant de très difficile remember le correct words say. Once finished, {PRONOUN/r_c/subject} {VERB/r_c/rush/rushes} dos le line starry pelts.",
+          "virtue": [
+            "caution",
+            "amour",
+            "patience",
+            "confiance",
+            "optimism",
+            "friendship",
+            "forgiveness",
+            "gentleness"
+          ]
+        }
+      ]
+    },
+    "child_kit": {
+      "tags": [
+        "leader_child"
+      ],
+      "lead_trait": [],
+      "star_trait": [],
+      "rank": [
+        "kitten"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c nearly sprints en dehors le crowd, attrapé le dernier moment par un older clan des Étoiles chat qui gives a sharp, mais endeared, whisper avant setting {PRONOUN/r_c/object} dos bas r_c continues towards m_c, mais slower ce temps barely containing {PRONOUN/r_c/poss} excitement. Quand {PRONOUN/r_c/subject} {VERB/r_c/give/gives} a vie pour [virtue], {PRONOUN/r_c/subject} {VERB/r_c/press/presses} {PRONOUN/r_c/self} tightly against m_c's pattes avant returning le ranks de clan des Étoiles.",
+          "virtue": [
+            "amour",
+            "patience",
+            "confiance",
+            "optimism",
+            "happiness",
+            "courage",
+            "protection",
+            "resilience",
+            "aventure",
+            "curiosity",
+            "forgiveness"
+          ]
+        }
+      ]
+    },
+    "default_app": {
+      "tags": [],
+      "lead_trait": [],
+      "star_trait": [],
+      "rank": [
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "life_giving": [
+        {
+          "text": "A jeune chat emerges le starry ranks donner a vie Starlight reflects dans {PRONOUN/r_c/poss} youthful yeux. r_c s'étire haut donner a vie pour [virtue].",
+          "virtue": [
+            "happiness",
+            "honesty",
+            "humor",
+            "justice",
+            "mentoring",
+            "confiance"
+          ]
+        }
+      ]
+    },
+    "app_bloodthirsty_lead": {
+      "tags": [],
+      "lead_trait": [
+        "bloodthirsty"
+      ],
+      "star_trait": [],
+      "rank": [
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "life_giving": [
+        {
+          "text": "A jeune chat emerges le starry ranks donner a vie {PRONOUN/r_c/subject/CAP} {VERB/r_c/hesitate/hesitates}, avant un older chat nudges {PRONOUN/r_c/object} forward, whispering quelque chose dans {PRONOUN/r_c/poss} oreille. r_c s'étire haut donner a vie pour [virtue].",
+          "virtue": [
+            "happiness",
+            "honesty",
+            "humor",
+            "justice",
+            "mentoring",
+            "confiance"
+          ]
+        }
+      ]
+    },
+    "child_app": {
+      "tags": [
+        "leader_child"
+      ],
+      "lead_trait": [],
+      "star_trait": [],
+      "rank": [
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c bounds en dehors le crowd, <i>mrrp</i>-ing as {PRONOUN/r_c/subject} {VERB/r_c/press/presses} {PRONOUN/r_c/self} into m_c's fourrure. m_c chokes dos a startled laugh avant returning le affection as r_c offers a vie pour [virtue].",
+          "virtue": [
+            "happiness",
+            "compassion",
+            "protection",
+            "fierté",
+            "certainty",
+            "confidence",
+            "sympathy",
+            "unity",
+            "humor",
+            "justice",
+            "confiance",
+            "forgiveness"
+          ]
+        }
+      ]
+    },
+    "default_elder": {
+      "tags": [],
+      "lead_trait": [],
+      "star_trait": [],
+      "rank": [
+        "ancien"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c strides forward, un energy dans {PRONOUN/r_c/poss} steps ce n'était pas present dans {PRONOUN/r_c/poss} dernier moments. {PRONOUN/r_c/subject/CAP} {VERB/r_c/give/gives} a vie pour [virtue].",
+          "virtue": [
+            "empathy",
+            "grace",
+            "humility",
+            "integrity",
+            "persistence",
+            "resilience"
+          ]
+        }
+      ]
+    },
+    "elder_bloodthirsty_lead": {
+      "tags": [],
+      "lead_trait": [
+        "bloodthirsty"
+      ],
+      "star_trait": [],
+      "rank": [
+        "ancien"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c pads forward avec a wary expression. {PRONOUN/r_c/subject/CAP} {VERB/r_c/give/gives} a vie pour [virtue].",
+          "virtue": [
+            "empathy",
+            "grace",
+            "humility",
+            "integrity",
+            "persistence",
+            "resilience"
+          ]
+        }
+      ]
+    },
+    "default_med": {
+      "tags": [],
+      "lead_trait": [],
+      "star_trait": [],
+      "rank": [
+        "guérisseur"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c approaches, a chaud smile sur {PRONOUN/r_c/poss} visage {PRONOUN/r_c/subject/CAP} {VERB/r_c/offer/offers} a vie pour [virtue], whispering prendre care le clan le meilleur {PRONOUN/m_c/subject} peut",
+          "virtue": [
+            "clear sight",
+            "devotion",
+            "faith",
+            "guérison",
+            "patience",
+            "selflessness",
+            "sagesse"
+          ]
+        }
+      ]
+    },
+    "med_bloodthirsty_lead": {
+      "tags": [],
+      "lead_trait": [
+        "bloodthirsty"
+      ],
+      "star_trait": [],
+      "rank": [
+        "guérisseur"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c approaches, a blank expression sur {PRONOUN/r_c/poss} visage {PRONOUN/r_c/subject/CAP} {VERB/r_c/offer/offers} a vie pour [virtue], whispering ne... pas perdre {PRONOUN/m_c/poss} façon",
+          "virtue": [
+            "clear sight",
+            "devotion",
+            "faith",
+            "guérison",
+            "patience",
+            "selflessness",
+            "sagesse"
+          ]
+        }
+      ]
+    },
+    "default_leader": {
+      "tags": [],
+      "lead_trait": [],
+      "star_trait": [],
+      "rank": [
+        "chef"
+      ],
+      "life_giving": [
+        {
+          "text": "enfin, r_c steps forward. Là is fierté dans {PRONOUN/r_c/poss} gaze as {PRONOUN/r_c/subject} {VERB/r_c/stare/stares} into m_c's yeux. {PRONOUN/r_c/subject/CAP} {VERB/r_c/give/gives} a vie pour [virtue].",
+          "virtue": [
+            "endurance dans le visage hardship",
+            "knowing quand combat et quand choose paix",
+            "leadership travers le darkest times",
+            "loyauté à {PRONOUN/m_c/poss} clan",
+            "le force overcome {PRONOUN/m_c/poss} fears",
+            "tireless energy"
+          ]
+        }
+      ]
+    },
+    "default_leader_ancient": {
+      "tags": [
+        "old_leader"
+      ],
+      "lead_trait": [],
+      "star_trait": [],
+      "rank": [
+        "chef"
+      ],
+      "life_giving": [
+        {
+          "text": "enfin, r_c steps forward. Là is a conflicted expression sur {PRONOUN/r_c/poss} visage quand {PRONOUN/r_c/subject} {VERB/r_c/step/steps} forward et {VERB/r_c/stare/stares} into m_c's yeux. {PRONOUN/r_c/subject/CAP} {VERB/r_c/give/gives} a vie pour [virtue].",
+          "virtue": [
+            "endurance dans le visage hardship",
+            "knowing quand combat et quand choose paix",
+            "leadership travers le darkest times",
+            "loyauté à {PRONOUN/m_c/poss} clan",
+            "le force overcome {PRONOUN/m_c/poss} fears",
+            "tireless energy"
+          ]
+        }
+      ]
+    },
+    "leader_bloodthirsty_lead": {
+      "tags": [],
+      "lead_trait": [
+        "bloodthirsty"
+      ],
+      "star_trait": [],
+      "rank": [
+        "chef"
+      ],
+      "life_giving": [
+        {
+          "text": "enfin, r_c steps forward. Là is a conflicted expression sur {PRONOUN/r_c/poss} visage quand {PRONOUN/r_c/subject} {VERB/r_c/step/steps} forward et {VERB/r_c/stare/stares} into m_c's yeux. {PRONOUN/r_c/subject/CAP} {VERB/r_c/give/gives} a vie pour [virtue].",
+          "virtue": [
+            "endurance dans le visage hardship",
+            "knowing quand combat et quand choose paix",
+            "leadership travers le darkest times",
+            "loyauté à {PRONOUN/m_c/poss} clan",
+            "le force overcome {PRONOUN/m_c/poss} fears",
+            "tireless energy"
+          ]
+        }
+      ]
+    },
+    "leader_ancient_bloodthirsty_lead": {
+      "tags": [
+        "old_leader"
+      ],
+      "lead_trait": [
+        "bloodthirsty"
+      ],
+      "star_trait": [],
+      "rank": [
+        "chef"
+      ],
+      "life_giving": [
+        {
+          "text": "r_c, one de clan des Étoiles's oldest leaders, looks le nouveau chef avec a conflicted expression. {PRONOUN/r_c/subject/CAP} {VERB/r_c/give/gives} a dernier vie le gift de [virtue].",
+          "virtue": [
+            "endurance dans le visage hardship",
+            "knowing quand combat et quand choose paix",
+            "leadership travers le darkest times",
+            "loyauté à {PRONOUN/m_c/poss} clan",
+            "le force overcome {PRONOUN/m_c/poss} fears",
+            "tireless energy"
+          ]
+        }
+      ]
+    }
+  },
+  "outros": {
+    "default": {
+      "tags": [],
+      "lead_trait": [],
+      "text": [
+        "r_c hails m_c par {PRONOUN/m_c/poss} nouveau nom m_c_star, telling {PRONOUN/m_c/object} ce {PRONOUN/m_c/poss} vieux vie is non plus {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} reçoit guardianship c_n, et {VERB/m_c/are/is} raconté utiliser {PRONOUN/m_c/poss} nouveau pouvoir wisely. Le groupe starry chats hurle m_c_star's nom dans support. m_c_star wakes haut feeling a nouveau force within {PRONOUN/m_c/poss} corps et knows ce {PRONOUN/m_c/subject} {VERB/m_c/are/is} maintenant prêt lead le clan"
+      ]
+    },
+    "new_clan": {
+      "tags": [
+        "new_clan"
+      ],
+      "lead_trait": [],
+      "text": [
+        "m_c_star wakes, {PRONOUN/m_c/poss} nouveau nom echoing dans {PRONOUN/m_c/poss} oreilles."
+      ]
+    },
+    "bloodthirsty": {
+      "tags": [],
+      "lead_trait": [
+        "bloodthirsty"
+      ],
+      "text": [
+        "r_c hails m_c par {PRONOUN/m_c/poss} nouveau nom m_c_star, telling {PRONOUN/m_c/object} ce {PRONOUN/m_c/poss} vieux vie is non plus {PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} reçoit guardianship c_n, et {VERB/m_c/are/is} raconté utiliser {PRONOUN/m_c/poss} nouveau pouvoir wisely. clan des Étoiles is silent as le nouveau chef begins réveiller haut m_c_star se dresse, feeling a nouveau force within {PRONOUN/m_c/poss} corps et grins."
+      ]
+    }
+  }
+}

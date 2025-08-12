@@ -1,0 +1,60 @@
+{
+  "fr": {
+    "random_patrol": "type patrouille aléatoire",
+    "training": "entraînement",
+    "hunting": "chasse",
+    "border": "frontière",
+    "herb_gathering": "cueillette d'herbes",
+    "choose_cats_info": "Choisissez jusqu'à six chats pour partir en patrouille. Les patrouilles plus petites aident les chats gagner plus d'expérience, mais les patrouilles plus grandes sont plus sûres.",
+    "able_cats_label": "chats disponibles",
+    "patrol_label": "patrouille",
+    "select": "sélectionner",
+    "unavailable": "indisponible",
+    "skills_traits_label": "compétences et traits",
+    "remove_all_label": "retirer tous",
+    "go_on_patrol": "partir en patrouille",
+    "current_prey": "proies actuelles : %{prey}",
+    "needed_prey": "proies nécessaires : %{prey}",
+    "label_patrol_info": "chef patrouille : %{chef} membres patrouille : %{members} compétences de patrouille : %{skills} traits de patrouille : %{traits}",
+    "current_patrol_info": "compétences actuelles patrouille : %{skills} traits actuels patrouille : %{traits}",
+    "proceed": "continuer",
+    "dont_proceed": "ne pas continuer",
+    "antagonize": "antagoniser",
+    "patrol_again": "patrouiller nouveau",
+    "back_to_clan": "retour au clan",
+    "dead_outsider": {
+      "one": "Le fantôme de %{cats} erre désormais.",
+      "many": "Les fantômes de %{cats} errent désormais."
+    },
+    "met_outsider": "La patrouille a rencontré %{cats}.",
+    "new_outsider": "%{cats} a rejoint le clan",
+    "lost_cats": {
+      "one": "%{cats} a été perdu.",
+      "many": "%{cats} ont été perdus."
+    },
+    "outsider_rep_improved": "La réputation votre clan envers les Extérieurs s'est améliorée.",
+    "outsider_rep_neutral": "La réputation votre clan envers les Extérieurs est inchangée.",
+    "outsider_rep_worsened": "La réputation votre clan envers les Extérieurs s'est détériorée.",
+    "clan_rep_improved": "Les relations avec %{clan} se sont améliorées.",
+    "clan_rep_neutral": "Les relations avec %{clan} sont inchangées.",
+    "clan_rep_worsened": "Les relations avec %{clan} se sont détériorées.",
+    "herbs_gathered": {
+      "zero": "Malgré les recherches, aucune herbe n'a été trouvée.",
+      "one": "%{herbs} a été ramassée.",
+      "many": "%{herbs} ont été ramassées."
+    },
+    "herb_log": {
+      "one": "%{herbs} a été ramassée en patrouille.",
+      "many": "%{herbs} ont été ramassées en patrouille."
+    },
+    "prey_log": {
+      "one": "%{count} pièce gibier a été attrapée en patrouille.",
+      "many": "%{count} pièces gibier ont été attrapées en patrouille."
+    },
+    "prey_very_small": "Une très petite quantité gibier est rapportée au camp",
+    "prey_small": "Une petite quantité gibier est rapportée au camp",
+    "prey_medium": "Une quantité moyenne gibier est rapportée au camp",
+    "prey_large": "Une grande quantité gibier est rapportée au camp",
+    "prey_huge": "Une énorme quantité gibier est rapportée au camp"
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "gen_dead_newborn",
+    "thoughts": [
+      "Mewls pitifully pour milk",
+      "Wobbles autour le Forêt Sombre",
+      "Est crying pour milk non avail",
+      "Attempts snarl mais peut seulement manage un tiny mewl",
+      "Est crying pour {PRONOUN/m_c/poss} parents, mais non one comforts {PRONOUN/m_c/object}",
+      "Doesn't savoir pourquoi it's suddenly donc froid",
+      "Souhaite sentir warmth au moins once",
+      "Hears menacing whispers autour {PRONOUN/m_c/object}",
+      "Est clouded dans confusion et peur",
+      "Se sent trapped dans le sticky boue",
+      "Nearly drowned dans le muck",
+      "Hisses et spits le odeur autre chat approaching",
+      "Est being carried",
+      "Mewls as someone bats {PRONOUN/m_c/object} autour",
+      "Est se sent incredibly lonely"
+    ],
+    "main_age_constraint": [
+      "newborn"
+    ]
+  },
+  {
+    "id": "gen_dead_newborn_to_alive_parent",
+    "thoughts": [
+      "Desperately misses r_c",
+      "Manque le fleeting se sent warmth r_c's belly",
+      "Souhaite ce r_c pourrait bathe {PRONOUN/m_c/object} encore"
+    ],
+    "relationship_constraint": [
+      "child/parent"
+    ],
+    "random_living_status": [
+      "living"
+    ],
+    "main_age_constraint": [
+      "newborn"
+    ]
+  }
+]

@@ -1,0 +1,1628 @@
+[
+  {
+    "event_id": "dst_misc_any_misc2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c swept le dust en dehors de {PRONOUN/m_c/poss} tanière using {PRONOUN/m_c/poss} queue.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "dst_greenleaf_seasonalaccessory1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "Le façon ce le plantlife withers dans le dry saison is stark, mais parfois beau m_c added a acc_singular à {PRONOUN/m_c/poss} pelt.",
+    "new_accessory": [
+      "RYE STALK",
+      "MAPLE SEED",
+      "MAPLE Feuille"
+    ],
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    }
+  },
+  {
+    "event_id": "dst_greenleaf_seasonalaccessory2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "Le façon ce le plantlife withers dans le dry saison is stark, mais parfois beau m_c added acc_plural à {PRONOUN/m_c/poss} pelt.",
+    "new_accessory": [
+      "DRY Herbes",
+      "OAK Feuilles"
+    ],
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    }
+  },
+  {
+    "event_id": "dst_leaffall_seasonalaccessory1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "m_c chasse bas one le premier fleurs ce fortell le arrival le coming rains, proudly wearing le acc_singular dos camp",
+    "new_accessory": [
+      "LAVENDER",
+      "JUNIPER",
+      "GORSE",
+      "HEATHER",
+      "POPPY"
+    ],
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    }
+  },
+  {
+    "event_id": "dst_leafbare_seasonalaccessory1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "As le monde bursts vie avec le rains, m_c is unable resist capturing a petit bit ce beauty pour {PRONOUN/m_c/self}, snagging a acc_singular adorn {PRONOUN/m_c/object}.",
+    "new_accessory": [
+      "DAISY",
+      "LAUREL",
+      "NETTLE",
+      "CATMINT",
+      "SNAPDRAGON",
+      "LILY De Le Vallée"
+    ],
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    }
+  },
+  {
+    "event_id": "dst_leafbare_seasonalaccessory2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "As le monde bursts vie avec le rains, m_c is unable resist capturing a petit bit ce beauty pour {PRONOUN/m_c/self}, snagging acc_plural adorn {PRONOUN/m_c/object}.",
+    "new_accessory": [
+      "CLOVER",
+      "FORGET Moi NOTS"
+    ],
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    }
+  },
+  {
+    "event_id": "dst_newleaf_seasonalaccessory1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "m_c takes a acc_singular remember le dernier blooms le wet saison",
+    "new_accessory": [
+      "BULB WHITE",
+      "BULB YELLOW",
+      "BULB ORANGE",
+      "BULB PINK",
+      "BULB BLUE"
+    ],
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    }
+  },
+  {
+    "event_id": "dst_any_kitaccessory1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "m_c proudly shows éteint {PRONOUN/m_c/poss} acc_singular. {PRONOUN/m_c/subject/CAP} caught il tout par {PRONOUN/m_c/self}!",
+    "new_accessory": [
+      "MOTH WINGS",
+      "CICADA WINGS",
+      "MONARCH BUTTERFLY",
+      "MORPHO BUTTERFLY",
+      "ROSY MOTH WINGS",
+      "BLACK CICADA"
+    ],
+    "m_c": {
+      "age": [
+        "kitten"
+      ]
+    }
+  },
+  {
+    "event_id": "dst_misc_any_misc4",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "frequency": 4,
+    "event_text": "As nightfall leeches burning heat le rochers m_c tells stories far éteint Clans chats pour whom le dry saison brings green feuilles et bounty instead withering heat.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "tradition,2",
+        "chaton,2",
+        "récit,2"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect"
+        ],
+        "amount": 3
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_any_story1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "frequency": 4,
+    "event_text": "Sunset splays le red vie's sang across le ciel as m_c softly tells de Le Dreaming.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "tradition,2",
+        "récit,2",
+        "DREAM,2"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect"
+        ],
+        "amount": 3
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_any_misc5",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "frequency": 2,
+    "event_text": "A brief duststorm feuilles le monde blurred around c_n, leur yeux stinging avec grit, leur sent wiped existence.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "dst_misc_leafbare_guard1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "frequency": 3,
+    "event_text": "m_c se dresse guard au-dessus camp miserably enduring le endless wet heartbeat le pluie",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "guerrier"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "respect"
+        ],
+        "amount": 2
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_multi_guard1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "frequency": 3,
+    "event_text": "m_c watches carefully au-dessus camp en essayant de avoid le le pire le sun's rays pendant que sur guard devoir",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "guerrier"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "respect"
+        ],
+        "amount": 2
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_guardingpredators1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c spotted a monitor lézard proche camp et raised le alarm.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "respect"
+        ],
+        "amount": 2
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_guardingpredators2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c tracks le odeur a dingo jusqu'à il safely crosses en dehors c_n territoire.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "guerrier"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "respect"
+        ],
+        "amount": 2
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_guardingpredators2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c notices a red-bellied black serpent pendant que sur guard devoir et intimidates il loin c_n's camp",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "guerrier"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "respect"
+        ],
+        "amount": 2
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_guardingpredators3",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c watches le kangaroo mob leap across le landscape de {PRONOUN/m_c/poss} guarding perch near camp",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "guerrier"
+      ]
+    }
+  },
+  {
+    "event_id": "dst_misc_guardingpredators4",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "De le guard post au-dessus de camp m_c lets en dehors a warning chitter en tant que faucon passes overhead.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "guerrier"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "respect"
+        ],
+        "amount": 2
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_guardingpredators4",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c bristles sur guard devoir mais le brown hyena takes non remarque c_n.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "guerrier"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "respect"
+        ],
+        "amount": 2
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_any_misc14",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Le vivid red dust le outback temporarily stains m_c's fourrure un unnatural hue.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "dst_misc_any_traitmisc1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c watches le soleil rise au-dessus le désert, wondering quoi unknowns il peut voir beyond le edge le monde",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "adventurous",
+        "daring",
+        "rebellious",
+        "strange"
+      ]
+    }
+  },
+  {
+    "event_id": "dst_misc_any_traitmisc2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c holds {PRONOUN/m_c/self} apart le clan {PRONOUN/m_c/poss} mood strange et irritable.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "froid",
+        "gloomy",
+        "grumpy",
+        "strange"
+      ]
+    }
+  },
+  {
+    "event_id": "dst_misc_any_dreaming1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c slips into Le Dreaming, joining le spirits land et lieu pour one eternal brief moment {PRONOUN/m_c/subject/CAP} {VERB/m_c/wake/wakes} avec memory draining irrevocably de {PRONOUN/m_c/poss} tight grasp, losing tout mais a glimpse clair_list/m_c.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "DREAM,1",
+        "SENSE,2",
+        "OMEN,2",
+        "CLAIRVOYANT,2",
+        "PROPHET,2"
+      ]
+    }
+  },
+  {
+    "event_id": "dst_misc_any_dreaming2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c's corps curls dans {PRONOUN/m_c/poss} nid, mais {PRONOUN/m_c/poss} esprit walks dans Le Dreaming, calling le chorus de 'Weowie', 'Weowie', entreating le eau serpent bas le montagne",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "DREAM,1",
+        "SENSE,3",
+        "OMEN,4",
+        "CLAIRVOYANT,4",
+        "PROPHET,4"
+      ]
+    }
+  },
+  {
+    "event_id": "dst_misc_any_dreaming3",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c rêves le creation song, le before-times, le featureless plain ce ancestral spirits molded into Country et land dans Le Dreaming.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "DREAM,2"
+      ]
+    }
+  },
+  {
+    "event_id": "dst_misc_any_dreaming4",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "dans le twilight le jour, m_c tells le stories de Le Dreaming, le ancestral spirits both bon et mauvais qui vivre encore quand leur history is recited.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "DREAM,2",
+        "tradition,3",
+        "récit,3"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "respect"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_any_dreaming5",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Le Dreaming is past, present, futur, tout Il leads et warns et predicts, il guides et shares et strengthens. m_c is le voice aujourd'hui mais {PRONOUN/m_c/subject} {VERB/m_c/are/is} seulement one step dans le unbroken connections past generations.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "DREAM,2",
+        "tradition,3",
+        "récit,3"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "respect"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_any_ancestors1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c spotted a chat silouetted against le setting soleil avec le light shining partway travers leur semitransparent fourrure. Suivant blink, le figure is gone.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "GHOST,2",
+        "STAR,2",
+        "DARK,2"
+      ]
+    }
+  },
+  {
+    "event_id": "dst_misc_war_any_any2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "le long de le frontière avec o_c_n, c_n quietly prepares le cacti et thornbushes work leur advantage.",
+    "m_c": {},
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": 0
+    }
+  },
+  {
+    "event_id": "dst_misc_war_any_any2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "Though peu penser o_c_n va aller donc far as attaque c_n's eau sources, le gossip dans camp swirls around ce possibility.",
+    "m_c": {},
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": 0
+    }
+  },
+  {
+    "event_id": "dst_misc_greenleaf_kit1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "tags": [
+      "clan:guerrier"
+    ],
+    "frequency": 3,
+    "event_text": "As le adults catch le soirée breeze sur leur chaud pelts, m_c emerges le nursery, enfin allowed jouer once le sun's rays slip le ciel",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    }
+  },
+  {
+    "event_id": "dst_misc_any_kitkit1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c jouer predator-et-guerrier, wearing a shed serpent skin.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer"
+        ],
+        "amount": 20
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_kitkit2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c et r_c essayer climb le rochers around camp limited success.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "confiance",
+          "comfort"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_greenleaf_kitkit1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "tags": [
+      "clan:guerrier"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c emerge le nursury as le bon le nuit takes au-dessus leur bouncy energy contrasting le fatigué guerriers napping sur le sun-warmed rochers",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "confiance",
+          "comfort"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_leaffall_kitkit1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "tags": [
+      "clan:guerrier"
+    ],
+    "frequency": 4,
+    "event_text": "m_c ne fait pas care quoi le guerriers say, thunder is definitely dangereux et horrible. r_c agrees, le chatons finding comfort dans chaque other.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_leafbare_kitkit1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "frequency": 4,
+    "event_text": "Le nuit's temperature dips froid enough partir a layer thick frost sur tout m_c et r_c are mystified et hesitant, mais eventually le frost becomes another slippery toy dans leur monde",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "confiance",
+          "comfort"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_any_adultsavingkitapprentice1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c faceplants correct into le shaded eau well dans le rochers {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} boire et est hauled haut par r_c, spluttering et embarassed.",
+    "m_c": {
+      "age": [
+        "kitten",
+        "adolescent"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": false,
+        "values": [
+          "aimer",
+          "comfort",
+          "respect",
+          "confiance"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_any_apprentice1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c sneaks en dehors nuit - r_c follows. Mais {PRONOUN/r_c/subject} {VERB/r_c/don't/doesn't} tattle sur m_c, instead joining {PRONOUN/m_c/object} as {PRONOUN/m_c/subject} {VERB/m_c/run/runs} travers le bon sharp nuit air.",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "aimer"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_any_apprentice2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Le soleil rises au-dessus le désert - et au-dessus m_c et r_c, qui definitely ne sont pas allowed en dehors camp ce tôt et seul.",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_any_apprentice3",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c sneaks en dehors camp sur a dare, réunion r_c avec a lashing queue, {PRONOUN/m_c/poss} chin raised proudly.",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_any_apprentice4",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c bond au-dessus comment beaucoup ils both haïr souris bile.",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ],
+      "status": [
+        "apprenti"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent"
+      ],
+      "status": [
+        "apprenti"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "confiance"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_any_loner1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "Sur le frontière, a loner a sprayed un(e) shrub avec {PRONOUN/n_c:0/poss} odeur.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "loner",
+        "exists"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "respect"
+        ],
+        "amount": -10
+      }
+    ],
+    "outsider": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -5
+    }
+  },
+  {
+    "event_id": "dst_misc_any_distant_other_clan1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c n'a pas seen a o_c_n chat pour étoiles almost le entire lune. Wonder comment they're doing.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "allié",
+        "neutral"
+      ],
+      "changed": 0
+    }
+  },
+  {
+    "event_id": "dst_misc_any_distant_other_clan2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "Wild pigs rampage le long de le frontière avec o_c_n, leaving a gigantic mess ce c_n dutifully cleans haut",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "dst_misc_any_elder1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Le sudden drop dans temperature nuit n'ont pas fait a utilisé bother m_c, mais {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} ne... pas as jeune as {PRONOUN/m_c/subject} a utilisé be.",
+    "m_c": {
+      "age": [
+        "senior"
+      ],
+      "status": [
+        "ancien"
+      ]
+    }
+  },
+  {
+    "event_id": "dst_misc_freshkill_anystolen1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 2,
+    "event_text": "Hawks help themselves le gibier bon pile. Non one intended ce nourriture aller eux mais au moins là n'était pas violence.",
+    "supplies": [
+      {
+        "type": "freshkill",
+        "trigger": [
+          "excess"
+        ],
+        "adjust": "reduce_half"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_freshkill_anystolen2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 2,
+    "event_text": "A dingo pack raids camp Thankfully là are non blessures le dens holding firm, mais le gibier bon pile is nearly ruined.",
+    "supplies": [
+      {
+        "type": "freshkill",
+        "trigger": [
+          "excess"
+        ],
+        "adjust": "reduce_half"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_herb_anydestruction1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 1,
+    "event_text": "A camel brazenly wanders into camp sticks son tête into le herbe réserves, et slobbers haut half c_n's stored supplies as le clan screeches avec impotent fury.",
+    "supplies": [
+      {
+        "type": "all_herb",
+        "trigger": [
+          "adequate",
+          "plein",
+          "excess"
+        ],
+        "adjust": "reduce_half"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_herb_anydestruction2",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 1,
+    "event_text": "A sandstorm hits camp whipped haut par towering winds. Il floods le herbe réserves avec grit et dust pendant que c_n tries save as beaucoup leur guérison supplies comme possible",
+    "supplies": [
+      {
+        "type": "all_herb",
+        "trigger": [
+          "adequate",
+          "plein",
+          "excess"
+        ],
+        "adjust": "reduce_half"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_herb_newleafdestruction1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 1,
+    "event_text": "Ants, desperate extablish a nid avant le dry saison fully kicks dans essayer faire donc dans c_n's herbe réserves. Non one is pleased le results.",
+    "supplies": [
+      {
+        "type": "all_herb",
+        "trigger": [
+          "adequate",
+          "plein",
+          "excess"
+        ],
+        "adjust": "reduce_half"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_herb_greenleafdestruction1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 1,
+    "event_text": "Le soleil withers tout il touches - et le herbe réserves have unfortunately attrapé son gaze. Beaucoup le supplies are petit plus que withered kindling maintenant",
+    "supplies": [
+      {
+        "type": "all_herb",
+        "trigger": [
+          "adequate",
+          "plein",
+          "excess"
+        ],
+        "adjust": "reduce_half"
+      }
+    ]
+  },
+  {
+    "event_id": "dst_misc_transition_from_female1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "transition"
+    ],
+    "frequency": 2,
+    "event_text": "Sous le plein heat le soleil m_c declares {PRONOUN/m_c/subject} {VERB/m_c/are/is} non she-cat.",
+    "m_c": {
+      "age": [
+        "jeune adult"
+      ],
+      "gender": [
+        "female"
+      ]
+    },
+    "new_gender": [
+      "trans male",
+      "nonbinary"
+    ]
+  },
+  {
+    "event_id": "dst_misc_transition_from_male1",
+    "location": [
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "transition"
+    ],
+    "frequency": 2,
+    "event_text": "Le nature choses is ever changing, aimer sable blown sur le vent 'Tom' is non longer accurate pour m_c.",
+    "m_c": {
+      "gender": [
+        "male"
+      ]
+    },
+    "new_gender": [
+      "trans female",
+      "nonbinary"
+    ]
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "patrol_id": "dst_train_greenleaf_flippedseasons_storylorelocked1",
+    "biome": [
+      "desert"
+    ],
+    "season": [
+      "saison verte"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "fst_hunt_heat",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,1",
+      "tradition,1"
+    ],
+    "intro_text": "Saison verte bah, r_c scoffs. Il y a rien green propos le partie correct maintenant donc pourquoi fait c_n call le dry saison ce",
+    "decline_text": "La patrouille est aussi/trop busy finding un abri le/la/les soleil consider r_c's question",
+    "success_outcomes": [
+      {
+        "text": "It's ancient, p_l explains. Older que c_n... Maybe older que ceci/cela land. Non one is sûr quoi cursed le desert be si/tellement dry, mais dans other lieu le soleil brings light et warmth que is a relief et ne... pas a punishment. Là le dry saison quand le soleil reaches son peak pouvoir is aussi le saison green partie",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_bord_story",
+        "stat_skill": [
+          "récit,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Là are Clans beyond le desert, p_l explains. dans haut lieu et bas wet et, well, {PRONOUN/p_l/subject} {VERB/p_l/suppose/supposes} c_n are le chats où il is dry. Saison verte being le nom le dry saison is older que le expérience là <i>being</i> a dry saison dans ceux distant lieu saison verte is le saison plenty, ne... pas le harsh chose il is ici",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_bord_story",
+        "stat_skill": [
+          "tradition,1"
+        ],
+        "can_have_stat": [
+          "p_l"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "là's non temps réponse r_c's question La patrouille un(e) été en dehors aussi/trop long dans conditions aussi/trop dry et lieu aussi/trop exposed le/la/les scorching soleil ils/elles prioritize finding shade, mais ils/elles'll avoir besoin vérification themselves pour heatstroke quand ils/elles return camp",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "multi"
+            ],
+            "injuries": [
+              "dehydrated"
+            ],
+            "scars": []
+          }
+        ],
+        "history_text": {
+          "reg_death": "m_c a obtenu dehydrated formation sous le chaud saison verte soleil et il eventually sapped {PRONOUN/m_c/poss} vie de {PRONOUN/m_c/object}.",
+          "lead_death": "a obtenu dehydrated formation sous le chaud saison verte soleil et il eventually sapped {PRONOUN/m_c/poss} vie de {PRONOUN/m_c/object}"
+        }
+      }
+    ]
+  }
+]

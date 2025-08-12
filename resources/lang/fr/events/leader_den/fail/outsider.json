@@ -1,0 +1,1620 @@
+[
+  {
+    "interaction_type": "chasse",
+    "event_text": "Le c_n patrouille catches m_c's odeur, mais il seulement leads eux dans circles.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -2,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet"
+      ],
+      "new_thought": "entendu rumors ce a clan was chasse pour {PRONOUN/m_c/object}",
+      "relationships": [
+        {
+          "cats_to": [
+            "clan"
+          ],
+          "cats_from": [
+            "m_c"
+          ],
+          "values": [
+            "aimer"
+          ],
+          "amount": -15
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "chasse",
+    "event_text": "c_n trails m_c, mais jamais manages corner {PRONOUN/m_c/object}. Le frustrated patrouille returns camp avec rien montrer pour il",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -2,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet"
+      ],
+      "new_thought": "Shook éteint {PRONOUN/m_c/poss} pursuers easily",
+      "relationships": [
+        {
+          "cats_to": [
+            "clan"
+          ],
+          "cats_from": [
+            "m_c"
+          ],
+          "values": [
+            "aimer"
+          ],
+          "amount": -15
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "chasse",
+    "event_text": "c_n sets haut un ambush pour m_c, mais le outsider knows le territoire beyond le frontière mieux que c_n et escapes.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -2,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet"
+      ],
+      "new_thought": "Won't automne pour such un obvious trap",
+      "relationships": [
+        {
+          "cats_to": [
+            "clan"
+          ],
+          "cats_from": [
+            "m_c"
+          ],
+          "values": [
+            "aimer"
+          ],
+          "amount": -15
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "chasse",
+    "event_text": "Despite a long search, m_c pourrait ne... pas be trouvé par le clan",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -2,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet"
+      ],
+      "new_thought": "entendu rumors ce a clan was chasse pour {PRONOUN/m_c/object}",
+      "relationships": [
+        {
+          "cats_to": [
+            "clan"
+          ],
+          "cats_from": [
+            "m_c"
+          ],
+          "values": [
+            "aimer"
+          ],
+          "amount": -15
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "chasse",
+    "event_text": "Non matter comment beaucoup c_n searches, ils ne peut pas trouver a hair sur m_c's pelt.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -2,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet",
+        "former Clancat"
+      ],
+      "new_thought": "entendu rumors ce a clan was chasse pour {PRONOUN/m_c/object}",
+      "relationships": [
+        {
+          "cats_to": [
+            "clan"
+          ],
+          "cats_from": [
+            "m_c"
+          ],
+          "values": [
+            "aimer"
+          ],
+          "amount": -15
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "chasse",
+    "event_text": "c_n's search pour m_c turns haut rien",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -2,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet",
+        "former Clancat"
+      ],
+      "new_thought": "entendu rumors ce a clan was chasse pour {PRONOUN/m_c/object}",
+      "relationships": [
+        {
+          "cats_to": [
+            "clan"
+          ],
+          "cats_from": [
+            "m_c"
+          ],
+          "values": [
+            "aimer"
+          ],
+          "amount": -15
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "chasse",
+    "event_text": "Despite a long search, m_c pourrait ne... pas be trouvé par le clan",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -2,
+    "m_c": {
+      "status": [
+        "exiled",
+        "a perdu"
+      ],
+      "new_thought": "entendu rumors ce {PRONOUN/m_c/poss} vieux clan was chasse pour {PRONOUN/m_c/object}",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": false,
+          "values": [
+            "aimer"
+          ],
+          "amount": -20
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "chasse",
+    "event_text": "A patrouille catches sight m_c, mais le outsider manages escape.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -2,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet"
+      ],
+      "new_thought": "Is slinking travers undergrowth, inquiet c_n peut trouver {PRONOUN/m_c/object}",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": false,
+          "values": [
+            "aimer"
+          ],
+          "amount": -20
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "chasse",
+    "event_text": "A patrouille catches sight m_c, mais leur vieux Clanmate manages escape.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -2,
+    "m_c": {
+      "status": [
+        "exiled",
+        "a perdu"
+      ],
+      "new_thought": "Is slinking travers undergrowth, inquiet c_n peut trouver {PRONOUN/m_c/object}",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": false,
+          "values": [
+            "aimer"
+          ],
+          "amount": -10
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "chasse",
+    "event_text": "A patrouille encounters m_c, mais m_c convinces eux let {PRONOUn/m_c/object} aller",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 1,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet"
+      ],
+      "skill": [
+        "SPEAKER,2"
+      ],
+      "new_thought": "Is confident {PRONOUN/m_c/subject} peut talk {PRONOUN/m_c/poss} façon en dehors n'importe quoi",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": false,
+          "values": [
+            "aimer"
+          ],
+          "amount": 5
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "chasse",
+    "event_text": "A patrouille catches m_c, mais {PRONOUN/m_c/subject} {VERB/m_c/wrestle/wrestles} {PRONOUN/m_c/poss} façon libre et flees, snarling {PRONOUN/m_c/poss} revenge.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -2,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet"
+      ],
+      "trait": [
+        "vengeful"
+      ],
+      "new_thought": "Va jamais forget ce slight",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": false,
+          "values": [
+            "aimer"
+          ],
+          "amount": -50
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "drive",
+    "event_text": "Le c_n patrouille catches m_c's odeur, mais il seulement leads eux dans circles.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -2,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet"
+      ],
+      "new_thought": "entendu rumors ce a clan was looking pour {PRONOUN/m_c/object}",
+      "relationships": [
+        {
+          "cats_to": [
+            "clan"
+          ],
+          "cats_from": [
+            "m_c"
+          ],
+          "values": [
+            "aimer"
+          ],
+          "amount": -5
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "drive",
+    "event_text": "c_n attacks et chases m_c beyond le frontières mais seulement a peu days later, a patrouille catches {PRONOUN/m_c/poss} bon odeur sur c_n's territoire.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -2,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet"
+      ],
+      "new_thought": "ne peut pas be forced en dehors ce easily",
+      "relationships": [
+        {
+          "cats_to": [
+            "clan"
+          ],
+          "cats_from": [
+            "m_c"
+          ],
+          "values": [
+            "aimer"
+          ],
+          "amount": -5
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "drive",
+    "event_text": "A c_n patrouille confronts m_c et tells {PRONOUN/m_c/object} ce {PRONOUN/m_c/subject} {VERB/m_c/are/is} ne... pas accueillent anywhere near c_n's territoire. m_c agrees - et est scented trespassing <i>again</i> within le quarter-lune.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -2,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet"
+      ],
+      "new_thought": "Considers clan chats especially gullible"
+    }
+  },
+  {
+    "interaction_type": "drive",
+    "event_text": "Despite a long search, m_c pourrait ne... pas be trouvé par le clan",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -1,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet"
+      ],
+      "new_thought": "entendu rumors ce a clan was looking pour {PRONOUN/m_c/object}",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": false,
+          "values": [
+            "aimer"
+          ],
+          "amount": -5
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "drive",
+    "event_text": "Non matter comment beaucoup c_n searches, ils ne peut pas trouver a hair sur m_c's pelt.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -2,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet",
+        "former Clancat"
+      ],
+      "new_thought": "entendu rumors ce a clan was looking pour {PRONOUN/m_c/object}",
+      "relationships": [
+        {
+          "cats_to": [
+            "clan"
+          ],
+          "cats_from": [
+            "m_c"
+          ],
+          "values": [
+            "aimer"
+          ],
+          "amount": -15
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "drive",
+    "event_text": "c_n's search pour m_c turns haut rien",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -2,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet",
+        "former Clancat"
+      ],
+      "new_thought": "entendu rumors ce a clan was looking pour {PRONOUN/m_c/object}",
+      "relationships": [
+        {
+          "cats_to": [
+            "clan"
+          ],
+          "cats_from": [
+            "m_c"
+          ],
+          "values": [
+            "aimer"
+          ],
+          "amount": -15
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "drive",
+    "event_text": "Despite a long search, m_c pourrait ne... pas be trouvé par le clan",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -1,
+    "m_c": {
+      "status": [
+        "exiled",
+        "a perdu"
+      ],
+      "new_thought": "entendu rumors ce {PRONOUN/m_c/poss} vieux clan wants {PRONOUN/m_c/object} gone",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": false,
+          "values": [
+            "aimer"
+          ],
+          "amount": -5
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "invite",
+    "event_text": "Le c_n patrouille catches m_c's odeur, mais il seulement leads eux dans circles.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -2,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet"
+      ],
+      "new_thought": "entendu rumors ce a clan was looking pour {PRONOUN/m_c/object}"
+    }
+  },
+  {
+    "interaction_type": "invite",
+    "event_text": "A c_n patrouille approaches m_c avec un offer, mais {PRONOUN/m_c/subject} {VERB/m_c/don't/doesn't} sembler receptive.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet"
+      ],
+      "new_thought": "Has non plans change {PRONOUN/m_c/poss} lifestyle"
+    }
+  },
+  {
+    "interaction_type": "invite",
+    "event_text": "Quand {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} trouvé, m_c ignores le c_n patrouille's invitation et runs éteint",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -1,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet"
+      ],
+      "new_thought": "ne fait pas vouloir be involved dans c_n drama"
+    }
+  },
+  {
+    "interaction_type": "invite",
+    "event_text": "Despite a long search, m_c pourrait ne... pas be trouvé par le clan",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 1,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet"
+      ],
+      "new_thought": "entendu rumors ce a clan was looking pour {PRONOUN/m_c/object}"
+    }
+  },
+  {
+    "interaction_type": "invite",
+    "event_text": "Despite a long search, m_c pourrait ne... pas be trouvé par le clan",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 1,
+    "m_c": {
+      "status": [
+        "exiled"
+      ],
+      "new_thought": "entendu rumors ce {PRONOUN/m_c/poss} vieux clan was searching pour {PRONOUN/m_c/object}",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": false,
+          "values": [
+            "aimer"
+          ],
+          "amount": 5
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "invite",
+    "event_text": "Quand a c_n patrouille tracks m_c bas m_c fait il clear avec bared crocs ce {PRONOUN/m_c/subject} va ne... pas forgive c_n donc easily pour exiling {PRONOUN/m_c/object}.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -1,
+    "m_c": {
+      "status": [
+        "exiled"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "vengeful",
+        "fierce",
+        "froid",
+        "bold",
+        "shameless"
+      ],
+      "new_thought": "Spits à {PRONOUN/m_c/poss} Clanmates' retreating tails",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": false,
+          "values": [
+            "aimer"
+          ],
+          "amount": -5
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "invite",
+    "event_text": "Non matter comment beaucoup c_n searches, ils ne peut pas trouver a hair sur m_c's pelt.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -2,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet",
+        "former Clancat"
+      ],
+      "new_thought": "entendu rumors ce a clan was looking pour {PRONOUN/m_c/object}"
+    }
+  },
+  {
+    "interaction_type": "invite",
+    "event_text": "c_n's search pour m_c turns haut rien",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -2,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet",
+        "former Clancat"
+      ],
+      "new_thought": "entendu rumors ce a clan was looking pour {PRONOUN/m_c/object}"
+    }
+  },
+  {
+    "interaction_type": "invite",
+    "event_text": "Despite a long search, m_c pourrait ne... pas be trouvé par le clan",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 1,
+    "m_c": {
+      "status": [
+        "former Clancat"
+      ],
+      "new_thought": "Wonders pourquoi c_n voudrait be looking pour {PRONOUN/m_c/object}",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": false,
+          "values": [
+            "aimer"
+          ],
+          "amount": 5
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "search",
+    "event_text": "Le c_n patrouille catches m_c's odeur, mais il seulement leads eux dans circles.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "a perdu"
+      ],
+      "new_thought": "Wonders si {PRONOUN/m_c/subject} va ever trouver {PRONOUN/m_c/poss} façon retour"
+    }
+  },
+  {
+    "interaction_type": "search",
+    "event_text": "A c_n patrouille a pensé ils attrapé a glimpse m_c, mais leur search le surrounding area yields non sign leur vieux Clanmate.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "a perdu"
+      ],
+      "new_thought": "Wonders si {PRONOUN/m_c/subject} va ever trouver {PRONOUN/m_c/poss} façon retour"
+    }
+  },
+  {
+    "interaction_type": "search",
+    "event_text": "c_n's search pour m_c is utterly fruitless. {PRONOUN/m_c/poss/CAP} Clanmates begin dread ever finding m_c.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "a perdu"
+      ],
+      "new_thought": "Fears jamais returning c_n"
+    }
+  },
+  {
+    "interaction_type": "search",
+    "event_text": "Non matter comment beaucoup c_n searches, ils ne peut pas trouver a hair sur m_c's pelt.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "a perdu"
+      ],
+      "new_thought": "Wonders si {PRONOUN/m_c/subject} va ever trouver {PRONOUN/m_c/poss} façon retour"
+    }
+  },
+  {
+    "interaction_type": "search",
+    "event_text": "c_n's search pour m_c turns haut rien",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "a perdu"
+      ],
+      "new_thought": "Wonders si {PRONOUN/m_c/subject} va ever trouver {PRONOUN/m_c/poss} façon retour"
+    }
+  },
+  {
+    "interaction_type": "search",
+    "event_text": "A c_n search patrouille enfin finds m_c, mais {PRONOUN/m_c/poss} Clanmates are choqué entendre ce m_c has unfinished business outside le clan {PRONOUN/m_c/subject/CAP} {VERB/m_c/promise/promises} return soon.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "a perdu"
+      ],
+      "new_thought": "Is soulagé voir {PRONOUN/m_c/poss} Clanmates encore"
+    }
+  },
+  {
+    "interaction_type": "search",
+    "event_text": "Quand c_n finds m_c, {PRONOUN/m_c/subject} {VERB/m_c/tell/tells} eux {PRONOUN/m_c/subject} {VERB/m_c/are/is}n't prêt venir maison juste yet. Ils partie sur bon terms, et {PRONOUN/m_c/subject} {VERB/m_c/promise/promises} be maison soon.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "a perdu"
+      ],
+      "new_thought": "Is soulagé voir {PRONOUN/m_c/poss} Clanmates encore"
+    }
+  },
+  {
+    "interaction_type": "chasse",
+    "event_text": "Despite a long search, m_c pourrait ne... pas be trouvé par le clan",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -1,
+    "m_c": {
+      "status": [
+        "former Clancat"
+      ],
+      "new_thought": "Wonders pourquoi c_n voudrait be looking pour {PRONOUN/m_c/object}",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": false,
+          "values": [
+            "aimer"
+          ],
+          "amount": -5
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "chasse",
+    "event_text": "Despite a long search, m_c pourrait ne... pas be trouvé par le clan",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -1,
+    "m_c": {
+      "status": [
+        "former Clancat"
+      ],
+      "new_thought": "Wonders pourquoi c_n voudrait be looking pour {PRONOUN/m_c/object}",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": false,
+          "values": [
+            "aimer"
+          ],
+          "amount": -5
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "chasse",
+    "event_text": "Juste avant c_n finds m_c, m_c hears a whisper sur le vent warning {PRONOUN/m_c/object} quoi c_n fait outsiders. c_n ne peut pas trouver a hair sur m_c's pelt ce lune.",
+    "reputation": [
+      "hostile"
+    ],
+    "rep_change": -1,
+    "m_c": {
+      "status": [
+        "rogue",
+        "kittypet",
+        "loner",
+        "former Clancat"
+      ],
+      "skill": [
+        "GHOST,1"
+      ],
+      "new_thought": "Shivers, thanking le esprit ce averti {PRONOUN/m_c/object}",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": false,
+          "values": [
+            "aimer"
+          ],
+          "amount": -5
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "search",
+    "event_text": "Despite a long search, m_c pourrait ne... pas be trouvé par le clan",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 1,
+    "m_c": {
+      "status": [
+        "a perdu"
+      ],
+      "new_thought": "entendu rumors ce {PRONOUN/m_c/poss} clan a été searching pour {PRONOUN/m_c/object}",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": false,
+          "values": [
+            "aimer"
+          ],
+          "amount": 5
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "drive",
+    "event_text": "Quelques c_n's meilleur hunters challenge m_c a chasser-off. Le stakes are simple: si c_n wins, m_c feuilles le territoire; si m_c wins, alors {PRONOUN/m_c/subject} va be allowed chasser within le clan's frontières undisturbed. m_c wins par a landslide et though ils grumble propos il le c_n chats honneur le agreement et partir {PRONOUN/m_c/object} seul.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -1,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet"
+      ],
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "skill": [
+        "HUNTER,3"
+      ],
+      "new_thought": "Is feeling rather fier de {PRONOUN/m_c/self}",
+      "relationships": [
+        {
+          "cats_from": [
+            "clan"
+          ],
+          "cats_to": [
+            "m_c"
+          ],
+          "mutual": false,
+          "values": [
+            "respect"
+          ],
+          "amount": 5
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "drive",
+    "event_text": "Le chats c_n ont été scouring le territoire pour m_c, mais {PRONOUN/m_c/poss} fort senses have aidé {PRONOUN/m_c/object} stay two pawsteps ahead de {PRONOUN/m_c/poss} pursuers.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -1,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet",
+        "exiled"
+      ],
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "skill": [
+        "SENSE,1"
+      ],
+      "new_thought": "Is thankful {PRONOUN/m_c/subject} {VERB/m_c/weren't/wasn't} attrapé par c_n",
+      "relationships": [
+        {
+          "cats_from": [
+            "clan"
+          ],
+          "cats_to": [
+            "m_c"
+          ],
+          "mutual": false,
+          "values": [
+            "respect"
+          ],
+          "amount": 5
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "drive",
+    "event_text": "Le chats c_n ont été scouring le territoire pour m_c, mais {PRONOUN/m_c/poss} fort senses have aidé {PRONOUN/m_c/object} stay two pawsteps ahead de {PRONOUN/m_c/poss} pursuers.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -1,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet",
+        "exiled"
+      ],
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "skill": [
+        "SENSE,1"
+      ],
+      "new_thought": "Is thankful {PRONOUN/m_c/subject} {VERB/m_c/weren't/wasn't} attrapé par c_n",
+      "relationships": [
+        {
+          "cats_from": [
+            "clan"
+          ],
+          "cats_to": [
+            "m_c"
+          ],
+          "mutual": false,
+          "values": [
+            "respect"
+          ],
+          "amount": 5
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "drive",
+    "event_text": "c_n ne peut pas sembler catch m_c unaware. It's as si {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} been averti dans advance chaque temps",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -1,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet",
+        "former Clancat",
+        "exiled"
+      ],
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "skill": [
+        "CLAIRVOYANT,1"
+      ],
+      "new_thought": "Thanks {PRONOUN/m_c/poss} lucky étoiles {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} échappé c_n once plus",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": true,
+          "values": [
+            "aimer"
+          ],
+          "amount": -5
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "drive",
+    "event_text": "Quelques c_n's meilleur hunters challenge m_c a chasser-off. Le stakes are simple: si c_n wins, alors m_c feuilles le territoire. Well, m_c soon proves ce avec age comes expérience easily winning le contest avant continuing sur {PRONOUN/m_c/poss} merry façon",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -1,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet"
+      ],
+      "age": [
+        "senior"
+      ],
+      "skill": [
+        "HUNTER,3"
+      ],
+      "new_thought": "estime pleased montrer ceux whippersnappers a chose ou two",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": false,
+          "values": [
+            "aimer"
+          ],
+          "amount": -5
+        },
+        {
+          "cats_from": [
+            "clan"
+          ],
+          "cats_to": [
+            "m_c"
+          ],
+          "mutual": false,
+          "values": [
+            "respect"
+          ],
+          "amount": 10
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "drive",
+    "event_text": "Le chats c_n ont été scouring le territoire pour m_c mais even dans {PRONOUN/m_c/poss} advanced age, m_c's senses have remained sharp enough pour {PRONOUN/m_c/object} stay two pawsteps ahead de {PRONOUN/m_c/poss} pursuers.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -1,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet",
+        "exiled"
+      ],
+      "age": [
+        "senior"
+      ],
+      "skill": [
+        "SENSE,1"
+      ],
+      "new_thought": "Is thankful {PRONOUN/m_c/subject} {VERB/m_c/weren't/wasn't} attrapé par c_n",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": true,
+          "values": [
+            "aimer"
+          ],
+          "amount": -5
+        },
+        {
+          "cats_from": [
+            "clan"
+          ],
+          "cats_to": [
+            "m_c"
+          ],
+          "mutual": false,
+          "values": [
+            "respect"
+          ],
+          "amount": 5
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "chasse",
+    "event_text": "Le chats c_n have set haut un ambush, espérer obtenir rid m_c once et pour tout However, even dans {PRONOUN/m_c/poss} advanced age, m_c's senses are plus que sharp enough help {PRONOUN/m_c/object} evade le trap.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -2,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue",
+        "kittypet",
+        "exiled"
+      ],
+      "age": [
+        "senior"
+      ],
+      "skill": [
+        "SENSE,1"
+      ],
+      "new_thought": "n'est pas prêt join clan des Étoiles juste yet",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": true,
+          "values": [
+            "aimer"
+          ],
+          "amount": -15
+        },
+        {
+          "cats_from": [
+            "clan"
+          ],
+          "cats_to": [
+            "m_c"
+          ],
+          "mutual": false,
+          "values": [
+            "respect"
+          ],
+          "amount": 10
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "chasse",
+    "event_text": "c_n finds m_c behind quelques sort sheet clear, unmeltable ice, barricading {PRONOUN/m_c/object} inside le Twoleg nid. c_n va have essayer another jour.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "kittypet"
+      ],
+      "new_thought": "Smugly watches le clan chats retreat",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": true,
+          "values": [
+            "aimer"
+          ],
+          "amount": -10
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "drive",
+    "event_text": "c_n finds m_c behind quelques sort sheet clear, unmeltable ice, barricading {PRONOUN/m_c/object} inside le Twoleg nid. c_n va have essayer another jour.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "kittypet"
+      ],
+      "new_thought": "Smugly watches le clan chats retreat",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": true,
+          "values": [
+            "aimer"
+          ],
+          "amount": -10
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "invite",
+    "event_text": "c_n finds m_c behind quelques sort sheet clear, unmeltable ice, barricading {PRONOUN/m_c/object} inside le Twoleg nid. It's impossible carry a conversation outside.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "kittypet"
+      ],
+      "new_thought": "Curiously watches le clan chats retreat"
+    }
+  },
+  {
+    "interaction_type": "chasse",
+    "event_text": "c_n tracks bas m_c's dernier connu location mais seulement finds un abandoned nid et a fading odeur.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "loner"
+      ],
+      "new_thought": "Finds a nouveau tanière avec mieux shelter"
+    }
+  },
+  {
+    "interaction_type": "drive",
+    "event_text": "c_n tracks bas m_c's dernier connu location mais seulement finds un abandoned nid et a fading odeur.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "loner"
+      ],
+      "new_thought": "Finds a nouveau tanière avec mieux shelter"
+    }
+  },
+  {
+    "interaction_type": "invite",
+    "event_text": "c_n tracks bas m_c's dernier connu location mais seulement finds un abandoned nid et a fading odeur.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "loner"
+      ],
+      "new_thought": "Finds a nouveau tanière avec mieux shelter"
+    }
+  },
+  {
+    "interaction_type": "chasse",
+    "event_text": "c_n asks a peu local rogues si they've seen m_c around. Le other rogues are moins que helpful.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "rogue"
+      ],
+      "new_thought": "Wonders pourquoi c_n is looking pour {PRONOUN/m_c/object}"
+    }
+  },
+  {
+    "interaction_type": "drive",
+    "event_text": "c_n asks a peu local rogues si they've seen m_c around. Le other rogues are moins que helpful.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "rogue"
+      ],
+      "new_thought": "Wonders pourquoi c_n is looking pour {PRONOUN/m_c/object}"
+    }
+  },
+  {
+    "interaction_type": "invite",
+    "event_text": "c_n asks a peu local rogues si they've seen m_c around. Le other rogues are moins que helpful.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "rogue"
+      ],
+      "new_thought": "Wonders pourquoi c_n is looking pour {PRONOUN/m_c/object}"
+    }
+  },
+  {
+    "interaction_type": "chasse",
+    "event_text": "c_n tracks m_c bas Quand m_c sees eux advancing sur {PRONOUN/m_c/object} avec bared dents, {PRONOUN/m_c/subject} {VERB/m_c/flee/flees} au-dessus a Twoleg fence et {VERB/m_c/disappear/disappears} into le bushes.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -1,
+    "m_c": {
+      "status": [
+        "a perdu"
+      ],
+      "new_thought": "ne fait pas understand pourquoi {PRONOUN/m_c/poss} vieux Clanmates vouloir blessé {PRONOUN/m_c/object}",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": false,
+          "values": [
+            "aimer"
+          ],
+          "amount": -15
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "drive",
+    "event_text": "c_n tracks m_c bas Quand m_c sees eux advancing sur {PRONOUN/m_c/object} avec bared dents, {PRONOUN/m_c/subject} {VERB/m_c/flee/flees} au-dessus a Twoleg fence et {VERB/m_c/disappear/disappears} into le bushes.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": -1,
+    "m_c": {
+      "status": [
+        "a perdu"
+      ],
+      "new_thought": "ne fait pas understand pourquoi {PRONOUN/m_c/poss} vieux Clanmates vouloir blessé {PRONOUN/m_c/object}",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": false,
+          "values": [
+            "aimer"
+          ],
+          "amount": -15
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "search",
+    "event_text": "c_n puts en dehors le mot tout local groups chats desperate pour n'importe sign ce m_c is encore en dehors là Ils entendre rien dos.",
+    "reputation": [
+      "n'importe"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "a perdu"
+      ],
+      "new_thought": "Wonders si {PRONOUN/m_c/poss} Clanmates have forgotten propos de {PRONOUN/m_c/object}"
+    }
+  },
+  {
+    "interaction_type": "invite",
+    "event_text": "c_n tracks m_c bas mais as soon as m_c sent clan chats {PRONOUN/m_c/subject} {VERB/m_c/turn/turns} tail et flees, warned éteint par leur reputation.",
+    "reputation": [
+      "hostile"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "loner",
+        "rogue"
+      ],
+      "new_thought": "Knows mieux que confiance clan chats"
+    }
+  },
+  {
+    "interaction_type": "invite",
+    "event_text": "Non matter comment beaucoup c_n searches, ils ne peut pas trouver a whisker m_c. Il seems le clan's reputation has enseigné le local kittypets stay dans leur Twolegs' nid.",
+    "reputation": [
+      "hostile"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "kittypet"
+      ],
+      "new_thought": "Shivers dans {PRONOUN/m_c/poss} nid le a pensé de clan chats"
+    }
+  },
+  {
+    "interaction_type": "chasse",
+    "event_text": "Quand c_n finds m_c, {PRONOUN/m_c/subject} {VERB/m_c/greet/greets} le clan chats politely. m_c is stunned quand c_n descends sur {PRONOUN/m_c/object} avec unsheathed griffes, mais {PRONOUN/m_c/subject} {VERB/m_c/react/reacts} juste dans temps sprint éteint",
+    "reputation": [
+      "welcoming"
+    ],
+    "rep_change": -1,
+    "m_c": {
+      "status": [
+        "kittypet",
+        "loner",
+        "rogue"
+      ],
+      "new_thought": "Is stunned discover clan chats are beaucoup plus vicious que {PRONOUN/m_c/subject} a pensé",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": false,
+          "values": [
+            "aimer"
+          ],
+          "amount": -15
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "chasse",
+    "event_text": "As soon as le c_n chats slink into view, m_c turns queue et sprints éteint Chaque chat dans le area knows comment c_n treats outsiders.",
+    "reputation": [
+      "hostile"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "kittypet",
+        "loner",
+        "rogue"
+      ],
+      "new_thought": "Shudders le a pensé running into a c_n guerrier",
+      "relationships": [
+        {
+          "cats_from": [
+            "m_c"
+          ],
+          "cats_to": [
+            "clan"
+          ],
+          "mutual": false,
+          "values": [
+            "aimer"
+          ],
+          "amount": -15
+        }
+      ]
+    }
+  },
+  {
+    "interaction_type": "drive",
+    "event_text": "c_n searches tout au-dessus mais m_c a été lying bas Chaque chat dans le area knows comment c_n treats outsiders.",
+    "reputation": [
+      "hostile"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "kittypet",
+        "loner",
+        "rogue"
+      ],
+      "new_thought": "Shudders le a pensé running into a c_n guerrier"
+    }
+  },
+  {
+    "interaction_type": "invite",
+    "event_text": "Apparently, c_n is getting a reputation avec le local rogues - chaque temps c_n visits one eux ils aller missing. m_c is nowhere be trouvé.",
+    "reputation": [
+      "welcoming"
+    ],
+    "rep_change": 0,
+    "m_c": {
+      "status": [
+        "rogue"
+      ],
+      "new_thought": "Is perfectly heureux où {PRONOUN/m_c/subject} {VERB/m_c/are/is}"
+    }
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "id": "general_rogue_thoughts",
+    "thoughts": [
+      "Souhaite le autre chats errants voudrait partir {PRONOUN/m_c/object} seul",
+      "Snarls n'importe chat ce comes près de",
+      "Wanders éteint sur {PRONOUN/m_c/poss} own",
+      "A été going manque quite un lot récemment",
+      "Sniffs pour {PRONOUN/m_c/poss} suivant meal",
+      "Wonders si {PRONOUN/m_c/subject} peut trouver un chaud lieu pour dormir ce soir",
+      "Was chased par un renard récemment",
+      "Souhaite {PRONOUN/m_c/subject} {VERB/m_c/were/was} dans un chaud nest",
+      "Wonders quoi it's aimer vivre avec Bipèdes",
+      "Est struggling survive sur {PRONOUN/m_c/poss} own",
+      "Est combattre avec autre chat errant sur nourriture",
+      "Laughs le a pensé mort chats 'observe sur' c_n",
+      "Debates si {PRONOUN/m_c/subject} devrait join c_n"
+    ]
+  },
+  {
+    "id": "rogue_to_other_rogues",
+    "thoughts": [
+      "Showing éteint {PRONOUN/m_c/poss} scars r_c"
+    ],
+    "main_age_constraint": [
+      "adult",
+      "senior adult",
+      "senior"
+    ],
+    "random_age_constraint": [
+      "adult",
+      "senior adult",
+      "senior"
+    ],
+    "random_status_constraint": [
+      "rogue"
+    ],
+    "random_outside_status": [
+      "outside"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "rogue_to_playerclan_warriors",
+    "thoughts": [
+      "Veut montrer r_c dans c_n un whole nouveau monde as un chat errant",
+      "Est waiting ambush r_c dans c_n",
+      "Regarde r_c avec slitted eyes comme {PRONOUN/r_c/subject} {VERB/r_c/patrol/patrols} le clan's frontière",
+      "Wonders si r_c voudrait chase {PRONOUN/m_c/object} éteint immédiatement"
+    ],
+    "random_status_constraint": [
+      "n'importe"
+    ],
+    "random_living_status": [
+      "living"
+    ],
+    "random_outside_status": [
+      "clancat"
+    ]
+  },
+  {
+    "id": "kitten_rogue_thoughts",
+    "thoughts": [
+      "Est actuellement en essayant de figure en en dehors comment pour attraper un oiseau"
+    ],
+    "main_age_constraint": [
+      "kitten"
+    ]
+  },
+  {
+    "id": "adolescent_rogue_thoughts",
+    "thoughts": [
+      "Est setting haut un pile thorns pour attraper un chat éteint guard",
+      "Souhaite {PRONOUN/m_c/subject} encore avait {PRONOUN/m_c/poss} famille autour",
+      "A été enseignement {PRONOUN/m_c/self} comment pour chasser",
+      "Manque de {PRONOUN/m_c/poss} amis",
+      "Regrette {PRONOUN/m_c/poss} actions",
+      "Wonders quoi being dans un clan Est aimer",
+      "Est spending un long temps pense propos un bon chat errant nom"
+    ],
+    "main_age_constraint": [
+      "adolescent"
+    ]
+  },
+  {
+    "id": "adult_rogue_thoughts",
+    "thoughts": [
+      "Hisses un missed chatch",
+      "Wonders si {PRONOUN/m_c/subject} devrait build {PRONOUN/m_c/poss} own clan",
+      "Est espérer {PRONOUN/m_c/subject} peut trouver quelque chose fill {PRONOUN/m_c/poss} belly ce soir",
+      "Licks un vieux aching scar dans un attempt soothe il",
+      "Was almost a trouvé par un c_n patrouille",
+      "Est lurking dans c_n territoire",
+      "sent pour gibier"
+    ],
+    "main_age_constraint": [
+      "jeune adult",
+      "adult",
+      "senior adult"
+    ]
+  },
+  {
+    "id": "senior_rogue_thoughts",
+    "thoughts": [
+      "Pense propos finding quelques Bipèdes pour aider {PRONOUN/m_c/object} dans {PRONOUN/m_c/poss} ancien age",
+      "Pense {PRONOUN/m_c/poss} joints sont aching trop beaucoup pour chasser aujourd'hui",
+      "Wonders si {PRONOUN/m_c/subject} peut carry sur"
+    ],
+    "main_age_constraint": [
+      "senior"
+    ]
+  },
+  {
+    "id": "bloodthirsty_rogue_to_alive_playerclan_leadership",
+    "thoughts": [
+      "Tells {PRONOUN/m_c/self} {PRONOUN/m_c/subject} {VERB/m_c/are/is} going kill r_c et prendre leur position dans c_n"
+    ],
+    "random_status_constraint": [
+      "chef",
+      "lieutenant"
+    ],
+    "main_trait_constraint": [
+      "bloodthirsty"
+    ],
+    "random_outside_status": [
+      "clancat"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "cold_rogue",
+    "thoughts": [
+      "Pense propos comment {PRONOUN/m_c/subject} {VERB/m_c/don't/doesn't} avoir besoin anyone else"
+    ],
+    "main_trait_constraint": [
+      "froid"
+    ]
+  },
+  {
+    "id": "shameless_rogue",
+    "thoughts": [
+      "Est manger chat domestique kibble",
+      "Stole quelques random chat domestique's nourriture",
+      "Est manger dog nourriture {PRONOUN/m_c/subject} a trouvé",
+      "Est putting {PRONOUN/m_c/poss} own odeur sur c_n's clearly-marked frontières"
+    ],
+    "main_trait_constraint": [
+      "shameless"
+    ]
+  },
+  {
+    "id": "strange_rogue",
+    "thoughts": [
+      "Crowns {PRONOUN/m_c/self} le ruler tous chats errants"
+    ],
+    "main_trait_constraint": [
+      "strange"
+    ]
+  },
+  {
+    "id": "vengeful_rogue",
+    "thoughts": [
+      "Veut vengeance sur {PRONOUN/m_c/poss} past clan"
+    ],
+    "main_trait_constraint": [
+      "vengeful"
+    ]
+  }
+]

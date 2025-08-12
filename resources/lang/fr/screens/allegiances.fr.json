@@ -1,0 +1,9 @@
+{
+  "fr": {
+    "heading": "<b>Allégeances du clan %{clan_name}</b>",
+    "caring_for": {
+      "one": "<i>(s'occupe de %{kitten})</i>",
+      "many": "<i>(s'occupe de %{kitten_list} et %{last_kitten})</i>"
+    }
+  }
+}

@@ -1,0 +1,524 @@
+[
+  {
+    "event": "Grande Tempête de Neige",
+    "camp": [
+      "n'importe"
+    ],
+    "season": [
+      "Leaf-bare"
+    ],
+    "tags": [],
+    "priority": "primary",
+    "duration": 2,
+    "rarity": "uncommon",
+    "trigger_events": [
+      "Les premiers flocons neige descendent délicatement dans la lumière jaunâtre, certains des plus jeunes chats c_n les poursuivant joyeusement. En l'espace d'une journée, aucun chat ne peut voir au-delà ses moustaches, la forêt étant enveloppée dans une tempête neige."
+    ],
+    "progress_events": {
+      "moon1": [
+        "La neige ne semble pas avoir fin, les nuits et les jours la même teinte blanche morne. Tout ce que c_n peut faire, c'est se déterrer leurs nids chaque matin."
+      ]
+    },
+    "conclusion_events": [
+      "La lumière éblouissante du soleil brille sur la neige blanche et immobile. La tempête neige s'est terminée, bien que la saison-des-feuilles-nues continuer"
+    ],
+    "secondary_disasters": [
+      {
+        "disaster": "Terre Stérile",
+        "triggers_during": "pendant",
+        "chance": 5,
+        "trigger_events": [
+          "La neige a caché toutes les plantes et tous les sentiers, tout ce sur quoi c_n comptait. Les herbes, les endroits préférés pour ramasser la mousse, les meilleures collections toiles d'araignée, tout cela a été oblitéré par des flocons blancs et glacés."
+        ]
+      },
+      {
+        "disaster": "Famine",
+        "triggers_during": "pendant",
+        "chance": 5,
+        "trigger_events": [
+          "Aucun chat ne peut sentir d'odeur proie travers la neige. Il pourrait y avoir des souris juste sous leurs pattes, mais aucun guerrier c_n ne peut les pister, et ceux qui ont la chance d'en voir une glissent plus souvent qu'autrement."
+        ]
+      },
+      {
+        "disaster": "Froid Terrible",
+        "triggers_during": "pendant",
+        "chance": 5,
+        "trigger_events": [
+          "Tout chat avec un pelage fin ne semble pas pouvoir se réchauffer avec toute cette neige qui tombe dans la forêt. Les éternuements et la toux réveillent nombreux chats dans le silence étouffé la tempête."
+        ]
+      }
+    ],
+    "collateral_damage": {}
+  },
+  {
+    "event": "Drought",
+    "camp": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison verte"
+    ],
+    "tags": [],
+    "priority": "primary",
+    "duration": 3,
+    "rarity": "uncommon",
+    "trigger_events": [
+      "lead_name scuffs a patte dans le terre clawing il montrer dep_name et med_name. Il y a un alarming lack moisture là le soil dusty et dry. Il peut be temps declare ce chaud weather a drought, et commencer planning pour le futur.",
+      "med_name pulls aside lead_name. They've noticed quelques le herbes ce grow dans le swampy corners c_n's forêt are beginning wilt dans ce heat.",
+      "Le feuilles sur le arbres wilt et droop, heavy avec le exhaustion ce le chaud weather brings. dans camp chats lounge dans le shade, waiting impatiently pour le bon nuit et le chance chasser. Il n'a pas rained tout lune."
+    ],
+    "progress_events": {
+      "moon1": [
+        "Even le arbres regarder dry. Le chats c_n cart moss entre camp et leur eau source, bringing dos vital liquid leur youngest et oldest Clanmates. Mais là are murmurs discontented gossip - quoi va ils faire si leur eau dries haut",
+        "Le proie ce chats apporter dos le bon-kill pile is beginning regarder faible. Difficult say what's prendre son toll - le heat, ou le difficulty finding eau",
+        "med_name estime le crunch feuille litter donc dry il shatters sous leur footsteps. Ils swallow leur concern - drought cannot be combattu par le clan's guerriers mais med_name peut stock le guérisseur tanière avec remedies against heat stroke et exhaustion."
+      ],
+      "moon2": [
+        "Le drought continues. Le chats c_n pant dans le shade, trop chaud bouger leur tongues dry et tacky.",
+        "Ne... pas even nuit brings bon anymore. Non chat peut dormir travers ce le pouvoir le heat removing even le relief repos",
+        "Le forêt's beaucoup creeks et streams burble non longer. Non chat knows si they'll ever return.",
+        "lead_name looks en dehors au-dessus leur clan huddled dans le meager relief le shade leur dens. Comment are ils supposed combat a foe aimer heat? Ce drought is wasting loin le heart le forêt aimer a maladie"
+      ]
+    },
+    "conclusion_events": [
+      "Le chats c_n tourner leur faces le skies, collecting dans le clairière le heart camp thrumming avec joy comme pluie washes leur pelts sodden et dings éteint le drought-hardened sol Avec eau vie returns le forêt.",
+      "Le shade le canopy, donc souvent leur seulement protection le heat haunting leur woods, maintenant shelters c_n a différent ciel Pluie patters éteint le feuilles au-dessus de eux as le chats bow leur tête dans thanks. clan des Étoiles has entendu leur prayers, et le drought has cassé",
+      "lead_name watches le nuages cueillir trembling dans anticipation et espoir Quand le skies ouvert le sol sucks loin le eau as assoiffé as le clan ce turns leur tête towards le étoiles et lets le vie-giving pluie fill leur throats."
+    ],
+    "secondary_disasters": [
+      {
+        "disaster": "Barren Land",
+        "triggers_during": "pendant",
+        "chance": 1,
+        "trigger_events": [
+          "It's non one's surprise ce le woods are losing leur plants, le undergrowth drooping et wilted as le drought takes son toll.",
+          "med_name a été anticipating ce mais it's encore a huge blow watch quoi devrait be peak herbe cueillette saison tourner into a desperate search pour wilted dusty feuilles",
+          "Le land, suffering sous le heat le drought, juste ne peut pas support le normal plant vie ce devrait be growing sous le forêt canopy."
+        ]
+      },
+      {
+        "disaster": "Famine",
+        "triggers_during": "pendant",
+        "chance": 0,
+        "trigger_events": [
+          "dep_name sighs, organizing another chassant patrouille Ils ne peut pas fix le drought that's driving loin et killing c_n's proie tout ils peut faire is send en dehors plus guerriers et espoir le compétence c_n's hunters peut keep famine bay.",
+          "c_n devrait be growing fat sur le fruits le saison ou fat sur le proie that's eaten ceux fruits, au moins. Mais le drought brings seulement dust et thin pickings.",
+          "Le forêt is silent - silent aimer le depths hiver Mais ce is caused par heat, ne... pas froid. Comment va c_n cope, dans quoi devrait be a saison plenty?"
+        ]
+      },
+      {
+        "disaster": "Wildfire",
+        "triggers_during": "pendant",
+        "chance": 0,
+        "trigger_events": [
+          "Deep dans le forêt, dans a dried, dusty bed feuilles a piece glass catches le chaud sunlight, et le feuille litter begins smolder. A wildfire is né sifflant et crackling, racing travers woods bone dry avec le drought devenir a towering, unstoppable inferno.",
+          "As drought traque c_n, fire follows sur son heels. Non chat knows comment il was né mais le clan scatters avant il cueillette leur vulnerable et running, running pour leur vies as red glowing death chasse eux le woods leur maison falling as proie wildfire's jaws.",
+          "Le smoke reaches c_n premier - mais fire is chaud sur son heels. leur forêt tinder-dry et dusty, c_n are forced courir avant le flames, fleeing le sécurité le dernier scant eau sources within le woods, guerriers grabbing et hauling anyone qui starts automne behind."
+        ]
+      }
+    ],
+    "collateral_damage": {}
+  },
+  {
+    "event": "Wildfire",
+    "camp": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison verte",
+      "Leaf-fall"
+    ],
+    "tags": [],
+    "priority": "both",
+    "duration": 5,
+    "rarity": "uncommon",
+    "trigger_events": [
+      "Smoke billows into le ciel as le distant crackling fire foreshadows a grim fate. A wildfire is blazing travers le forêt.",
+      "c_n shivers as le forêt roars, le chaud dents fire ripping travers leur beloved woods.",
+      "Rien pourrait compare ce ne... pas le roar monsters ou tigers ou lions. Le creaking howl fire rips travers le forêt, scattering tout dans front son glowing destruction."
+    ],
+    "progress_events": {
+      "moon1": [
+        "dans le aftermath le fire le forêt lays encore et silencieux mais le clan knows vie va trouver son façon dos.",
+        "Le haze smoke covers chaque sight, chaque smell, chaque sound. Jusqu'à il lifts, there'll be non telling quoi c_n has perdu - ou quoi they've sauvé.",
+        "Le sol estime chaud underpaw, unnatural et faux Streaked avec soot, le chats c_n stare chaque other avec wide yeux, choqué into silence."
+      ],
+      "moon2": [
+        "Le terror fire lingers dans le hearts et minds c_n. Pendant que quelques réveiller pendant le nuit, reliving leur escape dans leur rêves others cannot dormir tout",
+        "Though le monde seems permanently blackened, sur le charred branches a pine, nouveau needles are unfurling.",
+        "Tout is soot. Il seeps into chaque lap blessed eau chaque mouthful bon-kill, chaque breath air as le guerriers essayer chasser dans ce nouveau exposed, raw monde"
+      ],
+      "moon3": [
+        "Non chat ever a pensé they'd be donc reconnaissant pour weeds, mais seeing vie springing dos c_n's territoire is a spécial kind joy.",
+        "As le forêt sends en dehors nouveau buds, it's difficile sur ceux chats qui perdu quelque chose leur territoire pourrait be moving sur le wildfire, mais ils ne peut pas.",
+        "Arbres send en dehors nouveau branches mingle avec leur soot-stained et charred trunks."
+      ],
+      "moon4": [
+        "Birdsong - c_n a été sans il pour donc long Avec le forêt growing dos vie leur longed pour aube chorus has revenu.",
+        "Il sounds donc strange, mais leur boue a changed color, dos being a fait soil instead soot! Encore un(e) douleur toiletter en dehors pelts though.",
+        "Le growth le forêt has jamais been donc well celebrated par c_n, mais après le devastation le wildfire, le flush green returning estime aimer victory."
+      ]
+    },
+    "conclusion_events": [
+      "enfin, le forêt estime almost normal. Le fire is maintenant rien mais a scar et a memory.",
+      "Il y a non one moment Mais somehow, clawing leur façon step par step, c_n et leur territoire have recovered le fire ce raged travers leur forests.",
+      "It's donc strange, penser le wildfire as quelque chose maintenant distant eux penser chatons hearing propos il dans le nursery ou anciens discussing il en tant que tale leur youth. Mais that's quoi happens, n'est pas il Vie moves sur"
+    ],
+    "secondary_disasters": [
+      {
+        "disaster": "Famine",
+        "triggers_during": "commencer",
+        "chance": 5,
+        "trigger_events": [
+          "Le proie ce once filled le forêt a disappeared, effrayé loin ou tué par le wildfire. un(e) famine forebodes le futur.",
+          "Once encore le chassant patrouilles return empty-pawed. Avec le undergrowth gone et le arbres scorched et burnt, comment peut le chats c_n trouver enough bon-kill survive?",
+          "Chats ribs are starting montrer beneath leur pelts. Le forêt, normally c_n's formidable protector, has petit proie ou vie ici après le wildfire."
+        ]
+      },
+      {
+        "disaster": "Camp Destruction",
+        "triggers_during": "commencer",
+        "chance": 10,
+        "trigger_events": [
+          "Le fire tore travers le camp destroying le carefully built dens et burning haut le bon-kill et herbes Le clan doit rebuild ou bouger sur",
+          "Standing dans camp après le fire burns itself en dehors is devastating. Le landscape is unrecognizable, aimer a skeleton a familiar ami Peut c_n repair il Devrait ils even essayer",
+          "Quoi peut c_n faire avec rien parti? leur maison is gone, eaten par le flames, et le clan wavers avec uncertainty. Faire ils rebuild, ou bouger sur"
+        ]
+      },
+      {
+        "disaster": "Barren Land",
+        "triggers_during": "commencer",
+        "chance": 5,
+        "trigger_events": [
+          "Le land is parti barren once le wildfire a swept travers ne... pas un(e) green plant parti be seen. Herbes va surely be difficile trouver",
+          "Rien échappé le jaws le flames, et le forêt a été stripped naked son green pelt.",
+          "Ne... pas even le feuille litter survived le fire. Instead plants et herbes et undergrowth, le forêt offers seulement soot."
+        ]
+      }
+    ],
+    "collateral_damage": {}
+  },
+  {
+    "event": "Terrible Froid",
+    "camp": [
+      "n'importe"
+    ],
+    "season": [
+      "Leaf-fall",
+      "Leaf-bare"
+    ],
+    "tags": [],
+    "priority": "both",
+    "duration": 2,
+    "rarity": "uncommon",
+    "trigger_events": [
+      "Le air a sharper griffes que n'importe ennemi guerrier. Even le rising soleil cannot faire il gentler, seulement causing le nouveau frozen land glitter dans grim beauty. un(e) terrible froid has venir et sickness va soon follow.",
+      "Il hurts breathe, le froid air aimer daggers dans leur lungs. Le clan hunkers bas dans leur dens, curling tightly around chaque other dans shivering piles. Ce terrible froid va pass, ils dire chaque other, il ne voudra pas be pour forever.",
+      "Le forêt is crying. lead_name's fourrure spikes avec alarm, en essayant de keep calm et prevent panic comme le terrible froid fait le arbres creak et crack."
+    ],
+    "progress_events": {
+      "moon1": [
+        "Le younger chats have forgotten le warmth saison verte, quelques believe ce ils peut jamais obtenir chaud encore et le older chats suffer le froid even plus parce que leur memory chaud days. Both jeune et vieux curl around chaque other pour warmth, et espoir despite le chill ces long nights.",
+        "Il estime neverending, le froid. Le vent ne fait pas even dare disturb il le air donc encore il estime as though il pourrait cut. Noses are covered par tails et pattes are tucked tightly loin as le clan fait tout ils peut avoid freezing.",
+        "Whispers are beginning spread travers camp rumors quoi ils pourrait have done pour clan des Étoiles tourner leur backs et freeze c_n into neverending stillness."
+      ]
+    },
+    "conclusion_events": [
+      "Le soleil rises one jour, rainbow shards ice glinting sur le sol aimer donc beaucoup days avant mais as le jour goes sur Ils melt et tourner boue Pendant que everyone soon gets sale le sunlight estime donc bon sur chaque cat's fourrure, non one peut complain trop beaucoup travers leur ronronne.",
+      "Quand le clan steps leur dens et finds le monde non longer freezing, they're almost choqué par le change. Il avait been donc froid pour donc long they'd forgotten warmth's embrace.",
+      "As le froid loses son grip sur leur throats, le forêt c_n weeps avec relief, arbres oozing sap leur damaged trunks."
+    ],
+    "secondary_disasters": [],
+    "collateral_damage": {}
+  },
+  {
+    "event": "Floods",
+    "camp": [
+      "n'importe"
+    ],
+    "season": [
+      "Nouvelle saison"
+    ],
+    "tags": [],
+    "priority": "both",
+    "duration": 3,
+    "rarity": "uncommon",
+    "trigger_events": [
+      "lead_name checks sur le tiny streams snowmelt crisscrossing le forêt avec growing concern. They're far higher que usual pour ce point dans nouvelle saison, et si ce keeps haut le woods va be flooded.",
+      "c_n huddles dans leur dens, miserable et soaked. Le brambles et forêt canopy encore thin et budding have both échoué sous le heavy, constant pluie Il y a non sound en dehors dans le forêt, là n'a pas been pour days, chaque preystep ou oiseau chirp eclipse par le steady shower eau",
+      "Le sol encore ne... pas fully recovered son green pelt après saison froide, maintenant lies drenched et sodden, plus boue que forêt-floor. A ruisseau is establishing itself correct travers le center camp où le bon-kill pile devrait be - ne... pas ce Il y a been beaucoup bon-kill, ne... pas avec le rains soaking le chassant patrouilles correct bas leur skin."
+    ],
+    "progress_events": {
+      "moon1": [
+        "lead_name wades travers le undergrowth le forêt, concentrating intently sur leur pattes. Le sentier is donc familiar ils pourrait walk il blind, mais walking il haut leur haunches dans le swampy eau ce floods leur forêt is another matter.",
+        "As le floodwaters rise, c_n takes le arbres Là au moins, ils peut chasser, using compétences normally reserved pour le chase juste obtenir around leur territoire. Ils ne peut pas be le seulement creatures driven into le canopy par le floods - surely leur proie is ici trop somewhere."
+      ],
+      "moon2": [
+        "Il seems as though le monde va jamais be dry encore Pendant que le waters have lowered, le chats encore splash travers puddles et rivers encore rage sur un ever present threat."
+      ]
+    },
+    "conclusion_events": [
+      "As le days pass, le forêt slowly dries plus et plus Eventually le boue has disappeared, et le clan peut enfin sentir propre et sûr once plus"
+    ],
+    "secondary_disasters": [
+      {
+        "disaster": "Barren Land",
+        "triggers_during": "pendant",
+        "chance": 1,
+        "trigger_events": [
+          "Le flood rips travers le forêt et feuilles a muddy, dying mess behind il Le herbes le clan depends upon va be scarce dans ce aftermath."
+        ]
+      },
+      {
+        "disaster": "Famine",
+        "triggers_during": "pendant",
+        "chance": 0,
+        "trigger_events": [
+          "As le clan tries trouver nourriture ils realize ce le flood has parti non living proie behind. Le animals le forêt have either courir loin ou drowned, leur floating corpses hardly sûr manger"
+        ]
+      }
+    ],
+    "collateral_damage": {}
+  },
+  {
+    "event": "Twoleg Invasion",
+    "camp": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison verte"
+    ],
+    "tags": [],
+    "priority": "both",
+    "duration": 2,
+    "rarity": "common",
+    "trigger_events": [
+      "Twolegs ont été spotted everywhere around c_n's territoire, crawling dans et en dehors brightly colored nests ce have appeared en dehors nowhere, scaring éteint tout le proie et trampling tout le plants dans le area. Quelques le Twolegs even have fire! Patrouilles va have be organized keep un œil sur eux"
+    ],
+    "progress_events": {
+      "moon1": [
+        "Le abundance de Twolegs dans le area ne fait pas sembler be lessening non matter comment beaucoup days have passed. Odd colored objects ont été trouvé où Twolegs ont été, et quelques ont été leaking odd liquids into le sol spreading strange smells ce linger."
+      ]
+    },
+    "conclusion_events": [
+      "Le dernier Twoleg parti hier leaving behind strange objects, mais thankfully prendre le grand scary choses avec eux Il seems pour le temps being, vie peut aller dos normal."
+    ],
+    "secondary_disasters": [
+      {
+        "disaster": "Wildfire",
+        "triggers_during": "end",
+        "chance": 0,
+        "trigger_events": [
+          "A Twoleg was seen playing avec fire, seemingly enjoying le dangereux plaything aimer a chaton fait a moss ball et juste aimer a chaton, ils perdu control il Le forêt is trop dry dans saison verte stop le fire, et il quickly spreads, le chats c_n seulement able courir avec le repos le animals dans le forêt.",
+          "Le Twolegs sembler enjoy cueillette around grand fires, beaucoup le terror le clan Though le fires sembler be mettre en dehors avant le Twolegs partir it's non surprise quand quelques embers persist et le forêt begins aller haut dans flames."
+        ]
+      },
+      {
+        "disaster": "Proie Sickness",
+        "triggers_during": "pendant",
+        "chance": 0,
+        "trigger_events": [
+          "Le objects le Twolegs apporter smell donc enticing, mais le chats c_n avoid eux as beaucoup as possible Il seulement occurs eux ce le proie ils donc rely sur pour nourriture pourrait ne... pas faire le même quand le premier chats commencer getting malade."
+        ]
+      }
+    ],
+    "collateral_damage": {}
+  },
+  {
+    "event": "Proie Sickness",
+    "camp": [
+      "n'importe"
+    ],
+    "season": [
+      "Nouvelle saison",
+      "Saison verte",
+      "Leaf-fall",
+      "Leaf-bare"
+    ],
+    "tags": [],
+    "priority": "both",
+    "duration": 2,
+    "rarity": "uncommon",
+    "trigger_events": [
+      "Le objects le Twolegs apporter smell donc enticing, mais le chats c_n avoid eux as beaucoup as possible Il seulement occurs eux ce le proie ils donc rely sur pour nourriture pourrait ne... pas faire le même quand le premier chats commencer getting malade.",
+      "Le proie a été facile catch lately, though even le freshest bon-kill a semblait un(e) petit éteint Le guérisseur tanière has plus work que usual, et bellyaches are maintenant très common."
+    ],
+    "progress_events": {
+      "moon1": [
+        "Il y a quelque chose faux avec le proie dans le forêt. Non matter comment difficile le guerriers essayer catch en bonne santé proie le bon-kill encore causes bellyaches ou pire et n'importe quoi ce smells even a petit faux is taken loin et buried, far, far loin affamé mouths."
+      ]
+    },
+    "conclusion_events": [
+      "Fresh-kill tastes a petit mieux a petit brighter, aimer it's cleaner. Pendant que le clan pourrait be a petit thinner que ils a utilisé be, il seems as si ils peut maintenant manger n'importe quoi ils catch encore - si ils peut catch il"
+    ],
+    "secondary_disasters": [],
+    "collateral_damage": {}
+  },
+  {
+    "event": "Horrible Storms",
+    "camp": [
+      "n'importe"
+    ],
+    "season": [
+      "Nouvelle saison",
+      "Saison verte",
+      "Leaf-fall"
+    ],
+    "tags": [],
+    "priority": "both",
+    "duration": 2,
+    "rarity": "common",
+    "trigger_events": [
+      "Le winds begin hurler travers le arbres aimer le monde itself is going war avec c_n. suivi dans le pawsteps le vent are le dark nuages et pluie avec le wrath le ciel crashing across le ciel avec thunderous bellows, lightning causing chaque cat's hair se tenir debout sur end."
+    ],
+    "progress_events": {
+      "moon1": [
+        "Le storms continuer thrash le forêt, arbres crackling tout around eux quelques dropping limbs, quelques falling au-dessus Grand hailstones parfois automne le ciel causing chaque chat courir pour le nearest tanière, et le unpredictability il fait chassant difficile"
+      ]
+    },
+    "conclusion_events": [
+      "Le ciel is non longer war avec c_n. Le hurlant vent et pluie a lessened a ronronner un(e) chaton, avant disappearing entirely, leaving seulement le aftermath dans son réveiller Birdsong is entendu dans le arbres le forêt once encore"
+    ],
+    "secondary_disasters": [
+      {
+        "disaster": "Floods",
+        "triggers_during": "pendant",
+        "chance": 0,
+        "trigger_events": [
+          "Le ciel a apporté avec il swelling rivers ce combat leur embankments. Eau flows freely sans un(e) sentier, et chaque chat has keep leur griffes sur le sol keep themselves floating loin"
+        ]
+      },
+      {
+        "disaster": "Wildfire",
+        "triggers_during": "pendant",
+        "chance": 0,
+        "trigger_events": [
+          "Avec tout le pluie il devrait be impossible pour a fire commencer mais le ciel ne fait pas care propos possible Lightning cracks across le ciel et aimer a clawstrike au-dessus de, slashes le top un vieux arbre, splitting il dans half et lighting il sur fire donc chaud ne... pas even le rains peut mettre il en dehors Il quickly begins spread."
+        ]
+      },
+      {
+        "disaster": "Famine",
+        "triggers_during": "pendant",
+        "chance": 0,
+        "trigger_events": [
+          "Le monde seems ont été washed en dehors par le ciel non proie is be trouvé dans c_n's territoire, et chaque burrow they've trouvé is seulement plein eau Lean days are ahead."
+        ]
+      }
+    ],
+    "collateral_damage": {}
+  },
+  {
+    "event": "Famine",
+    "camp": [
+      "n'importe"
+    ],
+    "season": [
+      "Nouvelle saison",
+      "Saison verte",
+      "Leaf-fall",
+      "Leaf-bare"
+    ],
+    "tags": [],
+    "priority": "secondary",
+    "duration": 3,
+    "rarity": null,
+    "trigger_events": [],
+    "progress_events": {
+      "moon1": [
+        "Le clan chasse et scrounges pour n'importe hint possible nourriture mais ils jamais sembler trouver enough.",
+        "As famine chasse le clan none leur own chasse sembler enough drive il haunting leur pattes.",
+        "Chaque chat dans le clan seems a petit sadder, a petit plus serious as le situation dawns sur eux tout Ils have essayer trouver plus proie avant il becomes trop tard"
+      ],
+      "moon2": [
+        "c_n a a commencé wandering past leur frontières trouver proie Pendant que il pourrait ne... pas be as beaucoup as ils espéré pour n'importe catch is considered a blessing de clan des Étoiles, even si quelques proie pourrait smell aimer un(e) rival clan Non questions are demandé si il means ne... pas going affamé",
+        "Chaque scrap, chaque catch, chaque piece apporté dos le clan il tout carries such weight. Avec proie donc scarce, chaque mouthful is critical.",
+        "Jamais avant has le whispered prayers à clan des Étoiles au-dessus chaque catch semblait donc heartful. Tout le chats de clan peut faire avec faim dogging leur pawsteps is leur meilleur Le repos is dans le pattes le étoiles"
+      ]
+    },
+    "conclusion_events": [
+      "Proie has revenu le forêt, le famine enfin au-dessus",
+      "Though le proie a a commencé courir well encore quelques le guerriers encore sembler be prendre chaque missed bondir en tant que griffe-wound. It's un(e) difficile mindset recover de",
+      "Le forêt is once encore humming avec vie et slowly le clan starts trop comme well, making haut pour le difficile times avec jokes et partage tongues et basking together dans le bright soleil"
+    ],
+    "secondary_disasters": [],
+    "collateral_damage": {}
+  },
+  {
+    "event": "Barren Land",
+    "camp": [
+      "n'importe"
+    ],
+    "season": [
+      "Nouvelle saison",
+      "Saison verte",
+      "Leaf-fall",
+      "Leaf-bare"
+    ],
+    "tags": [],
+    "priority": "secondary",
+    "duration": 3,
+    "rarity": null,
+    "trigger_events": [],
+    "progress_events": {
+      "moon1": [
+        "As le herbe réserves dwindle, reactions are divided. Ceux qui dismiss le guérison help herbes strut, unconcerned, mais wiser minds have déjà begun worry.",
+        "As herbe cueillette patrouilles return, fruitless et épuisé le clan starts track le growth le forêt plants avec concern.",
+        "Surely le herbes va resprout soon. Ou le clan va be able trouver potency dans leur roots. Ou another clan va send help. Surely."
+      ],
+      "moon2": [
+        "chassant herbes is normally easier que chassant living breathing proie mais avec le plants withering et dying, Il y a rien c_n peut faire",
+        "They're going commencer losing chats soon, si le forêt ne fait pas regain son green pelt. Losing eux blessures they'd otherwise have survived, diseases ils devrait ont été fort enough combat éteint unfair, unnecessary, uncalled pour deaths.",
+        "Jamais a fait c_n penser they'd envy le Twolegs et leur ability call plants le sol Là are ceux who'd donner leur pelt be capable ce correct maintenant as le forêt continues fail eux"
+      ]
+    },
+    "conclusion_events": [
+      "Là is such peace, such profound relief, dans sprouting feuilles c_n a gone donc long avec le woods around eux dying ce le nouveau growth draws un(e) crowd appreciate il",
+      "Green creeps dos c_n's forêt, dans tangled growth swirling haut trunks, dans deep plein green calling le wilted dos vie dans nouveau buds et tiny sprouts. Le land is barren non plus",
+      "enfin, le herbe réserves have drifted en dehors le focus c_n's gossip, et dos into seulement being le concern le experts qui utiliser eux Le forêt, pour donc long withered, is returning son former bounty."
+    ],
+    "secondary_disasters": [],
+    "collateral_damage": {}
+  },
+  {
+    "event": "Camp Destruction",
+    "camp": [
+      "n'importe"
+    ],
+    "season": [
+      "Nouvelle saison",
+      "Saison verte",
+      "Leaf-fall",
+      "Leaf-bare"
+    ],
+    "tags": [],
+    "priority": "secondary",
+    "duration": 3,
+    "rarity": null,
+    "trigger_events": [],
+    "progress_events": {
+      "moon1": [
+        "It's both exhausting et heartbreaking, tearing bas le battered remnants quoi a utilisé be a sûr et whole maison Mais c_n grits leur dents et hurle encouragement chaque other. Rien va drive eux le forêt, et they're determined faire ce leur maison encore",
+        "As dep_name roughly rips bas le cassé dos le nursery, pulling bas le brambles ce échoué protect il quelque chose flutters bas le long de avec eux Feathers le artfully a fait carefully chosen chaton-nests inside, heartbreaking survivors le devastation c_n.",
+        "As lead_name surveys le camp plein leur chats hauling le tattered wreckage leur vies en dehors le dirt-place, ils wonder si staying ici was le correct decision. Comment peut n'importe quoi be le même après ce Comment peut n'importe chat ever sentir sûr ici encore sur le sol ce was supposed be leur greatest et safest shelter?",
+        "lead_name announced leur plans confidently, quoi eu besoin arriver repair le camp Mais ils ne peut pas watch as le shattered wreckage le apprentices' tanière is torn bas et carted loin Maybe it's a weakness. Mais ils ne peut pas watch.",
+        "As c_n works dans frenzied activity, dep_name is appelé au-dessus One le oldest c_n's chats ne voudra pas donner haut leur nid, ne... pas even as cassé et shattered as il is. Ils ne peut pas be convinced, et eventually dep_name a prendre il eux au-dessus leur protests. They'll obtenir a nouveau one, a mieux one, un(e) perfect one dans leur rebuilt maison dep_name vows. Mais it's encore ne... pas enough. dep_name ne peut pas fix ce",
+        "À rebuild leur shattered camp et leur shattered vies, le clan doit clear en dehors le wreckage leur vieux maison Mais il is son own sort death process, le loss leur maison leur sécurité, leur innocence."
+      ],
+      "moon2": [
+        "Stiff dormir dans a messy pile disorganized Clanmates, c_n nevertheless attacks le task ahead avec purpose, comme one bringing dans nouveau brambles, weaving nouveau walls, et plucking fourrure bon-kill line leur nouveau nests.",
+        "Le camp is beginning prendre shape encore et dep_name is reassured par le spirited discussions ce they're having mediate entre le guerriers claiming nid spots.",
+        "Ils peut faire ce c_n va rise ce stronger, mieux prepared, ils va prendre quoi est arrivé et ensure il peut jamais prendre leur maison eux encore As le brambles are apporté dans pour le rising camp walls, Il y a espoir sur le horizon."
+      ]
+    },
+    "conclusion_events": [
+      "Le walls et dens le camp regarder donc différent maintenant le kittenhood paths ce avait been donc comforting have tout changed, mais even avec le slight sting perdu nostalgia, leur maison is, pour maintenant once encore sûr et whole. Le façon il was va donner façon comment il is maintenant et pendant que choses have changed, le ronronne et miaule c_n va faire il sound aimer maison juste aimer ils toujours have.",
+      "As le sunlight is once encore shaded en dehors par le sécurité bramble et buisson, le camp is beginning sentir aimer maison once plus Ne... pas le même non mais perhaps il ne fait pas avoir besoin be.",
+      "Padding en dehors leur tanière, lead_name yawns, swamping leur nez avec le odeur forêt et clan once plus intermingled into le specific mix a en bonne santé camp",
+      "Le oldest c_n are encore complaining propos le changes, mais dep_name ne fait pas penser they're actually serious anymore. Le camp though nouveau is once encore beginning sentir aimer maison",
+      "Il va prendre temps lead_name knows. It'll be beaucoup lunes avant ils peut pad travers ce nouveau camp blindfolded et odeur-struck aimer ils a utilisé be able faire dans son previous incarnation, et rien peut apporter dos le maison leur youth. Mais ce peut be maison et maintenant quand ils regarder il tout ils peut sentir is le amour le clan ce rebuilt il",
+      "med_name fusses avec le herbe réserves. Ils aimer le nouveau system, mais il ne fait pas have le familiarity le vieux Encore that's le façon il et n'est pas tout c_n feeling aimer ce un extent? leur nouveau camp is a labor amour et effort, mais it's fine miss quoi venu avant il"
+    ],
+    "secondary_disasters": [],
+    "collateral_damage": {}
+  }
+]

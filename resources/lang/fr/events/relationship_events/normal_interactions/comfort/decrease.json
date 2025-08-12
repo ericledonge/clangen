@@ -1,0 +1,310 @@
+[
+  {
+    "id": "comfort_de_low1",
+    "intensity": "bas",
+    "interactions": [
+      "m_c overheard a joke r_c {PRONOUN/m_c/subject} n'ont pas fait obtenir",
+      "m_c tries have a conversation avec r_c mais il ends haut awkward quand neither eux speak haut",
+      "m_c caught r_c rolling {PRONOUN/r_c/poss} eyes après m_c a demandé pour help.",
+      "Quand m_c a demandé r_c pour help, r_c ignored {PRONOUN/m_c/object}.",
+      "m_c notices a strange glint dans r_c's yeux.",
+      "m_c struggles faire sense quelque chose trivial r_c dit.",
+      "m_c ne peut pas help mais sentir uneased r_c's words lately.",
+      "m_c noticed ce r_c avait a sour expression pendant que looking a Clanmate dans le distance.",
+      "m_c a senti yeux sur {PRONOUN/m_c/poss} dos, et quand {PRONOUN/m_c/subject} a regardé r_c was quickly turning loin",
+      "m_c thinks ce r_c's tone sounds éteint aujourd'hui",
+      "r_c laughs a petit trop long one m_c's jokes.",
+      "m_c sees r_c staring éteint into le distance. It's kind creepy.",
+      "r_c ne fait pas say sorry quand bumping into m_c.",
+      "m_c sees le sang gibier bon sur r_c's pattes et se sent prickle discomfort."
+    ]
+  },
+  {
+    "id": "comfort_de_low2",
+    "intensity": "bas",
+    "interactions": [
+      "m_c dit quelque chose ce rubbed r_c le faux façon",
+      "m_c was being condescending towards r_c tout jour long",
+      "r_c is upset après spending le jour avec m_c's mauvais attitude.",
+      "m_c et r_c say goodbye, mais end haut walking dans le même direction.",
+      "m_c wonders quoi {PRONOUN/m_c/subject} a fait faire r_c donc rude towards {PRONOUN/m_c/object} aujourd'hui",
+      "m_c et r_c reach pour le même piece proie et bicker au-dessus il m_c gets il",
+      "m_c et r_c reach pour le même piece proie et bicker au-dessus il r_c gets il",
+      "m_c bickers avec r_c au-dessus qui gets quoi nid material.",
+      "Tard nuit, m_c finds r_c sitting seul le edge camp Ils aller dos leur dens sans éloquence.",
+      "Le silence entre m_c et r_c estime plus uncomfortable que usual.",
+      "Both m_c et r_c avoid one another's œil contact.",
+      "Après le clan finds a strange object, m_c notes ce r_c a été a petit trop fascinated avec il",
+      "Il seems aimer Il y a un unspoken apology entre m_c et r_c."
+    ],
+    "reaction_random_cat": {
+      "comfort": "decrease"
+    }
+  },
+  {
+    "id": "comfort_de_med1",
+    "interactions": [
+      "m_c finds le façon r_c acts increasingly uncomfortable.",
+      "m_c thinks r_c a été acting stuck haut et rude.",
+      "m_c swears ce r_c's crocs are longer que usual.",
+      "m_c's hackles raise quand r_c passes par",
+      "m_c avait a terrible rêve propos r_c.",
+      "m_c worries propos r_c's mental stability.",
+      "m_c ne peut pas stop thinking propos le strange joke r_c raconté le other jour.",
+      "r_c dit quelque chose le other jour ce a fait m_c nervous.",
+      "m_c realizes ce a strange smell dans camp is coming r_c.",
+      "m_c tells {PRONOUN/m_c/poss} Clanmates ce something's éteint propos r_c.",
+      "Le lune casts a shadow sur r_c's visage dans a façon ce fait m_c uneasy.",
+      "Pour a moment m_c a pensé r_c sounded aimer someone else.",
+      "Après r_c finished {PRONOUN/r_c/poss} nourriture m_c noticed {PRONOUN/r_c/subject} a fait a mess."
+    ]
+  },
+  {
+    "id": "comfort_kit_de_med1",
+    "interactions": [
+      "m_c estime aimer r_c was trop rough pendant que playing.",
+      "m_c ne fait pas penser r_c was playing fair.",
+      "m_c accuses r_c cheating pendant a game hide-n-seek!",
+      "m_c cries après r_c wins one leur games."
+    ],
+    "main_status_constraint": [
+      "chaton"
+    ],
+    "random_status_constraint": [
+      "chaton"
+    ]
+  },
+  {
+    "id": "comfort_de_med2",
+    "interactions": [
+      "m_c called r_c le faux nom",
+      "r_c squashes a bug ce m_c was observe.",
+      "m_c won't prendre r_c seriously.",
+      "m_c accuses r_c stealing quelque chose",
+      "r_c interrupted m_c say quelque chose frivolous.",
+      "m_c was rudely awoken par r_c.",
+      "r_c says ce m_c smells weird.",
+      "m_c keeps looking behind r_c pendant leur conversation.",
+      "r_c ne voudra pas dire m_c quoi {PRONOUN/r_c/subject} finds donc funny.",
+      "m_c ne fait pas penser r_c's weird joke was juste a joke."
+    ],
+    "reaction_random_cat": {
+      "comfort": "decrease"
+    }
+  },
+  {
+    "id": "comfort_de_med3",
+    "interactions": [
+      "r_c is suivi m_c around.",
+      "r_c tells m_c ce {PRONOUN/m_c/poss} pelt looks aimer a différent color aujourd'hui",
+      "r_c keeps tilting {PRONOUN/r_c/poss} tête pendant que looking m_c.",
+      "r_c giggles beneath {PRONOUN/r_c/poss} breath chaque temps m_c walks par",
+      "m_c is mettre éteint par r_c's grand toothy grin.",
+      "m_c swears ce r_c n'a pas blinked aujourd'hui",
+      "m_c notices ce r_c looks a petit trop entertained par a Clanmate's unsettling histoire"
+    ],
+    "random_trait_constraint": [
+      "strange"
+    ]
+  },
+  {
+    "id": "comfort_de_med4",
+    "interactions": [
+      "r_c talks m_c a bit trop enthusiastically propos comment meilleur kill proie.",
+      "r_c a commencé a combat avec m_c.",
+      "m_c notices ce r_c n'a pas groomed gibier bon sang éteint {PRONOUN/r_c/poss} patte.",
+      "m_c notices ce r_c is playing avec {PRONOUN/r_c/poss} gibier bon.",
+      "m_c notices ce r_c looks a petit trop entertained par a Clanmate's unsettling histoire"
+    ],
+    "random_trait_constraint": [
+      "bloodthirsty"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "guérisseur apprenti",
+      "médiateur apprenti",
+      "guerrier",
+      "guérisseur",
+      "médiateur",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ]
+  },
+  {
+    "id": "comfort_de_med5",
+    "interactions": [
+      "r_c hissed m_c.",
+      "r_c tells m_c partir {PRONOUN/r_c/object} seul.",
+      "r_c is glaring m_c across le camp",
+      "m_c asks propos r_c's jour et gets non response.",
+      "r_c growls quand m_c gets trop proche",
+      "r_c seems amused quand m_c trips.",
+      "r_c says quelque chose bitter m_c."
+    ],
+    "random_trait_constraint": [
+      "froid"
+    ]
+  },
+  {
+    "id": "comfort_de_med6",
+    "interactions": [
+      "r_c crashes into m_c pendant que eager pour le nouveau jour.",
+      "r_c rejects m_c's advice sans letting {PRONOUN/m_c/object} finish.",
+      "r_c interrupts m_c pendant a conversation.",
+      "r_c blurts en dehors quelque chose m_c wishes ce r_c held {PRONOUN/r_c/poss} tongue.",
+      "r_c says quelque chose mauvais propos m_c that's been sur everyone's mind."
+    ],
+    "random_trait_constraint": [
+      "bold",
+      "oblivious"
+    ]
+  },
+  {
+    "id": "comfort_de_high1",
+    "intensity": "haut",
+    "interactions": [
+      "m_c bristles après being scolded par r_c.",
+      "r_c laughs quelque chose m_c dit ce shouldn't ont été laughed à",
+      "m_c sees r_c neglect a Clanmate.",
+      "m_c ne fait pas penser ce r_c's smile is genuine.",
+      "Chaque muscle dans m_c's corps tenses quand r_c walks par",
+      "m_c keeps having mauvais rêves propos r_c.",
+      "m_c toujours notices r_c lurking nearby.",
+      "m_c badly misinterprets r_c's words.",
+      "r_c keeps pacing around le clairière tard nuit et m_c is le seulement one qui notices.",
+      "m_c is discomforted par r_c's muttering.",
+      "m_c estime extremely unsettled quand r_c looks à {PRONOUN/m_c/object}.",
+      "m_c ne peut pas stop thinking propos le façon r_c glared à {PRONOUN/r_c/object} Clanmate."
+    ]
+  },
+  {
+    "id": "comfort_de_high2",
+    "intensity": "haut",
+    "interactions": [
+      "m_c is telling jokes propos r_c.",
+      "r_c ne voudra pas dire m_c quoi {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} doing.",
+      "Le clan estime uneasy whenever m_c et r_c speak chaque other.",
+      "m_c et r_c are joking around together, mais le jokes are becoming targeted.",
+      "m_c a dit r_c shut haut",
+      "Pendant a conversation avec r_c, m_c says quelque chose trop bluntly.",
+      "m_c scolds r_c pour ne... pas telling anyone propos a piece crowfood dans le pile.",
+      "r_c thinks m_c is lying quand {PRONOUN/m_c/subject} {VERB/m_c/apologize/apologizes} pour quelque chose",
+      "m_c tells r_c ce {PRONOUN/r_c/subject} {VERB/r_c/look/looks} terrible aujourd'hui",
+      "m_c was sarcastic r_c un inappropriate temps",
+      "m_c hisses r_c au-dessus quelque chose petit"
+    ],
+    "reaction_random_cat": {
+      "comfort": "decrease"
+    },
+    "main_status_constraint": [
+      "apprenti",
+      "guérisseur apprenti",
+      "médiateur apprenti",
+      "guerrier",
+      "guérisseur",
+      "médiateur",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "guérisseur apprenti",
+      "médiateur apprenti",
+      "guerrier",
+      "guérisseur",
+      "médiateur",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ]
+  },
+  {
+    "id": "comfort_de_high3",
+    "intensity": "haut",
+    "interactions": [
+      "m_c shivers après noticing r_c suivi {PRONOUN/m_c/object} around aimer a shadow.",
+      "m_c se sent chill après noticing r_c is nearby.",
+      "observe r_c stalk silently around camp fait m_c sentir uneasy.",
+      "m_c ne fait pas aimer le façon r_c seems overwhelm le camp avec {PRONOUN/r_c/poss} presence.",
+      "Even though r_c is a respectable Clanmate, m_c ne peut pas help mais penser {PRONOUN/r_c/subject} pourrait be haut non bon",
+      "m_c swore {PRONOUN/m_c/subject} a vu r_c burying quelque chose",
+      "m_c peut smell sang sur r_c, mais Il y a rien là",
+      "m_c sees a darkness dans r_c's yeux.",
+      "A heavy feeling culpabilité weighs sur m_c whenever {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} kind r_c.",
+      "Le mauvais rêves ce m_c has propos r_c are progressively getting pire et pire",
+      "m_c wonders pourquoi ils toujours voir r_c en dehors de {PRONOUN/r_c/poss} tanière nuit."
+    ],
+    "random_trait_constraint": [
+      "bloodthirsty",
+      "froid",
+      "vengeful"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "guérisseur apprenti",
+      "médiateur apprenti",
+      "guerrier",
+      "guérisseur",
+      "médiateur",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ]
+  },
+  {
+    "id": "comfort_de_high4",
+    "intensity": "haut",
+    "interactions": [
+      "m_c ne fait pas aimer le façon ce r_c seems enjoy {PRONOUN/r_c/poss} influence au-dessus le clan",
+      "Beaucoup m_c's dismay, r_c has demandé {PRONOUN/m_c/object} faire another difficult task.",
+      "m_c thinks ce r_c is casting a dark shadow au-dessus le whole clan's reputation.",
+      "m_c noticed ce choses have gotten plus tense depuis r_c earned {PRONOUN/r_c/poss} rank.",
+      "Quand r_c addresses le clan m_c notices a frightening edge à {PRONOUN/r_c/poss} tone.",
+      "m_c is inquiet ce r_c pourrait be sending le clan bas a dark sentier."
+    ],
+    "random_trait_constraint": [
+      "bloodthirsty",
+      "froid",
+      "vengeful"
+    ],
+    "main_status_constraint": [
+      "apprenti",
+      "guérisseur apprenti",
+      "médiateur apprenti",
+      "guerrier",
+      "guérisseur",
+      "médiateur",
+      "lieutenant",
+      "chef",
+      "ancien"
+    ],
+    "random_status_constraint": [
+      "chef",
+      "lieutenant"
+    ]
+  },
+  {
+    "id": "comfort_de_high5",
+    "intensity": "haut",
+    "interactions": [
+      "m_c notices ce r_c ne fait pas sembler care si {PRONOUN/r_c/poss} treatments blessé.",
+      "m_c overhears r_c complaining propos donner herbes chats ce ne font pas 'deserve' eux",
+      "m_c is startled r_c's views sur partage herbes avec other Clans",
+      "m_c noticed ce là are moins deathberries que usual dans r_c's herbe storage.",
+      "m_c estime plus nauseous après being treated r_c pour a stomach ache.",
+      "m_c catches r_c doing experimental treatments sur a piece gibier bon.",
+      "m_c bristles après seeing r_c add plus deathberries à {PRONOUN/r_c/poss} herbe storage."
+    ],
+    "random_trait_constraint": [
+      "bloodthirsty",
+      "froid",
+      "vengeful"
+    ],
+    "random_status_constraint": [
+      "guérisseur",
+      "guérisseur apprenti"
+    ]
+  }
+]

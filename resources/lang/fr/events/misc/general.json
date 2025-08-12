@@ -1,0 +1,9559 @@
+[
+  {
+    "event_id": "gen_misc_murderreveal_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder_reveal"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 4,
+    "event_text": "m_c ne peut pas keep ce secret anymore. {PRONOUN/m_c/subject/CAP} {VERB/m_c/request/requests} a clan réunion, où {PRONOUN/m_c/subject} {VERB/m_c/reveal/reveals} le terrible secret {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} gardé; {PRONOUN/m_c/subject} tué mur_c.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "righteous",
+        "bold",
+        "strict",
+        "nervous",
+        "insecure"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan",
+          "high_lawful"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "respect",
+          "comfort",
+          "aimer"
+        ],
+        "amount": -30
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_murderreveal_any2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder_reveal"
+    ],
+    "frequency": 3,
+    "event_text": "r_c is stunned quand {PRONOUN/r_c/subject} {VERB/r_c/discover/discovers} m_c carelessly bragging propos killing mur_c a wandering loner.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "oblivious",
+        "arrogant",
+        "daring",
+        "bold",
+        "confident",
+        "flamboyant"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_murderreveal_any3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder_reveal"
+    ],
+    "frequency": 3,
+    "event_text": "m_c is truthful quand r_c questions {PRONOUN/m_c/object} propos mur_c's strange death. m_c claims ce mur_c deserved die après quoi {PRONOUN/mur_c/subject} a fait m_c.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "vengeful",
+        "righteous",
+        "rebellious",
+        "troublesome",
+        "bloodthirsty",
+        "fierce",
+        "froid"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_murderreveal_any4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder_reveal"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 4,
+    "event_text": "m_c boldly confesses le entire clan ce {PRONOUN/m_c/subject} tué mur_c. m_c claims ce mur_c deserved payer pour quoi {PRONOUN/mur_c/subject} a fait",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "vengeful",
+        "righteous",
+        "rebellious",
+        "troublesome",
+        "bloodthirsty",
+        "fierce",
+        "froid"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan",
+          "high_lawful"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "respect",
+          "comfort",
+          "aimer"
+        ],
+        "amount": -15
+      },
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "respect",
+          "comfort",
+          "aimer"
+        ],
+        "amount": -30
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_murderreveal_any5",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder_reveal"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 3,
+    "event_text": "m_c's froid yeux ne font pas blink quand {PRONOUN/m_c/subject} {VERB/m_c/are/is} accused murdering mur_c, et seulement simply states ce le clan is mieux éteint sans mur_c anyways.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "froid",
+        "bold",
+        "daring",
+        "strict"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_murderreveal_any6",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder_reveal"
+    ],
+    "frequency": 2,
+    "event_text": "m_c ne fait pas change expressions dans le slightest quand r_c accuses {PRONOUN/m_c/object} murdering mur_c. Qui cares?",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "froid",
+        "bold",
+        "strict",
+        "confident",
+        "calm",
+        "shameless",
+        "arrogant"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_murderreveal_any7",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder_reveal"
+    ],
+    "frequency": 2,
+    "event_text": "r_c avoids m_c tout costs après accidentally witnessing mur_c's murder. r_c knows {PRONOUN/r_c/subject} ne peut pas keep il a secret mais is terrified quoi m_c pourrait faire",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "vengeful",
+        "fierce"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "respect",
+          "comfort",
+          "aimer"
+        ],
+        "amount": -30
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_murderreveal_any8",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder_reveal"
+    ],
+    "frequency": 2,
+    "event_text": "r_c gathers tout le courage {PRONOUN/r_c/subject} {VERB/r_c/have/has} et quietly tells m_c {PRONOUN/r_c/subject} {VERB/r_c/know/knows} quoi {PRONOUN/m_c/subject} a fait mur_c. m_c glares menacingly et threatens r_c avec le même fate si {PRONOUN/r_c/subject} {VERB/r_c/don't/doesn't} keep {PRONOUN/r_c/poss} bouche shut.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "vengeful",
+        "fierce"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "respect",
+          "comfort",
+          "aimer"
+        ],
+        "amount": -30
+      }
+    ],
+    "future_event": [
+      {
+        "event_type": "death",
+        "pool": {
+          "sub_type": [
+            "murder"
+          ],
+          "event_id": [],
+          "excluded_event_id": [
+            "gen_death_murder_anydep1",
+            "gen_death_murder_anydep2"
+          ]
+        },
+        "moon_delay": [
+          1,
+          10
+        ],
+        "involved_cats": {
+          "m_c": "r_c",
+          "r_c": "m_c"
+        }
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_murderreveal_any9",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder_reveal"
+    ],
+    "frequency": 3,
+    "event_text": "m_c laughs menacingly as r_c accuses {PRONOUN/m_c/object} murdering mur_c. Donc quoi si {PRONOUN/m_c/subject} a fait Quoi is r_c going faire propos il",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "vengeful",
+        "confident",
+        "playful",
+        "troublesome",
+        "arrogant",
+        "cunning"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_murderreveal_any10",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder_reveal"
+    ],
+    "frequency": 3,
+    "event_text": "m_c ne peut pas keep ce secret anymore. Quand {PRONOUN/m_c/subject} {VERB/m_c/find/finds} {PRONOUN/m_c/self} seul avec r_c, {PRONOUN/m_c/subject} {VERB/m_c/tell/tells} le histoire mur_c's death.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "relationship_status": [
+        "listens_to"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "respect",
+          "comfort"
+        ],
+        "amount": -30
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_murderreveal_any11",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder_reveal"
+    ],
+    "frequency": 2,
+    "event_text": "r_c overheard m_c muttering dans {PRONOUN/m_c/poss} dormir griffes slashing le air. {PRONOUN/m_c/poss/CAP} muttering confirms quoi r_c toujours suspected - m_c was le one responsable pour mur_c's death.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "respect",
+          "comfort"
+        ],
+        "amount": -30
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_murderreveal_any12",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder_reveal"
+    ],
+    "frequency": 2,
+    "event_text": "r_c n'était pas even suspecting {PRONOUN/m_c/object}. Mais as soon as r_c mentions mur_c's death, m_c breaks bas telling comment {PRONOUN/m_c/subject} n'ont pas fait intend faire il ce il was tout juste un accident. Entre wails, m_c desperately begs pour r_c understand {PRONOUN/m_c/subject} jamais voulu mur_c die.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "childish",
+        "aimer",
+        "compatissant",
+        "playful",
+        "thoughtful",
+        "loyal",
+        "sincere"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "respect",
+          "comfort",
+          "aimer"
+        ],
+        "amount": -15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_murderreveal_any13",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder_reveal"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 3,
+    "event_text": "c_n is surpris quand m_c gathers everyone say quelque chose important {PRONOUN/m_c/subject/CAP} {VERB/m_c/have/has} décidé de it's temps faire quelque chose clear: {PRONOUN/m_c/subject} tué mur_c, mais ne... pas pour le reasons ils pourrait penser m_c savait mur_c was planning faire quelque chose ce would've damaged c_n greatly, et {PRONOUN/m_c/subject} eu besoin act quickly avant il was trop tard",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "righteous",
+        "loyal",
+        "sincere",
+        "fierce",
+        "bold",
+        "responsable",
+        "shameless",
+        "wise",
+        "compatissant"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan",
+          "high_lawful"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "aimer"
+        ],
+        "amount": -20
+      },
+      {
+        "cats_from": [
+          "clan",
+          "high_aggress",
+          "low_lawful"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect"
+        ],
+        "amount": 20
+      },
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "respect",
+          "comfort"
+        ],
+        "amount": -20
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_murderreveal_any14",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder_reveal"
+    ],
+    "frequency": 2,
+    "event_text": "r_c quietly takes m_c aside et tells {PRONOUN/m_c/object} {PRONOUN/r_c/subject} {VERB/r_c/know/knows} quoi {PRONOUN/m_c/subject} a fait mur_c. Avant m_c a temps défendre {PRONOUN/m_c/self}, r_c eerily smiles et assures {PRONOUN/m_c/object} {PRONOUN/r_c/subject} ne voudra pas dire anyone, ce {PRONOUN/r_c/subject} {VERB/r_c/agree/agrees} avec quoi m_c un(e) fait m_c squints {PRONOUN/m_c/poss} yeux, ne... pas sûr si {PRONOUN/m_c/subject} devrait confiance r_c's words.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "froid",
+        "vengeful",
+        "cunning",
+        "daring",
+        "bold",
+        "fierce"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "respect",
+          "comfort",
+          "aimer"
+        ],
+        "amount": -30
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_murderreveal_any15",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder_reveal"
+    ],
+    "frequency": 2,
+    "event_text": "One jour, quand m_c et r_c are seul together, r_c gathers le courage enfin dire m_c quoi {PRONOUN/r_c/subject}{VERB/r_c/'ve/'s} been holding éteint pour donc long {PRONOUN/r_c/subject} {VERB/r_c/know/knows} m_c was le one qui tué mur_c, et a été waiting pour {PRONOUN/m_c/object} faire le correct chose et confess, mais si {PRONOUN/m_c/subject} {VERB/m_c/don't/doesn't} faire il alors r_c va have be le one dire le clan m_c is choqué, mais aussi kind admire r_c's guts dire {PRONOUN/m_c/object} ce quand they're tout seul together.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "bold",
+        "daring",
+        "strict",
+        "righteous",
+        "strange",
+        "arrogant",
+        "confident"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "respect",
+          "comfort",
+          "aimer"
+        ],
+        "amount": -30
+      },
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_murderreveal_dream1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "murder_reveal"
+    ],
+    "frequency": 4,
+    "event_text": "r_c sighs. {PRONOUN/r_c/subject/CAP} {VERB/r_c/find/finds} {PRONOUN/r_c/self} unintentionally walking into one de {PRONOUN/r_c/poss} Clanmates' rêves encore Il pourrait ont été juste another boring ou nonsensical rêve mais r_c is horrified discover ce rêve is m_c's recollection murdering mur_c. {PRONOUN/r_c/subject/CAP} {VERB/r_c/wake/wakes} haut dans shock, wondering quoi faire avec ce nouveau connaissance",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "Rêve 2"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "respect",
+          "comfort",
+          "aimer"
+        ],
+        "amount": -30
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_hiddenmurderreveal_medcat1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "hidden_murder_reveal"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 4,
+    "event_text": "r_c announces ce mur_c's death was non accident. m_c confesses là et alors detailing le act as si mur_c was a piece gibier bon.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "trait": [
+        "arrogant",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "childish",
+        "confident",
+        "cunning",
+        "daring",
+        "fierce",
+        "flamboyant",
+        "oblivious",
+        "rebellious",
+        "shameless",
+        "strange",
+        "troublesome",
+        "vengeful"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guérisseur",
+        "guérisseur apprenti"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan",
+          "high_lawful"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "dislike"
+        ],
+        "amount": 30
+      },
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "respect",
+          "comfort"
+        ],
+        "amount": -30
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_hiddenmurderreveal_remorse1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "hidden_murder_reveal"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 3,
+    "event_text": "m_c admet quietly r_c ce {PRONOUN/m_c/subject} perdu {PRONOUN/m_c/poss} temper sur ce terrible, fateful jour... r_c's death was à {PRONOUN/m_c/poss} pattes.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "prudent",
+        "childish",
+        "compatissant",
+        "competitive",
+        "confident",
+        "faithful",
+        "nervous"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "respect",
+          "comfort"
+        ],
+        "amount": -20
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_accidentmurderreveal_failuretoact",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "hidden_murder_reveal"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 3,
+    "event_text": "m_c unexpectedly breaks mid-conversation, confessing dans a rush ce {PRONOUN/m_c/subject} pourrait have sauvé mur_c... mais {PRONOUN/m_c/subject} panicked. dans ce façon m_c believes, {PRONOUN/m_c/subject} murdered mur_c.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "prudent",
+        "childish",
+        "froid",
+        "compatissant",
+        "competitive",
+        "confident",
+        "faithful",
+        "insecure",
+        "lonesome",
+        "aimer",
+        "loyal",
+        "nervous",
+        "oblivious",
+        "playful",
+        "rebellious",
+        "responsable",
+        "righteous",
+        "sincere",
+        "strange",
+        "strict",
+        "thoughtful",
+        "wise"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "respect",
+          "comfort"
+        ],
+        "amount": -15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_hiddenmurderreveal_remorse2",
+    "location": [
+      "plains",
+      "mountainous",
+      "beach",
+      "forest_camp4"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "sub_type": [
+      "hidden_murder_reveal"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 2,
+    "event_text": "m_c se dresse dans le eau pour hours sur end, mais le flow cannot wash loin mur_c's sang nor le culpabilité coiled heavy dans {PRONOUN/m_c/poss} poitrine.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "prudent",
+        "childish",
+        "compatissant",
+        "competitive",
+        "confident",
+        "faithful",
+        "nervous"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "respect",
+          "comfort"
+        ],
+        "amount": -20
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_hiddenmurderreveal_simple1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "hidden_murder_reveal"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 4,
+    "event_text": "Previously believed be a natural course events, mur_c's death is maintenant connu pour quoi il was: a murder le pattes m_c.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "respect",
+          "comfort"
+        ],
+        "amount": -20
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_misc2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c allé pour a long walk ce matin, deep dans a pensé",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_hiddenmurderreveal_sc_forgives",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "hidden_murder_reveal"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 3,
+    "event_text": "r_c tells m_c ce mur_c forgives {PRONOUN/m_c/object}. m_c's tearful admission culpabilité enfin fait le vision de clan des Étoiles faire sense.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "skill": [
+        "STAR,1",
+        "PROPHET,1"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "respect",
+          "comfort"
+        ],
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_murderreveal_ghostgossip1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "hidden_murder_reveal"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 3,
+    "event_text": "r_c hurle dans shock, stammering ce mur_c juste appeared à {PRONOUN/r_c/object} et dit {PRONOUN/mur_c/subject} {VERB/mur_c/were/was} murdered par m_c!",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "skill": [
+        "GHOST,1"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "respect",
+          "comfort"
+        ],
+        "amount": -20
+      },
+      {
+        "cats_from": [
+          "clan",
+          "high_stable"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect"
+        ],
+        "amount": 10
+      },
+      {
+        "cats_from": [
+          "some_clan"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "comfort"
+        ],
+        "amount": -5,
+        "log": [
+          "m_c was discomforted par a reminder r_c's unnatural powers."
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "multi_misc_any_collar_accessory1",
+    "location": [
+      "forêt",
+      "beach",
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 1,
+    "event_text": "m_c disappears pour a peu days, alors returns camp avec a acc_singular around {PRONOUN/m_c/poss} cou.",
+    "new_accessory": [
+      "COLLAR"
+    ],
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    }
+  },
+  {
+    "event_id": "multi_misc_any_misc1",
+    "location": [
+      "forêt",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c accidentally trespasses onto o_c_n's territoire.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "gen_misc_any_misc4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c spends le soirée regaling le clan avec stories story_list.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "tradition,1",
+        "chaton,1",
+        "récit,1"
+      ],
+      "not_skill": [
+        "chaton,2",
+        "chaton,3",
+        "chaton,4"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_misc5",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was en essayant de fluff haut {PRONOUN/m_c/poss} nid quand {PRONOUN/m_c/subject} vu a thorn inside de {PRONOUN/m_c/poss} bedding. Another prank, mais il pourrait ne... pas fool {PRONOUN/m_c/object}!",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_misc6",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c n'était pas looking où {PRONOUN/m_c/subject} {VERB/m_c/were/was} going et tripped au-dessus a petit trunk, mais venu en dehors il avec seulement {PRONOUN/m_c/poss} fierté bruised.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_misc7",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c misstepped et slipped a rocher, mais landed sur {PRONOUN/m_c/poss} feet nimbly, {PRONOUN/m_c/poss} Clanmates commenting sur le montrer dexterity.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "multi_misc_any_misc8",
+    "location": [
+      "forêt",
+      "plains",
+      "desert",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c tossed a serpent en dehors le camp avant il pourrait mordre someone.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "respect"
+        ],
+        "amount": 2
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_misc9",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c tries convince r_c courir loin avec {PRONOUN/m_c/object}.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_misc10",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c believes {PRONOUN/m_c/subject}'{VERB/m_c/re/s} meant pour quelque chose greater.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_misc11",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c believes {PRONOUN/m_c/subject} {VERB/m_c/are/is} partie a nouveau prophétie.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_misc12",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c est allé missing pour a peu days.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_misc13",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c is attrapé breaking le Code du Guerrier.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan",
+          "high_lawful",
+          "high_stable"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect",
+          "aimer",
+          "confiance",
+          "comfort"
+        ],
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_misc14",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c is attrapé outside le clan's territoire.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_traitmisc1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c considers, as {PRONOUN/m_c/subject} {VERB/m_c/look/looks} en dehors au-dessus le clan si perhaps ce n'est pas où {PRONOUN/m_c/subject} {VERB/m_c/belong/belongs}.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "adventurous",
+        "daring",
+        "insecure",
+        "nervous"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_traitmisc2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Le monde around {PRONOUN/m_c/object} estime smaller lately; m_c looks en dehors le horizon et yearns pour quelque chose unnameable.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "adventurous",
+        "daring"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_dark1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c's rêves are filled avec flashing dents et blood-odeur. {PRONOUN/m_c/subject/CAP} {VERB/m_c/wake/wakes} haut screaming.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "DARK,1"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_ghost1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c a pensé {PRONOUN/m_c/subject} vu a familiar wispy form lingering le edge camp mais il disappeared avant {PRONOUN/m_c/subject} pourrait be sûr",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "GHOST,1"
+      ]
+    }
+  },
+  {
+    "event_id": "multi_misc_leaffall_misc1",
+    "location": [
+      "forêt",
+      "beach",
+      "mountainous",
+      "wetlands"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "tags": [
+      "clan:chaton"
+    ],
+    "frequency": 4,
+    "event_text": "Le older chats regarder fondly upon le chatons qui are dashing dans et en dehors feuille piles le edge camp",
+    "m_c": {
+      "age": [
+        "senior",
+        "senior adult"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior adult",
+        "senior"
+      ]
+    }
+  },
+  {
+    "event_id": "multi_misc_leafbare_misc1",
+    "location": [
+      "forêt",
+      "beach",
+      "plains",
+      "mountainous"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c begin a petit camp snowball combat pendant que sur guard devoir eventually getting le whole clan join dans",
+    "m_c": {
+      "status": [
+        "guerrier"
+      ],
+      "trait": [
+        "playful"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "guerrier"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "aimer"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "multi_misc_leafbare_misc2",
+    "location": [
+      "forêt",
+      "plains",
+      "mountainous"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "frequency": 3,
+    "event_text": "m_c encourages r_c jouer dans le neige avec {PRONOUN/m_c/object} pendant a patrouille.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "trait": [
+        "playful"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "comfort"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_accessory1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 2,
+    "event_text": "m_c toujours seems have acc_plural stuck dans {PRONOUN/m_c/poss} fourrure.",
+    "new_accessory": [
+      "Herbes",
+      "PETALS",
+      "DRY Herbes",
+      "DRY CATMINT",
+      "DRY LAURELS",
+      "DRY NETTLES",
+      "RED FEATHERS",
+      "BLUE FEATHERS",
+      "JAY FEATHERS",
+      "GULL FEATHERS",
+      "SPARROW FEATHERS"
+    ],
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_accessory2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "r_c finds acc_plural pendant que en dehors sur a walk et decides donner eux m_c.",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "aimer"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_accessory3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "m_c finds acc_plural pendant que en dehors sur a walk et decides keep eux",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_accessory4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "cérémonie",
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was given acc_plural en tant que congratulations, r_c watches le side avec a jaloux glint dans {PRONOUN/r_c/poss} yeux.",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "respect"
+        ],
+        "amount": -5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_accessory5",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "m_c received a present, acc_plural, r_c et décidé de keep il avec {PRONOUN/m_c/object} sur {PRONOUN/m_c/poss} pelt.",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_accessory6",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "cérémonie",
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "m_c decides pick quelque chose adorn {PRONOUN/m_c/poss} pelt as celebration.",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_accessory7",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "cérémonie",
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "r_c gives m_c quelque chose adorn {PRONOUN/m_c/poss} pelt as congratulations.",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "multi_misc_leafbare_accessory1",
+    "location": [
+      "forêt",
+      "plains",
+      "mountainous",
+      "wetlands"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "m_c trouvé a mysterious acc_singular growing dans le frost et décidé de wear il",
+    "new_accessory": [
+      "FORGET Moi NOTS",
+      "BLUEBELLS",
+      "LILY De Le Vallée",
+      "SNAPDRAGON",
+      "POPPY",
+      "ORANGE POPPY",
+      "WHITE POPPY",
+      "CYAN POPPY",
+      "PINK POPPY"
+    ],
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_mate1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c are donc cuddled haut et cozy dans leur nid ils almost miss le aube patrouille.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "relationship_status": [
+        "mates"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "romance",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_mate2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan:chaton"
+    ],
+    "frequency": 2,
+    "event_text": "m_c listens bashfully as r_c tells le histoire comment {PRONOUN/r_c/subject} tombé dans amour avec {PRONOUN/r_c/poss} compagnon a groupe starry-eyed chatons.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "relationship_status": [
+        "mates"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "romance",
+          "aimer",
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_mate3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan:ancien"
+    ],
+    "frequency": 3,
+    "event_text": "m_c watches r_c donner un ancien le meilleur piece proie sur le pile. {PRONOUN/m_c/subject/CAP} {VERB/m_c/feel/estime} lucky have such a kind chat as {PRONOUN/m_c/poss} compagnon.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "relationship_status": [
+        "mates"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_mate4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan:chaton"
+    ],
+    "frequency": 3,
+    "event_text": "m_c et r_c watch le clan's chatons jouer et exchange significant glances.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "relationship_status": [
+        "mates"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_romance1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "frequency": 3,
+    "event_text": "m_c et r_c prendre a tard nuit patrouille en dehors camp watch le soleil rise.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "romance",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_newleaf_mate1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles"
+    ],
+    "frequency": 4,
+    "event_text": "m_c sits encore as r_c helps remove quelques leftover Saison-des-feuilles-nues fluff le dos de {PRONOUN/m_c/poss} cou.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "relationship_status": [
+        "mates"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_greenleaf_mate2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "frequency": 4,
+    "event_text": "It's tough working dans such extreme heat. m_c et r_c spend leur soirée relaxing together et cooling bas dans le shade.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "relationship_status": [
+        "mates"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "romance",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_mateaccessory1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 3,
+    "event_text": "r_c gives m_c a acc_singular faire haut pour a mauvais combat entre eux",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "relationship_status": [
+        "mates"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "romance",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_mateaccessory2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "r_c gifts {PRONOUN/r_c/poss} beloved m_c avec a acc_singular wear dans {PRONOUN/m_c/poss} pelt.",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "relationship_status": [
+        "mates"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "romance",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "multi_misc_greenleaf_mateaccessory1",
+    "location": [
+      "forêt",
+      "plains",
+      "beach",
+      "mountainous",
+      "wetlands"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 3,
+    "event_text": "m_c et r_c spend le soirée chasing cicadas around camp m_c keeps a trophy de {PRONOUN/m_c/poss} catch sur {PRONOUN/m_c/poss} pelt.",
+    "new_accessory": [
+      "CICADA WINGS",
+      "BLACK CICADA"
+    ],
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "relationship_status": [
+        "mates"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "romance",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "multi_misc_leaffall_mateaccessory1",
+    "location": [
+      "forêt",
+      "mountainous"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 2,
+    "event_text": "r_c gives m_c le prettiest fallen feuille {PRONOUN/r_c/subject} peut trouver m_c wears il avec fierté",
+    "new_accessory": [
+      "MAPLE Feuille"
+    ],
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "relationship_status": [
+        "mates"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "romance",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_multistatusmultiageretire1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c thinks propos le possibility retiring.",
+    "m_c": {
+      "age": [
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "guerrier",
+        "médiateur",
+        "guérisseur",
+        "chef"
+      ]
+    }
+  },
+  {
+    "event_id": "multi_misc_multi_kit1",
+    "location": [
+      "forêt",
+      "beach",
+      "plains",
+      "mountainous",
+      "wetlands"
+    ],
+    "season": [
+      "Saison-verte",
+      "Saison-des-nouvelles-feuilles"
+    ],
+    "frequency": 3,
+    "event_text": "m_c picks quelques fleurs around le camp apporter dos le guérisseur tanière.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_greenleaf_kit1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "tags": [
+      "clan:guerrier"
+    ],
+    "frequency": 3,
+    "event_text": "m_c chases fireflies around le camp pendant que le guerriers dormir",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_kitkit1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c essayer sneak en dehors camp mais are attrapé et revenu le nursery.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer"
+        ],
+        "amount": 20
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_multi_kitkit1",
+    "location": [
+      "forêt",
+      "plains",
+      "mountainous",
+      "wetlands"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte"
+    ],
+    "frequency": 3,
+    "event_text": "m_c et r_c sneak en dehors camp chase butterflies.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "confiance",
+          "comfort"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_greenleaf_kitkit1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "tags": [
+      "clan:guerrier"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c chase fireflies around le camp pendant que le guerriers essayer dormir",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "confiance",
+          "comfort"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "multi_misc_leaffall_kitkit1",
+    "location": [
+      "forêt",
+      "mountainous",
+      "wetlands"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "tags": [
+      "clan:guerrier"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c lead a petit leaf-Assemblée chasser, which le adulte chats watch avec amused ronronne.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "multi_misc_leaffall_kitkit2",
+    "location": [
+      "forêt",
+      "mountainous",
+      "wetlands"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c jouer avec le feuilles around le camp",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "confiance",
+          "comfort"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "multi_misc_leafbare_kitkit1",
+    "location": [
+      "plains",
+      "mountainous"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c faire petit neige lumps le entrance le camp",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "confiance",
+          "comfort"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "multi_misc_leafbare_kitkit2",
+    "location": [
+      "forêt",
+      "plains",
+      "mountainous"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [
+      "clan:guerrier"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c flick neige le guerriers, giggling as ils hide behind le nursery.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "confiance",
+          "comfort"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_war_any_kitparent1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was réconforté par r_c après having cauchemars propos le grand mauvais o_c_n chats",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "relationship_status": [
+        "child/parent"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": false,
+        "values": [
+          "comfort"
+        ],
+        "amount": 20
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": 0
+    }
+  },
+  {
+    "event_id": "gen_misc_any_accessorykit1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 3,
+    "event_text": "m_c was playing avec acc_plural earlier, et decides wear quelques eux",
+    "new_accessory": [
+      "RED FEATHERS",
+      "BLUE FEATHERS",
+      "JAY FEATHERS",
+      "GULL FEATHERS",
+      "SPARROW FEATHERS"
+    ],
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_accessorykit2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 3,
+    "event_text": "m_c snuck en dehors camp et apporté dos avec {PRONOUN/m_c/object} quelques acc_singular quand {PRONOUN/m_c/poss} fourrure a obtenu snagged dans a buisson.",
+    "new_accessory": [
+      "HOLLY",
+      "JUNIPER",
+      "RASPBERRY"
+    ],
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_multi_accessorykit1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 3,
+    "event_text": "m_c attrapé un insect pendant que sneaking outside le camp et proudly wears son wings en tant que trophy de {PRONOUN/m_c/poss} voyage",
+    "new_accessory": [
+      "MOTH WINGS",
+      "ROSY MOTH WINGS",
+      "MORPHO BUTTERFLY",
+      "MONARCH BUTTERFLY",
+      "CICADA WINGS",
+      "BLACK CICADA"
+    ],
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    }
+  },
+  {
+    "event_id": "multi_misc_newleaf_accessorykit1",
+    "location": [
+      "forêt",
+      "plains",
+      "mountainous",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 3,
+    "event_text": "As le vent blows beaucoup petals dans le camp m_c picks a peu decorate {PRONOUN/m_c/self}.",
+    "new_accessory": [
+      "PETALS"
+    ],
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    }
+  },
+  {
+    "event_id": "multi_misc_leaffall_accessorykit1",
+    "location": [
+      "forêt",
+      "plains",
+      "mountainous",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 3,
+    "event_text": "As le vent brings beaucoup fallen feuilles dans le camp m_c picks a acc_singular decorate {PRONOUN/m_c/poss} pelt.",
+    "new_accessory": [
+      "OAK Feuilles",
+      "MAPLE Feuille"
+    ],
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_traitaccessorykit1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 3,
+    "event_text": "m_c is juste trop cute - r_c gives {PRONOUN/m_c/object} a joli acc_singular en tant que gift.",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "age": [
+        "kitten"
+      ],
+      "trait": [
+        "sweet",
+        "polite"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_accessorykitkit1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 3,
+    "event_text": "r_c gives m_c a joli acc_singular {PRONOUN/r_c/subject} a trouvé pendant que playing.",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "age": [
+        "kitten"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "kitten"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_accessorykitkit2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "m_c starts bringing a joli acc_singular everywhere {PRONOUN/m_c/subject} {VERB/m_c/go/goes}, et r_c loudly complains ce {PRONOUN/r_c/subject} {VERB/r_c/want/wants} one, trop",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "age": [
+        "kitten"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "kitten"
+      ],
+      "trait": [
+        "bullying",
+        "impulsive",
+        "attention-seeker"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "respect"
+        ],
+        "amount": -15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_accessorykitparent1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 2,
+    "event_text": "Non matter comment difficile r_c tries, Il y a toujours quelque chose stuck dans m_c's fourrure.",
+    "new_accessory": [
+      "Herbes",
+      "PETALS",
+      "DRY Herbes",
+      "DRY CATMINT",
+      "DRY NETTLES",
+      "DRY LAURELS"
+    ],
+    "m_c": {
+      "age": [
+        "kitten"
+      ],
+      "relationship_status": [
+        "child/parent"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_accessorykitparent2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "m_c finds quelques acc_singular wear dans {PRONOUN/m_c/poss} fourrure impress r_c!",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "age": [
+        "kitten"
+      ],
+      "relationship_status": [
+        "child/parent"
+      ],
+      "trait": [
+        "attention-seeker",
+        "charming"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_kitapprentice1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c is grondé après sneaking en dehors camp",
+    "m_c": {
+      "age": [
+        "kitten",
+        "adolescent"
+      ]
+    }
+  },
+  {
+    "event_id": "multi_misc_any_adultsavingkitapprentice1",
+    "location": [
+      "forêt",
+      "plains",
+      "mountainous",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c falls into a rivière, mais is sauvé par r_c.",
+    "m_c": {
+      "age": [
+        "kitten",
+        "adolescent"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": false,
+        "values": [
+          "aimer",
+          "comfort",
+          "respect",
+          "confiance"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_apprentice1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c sneaks en dehors camp avec r_c.",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "aimer"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_apprentice2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c sneak en dehors camp voir le soleil rise.",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_apprentice3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c sneak en dehors camp voir le lune rise.",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_apprentice4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c essayer sneak en dehors camp mais are attrapé par leur mentors.",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ],
+      "status": [
+        "apprenti"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent"
+      ],
+      "status": [
+        "apprenti"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "confiance"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "multi_misc_multi_apprentice1",
+    "location": [
+      "forêt",
+      "mountainous",
+      "wetlands"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c were practicing escalade quand ils trouvé a nid strange eggs.",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "confiance"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "multi_misc_multi_apprentice2",
+    "location": [
+      "forêt",
+      "mountainous",
+      "beach",
+      "wetlands",
+      "desert"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c sneak en dehors camp aller oiseau observe.",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "confiance"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "multi_misc_leaffall_apprentice1",
+    "location": [
+      "forêt",
+      "mountainous",
+      "wetlands"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c jouer dans le fallen feuilles outside camp",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "confiance"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "multi_misc_leafbare_apprentice1",
+    "location": [
+      "forêt",
+      "plains",
+      "mountainous"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c jouer dans le neige outside camp",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "confiance"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "multi_misc_accessoryapprentice1",
+    "location": [
+      "forêt",
+      "plains",
+      "mountainous",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c were chatting propos leur jour et le chores quand r_c mentioned {PRONOUN/r_c/subject} aimé le smell wild fruit. m_c decides wear acc_plural sur {PRONOUN/m_c/poss} pelt, espérer ce r_c notices {PRONOUN/m_c/object}.",
+    "new_accessory": [
+      "BLUE BERRIES",
+      "HOLLY",
+      "RASPBERRY"
+    ],
+    "m_c": {
+      "age": [
+        "adolescent"
+      ],
+      "status": [
+        "apprenti"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent"
+      ],
+      "status": [
+        "apprenti"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "romance",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "multi_misc_any_accessoryapprentice2",
+    "location": [
+      "plains",
+      "mountainous",
+      "beach",
+      "wetlands",
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "m_c hears r_c complaining propos le dry rye traque underneath {PRONOUN/r_c/poss} pattes quand {PRONOUN/r_c/subject} {VERB/r_c/finish/finishes} cleaning le anciens' tanière pour le umpteenth temps Le suivant jour, m_c adorns {PRONOUN/m_c/poss} pelt avec acc_plural.",
+    "new_accessory": [
+      "RYE STALK"
+    ],
+    "m_c": {
+      "status": [
+        "apprenti"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "apprenti"
+      ]
+    }
+  },
+  {
+    "event_id": "multi_misc_leafbare_accessoryapprentice",
+    "location": [
+      "forêt",
+      "plains",
+      "mountainous"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "m_c gets dared chasser outside dans le neige seul, et returns avec acc_singular dans {PRONOUN/m_c/poss} pelt.",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "status": [
+        "apprenti"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_accessoryapprenticekit1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "m_c is nearly blindsided par r_c as {PRONOUN/m_c/subject} {VERB/m_c/walk/walks} into camp Après long formation jour, listening le chaton squeak propos a type feather. r_c leads m_c le nursery, où {PRONOUN/r_c/subject} carefully {VERB/r_c/put/puts} acc_plural dans m_c's fourrure.",
+    "new_accessory": [
+      "BLUE FEATHERS",
+      "GULL FEATHERS",
+      "SPARROW FEATHERS",
+      "JAY FEATHERS",
+      "RED FEATHERS"
+    ],
+    "m_c": {
+      "age": [
+        "adolescent"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort"
+        ],
+        "amount": 20
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_war_any_apprentice1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "m_c is struggling cope avec le violence et chaos guerre surrounding {PRONOUN/m_c/object}, finding il difficult réveiller haut dans le matin due le stress et strain constant bataille formation",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "trait": [
+        "nervous",
+        "lonesome",
+        "playful",
+        "prudent",
+        "compatissant",
+        "aimer",
+        "insecure"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_war_any_apprentice2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c estime aimer {PRONOUN/m_c/subject} pourrait be growing haut trop rapide dans le midst guerre.",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ],
+      "not_trait": [
+        "fierce",
+        "bloodthirsty",
+        "froid",
+        "ambitious",
+        "arrogant"
+      ]
+    }
+  },
+  {
+    "event_id": "multi_misc_any_scandalous_kittypet1",
+    "location": [
+      "forêt",
+      "plains",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c was attrapé partage proie avec a kittypet, qui was chased éteint par a patrouille.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "kittypet",
+        "exists"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer"
+        ],
+        "amount": 10
+      },
+      {
+        "cats_from": [
+          "clan",
+          "high_lawful",
+          "high_stable"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect",
+          "confiance"
+        ],
+        "amount": -5
+      }
+    ],
+    "outsider": {},
+    "current_rep": [
+      "n'importe"
+    ],
+    "changed": -5
+  },
+  {
+    "event_id": "multi_misc_any_scandalous_kittypet2",
+    "location": [
+      "forêt",
+      "plains",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c was seen touching noses avec a kittypet. Scandalous!",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "kittypet",
+        "exists"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer"
+        ],
+        "amount": 15
+      },
+      {
+        "cats_from": [
+          "clan",
+          "high_lawful",
+          "high_stable"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect",
+          "confiance"
+        ],
+        "amount": -5
+      }
+    ],
+    "outsider": {},
+    "current_rep": [
+      "n'importe"
+    ],
+    "changed": 5
+  },
+  {
+    "event_id": "multi_misc_any_scandalous_kittypet3",
+    "location": [
+      "forêt",
+      "plains",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c was seen playing avec a kittypet au-dessus le frontière.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "kittypet",
+        "exists"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer"
+        ],
+        "amount": 10
+      },
+      {
+        "cats_from": [
+          "clan",
+          "high_lawful",
+          "high_stable"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect",
+          "confiance"
+        ],
+        "amount": -5
+      }
+    ],
+    "outsider": {},
+    "current_rep": [
+      "n'importe"
+    ],
+    "changed": 7
+  },
+  {
+    "event_id": "multi_misc_any_scandalous_kittypet4",
+    "location": [
+      "forêt",
+      "plains",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c was seen chasing a kittypet éteint le territoire.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "kittypet",
+        "exists"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer"
+        ],
+        "amount": -10
+      }
+    ],
+    "outsider": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -5
+    }
+  },
+  {
+    "event_id": "multi_misc_any_scandalous_kittypet5",
+    "location": [
+      "forêt",
+      "plains",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c was seen dans a très serious conversation avec a kittypet, qui couru loin quand another patrouille approché.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "kittypet",
+        "exists"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "multi_misc_any_hardtofind_kittypet1",
+    "location": [
+      "plains",
+      "mountainous",
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c attrapé a glimpse a kittypet wandering dans le distance.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "kittypet",
+        "exists"
+      ]
+    ]
+  },
+  {
+    "event_id": "multi_misc_any_hardtofind_kittypet2",
+    "location": [
+      "plains",
+      "mountainous",
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c trouvé le odeur a stranger near le frontière, though le chat {PRONOUN/n_c:0/self} is long gone. Smells aimer Twolegs.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "kittypet",
+        "exists"
+      ]
+    ]
+  },
+  {
+    "event_id": "multi_misc_any_hardtofind_outsider1",
+    "location": [
+      "plains",
+      "mountainous",
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Sur a bit c_n's territoire ce frontières unclaimed land, m_c finds odeur ce indicates Il y a a loner wandering somewhere en dehors là",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "loner",
+        "exists"
+      ]
+    ]
+  },
+  {
+    "event_id": "multi_misc_any_hardtofind_outsider2",
+    "location": [
+      "plains",
+      "mountainous",
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Un outsider places leur odeur near le frontière, a polite courtesy ce indicates ils ne font pas mean trouble.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "loner",
+        "exists"
+      ]
+    ],
+    "exclude_involved": [
+      "m_c"
+    ]
+  },
+  {
+    "event_id": "multi_misc_any_hardtofind_outsider3",
+    "location": [
+      "plains",
+      "mountainous",
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 4,
+    "event_text": "c_n finds tracks crossing le frontière et alors hurriedly backtracking, indicating le owner n'ont pas fait intrude intentionally.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "loner",
+        "exists"
+      ]
+    ],
+    "exclude_involved": [
+      "m_c"
+    ]
+  },
+  {
+    "event_id": "multi_misc_any_hardtofind_rogue1",
+    "location": [
+      "plains",
+      "mountainous",
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Someone a été chasse dans c_n territoire, a stranger sans a clan odeur. c_n ne fait pas savoir {PRONOUN/n_c:0/poss} visage mais ils memorize {PRONOUN/n_c:0/poss} smell.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "rogue",
+        "exists"
+      ]
+    ],
+    "exclude_involved": [
+      "m_c"
+    ]
+  },
+  {
+    "event_id": "multi_misc_any_hardtofind_rogue2",
+    "location": [
+      "plains",
+      "mountainous",
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "c_n's vast territoire peut be difficult défendre due son size. Le tracks a rogue have maintenant crossed leur frontière repeatedly.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "rogue",
+        "exists"
+      ]
+    ],
+    "exclude_involved": [
+      "m_c"
+    ]
+  },
+  {
+    "event_id": "multi_misc_any_hardtofind_rogue3",
+    "location": [
+      "plains",
+      "mountainous",
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c finds proie sang et le odeur un intruder.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "rogue",
+        "exists"
+      ]
+    ],
+    "exclude_involved": [
+      "m_c"
+    ]
+  },
+  {
+    "event_id": "multi_misc_any_hardtofind_rogue4",
+    "location": [
+      "plains",
+      "mountainous",
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "A chat a été en essayant de conceal leur presence en dehors dans le borderlands...",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "rogue",
+        "exists"
+      ]
+    ],
+    "exclude_involved": [
+      "m_c"
+    ]
+  },
+  {
+    "event_id": "multi_misc_any_scandalous_other_clan1",
+    "location": [
+      "forêt",
+      "plains",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was seen touching noses avec someone o_c_n. Scandalous!",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan",
+          "high_lawful",
+          "high_stable"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect",
+          "confiance"
+        ],
+        "amount": -5
+      }
+    ],
+    "other_clan": {},
+    "current_rep": [
+      "n'importe"
+    ],
+    "changed": 1
+  },
+  {
+    "event_id": "multi_misc_any_scandalous_other_clan2",
+    "location": [
+      "forêt",
+      "plains",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was loitering around o_c_n's frontière, looking pour a specific chat",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    }
+  },
+  {
+    "event_id": "multi_misc_any_scandalous_other_clan3",
+    "location": [
+      "forêt",
+      "plains",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was seen racing le long de le frontière avec {PRONOUN/m_c/poss} rival o_c_n.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "multi_misc_any_scandalous_other_clan4",
+    "location": [
+      "forêt",
+      "plains",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 2,
+    "event_text": "m_c was seen arguing, et borderline-combat, avec a chat o_c_n.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "multi_misc_any_scandalous_other_clan5",
+    "location": [
+      "forêt",
+      "plains",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was seen éloquence calmly a chat o_c_n.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "multi_misc_any_distant_other_clan1",
+    "location": [
+      "plains",
+      "desert",
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c sees ce o_c_n a été cleaning le frontière trackways, et adds {PRONOUN/m_c/poss} own pattes le le effort.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "multi_misc_any_distant_other_clan2",
+    "location": [
+      "plains",
+      "desert",
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 2,
+    "event_text": "Le thornbush pourrait be sur o_c_n's side le frontière, mais both Clans benefit uprooting il avant il peut block le sentier further.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "multi_misc_any_distant_other_clan3",
+    "location": [
+      "plains",
+      "desert",
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "en essayant de voir o_c_n chats dans le flesh peut be difficile quand le Clans vivre donc far apart. m_c a wait hours pour un(e) o_c_n patrouille pass sur le message propos local loner activity.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "multi_misc_any_distant_other_clan4",
+    "location": [
+      "plains",
+      "desert",
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 2,
+    "event_text": "Tracks ne font pas lie, even si o_c_n peut One eux a été traipsing across le frontière. Il remains be seen si ce chat is a confus apprenti ou a deliberate provocateur.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "multi_misc_any_distant_other_clan4",
+    "location": [
+      "plains",
+      "desert",
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 2,
+    "event_text": "Un area le frontière looks a petit trop pristine. Almost aimer o_c_n ont été covering quelque chose haut là",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "multi_misc_any_scandalous_loner1",
+    "location": [
+      "forêt",
+      "plains",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c was seen arguing, et borderline-combat, avec a loner.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "loner",
+        "exists"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer"
+        ],
+        "amount": -15
+      }
+    ],
+    "outsider": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -5
+    }
+  },
+  {
+    "event_id": "multi_misc_any_scandalous_loner2",
+    "location": [
+      "forêt",
+      "plains",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was seen touching noses avec a loner. Scandalous!",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "loner",
+        "exists"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer"
+        ],
+        "amount": 15
+      },
+      {
+        "cats_from": [
+          "clan",
+          "high_lawful",
+          "high_stable"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect",
+          "confiance"
+        ],
+        "amount": -5
+      }
+    ],
+    "outsider": {},
+    "current_rep": [
+      "n'importe"
+    ],
+    "changed": 5
+  },
+  {
+    "event_id": "multi_misc_any_scandalous_loner3",
+    "location": [
+      "forêt",
+      "plains",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was seen talking calmly a loner, avant both chats allé leur separate ways.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "loner",
+        "exists"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "respect",
+          "confiance"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "multi_misc_any_scandalous1",
+    "location": [
+      "forêt",
+      "plains",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c was seen prendre nourriture a Twoleg!",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan",
+          "high_lawful",
+          "high_stable"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect",
+          "confiance",
+          "comfort"
+        ],
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "event_id": "multi_misc_any_scandalous_rogue1",
+    "location": [
+      "forêt",
+      "plains",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was attrapé partage proie avec a rogue, qui was chased éteint par a patrouille.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "rogue",
+        "exists"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer"
+        ],
+        "amount": 10
+      },
+      {
+        "cats_from": [
+          "clan",
+          "high_lawful",
+          "high_stable"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect",
+          "confiance"
+        ],
+        "amount": -5
+      }
+    ],
+    "outsider": {},
+    "current_rep": [
+      "n'importe"
+    ],
+    "changed": 5
+  },
+  {
+    "event_id": "gen_misc_any_scandalous_rogue2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was seen touching noses avec a rogue. Scandalous!",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "rogue",
+        "exists"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer"
+        ],
+        "amount": 15
+      },
+      {
+        "cats_from": [
+          "clan",
+          "high_lawful",
+          "high_stable"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect",
+          "confiance"
+        ],
+        "amount": -5
+      }
+    ],
+    "outsider": {},
+    "current_rep": [
+      "n'importe"
+    ],
+    "changed": 5
+  },
+  {
+    "event_id": "multi_misc_any_scandalous_rogue3",
+    "location": [
+      "forêt",
+      "plains",
+      "beach",
+      "wetlands"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was seen chasing a rogue éteint le territoire.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef",
+        "guérisseur"
+      ]
+    },
+    "outsider": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -5
+    },
+    "new_cat": [
+      [
+        "réunion",
+        "rogue",
+        "exists"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer"
+        ],
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_wartraitmediator1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c goes o_c_n dans un attempt ease le tension guerre entre le Clans il goes well, et o_c_n begins draw dos c_n's territoire!",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ],
+      "skill": [
+        "médiateur,2"
+      ]
+    },
+    "other_clan": {
+      "changed": 4
+    }
+  },
+  {
+    "event_id": "gen_misc_any_wartraitmediator2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c is checking dans sur chaque chat dans le camp faire sûr everyone is staying en bonne santé dans le midst guerre.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ],
+      "trait": [
+        "calm",
+        "prudent",
+        "insecure",
+        "lonesome",
+        "loyal",
+        "nervous",
+        "compatissant",
+        "faithful",
+        "aimer",
+        "responsable",
+        "thoughtful",
+        "wise",
+        "childish",
+        "playful"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "confiance"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_warmediator1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 3,
+    "event_text": "m_c goes o_c_n dans un attempt ease le tension guerre entre le Clans il ne fait pas aller well, et o_c_n further advances dans c_n's territoire.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "other_clan": {
+      "changed": -2
+    }
+  },
+  {
+    "event_id": "gen_misc_any_mediatortoadult",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c pulls r_c le side, quietly asking {PRONOUN/r_c/object} propos de {PRONOUN/r_c/poss} crush sur a fellow Clanmate.",
+    "m_c": {
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "trait": [
+        "nervous",
+        "insecure",
+        "grumpy"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "comfort",
+          "confiance",
+          "aimer"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_mediatorkit",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c spots r_c looking a petit bit lonely, et invites {PRONOUN/r_c/object} watch as {PRONOUN/m_c/subject} {VERB/m_c/perform/performs} {PRONOUN/m_c/poss} duties.",
+    "m_c": {
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "aimer",
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_war_mediatorleader1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c is donner r_c advice sur le guerre, though it's unclear comment helpful il vraiment is.",
+    "m_c": {
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ],
+      "relationship_status": [
+        "dislikes"
+      ],
+      "trait": [
+        "cunning"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "chef"
+      ],
+      "trait": [
+        "bold",
+        "charismatic",
+        "confident",
+        "daring",
+        "righteous",
+        "ambitious",
+        "bloodthirsty",
+        "froid",
+        "fierce",
+        "shameless",
+        "strict",
+        "troublesome",
+        "vengeful",
+        "sneaky",
+        "strange"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "comfort",
+          "aimer"
+        ],
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_war_mediatorleader2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "m_c is conversing avec r_c propos ways potentially end ce guerre sans bloodshed.",
+    "m_c": {
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "chef"
+      ],
+      "trait": [
+        "calm",
+        "prudent",
+        "insecure",
+        "lonesome",
+        "loyal",
+        "nervous",
+        "compatissant",
+        "faithful",
+        "aimer",
+        "responsable",
+        "thoughtful",
+        "wise",
+        "childish",
+        "playful"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_war_mediatorleader3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "m_c is conversing avec r_c propos ways potentially end ce guerre- mais ne... pas sans bloodshed.",
+    "m_c": {
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "chef"
+      ],
+      "trait": [
+        "bold",
+        "charismatic",
+        "confident",
+        "daring",
+        "righteous",
+        "ambitious",
+        "bloodthirsty",
+        "froid",
+        "fierce",
+        "shameless",
+        "strict",
+        "troublesome",
+        "vengeful",
+        "sneaky",
+        "strange"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance"
+        ],
+        "amount": -5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_medicinecatotherclan1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c visits le other médecine chats",
+    "m_c": {
+      "status": [
+        "guérisseur"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_misc_any_medicinecatotherclan2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c visits o_c_n converse avec leur médecine chats propos un omen clan des Étoiles sent.",
+    "m_c": {
+      "status": [
+        "guérisseur"
+      ],
+      "skill": [
+        "OMEN,1"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 3
+    }
+  },
+  {
+    "event_id": "gen_misc_any_medicinecatotherclan3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c visits o_c_n congratulate eux sur leur nouveau guérisseur.",
+    "m_c": {
+      "status": [
+        "guérisseur"
+      ],
+      "skill": [
+        "médiateur,1"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 2
+    }
+  },
+  {
+    "event_id": "gen_misc_ceremony_any_medicinecatacc1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "cérémonie",
+      "accessory"
+    ],
+    "frequency": 2,
+    "event_text": "r_c presents m_c avec acc_plural en tant que congratulations.",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "status": [
+        "guérisseur"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "guérisseur"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_medicinecatleaderomen1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c speaks r_c propos un omen {PRONOUN/m_c/subject} vu pendant que sur patrouille recently.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guérisseur"
+      ],
+      "skill": [
+        "OMEN,1"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "chef"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_medicinecatmedcatomen1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c speaks r_c propos a potential omen et quoi il means.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guérisseur"
+      ],
+      "skill": [
+        "OMEN,1"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "guérisseur"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_medicinecatdream1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c walks into le rêves de {PRONOUN/m_c/poss} Clanmates pendant que everyone sleeps.",
+    "m_c": {
+      "status": [
+        "guérisseur"
+      ],
+      "skill": [
+        "DREAM,2"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_medicinecatdream2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c tosses dans {PRONOUN/m_c/poss} dormir as {PRONOUN/m_c/poss} dreamself pads travers le pensées de {PRONOUN/m_c/poss} Clanmates, picking haut snippets dream_list/m_c. {PRONOUN/m_c/subject/CAP} slowly {VERB/m_c/blink/blinks} awake, wondering whose rêves {PRONOUN/m_c/subject} marché dans",
+    "m_c": {
+      "status": [
+        "guérisseur apprenti",
+        "guérisseur"
+      ],
+      "skill": [
+        "DREAM,2"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_medicinecatclairvoy1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c correctly warns le chef un ambush, thanks à {PRONOUN/m_c/poss} clairvoyant nature.",
+    "m_c": {
+      "status": [
+        "guérisseur"
+      ],
+      "skill": [
+        "CLAIRVOYANT,2"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_medicinecatprophet1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c spends {PRONOUN/m_c/poss} jour communing avec clan des Étoiles, attempting figure en dehors a récents prophétie.",
+    "m_c": {
+      "status": [
+        "guérisseur",
+        "guérisseur apprenti"
+      ],
+      "skill": [
+        "PROPHET,2"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_medicinecatelderlore1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c a été inquiet ce c_n va perdre le connaissance r_c has gained travers {PRONOUN/r_c/poss} long vie mais par sitting avec r_c et discussing {PRONOUN/r_c/poss} experiences, m_c va ensure le lessons appris dans le past are jamais forgotten.",
+    "m_c": {
+      "status": [
+        "guérisseur"
+      ],
+      "skill": [
+        "tradition,1"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior"
+      ],
+      "status": [
+        "ancien"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_medicinecatscandolous1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c was seen loudly bickering avec le guérisseur o_c_n.",
+    "m_c": {
+      "status": [
+        "guérisseur"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "gen_misc_any_medicinecatscandolous2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was seen talking avec a traveling loner healer sur le frontière.",
+    "m_c": {
+      "status": [
+        "guérisseur"
+      ]
+    },
+    "new_cat": [
+      [
+        "loner",
+        "réunion",
+        "backstory:wandering_healer2",
+        "exists"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_medicinecatwar1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "m_c's connaissance herbes et guérison est en train d'être mettre le test, avec blessures becoming plus severe dans le midst guerre.",
+    "m_c": {
+      "status": [
+        "guérisseur",
+        "guérisseur apprenti"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_medicinecatwar2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c watches chaque petit chose around {PRONOUN/m_c/object} pour n'importe omen ce indicates quoi le clan devrait faire dans le guerre. Le losses weigh heavy sur le hearts chaque chat",
+    "m_c": {
+      "status": [
+        "guérisseur apprenti",
+        "guérisseur"
+      ],
+      "skill": [
+        "OMEN,1"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_medicinecatwar3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "m_c preps bataille herbes into petit bundles rush le battlefield dans case severe blessures",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guérisseur apprenti",
+        "guérisseur"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_medcatwar4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "c_n is dans a badly avoir besoin herbes et m_c knows il mais ne peut pas apporter {PRONOUN/m_c/self} partir {PRONOUN/m_c/poss} patients' side.",
+    "m_c": {
+      "status": [
+        "guérisseur",
+        "guérisseur apprenti"
+      ]
+    }
+  },
+  {
+    "event_id": "multi_misc_leafbare_medicinecatwar1",
+    "location": [
+      "forêt",
+      "plains",
+      "beach",
+      "mountainous",
+      "wetlands"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "m_c hopes trouver le herbes ce c_n needs dans le guerre, et goes regarder pour eux even dans ce Saison-des-feuilles-nues's harsh weather.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guérisseur apprenti",
+        "guérisseur"
+      ]
+    },
+    "supplies": [
+      {
+        "type": "any_herb",
+        "trigger": [
+          "bas"
+        ],
+        "adjust": "increase_5"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_medicinecatmedcatapp1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c is getting increasingly annoyed avec r_c parce que {PRONOUN/r_c/subject} {VERB/r_c/keep/keeps} bothering {PRONOUN/m_c/object} propos le le plus trivial blessures et aches.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guérisseur"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guérisseur apprenti"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": false,
+        "values": [
+          "aimer"
+        ],
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_elder1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c is apporté dos camp après wandering éteint",
+    "m_c": {
+      "age": [
+        "senior"
+      ],
+      "status": [
+        "ancien"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_elder2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c awakens avec multiple objects stacked sur {PRONOUN/m_c/object}, et le sound giggling chats dans le distance.",
+    "m_c": {
+      "status": [
+        "ancien"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_insightfulelderleader1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c speaks r_c propos comment mieux défendre le camp",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "ancien"
+      ],
+      "skill": [
+        "INSIGHTFUL,1",
+        "camp,2"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "chef"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_campelder1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c helps reinforce le dens dans le camp pendant que le repos le camp is sur patrouille.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "ancien"
+      ],
+      "skill": [
+        "camp,2"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_campelder2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c places petit feathers et shining pierres near le nid chaque Clanmate pendant que they're sur patrouille.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "ancien"
+      ],
+      "skill": [
+        "camp,2"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_campelder3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c keeps un œil sur le camp pendant que le guerriers are sur patrouille.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "ancien"
+      ],
+      "skill": [
+        "camp,3"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_storyelder1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan:apps"
+    ],
+    "frequency": 4,
+    "event_text": "m_c convoque le younger chats à {PRONOUN/m_c/poss} tanière dire stories le clan's past.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "ancien"
+      ],
+      "skill": [
+        "récit,1"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_storyelder2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan:chaton"
+    ],
+    "frequency": 4,
+    "event_text": "m_c convoque en dehors quelques eager chatons, et après ils have situated themselves dans front m_c, {PRONOUN/m_c/subject} {VERB/m_c/start/starts} telling le chatons a thrilling histoire times long past.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "skill": [
+        "récit,1",
+        "tradition,2"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "comfort",
+          "respect"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_retiredeputy1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c thinks propos retiring being lieutenant.",
+    "m_c": {
+      "age": [
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "lieutenant"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_otherclandeputy1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c voyage o_c_n apporter eux un important message.",
+    "m_c": {
+      "status": [
+        "guérisseur",
+        "lieutenant",
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 3
+    }
+  },
+  {
+    "event_id": "gen_misc_any_otherclandeputy2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c voyage le other Clans apporter eux un important message.",
+    "m_c": {
+      "status": [
+        "guérisseur",
+        "lieutenant",
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 3
+    }
+  },
+  {
+    "event_id": "gen_misc_any_wardeputy1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "As le lieutenant, m_c is doing {PRONOUN/m_c/poss} meilleur prepare pour leadership dans le case le le pire happens.",
+    "m_c": {
+      "status": [
+        "lieutenant"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_warmultitraitdeputyleader1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [
+      "low_lives"
+    ],
+    "frequency": 1,
+    "event_text": "m_c is struggling accept le fait ce {PRONOUN/m_c/subject} peut have step haut as chef si r_c loses {PRONOUN/r_c/poss} dernier vie",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "lieutenant"
+      ],
+      "trait": [
+        "insecure",
+        "lonesome",
+        "nervous"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "chef"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_warmultitraitdeputyleader2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [
+      "low_lives"
+    ],
+    "frequency": 2,
+    "event_text": "m_c is struggling accept le fait ce {PRONOUN/m_c/subject} peut have step haut as chef si r_c loses {PRONOUN/r_c/poss} dernier vie Comment pourrait {PRONOUN/m_c/subject} {VERB/m_c/go/goes} sur sans {PRONOUN/m_c/poss} beloved chef? Comment difficult va il be lead dans {PRONOUN/r_c/poss} stead?",
+    "m_c": {
+      "status": [
+        "lieutenant"
+      ],
+      "trait": [
+        "insecure",
+        "lonesome",
+        "nervous"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "chef"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": false,
+        "values": [
+          "aimer",
+          "respect",
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_wardeputyelder1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "m_c is heavily relying sur le tactical advice et expérience le anciens, namely r_c.",
+    "m_c": {
+      "status": [
+        "lieutenant",
+        "chef"
+      ],
+      "trait": [
+        "insecure",
+        "lonesome",
+        "nervous"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "ancien"
+      ],
+      "skill": [
+        "INSIGHTFUL,1",
+        "TEACHER,3",
+        "CLEVER,3",
+        "camp,3"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "respect",
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_lowlivesleader1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "low_lives"
+    ],
+    "frequency": 2,
+    "event_text": "m_c thinks propos retiring.",
+    "m_c": {
+      "status": [
+        "chef"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_lowlivesleader2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "low_lives"
+    ],
+    "frequency": 2,
+    "event_text": "m_c confesses {PRONOUN/m_c/subject} {VERB/m_c/don't/doesn't} have beaucoup vies parti.",
+    "m_c": {
+      "status": [
+        "chef"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_leader1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c estime as though le responsabilité leadership is crushing {PRONOUN/m_c/object}.",
+    "m_c": {
+      "status": [
+        "chef"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_leader2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c convoque a clan réunion donner un important announcement.",
+    "m_c": {
+      "status": [
+        "chef"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_warleader1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c estime burdened avec le weight de {PRONOUN/m_c/poss} decisions, knowing ce chaque choix {PRONOUN/m_c/subject} {VERB/m_c/font/fait} pourrait mean le difference entre victory et defeat.",
+    "m_c": {
+      "status": [
+        "chef"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_warleader2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c's relationships avec {PRONOUN/m_c/poss} Clanmates are strained, avec quelques questioning {PRONOUN/m_c/poss} decisions et others relying sur {PRONOUN/m_c/object} plus heavily que ever.",
+    "m_c": {
+      "status": [
+        "chef"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_warleader3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c is forced be a symbol force et unity pour {PRONOUN/m_c/poss} clan even dans le visage de {PRONOUN/m_c/poss} own doubts et fears.",
+    "m_c": {
+      "status": [
+        "chef"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_any_leaderapprentice1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c assesses r_c's progrès.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "chef"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "apprenti",
+        "médiateur apprenti",
+        "guérisseur apprenti"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_freshkill_anystolen1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 2,
+    "event_text": "Le clan travaillé difficile cueillir plenty gibier bon, mais réveillé haut trouver pawprints leading loin le gibier bon pile, et missing proie.",
+    "supplies": [
+      {
+        "type": "freshkill",
+        "trigger": [
+          "excess"
+        ],
+        "adjust": "reduce_half"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_freshkill_anystolen2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 2,
+    "event_text": "Le clan gathered a stockpile nourriture save, le plus le mieux mais one nuit le gibier bon pile was drastically reduced et patte prints were trouvé sur le sol",
+    "supplies": [
+      {
+        "type": "freshkill",
+        "trigger": [
+          "excess"
+        ],
+        "adjust": "reduce_half"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_herb_anyallyrequest1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 1,
+    "event_text": "Le o_c_n guérisseur comes asking si c_n has n'importe herbes spare. Unfortunately, le c_n herbe stocks are far trop bas et c_n is unable provide n'importe help.",
+    "supplies": [
+      {
+        "type": "all_herb",
+        "trigger": [
+          "bas"
+        ],
+        "adjust": ""
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "allié",
+        "neutral"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "gen_misc_herb_anyallyrequest2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 2,
+    "event_text": "A guérisseur o_c_n comes c_n, asking pour herbes guérir leur malade Clanmates. c_n quickly shoos eux loin ne... pas willing admit ce ils déjà ne font pas have enough support themselves.",
+    "supplies": [
+      {
+        "type": "all_herb",
+        "trigger": [
+          "bas"
+        ],
+        "adjust": ""
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "allié",
+        "neutral"
+      ],
+      "changed": -2
+    }
+  },
+  {
+    "event_id": "gen_misc_herb_anyallyrequest3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 2,
+    "event_text": "Le o_c_n guérisseur comes asking si c_n have n'importe given_herb spare. Graciously, ton clan decides aid leur alliés et partager le herbes",
+    "supplies": [
+      {
+        "type": "any_herb",
+        "trigger": [
+          "toujours"
+        ],
+        "adjust": "reduce_eighth"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "allié"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_misc_herb_anyallyrequest4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 2,
+    "event_text": "Le guérisseur apprenti o_c_n comes asking pour given_herb. Ils refuse say pourquoi leur clan needs eux mais c_n encore provides eux avec quoi ils avoir besoin",
+    "supplies": [
+      {
+        "type": "any_herb",
+        "trigger": [
+          "toujours"
+        ],
+        "adjust": "reduce_eighth"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "allié",
+        "neutral"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_misc_herb_anyallyrequest5",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 1,
+    "event_text": "Le o_c_n guérisseur comes asking si c_n have n'importe given_herb spare. However, c_n seulement has enough pour themselves et ils refuse partager",
+    "supplies": [
+      {
+        "type": "any_herb",
+        "trigger": [
+          "bas"
+        ],
+        "adjust": ""
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "gen_misc_herb_anyallyrequest6",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 2,
+    "event_text": "Le guérisseur apprenti o_c_n comes asking pour herbes Ils refuse say pourquoi leur clan needs eux et c_n decides ne... pas partager leur precious peu given_herb.",
+    "supplies": [
+      {
+        "type": "any_herb",
+        "trigger": [
+          "bas"
+        ],
+        "adjust": ""
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "gen_misc_herb_anyallyrequeslungwort1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 2,
+    "event_text": "Le o_c_n guérisseur apprenti comes c_n's camp pleading pour help avec a yellowcough epidemic. c_n provides le chat avec quelques leur extra lungwort.",
+    "supplies": [
+      {
+        "type": "lungwort",
+        "trigger": [
+          "plein",
+          "excess"
+        ],
+        "adjust": "reduce_eighth"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 2
+    }
+  },
+  {
+    "event_id": "gen_misc_herb_anyallyrequeslungwort2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 2,
+    "event_text": "A guérisseur o_c_n comes c_n, asking pour lungwort guérir a case yellowcough. c_n has quelques extra, et donc decides partager avec leur alliés",
+    "supplies": [
+      {
+        "type": "lungwort",
+        "trigger": [
+          "plein",
+          "excess"
+        ],
+        "adjust": "reduce_eighth"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "allié"
+      ],
+      "changed": 2
+    }
+  },
+  {
+    "event_id": "gen_misc_herb_anyallyrequeslungwort3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 2,
+    "event_text": "Le o_c_n guérisseur apprenti comes c_n's camp pleading pour help avec a yellowcough epidemic. However, c_n has rien ce ils are willing partager",
+    "supplies": [
+      {
+        "type": "lungwort",
+        "trigger": [
+          "bas"
+        ],
+        "adjust": ""
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -2
+    }
+  },
+  {
+    "event_id": "gen_misc_herb_anyallyrequeslungwort4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 2,
+    "event_text": "A guérisseur o_c_n comes c_n, asking pour lungwort guérir a case yellowcough. However, c_n hardly has enough pour leur own clan et donc refuses.",
+    "supplies": [
+      {
+        "type": "lungwort",
+        "trigger": [
+          "bas",
+          "adequate"
+        ],
+        "adjust": ""
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -2
+    }
+  },
+  {
+    "event_id": "gen_misc_herb_anyallyaid1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "Le herbe réserves are bas m_c decides demander o_c_n pour aid dans ces difficile times. Thankfully, le allied clan is heureux partager leur excess herbes",
+    "m_c": {
+      "status": [
+        "guérisseur",
+        "guérisseur apprenti"
+      ]
+    },
+    "supplies": [
+      {
+        "type": "any_herb",
+        "trigger": [
+          "bas"
+        ],
+        "adjust": "increase_10"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "allié"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_misc_herb_anyallyaid2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan:chef",
+      "clan:guérisseur"
+    ],
+    "frequency": 4,
+    "event_text": "lead_name hears med_name ce le clan is bas sur herbes m_c is sent bargain avec o_c_n pour whatever herbes ils peut spare.",
+    "m_c": {
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "supplies": [
+      {
+        "type": "any_herb",
+        "trigger": [
+          "bas"
+        ],
+        "adjust": "increase_10"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "neutral"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_misc_herb_anyallyaid3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan:chef",
+      "clan:guérisseur"
+    ],
+    "frequency": 4,
+    "event_text": "lead_name hears med_name ce le clan is bas sur herbes m_c is sent bargain avec o_c_n pour whatever herbes ils peut spare.",
+    "m_c": {
+      "status": [
+        "guerrier",
+        "lieutenant"
+      ],
+      "skill": [
+        "SPEAKER,2",
+        "médiateur,2"
+      ]
+    },
+    "supplies": [
+      {
+        "type": "any_herb",
+        "trigger": [
+          "bas"
+        ],
+        "adjust": "increase_10"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "neutral"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_misc_herb_anyallyaid4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "Pendant que le Assemblée, m_c pulls le o_c_n chef aside et requests herbes leur clan Le other chef is heureux help.",
+    "m_c": {
+      "status": [
+        "chef"
+      ]
+    },
+    "supplies": [
+      {
+        "type": "any_herb",
+        "trigger": [
+          "bas"
+        ],
+        "adjust": "increase_10"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "allié"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_misc_herb_anyallyaid5",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 4,
+    "event_text": "Pendant que le Assemblée, m_c speaks le other médecine chats et expresses worry au-dessus {PRONOUN/m_c/poss} herbe réserves. Le médecine chats offer apporter quelques extra herbes c_n later, help bolster {PRONOUN/m_c/poss} supply.",
+    "m_c": {
+      "status": [
+        "guérisseur",
+        "guérisseur apprenti"
+      ]
+    },
+    "supplies": [
+      {
+        "type": "any_herb",
+        "trigger": [
+          "bas"
+        ],
+        "adjust": "increase_20"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "allié",
+        "neutral"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_misc_herb_anywarsteal1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 1,
+    "event_text": "o_c_n breaks into le camp et ravages le herbe réserves, prendre quelques pour themselves et attempting destroy le repos Le clan manages recover quelques le herbes mais le store was encore badly damaged.",
+    "supplies": [
+      {
+        "type": "all_herb",
+        "trigger": [
+          "adequate",
+          "plein",
+          "excess"
+        ],
+        "adjust": "reduce_half"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -2
+    }
+  },
+  {
+    "event_id": "gen_misc_herb_anywarsteal1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 1,
+    "event_text": "o_c_n breaks into le camp et ravages le herbe réserves, prendre quelques pour themselves et destroying le repos",
+    "supplies": [
+      {
+        "type": "all_herb",
+        "trigger": [
+          "adequate",
+          "plein",
+          "excess"
+        ],
+        "adjust": "reduce_full"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -2
+    }
+  },
+  {
+    "event_id": "gen_misc_herb_anywarsteal2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 1,
+    "event_text": "c_n breaks into le o_c_n camp et steals precious herbes leur guérisseur tanière.",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "trait": [
+        "arrogant",
+        "bloodthirsty",
+        "vengeful",
+        "competitive",
+        "bold",
+        "troublesome",
+        "fierce",
+        "froid",
+        "righteous",
+        "daring",
+        "shameless",
+        "sneaky",
+        "cunning",
+        "rebellious"
+      ]
+    },
+    "supplies": [
+      {
+        "type": "all_herb",
+        "trigger": [
+          "bas",
+          "adequate"
+        ],
+        "adjust": "increase_5"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -2
+    }
+  },
+  {
+    "event_id": "gen_misc_herb_anydestruction1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 1,
+    "event_text": "Quelques sort pest a obtenu into le herbe réserves et ruined beaucoup le supplies. c_n va have propre il en dehors et commencer au-dessus anew.",
+    "supplies": [
+      {
+        "type": "all_herb",
+        "trigger": [
+          "adequate",
+          "plein",
+          "excess"
+        ],
+        "adjust": "reduce_half"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_herb_anydestruction2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 1,
+    "event_text": "Abnormally fort winds blew travers le camp la nuit dernière et scattered le herbe store into a useless state. Le clan manages recover quelques le herbes mais le resulting supply is beaucoup smaller que avant",
+    "supplies": [
+      {
+        "type": "all_herb",
+        "trigger": [
+          "adequate",
+          "plein",
+          "excess"
+        ],
+        "adjust": "reduce_half"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_herb_anydestruction3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 1,
+    "event_text": "Quelques kind blight has infected le herbe réserves. c_n has non choix mais clear en dehors tout le vieux herbes",
+    "supplies": [
+      {
+        "type": "all_herb",
+        "trigger": [
+          "adequate",
+          "plein",
+          "excess"
+        ],
+        "adjust": "reduce_half"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_herb_leafbaredestruction1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 1,
+    "event_text": "Freezing temperatures have ne... pas juste affected le chats It's aussi frostbitten le stored herbes Beaucoup eux are useless maintenant et va have be replaced.",
+    "supplies": [
+      {
+        "type": "all_herb",
+        "trigger": [
+          "adequate",
+          "plein",
+          "excess"
+        ],
+        "adjust": "reduce_half"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_herb_newleafdestruction1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 1,
+    "event_text": "Le Saison-des-nouvelles-feuilles pluie has parti le air humid et le whole camp damp. Le herbe réserves are trouvé be growing mold et beaucoup herbes have be thrown en dehors",
+    "supplies": [
+      {
+        "type": "all_herb",
+        "trigger": [
+          "adequate",
+          "plein",
+          "excess"
+        ],
+        "adjust": "reduce_half"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_herb_greenleafdestruction1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 1,
+    "event_text": "Le persistent, dry heat réussi cause a petit feu dans le herbe réserves. Pendant que non one was blessé, beaucoup le herbes are petit plus que ashes maintenant",
+    "supplies": [
+      {
+        "type": "all_herb",
+        "trigger": [
+          "adequate",
+          "plein",
+          "excess"
+        ],
+        "adjust": "reduce_half"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_herb_anyrandomdestruction1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 3,
+    "event_text": "As le herbe réserves sont en train d'être inspected, it's noticed ce quelques le given_herb allé mauvais They'll avoir besoin be replaced.",
+    "supplies": [
+      {
+        "type": "any_herb",
+        "trigger": [
+          "adequate",
+          "plein",
+          "excess"
+        ],
+        "adjust": "reduce_quarter"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_herb_denrefresh1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 4,
+    "event_text": "Le clan has gathered plenty moss recently, temps refresh le dens!",
+    "supplies": [
+      {
+        "type": "moss",
+        "trigger": [
+          "plein",
+          "excess"
+        ],
+        "adjust": "reduce_quarter"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_herb_giveback1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "frequency": 4,
+    "event_text": "Le herbe réserves have quite a lot given_herb, le excess is given dos le terre",
+    "supplies": [
+      {
+        "type": "any_herb",
+        "trigger": [
+          "excess"
+        ],
+        "adjust": "reduce_quarter"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_ceremony_parent_child_acc1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "cérémonie",
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "r_c is donc fier comment far {PRONOUN/r_c/poss} enfant a grown. Avec un(e) regarder fierté r_c presents m_c avec acc_plural en tant que congratulations.",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "status": [
+        "n'importe"
+      ],
+      "relationship_status": [
+        "child/parent"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "r_c"
+        ],
+        "cats_from": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_ceremony_parent_child_acc2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "cérémonie",
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "r_c is donc fier comment far {PRONOUN/r_c/poss} chaton a grown. Avec un(e) regarder fierté r_c presents m_c avec acc_plural en tant que congratulations pour becoming un apprenti.",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [
+        "child/parent"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "r_c"
+        ],
+        "cats_from": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_ceremony_parent_child_acc3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "cérémonie",
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "r_c is donc fier comment far {PRONOUN/r_c/poss} enfant a grown. Avec a regarder fierté r_c presents m_c avec acc_plural en tant que congratulations pour becoming un(e) guerrier. r_c savait ce m_c voudrait faire formidable choses pour c_n.",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "status": [
+        "guerrier"
+      ],
+      "relationship_status": [
+        "child/parent"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "r_c"
+        ],
+        "cats_from": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_ceremony_parent_child_acc4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "cérémonie",
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "r_c is donc fier comment far {PRONOUN/r_c/poss} enfant a grown. avec a regarder fierté r_c presents m_c avec acc_plural en tant que congratulations. m_c takes il mais comme r_c turns loin un(e) complicated expression crosses {PRONOUN/m_c/poss} visage Perhaps {PRONOUN/m_c/subject} avait le faux idée propos r_c.",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "status": [
+        "n'importe"
+      ],
+      "relationship_status": [
+        "child/parent",
+        "dislikes"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "r_c"
+        ],
+        "cats_from": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 5
+      },
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_ceremony_sibling_sibling_acc1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "cérémonie",
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "r_c hands au-dessus acc_singular m_c, telling m_c ce {PRONOUN/m_c/subject} mieux ne... pas forget propos de {PRONOUN/r_c/object} maintenant ce m_c is un apprenti.",
+    "new_accessory": [
+      "FORGET Moi NOTS"
+    ],
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [
+        "siblings"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "r_c"
+        ],
+        "cats_from": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_ceremony_sibling_sibling_acc2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "cérémonie",
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "r_c hands au-dessus acc_singular m_c, telling m_c ce {PRONOUN/m_c/subject} mieux ne... pas forget propos de {PRONOUN/r_c/object} maintenant ce m_c is a guerrier.",
+    "new_accessory": [
+      "FORGET Moi NOTS"
+    ],
+    "m_c": {
+      "status": [
+        "guerrier"
+      ],
+      "relationship_status": [
+        "siblings"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "r_c"
+        ],
+        "cats_from": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_ceremony_sibling_sibling_acc3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "cérémonie",
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "m_c is feeling a bit dépassé, maintenant ce {PRONOUN/m_c/subject} {VERB/m_c/are/is} un apprenti. Luckily, r_c is là avec a gift acc_plural et quelques comforting words cheer m_c haut",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "trait": [
+        "nervous",
+        "insecure"
+      ],
+      "relationship_status": [
+        "siblings"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "n'importe"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "r_c"
+        ],
+        "cats_from": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 5
+      },
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_ceremony_sibling_sibling_acc4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "cérémonie",
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "r_c estime donc lucky have {PRONOUN/r_c/poss} own sibling devenir a guérisseur apprenti. Knowing comment temps consuming il is cueillir herbes r_c spends a long temps Assemblée haut acc_plural help en dehors m_c. Pendant que m_c appreciates le efforts, none ces are particularly useful. Instead m_c uses le acc_plural decorate {PRONOUN/m_c/poss} pelt.",
+    "new_accessory": [
+      "Herbes",
+      "DRY Herbes",
+      "DRY CATMINT",
+      "DRY NETTLES",
+      "DRY LAURELS"
+    ],
+    "m_c": {
+      "status": [
+        "guérisseur apprenti"
+      ],
+      "relationship_status": [
+        "siblings"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "r_c"
+        ],
+        "cats_from": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 5
+      },
+      {
+        "cats_to": [
+          "r_c"
+        ],
+        "cats_from": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_ceremony_sibling_sibling_acc5",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "cérémonie",
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "m_c ne peut pas help mais sentir blessé quand {PRONOUN/m_c/poss} sibling n'est pas là congratulate {PRONOUN/m_c/object} pour becoming a guerrier. However, quand {PRONOUN/m_c/subject} later {VERB/m_c/go/goes} à {PRONOUN/m_c/poss} nouveau nid {PRONOUN/m_c/subject} {VERB/m_c/find/finds} r_c là waiting pour {PRONOUN/m_c/object}, avec a gift acc_plural. Together le siblings work sur making m_c's nouveau nid sentir plus comfortable.",
+    "new_accessory": [
+      "WILD"
+    ],
+    "m_c": {
+      "status": [
+        "guerrier"
+      ],
+      "relationship_status": [
+        "siblings",
+        "cherishes"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "guerrier"
+      ],
+      "relationship_status": [
+        "cherishes"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "r_c"
+        ],
+        "cats_from": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_ceremony_mentor_app_acc1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "cérémonie",
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "m_c a été donc excité pour {PRONOUN/m_c/poss} premier lesson avec r_c. However, instead quelque chose aimer chasse ou moss Assemblée, r_c takes {PRONOUN/m_c/object} sur a tour le territoire. À le end le lesson, r_c gives m_c acc_plural, saying {PRONOUN/r_c/subject} {VERB/r_c/are/is} glad be m_c's mentorer.",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "n'importe"
+      ],
+      "not_trait": [
+        "froid",
+        "gloomy",
+        "lonesome",
+        "strict",
+        "grumpy"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "r_c"
+        ],
+        "cats_from": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 15
+      },
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": false,
+        "values": [
+          "aimer"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_ceremony_mentor_app_acc2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "cérémonie",
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "en tant que nouveau mentorer, r_c wants faire a bon initial impression sur {PRONOUN/r_c/poss} apprenti, et après quelques prudent consideration {PRONOUN/r_c/subject} {VERB/r_c/decide/decides} le meilleur façon is a gift. Prendre m_c le side, r_c gives {PRONOUN/m_c/object} acc_plural, telling {PRONOUN/m_c/object} avec a soft voice ce si m_c has n'importe sort issue alors {PRONOUN/m_c/subject} peut venir à {PRONOUN/r_c/object} pour help.",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "TEACHER,1"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "r_c"
+        ],
+        "cats_from": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 15
+      },
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": false,
+        "values": [
+          "aimer"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_ceremony_mentor_app_acc3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "cérémonie",
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "m_c hurle dans shock, griffes unsheathing un unexpected weight pinning {PRONOUN/m_c/object}. Quand {PRONOUN/m_c/subject} {VERB/m_c/are/is} able obtenir haut m_c's surpris et a bit upset voir ce il avait been {PRONOUN/m_c/poss} mentorer qui attaqué {PRONOUN/m_c/object}. r_c ne fait pas sembler remarque m_c's discomfort as {PRONOUN/r_c/subject} excitedly {VERB/r_c/tell/tells} m_c propos le acc_plural ce maintenant adorns {PRONOUN/m_c/poss} pelt.",
+    "new_accessory": [
+      "WILD",
+      "PLANT"
+    ],
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "childish",
+        "playful",
+        "oblivious",
+        "daring",
+        "shameless",
+        "sneaky",
+        "strange",
+        "flamboyant"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "r_c"
+        ],
+        "cats_from": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "confiance",
+          "comfort",
+          "aimer"
+        ],
+        "amount": -5
+      },
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": false,
+        "values": [
+          "aimer"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "multi_misc_any_patch_accessory",
+    "location": [
+      "forêt",
+      "beach",
+      "plains",
+      "mountainous",
+      "wetlands"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 4,
+    "event_text": "r_c trouvé a petit patch acc_plural et décidé de gift eux m_c.",
+    "new_accessory": [
+      "POPPY",
+      "ORANGE POPPY",
+      "CYAN POPPY",
+      "WHITE POPPY",
+      "PINK POPPY",
+      "BULB WHITE",
+      "BULB YELLOW",
+      "BULB ORANGE",
+      "BULB PINK",
+      "BULB BLUE",
+      "LAVENDER",
+      "HEATHER",
+      "GORSE",
+      "LILY De Le Vallée",
+      "BLUEBELLS",
+      "FORGET Moi NOTS"
+    ],
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    }
+  },
+  {
+    "event_id": "multi_misc_mate_accessory_bud",
+    "location": [
+      "forêt",
+      "beach",
+      "plains",
+      "mountainous",
+      "wetlands"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "frequency": 2,
+    "event_text": "Fleurs peut be donc joli even avant ils bloom, juste aimer m_c. r_c blushes as {PRONOUN/r_c/subject} {VERB/r_c/see/sees} m_c wear le acc_singular {PRONOUN/r_c/subject} a obtenu {PRONOUN/m_c/object}.",
+    "new_accessory": [
+      "BULB WHITE",
+      "BULB YELLOW",
+      "BULB ORANGE",
+      "BULB PINK",
+      "BULB BLUE"
+    ],
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "romance",
+          "comfort",
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_medicine_omen_bloodthristy",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c thinks clan des Étoiles is en essayant de warn {PRONOUN/m_c/object} propos r_c.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "guérisseur"
+      ],
+      "skill": [
+        "OMEN,1",
+        "STAR,1"
+      ]
+    },
+    "r_c": {
+      "trait": [
+        "bloodthirsty"
+      ]
+    },
+    "relationships": [
+      {
+        "cats_to": [
+          "m_c"
+        ],
+        "cats_from": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer"
+        ],
+        "amount": -20
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_any_medicine_accessory_bug",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "sub_type": [
+      "accessory"
+    ],
+    "frequency": 2,
+    "event_text": "A stray acc_singular dans son dernier moments vie leads m_c a nouveau herbe Assemblée spot {PRONOUN/m_c/subject} {VERB/m_c/have/has} jamais trouvé avant Il gives a final flutter avant il gently descends le sol Is il a sign de clan des Étoiles, ou a coincidence? m_c ne fait pas savoir mais {PRONOUN/m_c/subject} {VERB/m_c/decide/decides} keep il avec {PRONOUN/m_c/object} dans son honneur",
+    "new_accessory": [
+      "BLACK CICADA",
+      "CICADA WINGS",
+      "ROSY MOTH WINGS",
+      "MORPHO BUTTERFLY",
+      "MONARCH BUTTERFLY"
+    ],
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "guérisseur"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_mediator_parley_bord1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "weight": 4,
+    "event_text": "m_c voyage o_c_n resolve quelques récents frontière disputes.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 2
+    }
+  },
+  {
+    "event_id": "gen_misc_mediator_parley_bord2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "weight": 2,
+    "event_text": "m_c voyage o_c_n resolve quelques récents frontière disputes. Le réunion goes mieux que expected, et m_c returns avec a plan solve le issue pour bon",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 5
+    }
+  },
+  {
+    "event_id": "gen_misc_mediator_parley_bord3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "weight": 2,
+    "event_text": "m_c voyage o_c_n resolve quelques récents frontière disputes. However, non progrès was a fait",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 0
+    }
+  },
+  {
+    "event_id": "gen_misc_mediator_parley_bord4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "weight": 4,
+    "event_text": "m_c voyage o_c_n resolve quelques récents frontière disputes. However, il seems m_c seulement a fait o_c_n plus upset.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -2
+    }
+  },
+  {
+    "event_id": "gen_misc_mediator_parley_hunt1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "weight": 4,
+    "event_text": "m_c voyage o_c_n resolve quelques récents chasse disputes.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 2
+    }
+  },
+  {
+    "event_id": "gen_misc_mediator_parley_hunt2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "weight": 4,
+    "event_text": "m_c voyage o_c_n resolve quelques récents chasse disputes. Le réunion goes mieux que expected, et m_c returns avec a plan solve le issue pour bon",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 5
+    }
+  },
+  {
+    "event_id": "gen_misc_mediator_parley_hunt3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "weight": 2,
+    "event_text": "m_c voyage o_c_n resolve quelques récents chasse disputes. However, non progrès was a fait",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 0
+    }
+  },
+  {
+    "event_id": "gen_misc_mediator_parley_hunt4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "weight": 4,
+    "event_text": "m_c voyage o_c_n resolve quelques récents chasse disputes. However, il seems m_c seulement a fait o_c_n plus upset.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -2
+    }
+  },
+  {
+    "event_id": "gen_misc_mediator_parley_herb1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "weight": 4,
+    "event_text": "m_c voyage o_c_n resolve quelques récents herb-Assemblée disputes.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 2
+    }
+  },
+  {
+    "event_id": "gen_misc_mediator_parley_herb2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "weight": 4,
+    "event_text": "m_c voyage o_c_n resolve quelques récents herb-Assemblée disputes. Le réunion goes mieux que expected, et m_c returns avec a plan solve le issue pour bon",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 5
+    }
+  },
+  {
+    "event_id": "gen_misc_mediator_parley_herb3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "weight": 2,
+    "event_text": "m_c voyage o_c_n resolve quelques récents herb-Assemblée disputes. However, non progrès was a fait",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 0
+    }
+  },
+  {
+    "event_id": "gen_misc_mediator_parley_herb4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "weight": 4,
+    "event_text": "m_c voyage o_c_n resolve quelques récents herb-Assemblée disputes. However, il seems m_c seulement a fait o_c_n plus upset.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -2
+    }
+  },
+  {
+    "event_id": "gen_misc_mediator_parley_person1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "weight": 4,
+    "event_text": "m_c voyage o_c_n resolve quelques récents personal disputes.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 2
+    }
+  },
+  {
+    "event_id": "gen_misc_mediator_parley_person2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "weight": 4,
+    "event_text": "m_c voyage o_c_n resolve quelques récents personal disputes. Le réunion goes mieux que expected, et m_c returns avec a plan solve le issue pour bon",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 5
+    }
+  },
+  {
+    "event_id": "gen_misc_mediator_parley_person3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "weight": 2,
+    "event_text": "m_c voyage o_c_n resolve quelques récents personal disputes. However, non progrès was a fait",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 0
+    }
+  },
+  {
+    "event_id": "gen_misc_mediator_parley_person4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "weight": 4,
+    "event_text": "m_c voyage o_c_n resolve quelques récents personal disputes. However, il seems m_c seulement a fait o_c_n plus upset.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -2
+    }
+  },
+  {
+    "event_id": "gen_misc_transition_from_female1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "transition"
+    ],
+    "frequency": 4,
+    "event_text": "m_c has realized ce she-cat ne fait pas describe comment {PRONOUN/m_c/subject} {VERB/m_c/feel/estime} anymore.",
+    "m_c": {
+      "gender": [
+        "female"
+      ]
+    },
+    "new_gender": [
+      "trans male",
+      "nonbinary"
+    ]
+  },
+  {
+    "event_id": "gen_misc_transition_from_male1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "transition"
+    ],
+    "frequency": 4,
+    "event_text": "m_c has realized ce tom ne fait pas describe comment {PRONOUN/m_c/subject} {VERB/m_c/feel/estime} anymore.",
+    "m_c": {
+      "gender": [
+        "male"
+      ]
+    },
+    "new_gender": [
+      "trans female",
+      "nonbinary"
+    ]
+  },
+  {
+    "event_id": "gen_injury_scratches_war_lostkit",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "A o_c_n guerrier is attrapé dans le territoire, m_c scruffed dans leur jaws. Le guerrier trouvé le chaton seul sur le frontière et juste voulu apporter {PRONOUN/m_c/object} maison Non matter quoi leur chef pourrait say propos c_n, {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} juste un innocent chaton. Le guerrier is escorted éteint le territoire as m_c settles dos into camp seulement slightly dinged haut de {PRONOUN/m_c/poss} aventure",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": 3
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "minor_injury"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_war_medcat_woundedenemy1_pos",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "Whilst en dehors collecting herbes m_c stumbles upon a o_c_n guerrier attempting pack a blessure avec feuilles leur movements are lent et uncoordinated - sans help, they'll soon be chasse avec leur ancestors. Il voudrait be donc facile juste walk past. Mais {PRONOUN/m_c/subject} ne peut pas. It's juste a peu pieces cobweb et quelques instants de {PRONOUN/m_c/poss} temps nobody has savoir",
+    "m_c": {
+      "status": [
+        "guérisseur",
+        "guérisseur apprenti"
+      ],
+      "trait": [
+        "righteous",
+        "compatissant",
+        "thoughtful",
+        "calm",
+        "faithful",
+        "aimer",
+        "loyal",
+        "responsable",
+        "sincere"
+      ]
+    },
+    "other_clan": {
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_misc_war_medcat_woundedenemy1_neg",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "Whilst en dehors collecting herbes m_c stumbles upon a o_c_n guerrier attempting pack a blessure avec feuilles leur movements are lent et uncoordinated - sans help, they'll soon be chasse avec leur ancestors. Il voudrait be donc facile juste walk past. Mais {PRONOUN/m_c/subject} ne peut pas. A peu berries placed into leur jaws avec quelques soothing words... et that's one moins o_c_n chat deal avec",
+    "m_c": {
+      "status": [
+        "guérisseur",
+        "guérisseur apprenti"
+      ],
+      "trait": [
+        "fierce",
+        "bloodthirsty",
+        "froid",
+        "ambitious",
+        "confident",
+        "shameless",
+        "sneaky",
+        "vengeful",
+        "cunning",
+        "rebellious"
+      ]
+    },
+    "other_clan": {
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "gen_misc_war_medcat_woundedenemy2_pos",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "A severely blessé o_c_n guerrier stumbles upon m_c, en dehors collecting herbes It's clear ce non amount intervention va save eux m_c soothingly offers a pawful petit red berries ease leur voyage à Silverpelt.",
+    "m_c": {
+      "status": [
+        "guérisseur",
+        "guérisseur apprenti"
+      ],
+      "trait": [
+        "daring",
+        "bold",
+        "righteous",
+        "compatissant",
+        "thoughtful",
+        "calm",
+        "responsable",
+        "wise",
+        "cunning",
+        "sincere",
+        "rebellious"
+      ]
+    },
+    "other_clan": {
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_misc_war_medcat_woundedenemy2_neg",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "A severely blessé o_c_n guerrier stumbles upon m_c, en dehors collecting herbes It's clear ce non amount intervention va save eux m_c tells eux ce avec non petit amount personal satisfaction, observe passively comme ils slowly succumb.",
+    "m_c": {
+      "status": [
+        "guérisseur",
+        "guérisseur apprenti"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "froid",
+        "ambitious",
+        "shameless",
+        "sneaky",
+        "vengeful",
+        "cunning"
+      ]
+    },
+    "other_clan": {
+      "changed": -2
+    }
+  },
+  {
+    "event_id": "gen_misc_war_secret_friendship_apps_outspoken",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c is découvert gambolling le long de le frontière avec un apprenti o_c_n! Despite le reminder ce le two Clans are far alliés m_c loudly declares ce {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} ne... pas donner haut {PRONOUN/m_c/poss} ami au-dessus quelques dumb guerre.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "trait": [
+        "troublesome",
+        "fierce",
+        "childish",
+        "bold",
+        "daring",
+        "righteous",
+        "confident",
+        "adventurous",
+        "shameless",
+        "sneaky",
+        "strange",
+        "cunning",
+        "rebellious"
+      ]
+    },
+    "relationships": {
+      "cats_from": [
+        "some_clan"
+      ],
+      "cats_to": [
+        "m_c"
+      ],
+      "mutual": false,
+      "values": [
+        "aimer",
+        "confiance"
+      ],
+      "amount": -5
+    },
+    "other_clan": {
+      "changed": 2
+    }
+  },
+  {
+    "event_id": "gen_misc_war_secret_friendship_apps_quiet",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c is découvert gambolling le long de le frontière avec un apprenti o_c_n! m_c's queue twitches comme {PRONOUN/m_c/subject} {VERB/m_c/apologize/apologizes}, plucking haut le courage insist ce {PRONOUN/m_c/poss} ami n'est pas aimer le repos o_c_n tout Ce guerre sucks.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "trait": [
+        "charismatic",
+        "nervous",
+        "insecure",
+        "compatissant",
+        "thoughtful",
+        "calm",
+        "aimer",
+        "wise",
+        "oblivious"
+      ]
+    },
+    "relationships": {
+      "cats_from": [
+        "some_clan"
+      ],
+      "cats_to": [
+        "m_c"
+      ],
+      "mutual": false,
+      "values": [
+        "aimer",
+        "confiance"
+      ],
+      "amount": -5,
+      "log": {
+        "cats_from": "Was upset quand m_c defied le clan et maintained a friendship pendant guerre."
+      }
+    },
+    "other_clan": {
+      "changed": 2
+    }
+  },
+  {
+    "event_id": "gen_misc_war_omgpeaceprophecy",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c is plagued par strange rêves où le leaders o_c_n et c_n venir together peacefully trade gibier bon.",
+    "m_c": {
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "OMEN,0",
+        "DREAM,0",
+        "PROPHET,0",
+        "CLAIRVOYANT,0"
+      ],
+      "age": [
+        "kitten",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "other_clan": {
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_misc_war_secret_friendship_apps",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c is découvert gambolling le long de le frontière avec un apprenti o_c_n! m_c deflates as {PRONOUN/m_c/subject} {VERB/m_c/are/is} berated dans front le entire clan pour consorting avec le ennemi dans le middle a guerre... mais it's clear ce nobody vraiment blames m_c pour quelque chose as innocent comme friendship dans such difficult times.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ]
+    },
+    "other_clan": {
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_misc_war_accessory",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre",
+      "accessory"
+    ],
+    "frequency": 1,
+    "event_text": "Pendant a réunion, a o_c_n guerrier pushes acc_plural roughly into m_c's pelt avec a derisive sniff et a snide remark... mais everyone observe knows well ce le gesture is genuine. Il fait suit m_c, après tout",
+    "m_c": {
+      "status": [
+        "n'importe"
+      ],
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "new_accessory": [
+      "WILD"
+    ],
+    "other_clan": {
+      "changed": 2
+    }
+  },
+  {
+    "event_id": "gen_misc_war_guards1",
+    "location": [
+      "forest_camp2_camp4",
+      "plains_camp1_camp3"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [
+      "clan:guerrier"
+    ],
+    "frequency": 4,
+    "event_text": "Plus guerriers ont été posted around le edges camp keep watch sur m_c's order",
+    "m_c": {
+      "status": [
+        "chef"
+      ],
+      "trait": [
+        "fierce",
+        "nervous",
+        "strict",
+        "thoughtful",
+        "prudent",
+        "calm",
+        "responsable",
+        "wise",
+        "cunning"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_war_guards2",
+    "location": [
+      "forest_camp4",
+      "plains_camp3_camp1",
+      "mountainous",
+      "beach_camp3_camp4_camp1",
+      "wetlands",
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c a été assigning plus guerriers watch le entrances into camp",
+    "m_c": {
+      "status": [
+        "lieutenant"
+      ],
+      "trait": [
+        "fierce",
+        "nervous",
+        "strict",
+        "thoughtful",
+        "ambitious",
+        "calm",
+        "prudent",
+        "responsable",
+        "wise",
+        "cunning"
+      ]
+    }
+  },
+  {
+    "event_id": "gen_misc_war_skirmish_dog",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "A skirmish avec o_c_n was interrupted par a chien. Le two Clans were forced work together drive il éteint",
+    "m_c": {
+      "status": [
+        "guerrier"
+      ]
+    },
+    "exclude_involved": [
+      "m_c"
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": 1
+    }
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "fr": {
+    "heading": "Arbre Généalogique de %{nom}",
+    "lineage": "Visualiser la lignée de %{nom}",
+    "no_cats": "Aucun",
+    "parents": "parents",
+    "siblings": "frères et sœurs",
+    "siblings_mates": "compagnons des frères et sœurs",
+    "siblings_kits": "chatons des frères et sœurs",
+    "parents_siblings": "frères et sœurs des parents",
+    "cousins": "cousins",
+    "grandparents": "grands-parents",
+    "mates": "compagnons",
+    "kits": "chatons",
+    "kits_mates": "compagnons des chatons",
+    "grandkits": "petits-chatons"
+  }
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "event_id": "mtn_injury_brokenbone_multiany1",
+    "location": [
+      "mountainous"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent",
+      "Saison-des-feuilles-nues"
+    ],
+    "frequency": 2,
+    "event_text": "m_c a pensé {PRONOUN/m_c/subject} {VERB/m_c/were/was} walking sur a snowdrift jusqu'à il donné façon et {PRONOUN/m_c/subject} tombé bas le montagne breaking {PRONOUN/m_c/poss} patte.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cassé bone"
+        ],
+        "scars": [
+          "SIDE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred quand {PRONOUN/m_c/subject} tombé travers a snowdrift et bas le montagne",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après falling bas le montagne",
+        "lead_death": "est mort après falling bas le montagne"
+      }
+    ]
+  },
+  {
+    "event_id": "mtn_injury_mangledtail_anyany1",
+    "location": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c's queue was badly blessé par falling rochers",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "mangled tail"
+        ],
+        "scars": [
+          "MANTAIL"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par falling rochers",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après rochers tombé sur {PRONOUN/m_c/object}.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures après rochers tombé sur {PRONOUN/m_c/object}"
+      }
+    ]
+  },
+  {
+    "event_id": "mtn_injury_brokenbone_anyapprentice1",
+    "location": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c ne pouvait pas help mais essayer montrer éteint par scaling le tallest cliff {PRONOUN/m_c/subject} pourrait trouver {PRONOUN/m_c/poss/CAP} plan backfired quand {PRONOUN/m_c/subject} slipped et plummeted le sol",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bold",
+        "childish",
+        "confident",
+        "daring",
+        "playful",
+        "troublesome"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cassé bone"
+        ],
+        "scars": [
+          "Visage"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred après falling a tall cliff.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après falling a tall cliff."
+      }
+    ]
+  }
+]

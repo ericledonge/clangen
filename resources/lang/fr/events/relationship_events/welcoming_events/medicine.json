@@ -1,0 +1,9 @@
+[
+  {
+    "id": "med1",
+    "interactions": [
+      "m_c offers r_c herbes lessons, prevent {PRONOUN/r_c/object} manger deathberries inadvertently",
+      "m_c introduces {PRONOUN/m_c/self} as c_n's guérisseur et asks r_c warn {PRONOUN/m_c/object} n'importe sign sickness."
+    ]
+  }
+]

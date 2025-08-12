@@ -1,0 +1,2812 @@
+[
+  {
+    "interaction_type": "offend",
+    "event_text": "Pendant le Assemblée, m_c fait a joke o_c_n's expense, espérer blessé leur feelings. Le plan backfires, though, quand o_c_n's chef finds plus humor que offense dans il",
+    "rel_change": 1,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "offend",
+    "event_text": "Pendant le Assemblée, m_c fait jokes le expense one o_c_n's guerriers. o_c_n's chef, horrified, informs m_c ce ce particular guerrier passed loin dans le dernier lune. Non façon m_c avait non idée et totally ne peut pas voir eux hanging around dans a white wisp le edge le réunion lieu",
+    "rel_change": -4,
+    "m_c": {
+      "skill": [
+        "GHOST, 2"
+      ],
+      "trait": [
+        "troublesome"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "offend",
+    "event_text": "À le Assemblée, m_c pointedly ignores o_c_n's chef as ils reach le chef's perch. o_c_n's chef thanks {PRONOUN/m_c/object} pour graciously allowing eux speak premier",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "offend",
+    "event_text": "À le Assemblée, m_c insists sur going premier shouldering dans front o_c_n's chef. o_c_n's chef ne fait pas mind whatsoever, depuis ils have non real news partager ce lune.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "offend",
+    "event_text": "m_c takes {PRONOUN/m_c/poss} chance le Assemblée dire o_c_n's chef ce c_n se dresse seul. o_c_n's chef approves de {PRONOUN/m_c/poss} force et independence, et tells {PRONOUN/m_c/object} ce leur alliance is stronger que ever.",
+    "rel_change": 1,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "offend",
+    "event_text": "Pendant le Assemblée, m_c invents a histoire propos o_c_n guerriers crossing c_n's frontière. Instead arguing, o_c_n's chef is horrified et promises they'll conduct a thorough investigation et punish le perpetrators.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "amiable",
+      "gracious",
+      "mellow",
+      "wary",
+      "logical",
+      "stoic"
+    ]
+  },
+  {
+    "interaction_type": "offend",
+    "event_text": "À le Assemblée, m_c threatens a skirmish avec o_c_n si leur guerriers are trouvé trop proche le frontière. o_c_n's chef grins le idée agreeing ce alliés devrait help keep chaque other's griffes sharp.",
+    "rel_change": 1,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "bloodthirsty",
+      "fier",
+      "cunning"
+    ]
+  },
+  {
+    "interaction_type": "offend",
+    "event_text": "m_c attempts offend o_c_n le Assemblée, mais {PRONOUN/m_c/poss} words are donc soft ce non one even recognizes le insult.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "lonesome",
+        "childish",
+        "insecure",
+        "nervous",
+        "compatissant",
+        "prudent",
+        "aimer",
+        "oblivious"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "offend",
+    "event_text": "Quand o_c_n's chef joins m_c et le other leaders atop le chef's perch le Assemblée, m_c fait a bruyant fart noise avec {PRONOUN/m_c/poss} bouche. o_c_n's chef unfortunately shares {PRONOUN/m_c/poss} childish sense humor et nearly falls éteint le perch laughing.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "childish"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "offend",
+    "event_text": "m_c casts aspersions propos o_c_n's frontière force pendant le Assemblée et est chagrined quand o_c_n's chef agrees ce o_c_n devrait patrouille plus regularly, thanking m_c pour le suggestion.",
+    "rel_change": 1,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "offend",
+    "event_text": "À le Assemblée, m_c tries engage o_c_n's chef dans hostile banter, mais o_c_n's chef smiles donc brightly à {PRONOUN/m_c/object} ce m_c ne fait pas have le heart pour il",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "prudent",
+        "insecure",
+        "nervous",
+        "aimer",
+        "compatissant",
+        "thoughtful",
+        "gloomy"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "offend",
+    "event_text": "À le Assemblée, m_c enfin unveils le insults {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} concocted. o_c_n's chef asks {PRONOUN/m_c/object} speak haut having gone a petit deaf dans leur vieux age. m_c is trop humiliated essayer encore",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "insecure",
+        "nervous"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "offend",
+    "event_text": "m_c openly threatens o_c_n's guerriers pendant le Assemblée, mais o_c_n's chef takes il en tant que compliment. m_c is renowned pour {PRONOUN/m_c/poss} ferocity dans bataille - o_c_n's chef is fier {PRONOUN/m_c/subject} {VERB/m_c/consider/considers} eux a match pour c_n!",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "bloodthirsty",
+        "fierce",
+        "competitive"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "offend",
+    "event_text": "m_c openly threatens o_c_n's guerriers pendant le Assemblée, mais o_c_n's chef takes il en tant que compliment. m_c is renowned pour {PRONOUN/m_c/poss} ferocity dans bataille - o_c_n's chef is fier {PRONOUN/m_c/subject} {VERB/m_c/consider/considers} eux a match pour c_n!",
+    "rel_change": 0,
+    "m_c": {
+      "skill": [
+        "FIGHTER,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "offend",
+    "event_text": "Pendant le Assemblée, m_c sternly informs o_c_n's chef ce leur proie is squibblous, leur guerriers are buggly-wuggly, et leur frontières are chombering un extraordinary rate. o_c_n's chef stares dos et alors offers a bemused 'thank tu",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "strange"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "offend",
+    "event_text": "Terrible weather convinces m_c skip ce Assemblée. N'importe attempt offend o_c_n peut wait jusqu'à le ciel n'est pas caving dans sur c_n.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "offend",
+    "event_text": "Despite le horrendous weather, m_c strikes en dehors avec {PRONOUN/m_c/poss} Assemblée patrouille le réunion lieu It's deserted. N'importe attempt offend o_c_n va have wait jusqu'à suivant lune.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "offend",
+    "event_text": "Quand m_c reaches le réunion lieu avec {PRONOUN/m_c/poss} Assemblée patrouille, {PRONOUN/m_c/subject} {VERB/m_c/discover/discovers} o_c_n n'est pas present. Rumors sur le frontière dire a greencough outbreak. Et m_c avait tout {PRONOUN/m_c/poss} insults prêt trop",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "Pendant le Assemblée, m_c flatters o_c_n non end. Par le end le nuit, o_c_n's chef seems plus annoyed par le attention que reconnaissant.",
+    "rel_change": -1,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "Pendant le Assemblée, m_c assures o_c_n's chef ce leur Clans voudrait be well-matched dans bataille. o_c_n's chef stares m_c warily, unsure si {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} threatening eux",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "À le Assemblée, o_c_n's chef grouses propos disobedient apprentis. m_c urges eux lay bas le code et keep eux dans line. o_c_n's chef looks uncomfortable et admet that's ne... pas vraiment le o_c_n façon",
+    "rel_change": -5,
+    "m_c": {
+      "skill": [
+        "TEACHER,1"
+      ],
+      "trait": [
+        "fierce",
+        "righteous",
+        "froid",
+        "strict"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "amiable",
+      "gracious"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "Pendant que en essayant de scramble haut onto le chef's perch le Assemblée, o_c_n's nouveau jeune chef slips et scrabbles avec leur hindlegs pour purchase. Thinking rapide m_c grabs leur scruff et lifts eux onto le perch easily. o_c_n's chef screeches ce they're ne... pas a chaton et avoir besoin <i>no</i> help!",
+    "rel_change": -5,
+    "m_c": {
+      "skill": [
+        "CLIMBER,3",
+        "chaton,3"
+      ],
+      "trait": [
+        "calm",
+        "thoughtful",
+        "wise",
+        "prudent",
+        "sincere"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "À le Assemblée, m_c brings haut a piece o_c_n history, en essayant de tie il dos le blossoming alliance entre o_c_n et c_n. o_c_n's chef ne fait pas sembler be quite sûr quoi m_c is getting à",
+    "rel_change": 0,
+    "m_c": {
+      "skill": [
+        "tradition,1"
+      ],
+      "trait": [
+        "lonesome"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "À le Assemblée, m_c challenges o_c_n's chef a contest qui peut balance le longest sur le edge le chef's perch, juste pour fun! o_c_n's chef politely declines, looking irritated.",
+    "rel_change": 0,
+    "m_c": {
+      "skill": [
+        "CLIMBER,1"
+      ],
+      "trait": [
+        "childish",
+        "playful",
+        "competitive",
+        "adventurous"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "À le Assemblée, o_c_n's chef somberly announces one leur guerriers is battling vie-threatening infection. m_c suggests ils devrait lighten haut Parfois laughter is le meilleur médecine o_c_n's chef certainly ne fait pas regarder aimer laughing.",
+    "rel_change": -2,
+    "m_c": {
+      "skill": [
+        "HEALER,1"
+      ],
+      "trait": [
+        "childish"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "À le Assemblée, o_c_n's chef announces ce leur médecine chats received un omen. m_c proposes un extremely literal interpretation, which le médecine chats sigh et assure m_c ils avait déjà considered il",
+    "rel_change": -3,
+    "m_c": {
+      "trait": [
+        "childish",
+        "oblivious"
+      ],
+      "skill": [
+        "OMEN,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "À le Assemblée, o_c_n's chef announces ce leur médecine chats received a prophétie. m_c proposes un extremely literal interpretation, which le médecine chats sigh et assure m_c ils avait déjà considered il",
+    "rel_change": -3,
+    "m_c": {
+      "trait": [
+        "childish",
+        "oblivious"
+      ],
+      "skill": [
+        "PROPHET,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "À le Assemblée, o_c_n's chef sorrowfully announces le death a Clanmate. m_c reminds eux chin haut they'll voir le Clanmate encore dans clan des Étoiles someday! o_c_n's chef ne fait pas prendre ce well.",
+    "rel_change": -2,
+    "m_c": {
+      "skill": [
+        "STAR,1"
+      ],
+      "trait": [
+        "childish"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "m_c praises le beauty o_c_n's territoire length pendant le Assemblée. o_c_n's chef questions whether m_c is hinting ce {PRONOUN/m_c/subject}'d aimer steal quelques il pour c_n.",
+    "rel_change": -1,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "À le Assemblée, m_c compliments o_c_n's chef sur comment wibblish-wobblish et crungly leur clan seems ces days. o_c_n's chef's yeux narrow dans suspicion. Is m_c making fun eux",
+    "rel_change": -1,
+    "m_c": {
+      "trait": [
+        "strange"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "Avant le Assemblée, m_c takes o_c_n's chef aside et warns eux ce leur compagnon va be attrapé dans a inondation dans le suivant lune. o_c_n's chef cuts {PRONOUN/m_c/object} éteint dans disbelief, finding il trop terrible imagine. m_c watches o_c_n's chef partir après le Assemblée, {PRONOUN/m_c/poss} heart sinking.",
+    "rel_change": -3,
+    "m_c": {
+      "trait": [
+        "sincere"
+      ],
+      "skill": [
+        "CLAIRVOYANT,3"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "À le Assemblée, m_c silkily describes a futur où o_c_n et c_n rule tout le territories together, using tout {PRONOUN/m_c/poss} compétence dans conseil. o_c_n's chef is ne... pas receptive whatsoever ces ideas.",
+    "rel_change": 7,
+    "m_c": {
+      "skill": [
+        "SPEAKER,2",
+        "INSIGHTFUL,2"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "cunning",
+        "sneaky"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "amiable",
+      "gracious",
+      "mellow"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "m_c attempts utiliser {PRONOUN/m_c/poss} honeyed words obtenir onto o_c_n's bon side, seulement pour le other chef donner {PRONOUN/m_c/object} a pointed et <i>very</i> knowing regarder",
+    "rel_change": -3,
+    "m_c": {
+      "trait": [
+        "cunning",
+        "sneaky"
+      ]
+    },
+    "player_clan_temper": [],
+    "other_clan_temper": [
+      "logical"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "m_c spends le plus le Assemblée cheerfully chatting avec un o_c_n guerrier qui is surprisingly facile talk à Pendant leur speech, o_c_n's chef announces ce même guerrier est mort dans le previous lune. m_c glances à {PRONOUN/m_c/poss} nouveau ami qui winks et vanishes dans a sparkle stardust.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "lonesome"
+      ],
+      "skill": [
+        "GHOST,3"
+      ]
+    },
+    "player_clan_temper": [],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "À le Assemblée, m_c showers o_c_n's chef dans praise pour comment well o_c_n apprentis are shaping haut o_c_n's chef stares à {PRONOUN/m_c/object}. Apparently o_c_n ne fait pas have n'importe 'pattes le moment Whoops.",
+    "rel_change": -1,
+    "m_c": {
+      "trait": [
+        "oblivious"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "m_c compliments o_c_n's guerriers sur comment fort ils regarder o_c_n's chef interprets ce as sarcasm.",
+    "rel_change": -3,
+    "m_c": {
+      "trait": [
+        "compatissant",
+        "thoughtful",
+        "aimer"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "Terrible weather convinces m_c skip ce Assemblée. N'importe praising o_c_n peut wait jusqu'à le ciel n'est pas caving dans sur c_n.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "Despite le horrendous weather, m_c strikes en dehors avec {PRONOUN/m_c/poss} Assemblée patrouille le réunion lieu It's deserted. N'importe praising o_c_n va have wait jusqu'à suivant lune.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "Quand m_c reaches le réunion lieu avec {PRONOUN/m_c/poss} Assemblée patrouille, {PRONOUN/m_c/subject} {VERB/m_c/discover/discovers} o_c_n n'est pas present. Rumors sur le frontière dire a greencough outbreak. m_c worries propos le clan's allié especially quand {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} missed ce chance strengthen le relationship.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "À le Assemblée, m_c stiffly compliments o_c_n's chef sur leur force et prosperity. o_c_n's chef narrows leur yeux, unconvinced de {PRONOUN/m_c/poss} sincerity.",
+    "rel_change": -1,
+    "m_c": {
+      "trait": [
+        "insecure",
+        "lonesome",
+        "gloomy",
+        "grumpy",
+        "nervous",
+        "bloodthirsty",
+        "cunning",
+        "sneaky"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "À le Assemblée, m_c comments sur quoi delicious proie doit be trouvé sur o_c_n territoire. o_c_n's chef looks uneasy - ils peut be alliés mais ils savoir m_c be a troublesome chat et ce sûr sounded aimer {PRONOUN/m_c/subject}{VERB/m_c/'d/'s} aimer prendre quelques pour {PRONOUN/m_c/self}.",
+    "rel_change": -1,
+    "m_c": {
+      "trait": [
+        "troublesome"
+      ],
+      "skill": [
+        "HUNTER,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "À le Assemblée, m_c senses a bitter, hateful esprit hovering around o_c_n's chef. m_c congratulates o_c_n's chef sur dealing avec traitors, mais o_c_n's chef's yeux flash darkly. Sore subject, apparently.",
+    "rel_change": -3,
+    "m_c": {
+      "trait": [
+        "bloodthirsty"
+      ],
+      "skill": [
+        "GHOST,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "À le Assemblée, m_c notes ce o_c_n's chef a très pronounced, long toes et tells eux they'd be a formidable runner avec ceux grippy helpers. m_c winces le moment le words are en dehors de {PRONOUN/m_c/poss} bouche, et sûr enough, o_c_n's chef ne fait pas sembler trouver ce un(e) formidable compliment.",
+    "rel_change": -1,
+    "m_c": {
+      "trait": [
+        "lonesome",
+        "strange"
+      ],
+      "skill": [
+        "RUNNER,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "m_c fawns au-dessus o_c_n's chef tout Assemblée. As le lune sets, o_c_n's chef coolly reminds {PRONOUN/m_c/object} ce actions speak louder que miaule.",
+    "rel_change": -1,
+    "m_c": {
+      "trait": [
+        "charismatic",
+        "flamboyant",
+        "ambitious",
+        "bold",
+        "daring",
+        "shameless"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "m_c fawns au-dessus o_c_n's chef tout Assemblée. As le lune sets, o_c_n's chef coolly reminds {PRONOUN/m_c/object} ce actions speak louder que miaule.",
+    "rel_change": -1,
+    "m_c": {
+      "skill": [
+        "SPEAKER,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "o_c_n's chats keep leur distance c_n pendant le Assemblée. Non matter quoi tack m_c tries, o_c_n's chef ne fait pas sembler receptive. Perhaps ce alliance is weakening pour reasons {PRONOUN/m_c/subject} {VERB/m_c/are/is}n't aware de",
+    "rel_change": -2,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "À le Assemblée, m_c suggests a friendly competition chasse et sparring entre o_c_n et c_n prendre lieu pendant le suivant half-lune. o_c_n's chef declines, saying quelques Clans prioritize frontière sécurité et feeding le clan au-dessus silly apprenti games.",
+    "rel_change": -2,
+    "m_c": {
+      "trait": [
+        "competitive",
+        "ambitious",
+        "arrogant",
+        "bold",
+        "charismatic",
+        "playful",
+        "childish"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "À le Assemblée, o_c_n's chef seems beaucoup plus intéressé dans chatting avec le other leaders que m_c. {PRONOUN/m_c/subject/CAP} {VERB/m_c/sulk/sulks} aimer a chaton et {VERB/m_c/decide/decides} ce c_n ne fait pas avoir besoin o_c_n's friendship anyway.",
+    "rel_change": -2,
+    "m_c": {
+      "trait": [
+        "childish"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "À le Assemblée, o_c_n's chef seems beaucoup plus intéressé dans chatting avec le other leaders que m_c. Quand {PRONOUN/m_c/subject} {VERB/m_c/try/tries} inclure {PRONOUN/m_c/self}, {PRONOUN/m_c/subject} juste {VERB/m_c/draw/draws} awkward looks le other leaders.",
+    "rel_change": -2,
+    "m_c": {
+      "trait": [
+        "lonesome",
+        "nervous",
+        "insecure",
+        "gloomy",
+        "grumpy"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "m_c goes sur et sur propos quoi a formidable alliance c_n et o_c_n have pendant {PRONOUN/m_c/poss} speech le Assemblée. o_c_n's chef coughs meaningfully; pendant leur speech, ils announce o_c_n va be focusing sur son own priorities dans le coming lunes et suggest c_n fait le même",
+    "rel_change": -2,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "praise",
+    "event_text": "o_c_n's chef distances themselves m_c pendant le Assemblée, ignoring tout attempts conversation. Un allié va seulement aller donc far dans difficile times.",
+    "rel_change": -2,
+    "m_c": {
+      "status": [
+        "apprenti",
+        "médiateur apprenti",
+        "guérisseur apprenti"
+      ],
+      "trait": [
+        "nervous",
+        "insecure",
+        "gloomy",
+        "playful",
+        "childish",
+        "charismatic",
+        "bold",
+        "daring",
+        "righteous",
+        "strict",
+        "compatissant",
+        "thoughtful",
+        "prudent",
+        "calm",
+        "faithful",
+        "aimer",
+        "responsable",
+        "shameless",
+        "wise",
+        "cunning",
+        "sincere"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "gracious",
+      "amiable",
+      "mellow"
+    ]
+  },
+  {
+    "interaction_type": "provoke",
+    "event_text": "Pendant le Assemblée, m_c attempts faire double-pawed comments propos o_c_n's chef. leur chef, however, either ne fait pas care ou is trop oblivious remarque.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "provoke",
+    "event_text": "À le Assemblée, m_c insinuates o_c_n is getting paresseux et complacent. o_c_n's chef thanks {PRONOUN/m_c/object}, agreeing ce o_c_n a été blessed avec prosperity et sécurité.",
+    "rel_change": 1,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "provoke",
+    "event_text": "À le Assemblée, m_c implies o_c_n is plein warmongering renard-hearts. o_c_n's chef puffs haut avec fierté agreeing ce leur clan is one le strongest dans le forêt.",
+    "rel_change": 1,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "bloodthirsty",
+      "fier"
+    ]
+  },
+  {
+    "interaction_type": "provoke",
+    "event_text": "Pendant que o_c_n's chef gives leur speech le Assemblée, m_c pulls faces et rolls {PRONOUN/m_c/poss} yeux. o_c_n's chef jamais notices le childish behavior.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "childish"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "provoke",
+    "event_text": "Pendant le Assemblée, m_c points en dehors ce o_c_n's chef a separated toes ce voudrait be terrible pour nage. o_c_n's chef politely replies ce they'd jamais un(e) pensé beaucoup propos leur own toes. m_c is trop embarrassed le échoué insult talk beaucoup le repos le nuit.",
+    "rel_change": 0,
+    "m_c": {
+      "skill": [
+        "SWIMMER,1"
+      ],
+      "trait": [
+        "lonesome"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "provoke",
+    "event_text": "À le Assemblée, m_c fait jab après jab o_c_n. o_c_n's chef jamais takes le bait.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "provoke",
+    "event_text": "m_c spends le plus de {PRONOUN/m_c/poss} speech le Assemblée making jibes o_c_n pour tout leur odeur leur nursery tales. o_c_n's chef laughs le long de. Apparently self-deprecation is partie o_c_n culture as beaucoup leur dung-odeur et leur souris-brained stories.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "cunning",
+      "amiable",
+      "gracious",
+      "mellow",
+      "stoic",
+      "logical",
+      "wary"
+    ]
+  },
+  {
+    "interaction_type": "provoke",
+    "event_text": "Non matter comment renard-hearted m_c acts le Assemblée, {PRONOUN/m_c/subject} ne peut pas obtenir a rise en dehors o_c_n's chef.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "provoke",
+    "event_text": "m_c spends le whole Assemblée remarking sur o_c_n's récents shortcomings. o_c_n's chef sheepishly agrees ils pourrait be doing plus control leur rowdy apprentis et alert fellow Clans threats sur le frontière.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "cunning",
+      "amiable",
+      "gracious",
+      "mellow",
+      "stoic",
+      "logical",
+      "wary"
+    ]
+  },
+  {
+    "interaction_type": "provoke",
+    "event_text": "Terrible weather convinces m_c skip ce Assemblée. N'importe provocation o_c_n peut wait jusqu'à le ciel n'est pas caving dans sur c_n.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "provoke",
+    "event_text": "Despite le horrendous weather, m_c strikes en dehors avec {PRONOUN/m_c/poss} Assemblée patrouille le réunion lieu It's deserted. N'importe provocation o_c_n va have wait jusqu'à suivant lune.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "provoke",
+    "event_text": "Quand m_c reaches le réunion lieu avec {PRONOUN/m_c/poss} Assemblée patrouille, {PRONOUN/m_c/subject} {VERB/m_c/discover/discovers} o_c_n n'est pas present. Rumors sur le frontière dire a greencough outbreak. Provoking o_c_n into n'importe quoi va have wait jusqu'à they're dos le Assemblée.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "provoke",
+    "event_text": "Staring bas le hulking, muscular figure o_c_n's chef le Assemblée, m_c decides it's meilleur ne... pas provoke eux juste yet. Pour strategic reasons.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "nervous",
+        "insecure",
+        "prudent"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "provoke",
+    "event_text": "À le Assemblée, m_c insults o_c_n tanière-weaving techniques - they're tout simple loops, instead c_n's loop-et-twist woven nests. o_c_n's chef ne fait pas sembler as devastated as expected. Suivant temps m_c va have workshop {PRONOUN/m_c/poss} insults avec {PRONOUN/m_c/poss} Clanmates.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "lonesome"
+      ],
+      "skill": [
+        "camp,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "provoke",
+    "event_text": "m_c sweats le Assemblée, en essayant de penser le perfect insult avant it's {PRONOUN/m_c/poss} tourner speak. o_c_n is a pack de <i>grass-snifflers,</i> m_c announces silence. o_c_n's chef seems plus confus que insulted.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "nervous",
+        "insecure",
+        "prudent",
+        "calm",
+        "gloomy",
+        "strange",
+        "lonesome",
+        "childish",
+        "playful",
+        "strict",
+        "compatissant",
+        "faithful",
+        "aimer",
+        "grumpy",
+        "sincere"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "provoke",
+    "event_text": "m_c is eager mettre {PRONOUN/m_c/poss} compétences being a thorn dans le patte utiliser le Assemblée, mais apparently, {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} déjà a obtenu such a reputation pour being a shameless troublemaker ce o_c_n's chef ne fait pas prendre il personnellement.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "shameless",
+        "troublesome",
+        "childish",
+        "froid",
+        "bold",
+        "grumpy",
+        "flamboyant",
+        "rebellious",
+        "arrogant"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "provoke",
+    "event_text": "À le Assemblée, m_c flexes {PRONOUN/m_c/poss} griffes et prepares quelques threatening remarks - mais gets distracted par un otherworldly presence et misses {PRONOUN/m_c/poss} chance insult o_c_n.",
+    "rel_change": 0,
+    "m_c": {
+      "skill": [
+        "GHOST,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "provoke",
+    "event_text": "Pendant le Assemblée, m_c repeatedly threatens o_c_n et son chef. o_c_n's chef is unimpressed et cracks jokes pendant leur speech propos comment m_c is plein chaud air et stirs haut trouble aimer a ennuyé chaton. Le other Clans laugh le long de c_n's expense.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "shameless",
+        "troublesome",
+        "childish",
+        "froid",
+        "bold",
+        "daring",
+        "bloodthirsty",
+        "rebellious",
+        "fierce",
+        "arrogant"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "Pendant le Assemblée, m_c cozies haut le o_c_n chef dans un attempt obtenir dans o_c_n's bon graces. Ils ne font pas sembler très receptive, though.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "Pendant le Assemblée, m_c asks après o_c_n's jeune chats o_c_n's chef lets a long silence pass avant icily suggesting m_c concern {PRONOUN/m_c/self} avec {PRONOUN/m_c/poss} own Clanmates.",
+    "rel_change": -1,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "o_c_n's chef ignores m_c's attempts ingratiate {PRONOUN/m_c/self} avec eux pendant le Assemblée.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "As o_c_n's chef announces nouveau apprentis le Assemblée, m_c interrupts offer plenty unsolicited advice propos comment meilleur s'entraîner un apprenti. o_c_n's chef seems moins que reconnaissant.",
+    "rel_change": -5,
+    "m_c": {
+      "skill": [
+        "TEACHER,2"
+      ],
+      "trait": [
+        "shameless",
+        "arrogant"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "Pendant le Assemblée, m_c tells a long meandering histoire propos inter-clan friendship et alliances. o_c_n's chef yawns dans le middle il",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "lonesome"
+      ],
+      "skill": [
+        "récit,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "Le nuit avant le Assemblée, one m_c's amis visits {PRONOUN/m_c/object} de clan des Étoiles et gives {PRONOUN/m_c/object} a pep talk pour befriending o_c_n's chef le Assemblée. Despite il quand le temps comes, m_c is trop shy say n'importe quoi",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "lonesome",
+        "nervous"
+      ],
+      "skill": [
+        "STAR,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "À le Assemblée, m_c excitedly tells o_c_n's chef tout propos ce bon nouveau game {PRONOUN/m_c/subject} invented. o_c_n's chef ne fait pas sembler très intéressé, et m_c sulks propos il",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "childish"
+      ],
+      "skill": [
+        "CLEVER,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "À le Assemblée, o_c_n's chef discusses a complex problème leur clan faces. m_c offers a très simple solution, et o_c_n's chef is insulted m_c assumed ils n'avaient pas a pensé ce déjà",
+    "rel_change": -3,
+    "m_c": {
+      "trait": [
+        "childish"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "À le Assemblée, m_c shares {PRONOUN/m_c/poss} favorite nursery tales avec o_c_n's chef. Le other chef seems baffled.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "childish"
+      ],
+      "skill": [
+        "tradition,1",
+        "récit,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "Juste as o_c_n arrives le Assemblée, m_c leaps forward et hauls o_c_n's chef backward par le scruff. A heartbeat later, a mort branch plummets le sol où o_c_n's chef was standing. o_c_n's chef scrambles leur pattes, humiliated et irritated.",
+    "rel_change": -2,
+    "m_c": {
+      "trait": [
+        "froid",
+        "shameless",
+        "bold",
+        "daring"
+      ],
+      "skill": [
+        "SENSE,1",
+        "CLAIRVOYANT,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "À le Assemblée, m_c expresses a formidable deal interest dans o_c_n's chef's rêves o_c_n's chef finds il unsettling et offputting, considering comment aloof m_c normally is.",
+    "rel_change": -2,
+    "m_c": {
+      "trait": [
+        "froid"
+      ],
+      "skill": [
+        "DREAM,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "À le Assemblée, m_c warns o_c_n's chef ce {PRONOUN/m_c/subject} avait a glimpse le coming lunes, et o_c_n peut be headed pour conflict avec another clan o_c_n's chef interprets ce en tant que threat, ne... pas un offer allyship.",
+    "rel_change": -4,
+    "m_c": {
+      "trait": [
+        "fierce"
+      ],
+      "skill": [
+        "CLAIRVOYANT,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "À le Assemblée, o_c_n's chef announces a prophétie ce le o_c_n médecine chats received. m_c offers {PRONOUN/m_c/poss} interpretation, mais o_c_n's chef coolly replies ce o_c_n va handle il seul.",
+    "rel_change": -2,
+    "m_c": {
+      "skill": [
+        "PROPHET,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "À le Assemblée, m_c tries casually mention quelque chose {PRONOUN/m_c/subject} witnessed dans le rêves o_c_n's chef. Le other chef ne fait pas sembler appreciate ce invasion privacy tout",
+    "rel_change": -5,
+    "m_c": {
+      "skill": [
+        "DREAM,2"
+      ],
+      "trait": [
+        "lonesome"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "m_c praises o_c_n pendant {PRONOUN/m_c/poss} Assemblée speech et darts looks le crowd o_c_n chats below gauge leur receptiveness différent compliments. o_c_n's chef catches ceux glances et narrows leur yeux m_c.",
+    "rel_change": -5,
+    "m_c": {
+      "skill": [
+        "SENSE,1"
+      ],
+      "trait": [
+        "troublesome"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "À le Assemblée, m_c pulls o_c_n's chef aside et suggests ils form un alliance; avec leur combined force ils peut crush tout ce voudrait oppose eux o_c_n's chef declines ce offer.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "ambitious",
+        "arrogant",
+        "competitive",
+        "confident",
+        "fierce",
+        "bloodthirsty",
+        "froid",
+        "vengeful",
+        "bold",
+        "daring",
+        "shameless"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "wary",
+      "stoic",
+      "mellow",
+      "amiable",
+      "cunning",
+      "gracious",
+      "logical"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "À le Assemblée, m_c pulls o_c_n's chef aside warn eux ce feu peut be a problème pour o_c_n dans le coming lunes. o_c_n's chef stiffens, staring m_c avec intense mistrust et skepticism.",
+    "rel_change": -2,
+    "m_c": {
+      "skill": [
+        "CLAIRVOYANT,2"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "m_c a jamais been bon making amis et dans a high-pressure situation aimer un(e) Assemblée? {PRONOUN/m_c/subject/CAP} barely {VERB/m_c/manage/manages} plus que two ou three words o_c_n's chef.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "insecure",
+        "nervous",
+        "prudent",
+        "gloomy",
+        "lonesome",
+        "grumpy"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "À le Assemblée, o_c_n's chef struggles travers a report ce un entire litter o_c_n chatons were wiped en dehors par chaton-cough. m_c draws eux aside après et reassures eux ce le chatons are playing moss-ball together dans clan des Étoiles. o_c_n's chef siffle ce ce means rien le grieving parents.",
+    "rel_change": -5,
+    "m_c": {
+      "skill": [
+        "chaton,3",
+        "STAR,2"
+      ],
+      "trait": [
+        "playful",
+        "compatissant",
+        "thoughtful",
+        "aimer"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "m_c promises o_c_n's chef le Assemblée ce {PRONOUN/m_c/subject} {VERB/m_c/have/has} un appetite pour paix et friendship. o_c_n's chef yeux {PRONOUn/m_c/object} warily. Seems m_c's reputation en tant que troublemaker has outpaced leur reputation en tant que peacekeeper.",
+    "rel_change": -3,
+    "m_c": {
+      "skill": [
+        "médiateur,1"
+      ],
+      "trait": [
+        "troublesome"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "Pendant le Assemblée, m_c tries impress o_c_n par describing comment c_n uncovered a burrow baby lapins et tué eux tout o_c_n's chef fait a visage m_c's gory descriptions.",
+    "rel_change": -1,
+    "m_c": {
+      "skill": [
+        "HUNTER,1"
+      ],
+      "trait": [
+        "froid",
+        "oblivious"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "amiable",
+      "gracious",
+      "mellow",
+      "fier"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "Approaching o_c_n's chef le Assemblée, m_c asks si they're intéressé dans becoming meilleur amis forever. o_c_n's chef rebuffs ce once-dans-a-lifetime opportunity.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "childish"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "As o_c_n's chef gives leur speech pendant le Assemblée, m_c bellows avec laughter one leur jokes. Seulement il n'était pas a joke, apparently. m_c apologizes profusely, mais le damage is déjà done.",
+    "rel_change": -2,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "Pendant le Assemblée, m_c catches le œil le o_c_n chef. Le two regard chaque other carefully, mais quand m_c fumbles {PRONOUN/m_c/poss} words later sur le other chef scoffs.",
+    "rel_change": -3,
+    "m_c": {
+      "trait": [
+        "nervous",
+        "insecure"
+      ]
+    },
+    "player_clan_temper": [
+      "cunning",
+      "stoic",
+      "logical",
+      "wary"
+    ],
+    "other_clan_temper": [
+      "cunning",
+      "stoic",
+      "logical",
+      "wary"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "o_c_n's chef is bruyant et threatening le Assemblée. m_c holds {PRONOUN/m_c/poss} sol et shows non peur mais ce appears be a mistake quand le other chef seulement becomes louder.",
+    "rel_change": -3,
+    "m_c": {
+      "trait": [
+        "fierce",
+        "bloodthirsty",
+        "froid",
+        "bold",
+        "daring",
+        "righteous",
+        "strict",
+        "ambitious",
+        "confident",
+        "calm",
+        "vengeful",
+        "wise",
+        "arrogant",
+        "competitive",
+        "rebellious",
+        "troublesome"
+      ]
+    },
+    "player_clan_temper": [],
+    "other_clan_temper": [
+      "bloodthirsty",
+      "fier"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "Terrible weather convinces m_c skip ce Assemblée. N'importe befriending o_c_n peut wait jusqu'à le ciel n'est pas caving dans sur c_n.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "Despite le horrendous weather, m_c strikes en dehors avec {PRONOUN/m_c/poss} Assemblée patrouille le réunion lieu It's deserted. N'importe befriending o_c_n va have wait jusqu'à suivant lune.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "Quand m_c reaches le réunion lieu avec {PRONOUN/m_c/poss} Assemblée patrouille, {PRONOUN/m_c/subject} {VERB/m_c/discover/discovers} o_c_n n'est pas present. Rumors sur le frontière dire a greencough outbreak. Là goes c_n's chance faire un allié",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "À le Assemblée, m_c approaches o_c_n's chef correct loin et informs eux ce ils voudrait benefit greatly un alliance avec c_n. o_c_n's chef yeux {PRONOUN/m_c/object} skeptically.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "arrogant",
+        "ambitious",
+        "confident",
+        "bold",
+        "daring",
+        "competitive",
+        "flamboyant",
+        "shameless"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "À le Assemblée, m_c suggests o_c_n's chef ce ils send a joint patrouille explore beyond leur frontières et trouver nouveau chasse grounds. o_c_n's chef informs {PRONOUN/m_c/object} ce ne... pas chaque chat shares {PRONOUN/m_c/poss} taste pour aventure",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "adventurous"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "À le Assemblée, m_c remarks sur comment a combattre technique developed par o_c_n guerriers is quelque chose m_c hopes enseigner c_n's apprentis pendant des lunes venir o_c_n's chef scowls et seems unhappy m_c even knows propos ce spécial technique.",
+    "rel_change": -5,
+    "m_c": {
+      "trait": [
+        "thoughtful"
+      ],
+      "skill": [
+        "FIGHTER,2"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "Pendant le Assemblée, m_c asks après o_c_n's chef health - have ils been manger well? Dormir enough? o_c_n's chef is unimpressed. Fait m_c penser {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} leur mother?",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "aimer",
+        "compatissant"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "À le Assemblée, m_c asks si o_c_n's herbe réserves are plein o_c_n's chef's hackles raise, et le chef asks si {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} en essayant de apprendre propos o_c_n's weaknesses.",
+    "rel_change": -1,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "cunning",
+      "fier",
+      "wary",
+      "stoic",
+      "logical",
+      "bloodthirsty"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "À le Assemblée, m_c approaches o_c_n's chef avec a friendly queue-flick. Once they're face-à-face, m_c forgets chaque possible topic conversation. Après peu awkward heartbeats, m_c asks si o_c_n's chef has grimpé n'importe bon arbres lately.",
+    "rel_change": -1,
+    "m_c": {
+      "skill": [
+        "CLIMBER,1"
+      ],
+      "trait": [
+        "lonesome"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "cunning",
+      "fier",
+      "wary",
+      "stoic",
+      "logical",
+      "bloodthirsty"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "À le Assemblée, o_c_n's chef mentions camp renovations intended faire il safer pour leur chatons. m_c interrupts recommend weaving brambles et thistles into camp walls deter predators - o_c_n's chef coughs et remarks ils are looking minimize le sharp edges camp",
+    "rel_change": -1,
+    "m_c": {
+      "skill": [
+        "camp,1"
+      ],
+      "trait": [
+        "fierce"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "Pendant le Assemblée, m_c proposes a friendship entre o_c_n et c_n, describing a beau futur pour leur Clans où non chat goes affamé et half-clan families pourrait thrive. o_c_n's chef replies ce though o_c_n peut be un easy-going clan even ils savoir vie n'est pas tout souris et moonlight'",
+    "rel_change": -1,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "gracious",
+      "mellow",
+      "amiable"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "o_c_n's chef looks m_c avec sickly-sweet pity, ignoring le stuttered offers friendship.",
+    "rel_change": -1,
+    "m_c": {
+      "status": [
+        "apprenti",
+        "médiateur apprenti",
+        "guérisseur apprenti"
+      ],
+      "trait": [
+        "nervous",
+        "insecure",
+        "gloomy",
+        "thoughtful",
+        "prudent",
+        "sneaky",
+        "cunning"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "gracious",
+      "amiable",
+      "mellow"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "o_c_n's chef seems moins que impressionné quand le apprenti approaches eux avec confident overtures friendship.",
+    "rel_change": -2,
+    "m_c": {
+      "status": [
+        "apprenti",
+        "médiateur apprenti",
+        "guérisseur apprenti"
+      ],
+      "trait": [
+        "fierce",
+        "troublesome",
+        "bloodthirsty",
+        "froid",
+        "charismatic",
+        "playful",
+        "bold",
+        "daring",
+        "righteous",
+        "strict",
+        "compatissant",
+        "thoughtful",
+        "ambitious",
+        "confident",
+        "adventurous",
+        "calm",
+        "prudent",
+        "faithful",
+        "aimer",
+        "responsable",
+        "loyal",
+        "shameless",
+        "sneaky",
+        "strange",
+        "vengeful",
+        "wise",
+        "arrogant",
+        "competitive",
+        "cunning",
+        "oblivious",
+        "sincere",
+        "flamboyant",
+        "rebellious"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "gracious",
+      "amiable",
+      "mellow"
+    ]
+  },
+  {
+    "interaction_type": "befriend",
+    "event_text": "dans leur Assemblée speech, o_c_n's chef announces le birth nouveau chatons. m_c promises eux ce c_n va help rip en dehors le throat anyone ce poses a threat ces chatons. o_c_n's chef is mettre éteint par m_c's zeal.",
+    "rel_change": -1,
+    "m_c": {
+      "trait": [
+        "fierce",
+        "bloodthirsty"
+      ],
+      "skill": [
+        "chaton,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "mellow",
+      "gracious",
+      "amiable",
+      "wary"
+    ]
+  },
+  {
+    "interaction_type": "antagonize",
+    "event_text": "Pendant le Assemblée, m_c fait scathing comments propos o_c_n. o_c_n's chef blatantly ignores {PRONOUN/m_c/object}.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "antagonize",
+    "event_text": "m_c tries obtenir o_c_n's chef's attention pendant le whole Assemblée, biding {PRONOUN/m_c/poss} temps jusqu'à {PRONOUN/m_c/subject} peut land le perfect zinger. o_c_n's chef jamais gives {PRONOUN/m_c/object} un opening.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "antagonize",
+    "event_text": "Neither o_c_n's chef nor m_c gets beaucoup a chance speak le Assemblée; another clan's chef juste ne voudra pas shut haut Ils end haut exchanging commiserating looks, et m_c jamais gets a chance utiliser tout le insults {PRONOUN/m_c/subject} prepared.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "antagonize",
+    "event_text": "o_c_n's chef is ennuyé m_c's taunts. {PRONOUN/m_c/subject/CAP} {VERB/m_c/fail/fails} faire n'importe progrès dans worsening ce already-hostile relationship pendant le Assemblée.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "antagonize",
+    "event_text": "Pendant le Assemblée, m_c threatens o_c_n's chef avec plus bloodshed et fury si o_c_n ne fait pas dos bas o_c_n's chef rolls leur yeux le montrer bravado.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "antagonize",
+    "event_text": "À le Assemblée, m_c fabricates un accusation o_c_n stealing proie c_n. o_c_n's chef is plus baffled que n'importe quoi - avec tout le mauvais sang entre leur Clans pourquoi a fait m_c sentir le avoir besoin invent slights?",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "antagonize",
+    "event_text": "Pendant le Assemblée, m_c's brilliant, cutting insults are drowned en dehors par o_c_n's chef picking a combat avec a whole other clan m_c is déçu. {PRONOUN/m_c/subject/CAP} a pensé <i>c_n</i> was o_c_n's nemesis.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "antagonize",
+    "event_text": "Terrible weather convinces m_c skip ce Assemblée. N'importe antagonizing o_c_n peut wait jusqu'à le ciel n'est pas caving dans sur c_n.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "antagonize",
+    "event_text": "Despite le horrendous weather, m_c strikes en dehors avec {PRONOUN/m_c/poss} Assemblée patrouille le réunion lieu It's deserted. N'importe antagonizing o_c_n va have wait jusqu'à suivant lune.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "antagonize",
+    "event_text": "Quand m_c reaches le réunion lieu avec {PRONOUN/m_c/poss} Assemblée patrouille, {PRONOUN/m_c/subject} {VERB/m_c/discover/discovers} o_c_n n'est pas present. Rumors sur le frontière dire a greencough outbreak. A missed opportunity pour antagonizing o_c_n, mais leur ennemis doit be faible...",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "antagonize",
+    "event_text": "Non matter comment beaucoup m_c berates et disrespects o_c_n, il seems clan relations juste ne peut pas obtenir pire le moment",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "antagonize",
+    "event_text": "m_c launches insult après insult o_c_n pendant le Assemblée, mais even o_c_n's chef peut dire {PRONOUN/m_c/poss} heart n'est pas vraiment dans il",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "nervous",
+        "insecure",
+        "prudent",
+        "wise",
+        "thoughtful",
+        "aimer",
+        "compatissant",
+        "gloomy"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "antagonize",
+    "event_text": "m_c brainstorms tout nuit avant le Assemblée avec {PRONOUN/m_c/poss} rudest Clanmates develop le perfect insult. Once le Assemblée, m_c suddenly ne peut pas remember a single idée ils venu haut avec quelque chose propos o_c_n needing le bones removed leur gibier bon, maybe? Even o_c_n's chef seems déçu dans m_c.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "prudent",
+        "lonesome",
+        "insecure",
+        "nervous",
+        "compatissant",
+        "aimer",
+        "gloomy"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "antagonize",
+    "event_text": "Apparently insults are quite clan-specific. m_c launches {PRONOUN/m_c/poss} sickest burn o_c_n's chef pendant le Assemblée, qui blinks dos dans total confusion. {PRONOUN/m_c/subject/CAP} {VERB/m_c/have/has} explain ce o_c_n juste a obtenu totally burned.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "childish",
+        "playful"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "antagonize",
+    "event_text": "À le Assemblée, m_c snarls et spits o_c_n's chef. As {PRONOUN/m_c/subject} {VERB/m_c/do/does}, {PRONOUN/m_c/subject} {VERB/m_c/feel/estime} a chill rush au-dessus {PRONOUN/m_c/poss} pelt, aimer plunging into icy eau Starlight glimmers le pattes o_c_n's chef, et m_c stutters a stop, squinting il Another presence has rejoint eux sur le chef's perch, et il ne fait pas sembler heureux avec m_c.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "fierce"
+      ],
+      "skill": [
+        "GHOST,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "antagonize",
+    "event_text": "m_c comes le Assemblée avec {PRONOUN/m_c/poss} arsenal meilleur put-downs le prêt - mais o_c_n's chef cuts {PRONOUN/m_c/object} bas avec one froid regarder Chaque chat knows m_c peut <i>talk</i>, mais peut c_n dos haut ces words?",
+    "rel_change": 0,
+    "m_c": {
+      "skill": [
+        "SPEAKER,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "Terrible weather convinces m_c skip ce Assemblée. N'importe appeasement o_c_n peut wait jusqu'à le ciel n'est pas caving dans sur c_n.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "Despite le horrendous weather, m_c strikes en dehors avec {PRONOUN/m_c/poss} Assemblée patrouille le réunion lieu It's deserted. N'importe appeasement o_c_n va have wait jusqu'à suivant lune.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "Quand m_c reaches le réunion lieu avec {PRONOUN/m_c/poss} Assemblée patrouille, {PRONOUN/m_c/subject} {VERB/m_c/discover/discovers} o_c_n n'est pas present. Rumors sur le frontière dire a greencough outbreak. À au moins ce suggests o_c_n ne voudra pas pose le même threat comme avant mais m_c vraiment espéré reduce hostilities avec diplomacy...",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "Pendant le Assemblée, m_c tries faire overtures paix avec o_c_n. o_c_n's chef seems far intéressé et dans fait seems prendre further offense.",
+    "rel_change": -1,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "Pendant le Assemblée, m_c awkwardly compliments o_c_n's force dans a récents frontière skirmish entre leur Clans o_c_n's chef unsheathes leur griffes et promises {PRONOUN/m_c/subject} {VERB/m_c/has/have}n't seen n'importe quoi yet.",
+    "rel_change": -1,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "À le Assemblée, m_c offers a peu tepid compliments o_c_n's chef, qui snorts. {VERB/m_c/Do/Does} {PRONOUN/m_c/subject} vraiment penser ces feeble words va proche haut le blessure gaping entre leur Clans",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "m_c appeals o_c_n's chef's mercy le Assemblée, telling eux ce le hostilities have taken leur toll sur c_n. o_c_n's chef asks pourquoi {PRONOUN/m_c/subject} {VERB/m_c/think/thinks} that's o_c_n's problème",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "o_c_n's chef speaks premier le Assemblée et uses leur whole speech bait et provoke m_c. m_c decides ne... pas attempt paix qu\\'lune; {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} ne... pas sûr {PRONOUN/m_c/subject} sera able say a mot o_c_n's chef sans snarling.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "Despite m_c's meilleur efforts le Assemblée, o_c_n has non appetite pour paix.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "m_c cajoles o_c_n's chef into agreeing ce paix voudrait benefit chaque chat o_c_n's chef nods, alors scowls et shakes leur tête. Ils ne voudra pas be donc easily swayed par {PRONOUN/m_c/poss} compétence pour persuasion.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "confident",
+        "charismatic"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "m_c cajoles o_c_n's chef into agreeing ce paix voudrait benefit chaque chat o_c_n's chef nods, alors scowls et shakes leur tête. Ils ne voudra pas be donc easily swayed par {PRONOUN/m_c/poss} compétence pour persuasion.",
+    "rel_change": 0,
+    "m_c": {
+      "skill": [
+        "SPEAKER,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "Avant le Assemblée, m_c receives un omen - omen_list_sight/m_c. Quand {PRONOUN/m_c/subject} {VERB/m_c/bring/brings} il haut le Assemblée essayer convince o_c_n's chef de clan des Étoiles's desire pour paix, o_c_n's chef talks au-dessus {PRONOUN/m_c/object}.",
+    "rel_change": -1,
+    "m_c": {
+      "skill": [
+        "OMEN,1"
+      ],
+      "trait": [
+        "lonesome"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "o_c_n's chef knows m_c's talent pour persuasion well et avoids éloquence à {PRONOUN/m_c/object} tout Assemblée.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "confident",
+        "charismatic"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "o_c_n's chef knows m_c's talent pour persuasion well et avoids éloquence à {PRONOUN/m_c/object} tout Assemblée.",
+    "rel_change": 0,
+    "m_c": {
+      "skill": [
+        "SPEAKER,1",
+        "médiateur,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "À le Assemblée, m_c recommends ce o_c_n chooses paix... ou else. o_c_n's chef snarls ce naked threat.",
+    "rel_change": -3,
+    "m_c": {
+      "skill": [
+        "médiateur,1"
+      ],
+      "trait": [
+        "bloodthirsty"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "m_c fait un appeal o_c_n le Assemblée, convincing eux ce paix voudrait benefit both Clans o_c_n's chef siffle ce ils ne voulait pas confiance {PRONOUN/m_c/object} as far as ils pourrait throw {PRONOUN/m_c/object}.",
+    "rel_change": -1,
+    "m_c": {
+      "trait": [
+        "shameless",
+        "ambitious",
+        "arrogant",
+        "confident",
+        "charismatic",
+        "bold",
+        "daring",
+        "competitive",
+        "flamboyant",
+        "cunning",
+        "froid",
+        "bloodthirsty",
+        "vengeful"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "À le Assemblée, m_c speaks length propos paix et reducing hostilities entre c_n et o_c_n. o_c_n's chef nods le long de, et alors lets leur gaze travel bas où m_c's griffes have unconsciously slid en dehors",
+    "rel_change": -1,
+    "m_c": {
+      "trait": [
+        "froid",
+        "bloodthirsty",
+        "vengeful",
+        "fierce"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "m_c uses {PRONOUN/m_c/poss} speech le Assemblée discuss paix et forgiveness travers gritted dents. Non chat believes m_c, ne... pas even {PRONOUN/m_c/poss} own Clanmates.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "bloodthirsty",
+        "vengeful"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "Pendant le Assemblée, m_c fait a heartfelt appeal o_c_n's chef - let le bloodshed end et choose paix. o_c_n's chef curls leur lip ce display weakness.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "bloodthirsty",
+      "cunning",
+      "wary",
+      "logical",
+      "stoic"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "Non matter quoi m_c says le Assemblée, o_c_n's chef ignores {PRONOUN/m_c/object}.",
+    "rel_change": 0,
+    "m_c": {},
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "o_c_n's chef stares bas m_c et regards {PRONOUN/m_c/poss} stuttered words skeptically, eventually turning loin leur dismissal is harsh, mais ils au moins sembler content juste ignore c_n.",
+    "rel_change": 0,
+    "m_c": {
+      "status": [
+        "apprenti",
+        "médiateur apprenti",
+        "guérisseur apprenti"
+      ],
+      "trait": [
+        "nervous",
+        "insecure",
+        "gloomy",
+        "cunning"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "gracious",
+      "amiable",
+      "mellow",
+      "logical"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "o_c_n's chef seems startled le appearance m_c leading a clan Ils peer sideways m_c throughout le Assemblée, mais otherwise ignore {PRONOUN/m_c/object}.",
+    "rel_change": 0,
+    "m_c": {
+      "status": [
+        "apprenti",
+        "médiateur apprenti",
+        "guérisseur apprenti"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "gracious",
+      "amiable",
+      "mellow"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "o_c_n's chef regards m_c's appearance le tête c_n impassively. Later sur dans le Assemblée ils scoff m_c's offered paix.",
+    "rel_change": 0,
+    "m_c": {
+      "status": [
+        "apprenti",
+        "médiateur apprenti",
+        "guérisseur apprenti"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "stoic",
+      "logical"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "À le Assemblée, o_c_n's chef et m_c trade threats as usual. enfin, m_c siffle ce si o_c_n's chef wants prendre {PRONOUN/m_c/object} sur ils peut nom le temps et lieu o_c_n's chef arches leur dos, spitting.",
+    "rel_change": -3,
+    "m_c": {
+      "skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "arrogant",
+        "bloodthirsty",
+        "ambitious",
+        "bold",
+        "daring"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "fier",
+      "bloodthirsty"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "Pendant le Assemblée, m_c warns o_c_n's chef ce unless ils dos bas m_c va dire {PRONOUN/m_c/poss} super scary amis le dark lieu venir obtenir eux o_c_n's chef is unimpressed par ce",
+    "rel_change": 0,
+    "m_c": {
+      "skill": [
+        "DARK,1"
+      ],
+      "trait": [
+        "childish"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "Sur le façon le Assemblée, m_c spots a patch greenish-yellow mushrooms et assumes ce doit be a sign de clan des Étoiles favoring c_n. {PRONOUN/m_c/subject/CAP} {VERB/m_c/greet/greets} o_c_n's chef par confidently accepting leur surrender dans le ongoing hostilities; o_c_n's chef snarls dans {PRONOUN/m_c/poss} visage Maybe ils were juste normal mushrooms, alors",
+    "rel_change": -5,
+    "m_c": {
+      "trait": [
+        "arrogant"
+      ],
+      "skill": [
+        "OMEN,2"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "le chef o_c_n laughs le sight c_n being mené par m_c. Le chat fait a comment sur comment piteous m_c's clan doit be, have un apprenti leading eux et sneers ce they'll soon have réussi wiping c_n en dehors",
+    "rel_change": -1,
+    "m_c": {
+      "status": [
+        "apprenti",
+        "médiateur apprenti",
+        "guérisseur apprenti"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "bloodthirsty",
+      "fier"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "Quand c_n arrives le Assemblée et m_c takes {PRONOUN/m_c/poss} lieu avec le clan leaders, o_c_n's chef gasps et inquires as quoi est arrivé partir <i>m_c</i> comme le seulement option lead, le <i>poor dear</i>. leur words are sickly sweet; m_c finds {PRONOUN/m_c/self} unable control le suivi narrative o_c_n spins. c_n is non mieux éteint le end il",
+    "rel_change": 0,
+    "m_c": {
+      "status": [
+        "apprenti",
+        "médiateur apprenti",
+        "guérisseur apprenti"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "cunning"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "Quand m_c joins le clan leaders le Assemblée, o_c_n's chef starts throwing nervous glances le other leaders. Non one else comments sur le apprenti, though, despite le air awkwardness. o_c_n's chef avoids m_c pour le repos le Assemblée.",
+    "rel_change": 0,
+    "m_c": {
+      "status": [
+        "apprenti",
+        "médiateur apprenti",
+        "guérisseur apprenti"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "wary"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "Pendant le Assemblée, o_c_n's chef goes sur et sur propos c_n wronging eux {PRONOUN/m_c/poss/CAP} temper slips travers {PRONOUN/m_c/poss} griffes, et m_c eventually snaps o_c_n's chef juste shut leur trap - chaque chat knows they're talking a load renard-dung. Far shutting leur trap, o_c_n's chef seulement hurle louder.",
+    "rel_change": -3,
+    "m_c": {
+      "skill": [
+        "médiateur,1"
+      ],
+      "trait": [
+        "fierce"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "fier",
+      "bloodthirsty"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "À le Assemblée, m_c reveals o_c_n's chef ce one le o_c_n guerriers qui est mort dans a récents conflict venu m_c et spoke à {PRONOUN/m_c/object} propos paix. o_c_n's chef is furious m_c voudrait presume speak pour one leur mort Clanmates.",
+    "rel_change": -5,
+    "m_c": {
+      "skill": [
+        "GHOST,3"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "m_c has entendu plenty de clan des Étoiles's words et reckons {PRONOUN/m_c/subject} peut venir haut avec quelque chose similar hurry le long de le paix process. Upon delivering {PRONOUN/m_c/poss} \"prophétie\" le Assemblée, o_c_n's chef scoffs; are ils vraiment expected believe <i>that</i> thistledown?",
+    "rel_change": -5,
+    "m_c": {
+      "skill": [
+        "PROPHET,1"
+      ],
+      "trait": [
+        "troublesome"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "m_c announces le Assemblée ce {PRONOUN/m_c/subject} received a vision prophecy_list_sight_sound/m_c. Le leaders bustle decide le meaning et later sur o_c_n's chef siffle ce ce fait ne... pas spell le end hostilities entre c_n et o_c_n.",
+    "rel_change": 0,
+    "m_c": {
+      "skill": [
+        "PROPHET,1"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "À le Assemblée, m_c pays o_c_n's chef a peu wooden compliments, mais {PRONOUN/m_c/poss} obvious discomfort socializing et {PRONOUN/m_c/poss} powerful fighter's physique undermines {PRONOUN/m_c/poss} effort.",
+    "rel_change": -1,
+    "m_c": {
+      "skill": [
+        "FIGHTER,1"
+      ],
+      "trait": [
+        "lonesome"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "m_c pulls le o_c_n chef aside pendant le Assemblée. le chef seems en colère quand ils later return le Assemblée proper - nearby chats whisper ce ils entendu m_c say quelque chose propos le other chef's rêves Quand m_c later offers paix o_c_n, leur chef seulement spits accusations spies et trespasses.",
+    "rel_change": -2,
+    "m_c": {
+      "skill": [
+        "DREAM,2"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "wary",
+      "bloodthirsty",
+      "fier"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "m_c rêves le nuit avant le Assemblée, hearing le whispers de {PRONOUN/m_c/poss} ancestors. Quand {PRONOUN/m_c/subject} {VERB/m_c/speak/speaks} le Assemblée, o_c_n's chef shows ouvert disdain - seulement pour nuages begin covering le lune. Le Assemblée ends quickly, though le ennemi chef encore feuilles avec leur tête held haut",
+    "rel_change": 0,
+    "m_c": {
+      "skill": [
+        "STAR,3"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "fier"
+    ]
+  },
+  {
+    "interaction_type": "appease",
+    "event_text": "m_c is confident ending hostilities va be easy-appeasey-Saison-verte-breezy. o_c_n's chef has non patience pour ce attitude.",
+    "rel_change": 0,
+    "m_c": {
+      "trait": [
+        "childish",
+        "playful"
+      ]
+    },
+    "player_clan_temper": [
+      "n'importe"
+    ],
+    "other_clan_temper": [
+      "n'importe"
+    ]
+  }
+]

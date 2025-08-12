@@ -1,0 +1,364 @@
+[
+  {
+    "id": "rom_inc_low1",
+    "intensity": "bas",
+    "interactions": [
+      "m_c is developing a crush sur r_c.",
+      "m_c pourrait be reading a petit trop far into r_c's kindness.",
+      "m_c jamais realized comment beaucoup {PRONOUN/m_c/subject} {VERB/m_c/love/loves} spending temps avec r_c.",
+      "m_c can't help mais smile seeing r_c smile."
+    ],
+    "relationship_constraint": [
+      "not_mates",
+      "fancies_only"
+    ]
+  },
+  {
+    "id": "rom_inc_low2",
+    "intensity": "bas",
+    "interactions": [
+      "m_c is admiring r_c afar...",
+      "m_c resté haut tout nuit thinking ways impress r_c.",
+      "m_c thinks r_c is vraiment funny.",
+      "m_c avait a rêve propos r_c.",
+      "m_c thinks r_c has très soft fourrure.",
+      "m_c et r_c sunbathe together.",
+      "m_c et r_c prendre a nap together."
+    ]
+  },
+  {
+    "id": "rom_inc_low3",
+    "intensity": "bas",
+    "interactions": [
+      "m_c is prancing around dans front r_c."
+    ],
+    "reaction_random_cat": {
+      "romance": "increase"
+    }
+  },
+  {
+    "id": "rom_inc_low4",
+    "intensity": "bas",
+    "interactions": [
+      "m_c juste noticed comment beau r_c's yeux are.",
+      "m_c ne peut pas help mais admire r_c's pelt."
+    ],
+    "relationship_constraint": [
+      "not_mates"
+    ]
+  },
+  {
+    "id": "rom_inc_low5",
+    "intensity": "bas",
+    "interactions": [
+      "m_c thinks r_c is vraiment charming.",
+      "m_c ne peut pas help mais smile quand around r_c."
+    ],
+    "random_trait_constraint": [
+      "charming",
+      "charismatic",
+      "flamboyant"
+    ]
+  },
+  {
+    "id": "rom_inc_medium1",
+    "intensity": "medium",
+    "interactions": [
+      "m_c laughs mauvais jokes r_c.",
+      "m_c a fait r_c laugh encore et encore",
+      "m_c goes pour a agréable long walk avec r_c.",
+      "m_c nuzzles against r_c et purrs."
+    ],
+    "reaction_random_cat": {
+      "like": "increase",
+      "comfort": "increase"
+    }
+  },
+  {
+    "id": "rom_inc_medium2",
+    "intensity": "medium",
+    "interactions": [
+      "m_c ensnares r_c avec a charming smile.",
+      "m_c knows exactly quoi say faire r_c blush.",
+      "m_c charms r_c avec endless compliments."
+    ],
+    "main_trait_constraint": [
+      "charming",
+      "flamboyant",
+      "charismatic"
+    ],
+    "reaction_random_cat": {
+      "romance": "increase",
+      "like": "increase",
+      "comfort": "increase"
+    }
+  },
+  {
+    "id": "rom_inc_medium3",
+    "intensity": "medium",
+    "interactions": [
+      "m_c is espérer ce r_c notices {PRONOUN/m_c/object}.",
+      "m_c wonders quoi r_c thinks propos compagnons.",
+      "m_c hopes r_c likes {PRONOUN/m_c/object} as beaucoup as {PRONOUN/m_c/subject} {VERB/m_c/like/likes} r_c."
+    ],
+    "relationship_constraint": [
+      "not_mates",
+      "fancies_only"
+    ],
+    "reaction_random_cat": {
+      "romance": "increase",
+      "like": "increase",
+      "admirable": "increase"
+    }
+  },
+  {
+    "id": "rom_inc_medium4",
+    "intensity": "medium",
+    "interactions": [
+      "m_c imagines quoi {PRONOUN/m_c/poss} famille avec r_c voudrait regarder aimer",
+      "m_c voudrait spend le entire jour avec r_c si {PRONOUN/m_c/subject} pourrait",
+      "m_c keeps shyly glancing au-dessus r_c as le clan talks propos compagnons",
+      "m_c ne fait pas vouloir r_c overwork {PRONOUN/r_c/self}.",
+      "m_c catches {PRONOUN/m_c/self} staring r_c a bit trop souvent",
+      "m_c gets flustered quand r_c compliments {PRONOUN/m_c/poss} compétence",
+      "m_c estime {PRONOUN/m_c/poss} jaw drop quand le soleil catches juste correct sur r_c's pelt.",
+      "m_c immédiatement thinks r_c quand le topic compagnons is apporté haut",
+      "m_c is nervous sitting suivant r_c le clan réunion.",
+      "m_c et r_c talked propos le idée leur ideal compagnons.",
+      "m_c thinks r_c has a beau smile.",
+      "m_c et r_c realized ils both avait similar values quand il venu famille",
+      "m_c promises protect r_c.",
+      "Rumor around le clan was ce m_c et r_c are seeing chaque other et pendant que ils a fait clear choses haut neither chat semblait mind...",
+      "m_c thinks r_c has a beau laugh.",
+      "m_c pris a nap avec r_c, heureux be able spend ce temps avec {PRONOUN/r_c/object}.",
+      "m_c urges r_c prendre a break. {PRONOUN/m_c/subject/CAP} {VERB/m_c/don't/doesn't} vouloir voir r_c overworking {PRONOUN/r_c/self}.",
+      "m_c vu r_c dans douleur et was surpris comment beaucoup il blessé {PRONOUN/m_c/object} voir r_c aimer ce",
+      "m_c talked generally propos le idée compagnons avec r_c.",
+      "m_c realizes {PRONOUN/m_c/poss} poitrine hurts quand {PRONOUN/m_c/subject} {VERB/m_c/see/sees} r_c dans douleur ou upset...",
+      "m_c realizes {PRONOUN/m_c/subject} {VERB/m_c/have/has} plus que juste a crush sur r_c."
+    ],
+    "relationship_constraint": [
+      "fancies",
+      "not_mates"
+    ]
+  },
+  {
+    "id": "rom_inc_medium5",
+    "intensity": "medium",
+    "interactions": [
+      "m_c brushes against r_c pendant que correcting {PRONOUN/r_c/poss} stance et looks loin avec a ronronner.",
+      "m_c parti a gift dans r_c's nid pour {PRONOUN/r_c/object} trouver",
+      "m_c picked en dehors le meilleur piece proie partager avec r_c.",
+      "m_c sees r_c stumble pendant que chasse et thinks it's cute.",
+      "m_c overhears r_c dire another chat {PRONOUN/r_c/subject} kind de {VERB/r_c/like/likes} m_c."
+    ],
+    "reaction_random_cat": {
+      "romance": "increase",
+      "like": "increase",
+      "comfort": "increase"
+    }
+  },
+  {
+    "id": "rom_inc_medium6",
+    "intensity": "medium",
+    "interactions": [
+      "m_c wants, plus que n'importe quoi confess {PRONOUN/m_c/poss} amour r_c.",
+      "m_c is wondering quoi il voudrait be aimer grow vieux avec r_c.",
+      "m_c is le premier chat ce r_c thinks quand {PRONOUN/m_c/subject} {VERB/m_c/get/gets} bon news.",
+      "m_c realizes {PRONOUN/m_c/poss} heart toujours flutters whenever {PRONOUN/m_c/subject} {VERB/m_c/see/sees} r_c.",
+      "m_c estime aimer non one understands {PRONOUN/m_c/object} le façon r_c fait",
+      "m_c voudrait donner il tout faire r_c's rêves venir true.",
+      "m_c wants improve {PRONOUN/m_c/self} pour r_c.",
+      "m_c et r_c talked propos le idée leur ideal compagnons et noticed chaque other having a peu ceux qualities...",
+      "m_c ne peut pas imagine n'importe chat other que r_c as {PRONOUN/m_c/poss} compagnon.",
+      "m_c ne peut pas stop ronronnant quand {PRONOUN/m_c/subject} {VERB/m_c/remember/remembers} r_c's laugh."
+    ],
+    "relationship_constraint": [
+      "adores",
+      "not_mates"
+    ]
+  },
+  {
+    "id": "rom_inc_medium7",
+    "intensity": "medium",
+    "interactions": [
+      "m_c thinks r_c is le le plus beau chat dans le clan",
+      "m_c can't stop thinking propos r_c.",
+      "m_c estime giddy propos getting sur le même patrouille as r_c.",
+      "m_c wants r_c understand comment crazy {PRONOUN/m_c/subject} {VERB/m_c/are/is} propos de {PRONOUN/r_c/object}.",
+      "m_c thinks r_c has a lovely sense humor.",
+      "Si tu were demander m_c, non other chat is anywhere near as fun ou interesting as r_c.",
+      "m_c avait a lovely rêve propos r_c."
+    ],
+    "relationship_constraint": [
+      "fancies"
+    ]
+  },
+  {
+    "id": "rom_inc_medium8",
+    "intensity": "medium",
+    "interactions": [
+      "m_c wonders pourquoi r_c keeps spending temps avec {PRONOUN/m_c/object} quand others habituellement ne font pas aimer {PRONOUN/m_c/poss} attitude, mais {PRONOUN/m_c/subject} certainly ne voudra pas object.",
+      "r_c offered toiletter m_c et despite {PRONOUN/m_c/poss} grumbling, {PRONOUN/m_c/subject} awkwardly accepté."
+    ],
+    "main_trait_constraint": [
+      "grumpy",
+      "strict",
+      "insecure",
+      "arrogant",
+      "vengeful",
+      "righteous",
+      "rebellious",
+      "froid",
+      "gloomy",
+      "fierce",
+      "righteous",
+      "troublesome"
+    ],
+    "reaction_random_cat": {
+      "romance": "increase",
+      "like": "increase",
+      "comfort": "increase"
+    },
+    "reaction_main_cat": {
+      "romance": "increase",
+      "like": "increase",
+      "comfort": "increase"
+    }
+  },
+  {
+    "id": "rom_inc_med9",
+    "intensity": "medium",
+    "interactions": [
+      "m_c et r_c joué around pendant patrouille et a obtenu dans a bit trouble, mais encore revenu camp smiling.",
+      "m_c juste barely missed a souris, mais r_c attrapé il correct après handing il éteint à {PRONOUN/m_c/object}.",
+      "m_c et r_c a obtenu donc into playing around ce ils a obtenu separated le repos le patrouille, earning themselves un earful dos camp"
+    ],
+    "reaction_random_cat": {
+      "romance": "increase",
+      "like": "increase"
+    },
+    "reaction_main_cat": {
+      "romance": "increase",
+      "like": "increase"
+    }
+  },
+  {
+    "id": "rom_inc_high1",
+    "intensity": "haut",
+    "interactions": [
+      "m_c is spending a lot temps avec r_c.",
+      "m_c apprécie le temps passé avec r_c et se sent en sécurité.",
+      "m_c wants spend le entire jour avec r_c.",
+      "m_c saves a piece proie pour r_c parce que {PRONOUN/m_c/subject} {VERB/m_c/know/knows} it's {PRONOUN/r_c/poss} favorite.",
+      "m_c brings r_c quelques gibier bon, espérer ce {PRONOUN/m_c/subject} souvenu quoi r_c's favorite was.",
+      "m_c a obtenu stuck dans le même arbre avec r_c pour hours et realized comment beaucoup ils have dans common.",
+      "m_c asks r_c help {PRONOUN/m_c/object} freshen haut sur quelques bataille moves, complementing {PRONOUN/r_c/object} constantly throughout.",
+      "m_c asks r_c aller fishing avec {PRONOUN/m_c/object}, mais ils keep sur getting distracted par chaque other.",
+      "m_c gives r_c a beau feather {PRONOUN/m_c/subject} trouvé, et hides behind {PRONOUN/m_c/poss} moustaches quand remercié.",
+      "m_c gives r_c a wonderfully colored pebble {PRONOUN/m_c/subject} trouvé, et hides behind {PRONOUN/m_c/poss} moustaches quand remercié.",
+      "m_c gives r_c a circular Twoleg object {PRONOUN/m_c/subject} trouvé, et hides behind {PRONOUN/m_c/poss} moustaches quand remercié.",
+      "m_c compliments r_c sur comment well groomed {PRONOUN/r_c/poss} pelt is aujourd'hui",
+      "m_c compliments r_c sur comment sharp {PRONOUN/r_c/poss} griffes are aujourd'hui",
+      "m_c compliments r_c sur {PRONOUN/r_c/poss} catch pendant a chasse patrouille, which causes {PRONOUN/r_c/object} ronronner."
+    ],
+    "reaction_random_cat": {
+      "romance": "increase",
+      "like": "increase",
+      "comfort": "increase"
+    }
+  },
+  {
+    "id": "rom_inc_high2",
+    "intensity": "haut",
+    "season": [
+      "Saison-des-nouvelles-feuilles",
+      "Saison-verte"
+    ],
+    "interactions": [
+      "m_c a donné a joli fleur {PRONOUN/m_c/subject} a trouvé r_c.",
+      "m_c picks quelques fragrant fleurs pour r_c.",
+      "m_c decorates r_c's nid avec fleurs surprise {PRONOUN/r_c/object}!",
+      "m_c rolls around dans quelques herbes après hearing r_c likes leur smell.",
+      "m_c a donné r_c a sprig catmint {PRONOUN/m_c/subject} a trouvé"
+    ],
+    "reaction_random_cat": {
+      "romance": "increase",
+      "like": "increase",
+      "comfort": "increase"
+    }
+  },
+  {
+    "id": "rom_inc_high3",
+    "intensity": "haut",
+    "interactions": [
+      "m_c is rolling around a petit trop playfully avec r_c...",
+      "m_c pourrait spend hours listening r_c's voice.",
+      "m_c hopes rêve r_c tonight.",
+      "m_c is le seulement chat qui peut faire r_c laugh."
+    ],
+    "relationship_constraint": [
+      "adores"
+    ],
+    "reaction_random_cat": {
+      "romance": "increase",
+      "like": "increase",
+      "comfort": "increase"
+    }
+  },
+  {
+    "id": "rom_inc_high4",
+    "intensity": "haut",
+    "interactions": [
+      "m_c was attrapé enjoying a moonlit stroll avec r_c la nuit dernière...",
+      "m_c sneaks en dehors nuit dormir dans r_c's nid.",
+      "m_c et r_c were entendu discussing chatons.",
+      "m_c et r_c ont été sickeningly lovey-dovey tout jour.",
+      "m_c et r_c snuck en dehors camp together.",
+      "m_c promises r_c toujours be là protect {PRONOUN/r_c/object} avec {PRONOUN/m_c/poss} vie"
+    ],
+    "relationship_constraint": [
+      "adores",
+      "mates"
+    ],
+    "reaction_random_cat": {
+      "romance": "increase",
+      "like": "increase",
+      "comfort": "increase"
+    }
+  },
+  {
+    "id": "rom_inc_high5",
+    "intensity": "haut",
+    "interactions": [
+      "m_c ronronne pour a long temps one r_c's lame jokes.",
+      "m_c can't stop gushing au-dessus r_c.",
+      "m_c venu dos camp sulking après failing catch r_c's favorite proie pour {PRONOUN/r_c/object} mais {PRONOUN/r_c/subject} {VERB/r_c/doesn't/didn't} sembler care, nuzzling into m_c's cou, {PRONOUN/r_c/subject} {VERB/r_c/were/was} juste heureux m_c was dos.",
+      "m_c goes en dehors de {PRONOUN/m_c/poss} façon catch r_c's favorite proie."
+    ],
+    "relationship_constraint": [
+      "mates"
+    ],
+    "reaction_random_cat": {
+      "romance": "increase",
+      "like": "increase",
+      "comfort": "increase"
+    }
+  },
+  {
+    "id": "rom_inc_high6",
+    "intensity": "haut",
+    "interactions": [
+      "m_c takes r_c en dehors regarder le étoiles explaining le constellations à {PRONOUN/r_c/object}.",
+      "m_c tells r_c romantic stories vieux"
+    ],
+    "main_skill_constraint": [
+      "récit,3"
+    ],
+    "reaction_random_cat": {
+      "romance": "increase",
+      "like": "increase",
+      "comfort": "increase"
+    }
+  }
+]

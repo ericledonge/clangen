@@ -1,0 +1,1607 @@
+[
+  {
+    "event_id": "gen_new_cat_adoption_anylonerlitter1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "adoption"
+    ],
+    "frequency": 1,
+    "event_text": "A loner nommé n_c:0 feuilles {PRONOUN/n_c:0/poss} litter le clan m_c decides adopt eux as {PRONOUN/m_c/poss} own.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "age:has_kits",
+        "réunion",
+        "loner",
+        "can_birth"
+      ],
+      [
+        "new_name",
+        "parent:0",
+        "adoptive:m_c",
+        "backstory:abandoned2, outsider1",
+        "litter"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_adoption_anyroguelitter1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "adoption"
+    ],
+    "frequency": 1,
+    "event_text": "A rogue nommé n_c:0 feuilles {PRONOUN/n_c:0/poss} litter le clan m_c decides adopt eux as {PRONOUN/m_c/poss} own.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "age:has_kits",
+        "réunion",
+        "rogue",
+        "can_birth"
+      ],
+      [
+        "new_name",
+        "parent:0",
+        "adoptive:m_c",
+        "backstory:abandoned2, outsider1",
+        "litter"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_adoption_anywelcomingotherclanlitter1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "adoption"
+    ],
+    "frequency": 1,
+    "event_text": "A o_c_n queen decides partir leur litter avec c_n. m_c takes eux comme {PRONOUN/m_c/poss} own.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "age:has_kits",
+        "réunion",
+        "clancat",
+        "can_birth"
+      ],
+      [
+        "new_name",
+        "parent:0",
+        "adoptive:m_c",
+        "backstory:abandoned2, outsider1",
+        "litter"
+      ]
+    ],
+    "other_clan": {
+      "current_rep": [
+        "allié"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_adoption_anymultirepkittypetlitter1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "adoption"
+    ],
+    "frequency": 1,
+    "event_text": "A kittypet nommé n_c:0 feuilles {PRONOUN/n_c:0/poss} litter le clan m_c decides adopt eux as {PRONOUN/m_c/poss} own.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "age:has_kits",
+        "réunion",
+        "kittypet",
+        "can_birth"
+      ],
+      [
+        "new_name",
+        "parent:0",
+        "adoptive:m_c",
+        "backstory:abandoned2, outsider1",
+        "litter"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_adoption_anylitter1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "adoption"
+    ],
+    "frequency": 1,
+    "event_text": "m_c finds un abandoned litter, et decides adopt eux as {PRONOUN/m_c/poss} own.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "age:has_kits",
+        "réunion",
+        "unknown",
+        "can_birth"
+      ],
+      [
+        "new_name",
+        "parent:0",
+        "adoptive:m_c",
+        "backstory:abandoned2, outsider1",
+        "litter"
+      ]
+    ]
+  },
+  {
+    "event_id": "gen_new_cat_anykit1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c finds un abandoned chaton et names {PRONOUN/n_c:0/object} n_c:0.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "new_name",
+        "backstory:abandoned1, abandoned2, orphaned3, orphaned4, outsider1",
+        "status:chaton"
+      ]
+    ]
+  },
+  {
+    "event_id": "gen_new_cat_anylonerkit1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c finds a loner near le frontière. Il seems {PRONOUN/n_c:0/subject} {VERB/n_c:0/were/was} bringing {PRONOUN/n_c:0/poss} chaton nommé n_c:1 le clan as {PRONOUN/n_c:0/subject} pourrait non longer care pour {PRONOUN/n_c:1/object}.",
+    "m_c": {
+      "status": [
+        "chef",
+        "lieutenant",
+        "guerrier",
+        "guérisseur",
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "new_cat": [
+      [
+        "age:has_kits",
+        "réunion",
+        "loner",
+        "can_birth"
+      ],
+      [
+        "new_name",
+        "parent:0",
+        "backstory:abandoned2, outsider1",
+        "status:chaton"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_anykittypetkit1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c finds a kittypet near le frontière. Il seems {PRONOUN/n_c:0/subject} {VERB/n_c:0/were/was} bringing {PRONOUN/n_c:0/poss} chaton nommé n_c:1 le clan as {PRONOUN/n_c:0/subject} pourrait non longer care pour {PRONOUN/n_c:1/object}.",
+    "m_c": {
+      "status": [
+        "chef",
+        "lieutenant",
+        "guerrier",
+        "guérisseur",
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "new_cat": [
+      [
+        "age:has_kits",
+        "réunion",
+        "kittypet",
+        "can_birth"
+      ],
+      [
+        "new_name",
+        "parent:0",
+        "backstory:abandoned2, outsider1",
+        "status:chaton"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_anyroguekit1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c finds a rogue near le frontière. Il seems {PRONOUN/n_c:0/subject} {VERB/n_c:0/were/was} bringing {PRONOUN/n_c:0/poss} chaton nommé n_c:1 le clan as {PRONOUN/n_c:0/subject} pourrait non longer care pour {PRONOUN/n_c:1/object}.",
+    "m_c": {
+      "status": [
+        "chef",
+        "lieutenant",
+        "guerrier",
+        "guérisseur",
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "new_cat": [
+      [
+        "age:has_kits",
+        "réunion",
+        "rogue",
+        "can_birth"
+      ],
+      [
+        "new_name",
+        "parent:0",
+        "backstory:abandoned2, outsider1",
+        "status:chaton"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_anypolymate1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "frequency": 1,
+    "event_text": "m_c et r_c, dans le tôt hours le jour, informed whoever else was awake ce ils avait handle quelque chose et ventured en dehors camp Hours later, m_c, r_c, et another chat confidently strode into camp tails entwined avec chaque other. m_c introduced n_c:0 le clan stating ce {PRONOUN/n_c:0/subject} {VERB/n_c:0/are/is} staying.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "relationship_status": [
+        "mates"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "old_name",
+        "loner",
+        "status:guerrier",
+        "compagnon:m_c,r_c"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "romance",
+          "confiance"
+        ],
+        "amount": 55
+      },
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "comfort"
+        ],
+        "amount": 25
+      },
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "romance",
+          "confiance"
+        ],
+        "amount": 55
+      },
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "comfort"
+        ],
+        "amount": 25
+      }
+    ]
+  },
+  {
+    "event_id": "gen_new_cat_anyloner1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c finds a loner nommé n_c:0, qui joins le clan Le loner decides keep {PRONOUN/n_c:0/poss} vieux nom",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "old_name",
+        "loner",
+        "status:guerrier",
+        "exists"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_anyloner2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "A loner waits sur le frontière pour a patrouille et finding one mené par m_c, asks join le clan Le loner decides prendre sur a plus clan-like nom et est maintenant appelé n_c:0.",
+    "m_c": {
+      "status": [
+        "guerrier",
+        "lieutenant",
+        "chef",
+        "guérisseur"
+      ]
+    },
+    "new_cat": [
+      [
+        "new_name",
+        "loner",
+        "status:guerrier",
+        "exists"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "neutral",
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_anyloner3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "A loner waits sur le frontière pour a patrouille et finding one mené par m_c, asks join le clan Le loner decides keep {PRONOUN/n_c:0/poss} vieux nom n_c:0.",
+    "m_c": {
+      "status": [
+        "chef",
+        "lieutenant",
+        "guerrier",
+        "guérisseur"
+      ]
+    },
+    "new_cat": [
+      [
+        "old_name",
+        "loner",
+        "status:guerrier",
+        "exists"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "neutral",
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_anyloner4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c finds a loner qui asks join le clan Le loner decides prendre sur a plus clan-like nom et est maintenant appelé n_c:0.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "new_name",
+        "loner",
+        "status:guerrier",
+        "exists"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "neutral",
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_hostile_anyloner1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "Pendant que le clan a non amour pour outsiders, parfois nouveau sang is eu besoin. A patrouille mené par m_c tête en dehors et finds a wandering chat apporter into le clan Le nouveau chat takes sur un(e) plus clan-like nom et est maintenant connu as n_c:0.",
+    "m_c": {
+      "status": [
+        "chef",
+        "lieutenant",
+        "guerrier"
+      ]
+    },
+    "new_cat": [
+      [
+        "new_name",
+        "loner",
+        "status:guerrier",
+        "exists"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_anykittypet1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c finds a kittypet nommé n_c:0 qui joins le clan Le kittypet decides keep {PRONOUN/n_c:0/poss} vieux nom",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "old_name",
+        "kittypet",
+        "status:guerrier",
+        "exists"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_anykittypet2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c finds a kittypet qui joins le clan Le kittypet decides prendre sur a plus clan-like nom et est maintenant appelé n_c:0.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "new_name",
+        "kittypet",
+        "status:guerrier",
+        "exists"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "neutral",
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_anykittypet3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "A kittypet waits sur le frontière pour a patrouille et finding one mené par m_c, asks join le clan Le kittypet decides keep {PRONOUN/n_c:0/poss} vieux nom n_c:0.",
+    "m_c": {
+      "status": [
+        "chef",
+        "lieutenant",
+        "guerrier",
+        "guérisseur"
+      ]
+    },
+    "new_cat": [
+      [
+        "old_name",
+        "kittypet",
+        "status:guerrier",
+        "exists"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_anykittypet4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "A kittypet waits sur le frontière pour a patrouille et finding one mené par m_c, asks join le clan Le kittypet decides prendre sur a plus clan-like nom et est maintenant appelé n_c:0.",
+    "m_c": {
+      "status": [
+        "chef",
+        "lieutenant",
+        "guerrier",
+        "guérisseur"
+      ]
+    },
+    "new_cat": [
+      [
+        "new_name",
+        "kittypet",
+        "status:guerrier",
+        "exists"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_anyrogue1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c finds a rogue nommé n_c:0, qui joins le clan Le rogue decides keep {PRONOUN/n_c:0/poss} vieux nom",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "old_name",
+        "rogue",
+        "status:guerrier",
+        "exists"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "neutral",
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_anyrogue2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c finds a rogue qui asks join le clan Le rogue decides prendre sur a plus clan-like nom et est maintenant appelé n_c:0.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "new_name",
+        "rogue",
+        "status:guerrier",
+        "exists"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "neutral",
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_anyrogue3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "A rogue waits sur le frontière pour a patrouille et finding one mené par m_c, asks join le clan Le rogue decides keep {PRONOUN/n_c:0/poss} vieux nom n_c:0.",
+    "m_c": {
+      "status": [
+        "chef",
+        "lieutenant",
+        "guerrier",
+        "guérisseur"
+      ]
+    },
+    "new_cat": [
+      [
+        "old_name",
+        "rogue",
+        "status:guerrier",
+        "exists"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_anyrogue4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "A rogue waits sur le frontière pour a patrouille et finding one mené par m_c, asks join le clan Le rogue decides prendre a nouveau nom et est maintenant appelé n_c:0.",
+    "m_c": {
+      "status": [
+        "chef",
+        "lieutenant",
+        "guerrier",
+        "guérisseur"
+      ]
+    },
+    "new_cat": [
+      [
+        "new_name",
+        "rogue",
+        "status:guerrier",
+        "exists"
+      ]
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_anyotherclancat1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c finds a guerrier o_c_n nommé n_c:0, qui asks join le clan",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "old_name",
+        "clancat",
+        "status:guerrier",
+        "backstory:refugee1,guided4,retired_leader,ostracized_warrior,disgraced1,disgraced2,disgraced3,otherclan1,otherclan2,otherclan3,otherclan4"
+      ]
+    ],
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_anyotherclancat2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c meets un blessé guerrier o_c_n qui asks join le clan dans exchange pour guérison",
+    "m_c": {
+      "status": [
+        "guérisseur",
+        "chef",
+        "guerrier",
+        "lieutenant",
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "new_cat": [
+      [
+        "old_name",
+        "clancat",
+        "status:guerrier",
+        "backstory:refugee1,guided4,retired_leader,ostracized_warrior,disgraced1,disgraced2,disgraced3,otherclan1,otherclan2,otherclan3,otherclan4"
+      ]
+    ],
+    "injury": [
+      {
+        "cats": [
+          "n_c:0"
+        ],
+        "injuries": [
+          "battle_injury",
+          "big_bite_injury"
+        ]
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_war_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 3,
+    "event_text": "A member o_c_n defects dans le guerre et chooses join c_n, m_c finds {PRONOUN/n_c:0/object} waiting le frontière. {PRONOUN/n_c:0/subject/CAP} {VERB/n_c:0/decide/decides} keep {PRONOUN/n_c:0/poss} nom",
+    "m_c": {
+      "status": [
+        "chef",
+        "lieutenant",
+        "guerrier",
+        "guérisseur",
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "new_cat": [
+      [
+        "old_name",
+        "backstory:ostracized_warrior,disgraced1,disgraced2,otherclan",
+        "status:guerrier"
+      ]
+    ],
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_war_anydefect1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "n_c:0, le lieutenant o_c_n, has defected c_n dans le guerre, m_c finds {PRONOUN/n_c:0/object} le frontière. {PRONOUN/n_c:0/subject/CAP} {VERB/n_c:0/decide/decides} keep {PRONOUN/n_c:0/poss} nom",
+    "m_c": {
+      "status": [
+        "chef",
+        "lieutenant",
+        "guerrier",
+        "guérisseur",
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "new_cat": [
+      [
+        "old_name",
+        "backstory:ostracized_warrior,disgraced1,disgraced2,disgraced3,otherclan",
+        "status:guerrier"
+      ]
+    ],
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_war_anydefect2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 3,
+    "event_text": "n_c:0, le guérisseur o_c_n, has defected c_n dans le guerre, {PRONOUN/n_c:0/subject} {VERB/n_c:0/meet/meets} m_c le frontière. {PRONOUN/n_c:0/subject/CAP} {VERB/n_c:0/decide/decides} keep {PRONOUN/n_c:0/poss} nom",
+    "m_c": {
+      "status": [
+        "chef",
+        "lieutenant",
+        "guerrier",
+        "guérisseur",
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "new_cat": [
+      [
+        "old_name",
+        "backstory:medicine_cat",
+        "status:medicine_cat"
+      ]
+    ],
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_war_queen_with_litter",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "A desperate queen o_c_n slinks into c_n's territoire, {PRONOUN/n_c:0/poss} nouveau-né chatons mewling fearfully. Après private discussion, both {PRONOUN/n_c:0/subject} et {PRONOUN/n_c:0/poss} chatons are welcomed le clan",
+    "new_cat": [
+      [
+        "new_name",
+        "can_birth",
+        "backstory:otherclan1",
+        "age:has_kits"
+      ],
+      [
+        "litter",
+        "parent:0",
+        "backstory:abandoned2",
+        "age:newborn"
+      ]
+    ],
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "gen_new_cat_war_stolenkits1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "m_c slinks into o_c_n's nursery dans le mort nuit, making éteint avec un entire litter leur chatons. Rumour has il ce leur parent abandoned leur clan essayer et track bas le chatons - even mieux pour c_n!",
+    "m_c": {
+      "status": [
+        "chef",
+        "lieutenant",
+        "guerrier",
+        "guérisseur",
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur",
+        "médiateur apprenti"
+      ]
+    },
+    "new_cat": [
+      [
+        "can_birth",
+        "age:has_kits",
+        "rogue",
+        "réunion",
+        "new_name"
+      ],
+      [
+        "litter",
+        "new_name",
+        "backstory:stolenkit1",
+        "age:newborn"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "aimer"
+        ],
+        "amount": 10
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -5
+    }
+  },
+  {
+    "event_id": "gen_new_cat_war_stolenkits2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "adoption"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "Pendant a raid sur le o_c_n camp m_c finds {PRONOUN/m_c/self} dans leur nursery. Whilst le goal avait simply been sow chaos et discontent, picking haut a helpless ball fluff dans {PRONOUN/m_c/poss} jaws et sprinting dos c_n certainly fait ce Le chaton is donc helpless et pathetic, donc unlike le fort c_n chatons. m_c va juste have keep {PRONOUN/n_c:0/object}.",
+    "m_c": {
+      "status": [
+        "chef",
+        "lieutenant",
+        "guerrier"
+      ],
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ]
+    },
+    "new_cat": [
+      [
+        "new_name",
+        "backstory:stolenkit1",
+        "age:newborn"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "aimer"
+        ],
+        "amount": 50
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "n'importe"
+      ],
+      "changed": -5
+    }
+  },
+  {
+    "event_id": "gen_new_cat_war_lonergift_herbs1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "Mot c_n's guerre avec o_c_n a spread throughout le area, avec one particular loner deciding partager un(e) peu de {PRONOUN/n_c:0/poss} herbes avec c_n.",
+    "new_cat": [
+      [
+        "loner",
+        "réunion",
+        "exists",
+        "backstory:wandering_healer1,wandering_healer2"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "aimer"
+        ],
+        "amount": 5
+      }
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ]
+    },
+    "supplies": [
+      {
+        "type": "any_herb",
+        "trigger": [
+          "bas",
+          "adequate"
+        ],
+        "adjust": "increase_5"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_new_cat_war_lonergift_herbs2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "Mot c_n's guerre avec o_c_n has spread throughout le area, avec several loners pooling herbes together donner c_n.",
+    "new_cat": [
+      [
+        "loner",
+        "réunion",
+        "exists",
+        "backstory:wandering_healer1,wandering_healer2"
+      ],
+      [
+        "loner",
+        "réunion",
+        "exists",
+        "backstory:wandering_healer1,wandering_healer2"
+      ],
+      [
+        "loner",
+        "réunion",
+        "exists",
+        "backstory:wandering_healer1,wandering_healer2"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "aimer"
+        ],
+        "amount": 5
+      },
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "n_c:1"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "aimer"
+        ],
+        "amount": 5
+      },
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "n_c:2"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "aimer"
+        ],
+        "amount": 5
+      }
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ]
+    },
+    "supplies": [
+      {
+        "type": "any_herb",
+        "trigger": [
+          "bas",
+          "adequate"
+        ],
+        "adjust": "increase_15"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_new_cat_war_lonergift_freshkill1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "Mot c_n's guerre avec o_c_n has spread throughout le area, avec one particular loner deciding partager quelques de {PRONOUN/n_c:0/poss} gibier bon avec c_n.",
+    "new_cat": [
+      [
+        "loner",
+        "réunion",
+        "exists",
+        "backstory:loner1,loner2,loner3"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "aimer"
+        ],
+        "amount": 5
+      }
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ]
+    },
+    "supplies": [
+      {
+        "type": "freshkill",
+        "trigger": [
+          "bas",
+          "adequate"
+        ],
+        "adjust": "increase_10"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_new_cat_war_lonergift_freshkill2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan_wide"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "Mot c_n's guerre avec o_c_n has spread throughout le area, avec several loners deciding partager leur gibier bon avec c_n.",
+    "new_cat": [
+      [
+        "loner",
+        "réunion",
+        "exists",
+        "backstory:loner1,loner2,loner3"
+      ],
+      [
+        "loner",
+        "réunion",
+        "exists",
+        "backstory:loner1,loner2,loner3"
+      ],
+      [
+        "loner",
+        "réunion",
+        "exists",
+        "backstory:loner1,loner2,loner3"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "aimer"
+        ],
+        "amount": 5
+      },
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "n_c:1"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "aimer"
+        ],
+        "amount": 5
+      },
+      {
+        "cats_from": [
+          "clan"
+        ],
+        "cats_to": [
+          "n_c:2"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "aimer"
+        ],
+        "amount": 5
+      }
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ]
+    },
+    "supplies": [
+      {
+        "type": "freshkill",
+        "trigger": [
+          "bas",
+          "adequate"
+        ],
+        "adjust": "increase_30"
+      }
+    ]
+  }
+]

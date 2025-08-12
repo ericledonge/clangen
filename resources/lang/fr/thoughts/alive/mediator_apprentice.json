@@ -1,0 +1,90 @@
+[
+  {
+    "id": "gen_mediator_apprentice",
+    "thoughts": [
+      "Est enjoying apprentissage propos mediating",
+      "Est apprentissage comment deal avec argumentative camarades de clan",
+      "Est apprentissage comment gently guide un chat dans accepting un truth ils don't aimer",
+      "Souhaite {PRONOUN/m_c/subject} avait learned mediate arguments sooner",
+      "Veut {PRONOUN/m_c/poss} entraînement be completed déjà",
+      "Est apprentissage guided breathing techniques",
+      "Est apprentissage comment pour aider others voir le bigger picture",
+      "Est helping un chat work travers complichated emotions",
+      "Est practicing neutrality",
+      "Est apprentissage comment ouvert channels communichation entre two chats",
+      "Est clarifying issues"
+    ]
+  },
+  {
+    "id": "mediator_app_alive_mediator_app",
+    "thoughts": [
+      "Avait un argument avec autre médiateur apprenti",
+      "Doesn't agree avec r_c's style mediation",
+      "Est planning un groupe mediation session avec r_c et quelques troublemaking chats"
+    ],
+    "random_status_constraint": [
+      "mediator apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "mediator_app_alive_mediator",
+    "thoughts": [
+      "Est amazed comment well r_c mediated un combat entre camarades de clan",
+      "Est amazed comment well r_c mediated un territoire dispute",
+      "Est amazed comment r_c talked {PRONOUN/r_c/poss} façon en en dehors un potential war",
+      "Est asking r_c le meilleur façon calm bas un en colère chat",
+      "Est asking r_c propos nouveau ways work travers problems",
+      "Est suivi dans r_c's pawsteps"
+    ],
+    "random_status_constraint": [
+      "mediator"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "mediator_app_alive_apprentice",
+    "thoughts": [
+      "Successfully solved un argument entre {PRONOUN/m_c/poss} denmates",
+      "A essayé solve un argument entre {PRONOUN/m_c/poss} denmates mais seulement a fait il pire",
+      "Helped r_c work travers quelques insecurities",
+      "Helped r_c apprendre be plus receptive criticism",
+      "A bougé nests autour avoid un argument entre le autre apprentis"
+    ],
+    "random_status_constraint": [
+      "mediator apprenti",
+      "apprenti",
+      "médecine chat apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "righteous_mediator_apprentice",
+    "thoughts": [
+      "Was scolded pour prendre sides pendant que mediating arguments récemment",
+      "Est being reminded be neutral dans mediation",
+      "Est having trouble remaining neutral quand one chat Est clearly dans le faux",
+      "Est struggling entre doing le correct chose et keeping un secret",
+      "Pense ce doing le correct chose Est plus important que staying completely neutral"
+    ],
+    "main_trait_constraint": [
+      "righteous"
+    ]
+  },
+  {
+    "id": "vengeful_mediator_apprentice",
+    "thoughts": [
+      "Takes le opposite side un chat ce était rude à {PRONOUN/m_c/object}",
+      "Considers laissant un argument continuer après being donc rudely blown éteint"
+    ],
+    "main_trait_constraint": [
+      "vengeful"
+    ]
+  }
+]

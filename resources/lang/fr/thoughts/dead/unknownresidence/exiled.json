@@ -1,0 +1,17 @@
+[
+  {
+    "id": "gen_dead_exiled",
+    "thoughts": [
+      "Souhaite {PRONOUN/m_c/subject} avait le chance fix {PRONOUN/m_c/poss} mistakes pendant que vivant",
+      "Curses c_n pour making {PRONOUN/m_c/object} die seul",
+      "Wonders quoi Est happening dans clan des Étoiles",
+      "Regrette ne... pas en essayant de join un différent clan avant {PRONOUN/m_c/subject} died",
+      "Est se demande si {PRONOUN/m_c/subject} {VERB/m_c/have/has} un purpose anymore",
+      "Est pense bitterly propos de {PRONOUN/m_c/poss} former camarades de clan",
+      "Est finding peace dans un aftervie outside de clan des Étoiles ou le Forêt Sombre"
+    ],
+    "main_status_constraint": [
+      "exiled"
+    ]
+  }
+]

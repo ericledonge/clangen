@@ -1,0 +1,14 @@
+[
+  {
+    "id": "general_formerclancat_dead_thoughts",
+    "thoughts": [
+      "Se sent heureux be parmi clan des Étoiles",
+      "Wonders si n'importe de {PRONOUN/m_c/poss} ancien clan Est ici",
+      "Chassers dans le starry meadows",
+      "admire {PRONOUN/m_c/poss} starry fur"
+    ],
+    "main_status_constraint": [
+      "former Clancat"
+    ]
+  }
+]

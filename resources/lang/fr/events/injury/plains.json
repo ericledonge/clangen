@@ -1,0 +1,177 @@
+[
+  {
+    "event_id": "pln_injury_bruisessprain_anyany1",
+    "location": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c was running au-dessus le hills, quand {PRONOUN/m_c/subject} tripped au-dessus {PRONOUN/m_c/poss} own pattes et hit le sol difficile",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises",
+          "sprain"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "pln_injury_sprain_anyany1",
+    "location": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Le sol inside le camp a a tourné into un(e) muddy mess le pluie m_c sprains {PRONOUN/m_c/poss} patte pendant que en essayant de walk travers le muck.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sprain"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "pln_injury_sore_anyany1",
+    "location": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c is feeling extremely sore le long distances {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} courir lately.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sore"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "pln_injury_mangledleg_multimultitraitany1",
+    "location": [
+      "plains"
+    ],
+    "season": [
+      "Saison-verte",
+      "Saison-des-nouvelles-feuilles",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "sub_type": [],
+    "tags": [],
+    "frequency": 1,
+    "event_text": "Playfully suivi a butterfly outside le camp m_c accidentally steps into a lapin burrow, severely injuring {PRONOUN/m_c/poss} patte et letting en dehors a yelp douleur",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "childish",
+        "playful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "mangled leg"
+        ],
+        "scars": [
+          "MANLEG"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred quand {PRONOUN/m_c/subject} accidentally couru {PRONOUN/m_c/poss} patte into a lapin burrow.",
+        "reg_death": "m_c est mort blessures caused par quand {PRONOUN/m_c/subject} accidentally couru into a lapin burrow.",
+        "lead_death": "est mort après stepping dans a lapin burrow"
+      }
+    ]
+  },
+  {
+    "event_id": "pln_injury_sprain_anymultitraitapprentice1",
+    "location": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was running around excitedly sur patrouille, quand {PRONOUN/m_c/poss} patte landed correct dans a lapin hole, twisting uncomfortably. {PRONOUN/m_c/subject/CAP} limped le whole façon maison",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ],
+      "status": [
+        "apprenti"
+      ],
+      "trait": [
+        "adventurous",
+        "bold",
+        "daring",
+        "playful",
+        "childish"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sprain"
+        ]
+      }
+    ]
+  }
+]

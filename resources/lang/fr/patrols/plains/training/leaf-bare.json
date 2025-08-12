@@ -1,0 +1,138 @@
+[
+  {
+    "patrol_id": "pln_train_leafbare_thecurseofleafbare_lorelocked1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_story",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "tradition,1"
+    ],
+    "intro_text": "beaucoup saisons ago, p_l begins, StarClan a donné un apprenti a powerful blessing, one coveted par le Clans autour eux/elles. Le apprenti pourrait ne... pas keep le peace, as tout demanded leur temps et compétence",
+    "decline_text": "r_c doesn't have temps listen p_l's histoire - {PRONOUN/r_c/subject} {VERB/r_c/apologize/apologizes}, mais {PRONOUN/r_c/subject} rather {VERB/r_c/feel/estime} aimer ce long mort overworked apprenti correct maintenant",
+    "success_outcomes": [
+      {
+        "text": "Après moons having leur clan attacked et targeted, le apprenti raged, calling sur leur hidden pouvoir ils/elles summoned a powerful snowstorm et created leaf-bare dans leur anger avant fleeing le Clans jamais return et jamais walk le étoiles leur vie et talents wasted par cruel, petty combattre",
+        "exp": 30,
+        "weight": 20,
+        "art": "scaryghost_INTRO",
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance",
+              "aimer"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "grossièrement, r_c partie dans le middle p_l's tale, robbing il son momentum. p_l trails éteint embarrassed.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "respect",
+              "aimer",
+              "comfort"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "s_c is si/tellement concerned avec le health le long-dead apprenti il en réalité derails p_l's histoire et {PRONOUN/p_l/subject} {VERB/p_l/have/has} gently remind {PRONOUN/s_c/object} que ceci/cela apprenti is long beyond helping.",
+        "exp": 0,
+        "weight": 20,
+        "art": "scaryghost_INTRO",
+        "can_have_stat": [
+          "not_pl"
+        ],
+        "stat_trait": [
+          "nervous",
+          "insecure",
+          "gloomy"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "s_c"
+            ],
+            "mutual": true,
+            "values": [
+              "respect",
+              "aimer",
+              "comfort"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  }
+]

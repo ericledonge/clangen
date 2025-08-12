@@ -1,0 +1,117 @@
+{
+  "fr": {
+    "comment": "à quelques point, ce file devrait devenir vide et unnecessary.",
+    "event_deaths": {
+      "one": "Ce past lune m_c has taken {PRONOUN/m_c/poss} lieu dans StarClan. c_n mourns leur loss, et {PRONOUN/m_c/poss} Clanmates va miss où {PRONOUN/m_c/subject} avait been dans leur vies. Moments de {PRONOUN/m_c/poss} vie are shared dans stories around le circle mourners as ceux ce were closest à {PRONOUN/m_c/object} prendre {PRONOUN/m_c/object} à {PRONOUN/m_c/poss} final se reposer lieu",
+      "many": "Le past lune %{insert} have taken leur lieu dans StarClan. c_n mourns leur loss, et leur Clanmates va miss où ils avait been dans leur vies. Moments leur vies are shared dans stories around le circle mourners as ceux ce were closest eux prendre eux leur final se reposer lieu"
+    },
+    "event_shaken_grief": {
+      "one": "Donc beaucoup grief et death has taken son toll sur le chats c_n. %{insert} is particularly shaken par il",
+      "many": "Donc beaucoup grief et death has taken son toll sur le chats c_n. %{insert} are particularly shaken par il"
+    },
+    "relations_improved": "(o_c_n relations improved.)",
+    "relations_neutral": "(o_c_n relations unchanged.)",
+    "relations_worsened": "(o_c_n relations worsened.)",
+    "lead_den_killed": "m_c was killed par c_n.",
+    "condition_retire_adolescent": "%{nom} decides {PRONOUN/m_c/subject}'d rather spend {PRONOUN/m_c/poss} temps helping around camp et entertaining le chatons {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} warmly welcomed into le anciens tanière.",
+    "condition_retire_adolescent_ceremony": "{PRONOUN/m_c/subject/CAP} {VERB/m_c/are/is} given le nom %{newname} en l'honneur de {PRONOUN/m_c/poss} contributions à %{clan}clan.",
+    "condition_retire_no_leader": "m_c has decided retraite normal clan devoir",
+    "condition_retire_normal": "Seeing m_c struggling le dernier peu moons, lead_name approaches {PRONOUN/m_c/object} et promises ce non one voudrait penser moins de {PRONOUN/m_c/object} pour retiring tôt et ce {PRONOUN/m_c/subject} voudrait encore be a valuable member le clan as un ancien m_c agrees; later ce jour {PRONOUN/m_c/poss} ancien cérémonie is held.",
+    "ceremony_leader_bloodthirsty": "%{oldname} a devenir le nouveau chef {PRONOUN/lead_name/subject/CAP} {VERB/lead_name/stare/stares} bas à {PRONOUN/lead_name/poss} Clanmates avec unsheathed claws, promising un(e) nouveau era pour le Clans",
+    "ceremony_leader_1": "%{oldname} a été promoted le nouveau chef le clan {PRONOUN/lead_name/subject/CAP} {VERB/lead_name/travel/voyage} le Moonstone immédiatement obtenir {PRONOUN/lead_name/poss} neuf vies et {VERB/lead_name/are/is} salué(e) par {PRONOUN/lead_name/poss} nouveau nom lead_name.",
+    "ceremony_leader_2": "%{oldname} has devenir le nouveau chef le clan {PRONOUN/lead_name/subject/CAP} {VERB/lead_name/vow/vows} protect le clan even le cost de {PRONOUN/lead_name/poss} neuf vies.",
+    "ceremony_leader_3": "%{oldname} has received {PRONOUN/m_c/poss} neuf vies et has devenir le nouveau chef le clan {PRONOUN/lead_name/subject/CAP} {VERB/lead_name/feel/estime} aimer {PRONOUN/lead_name/subject} {VERB/m_c/are/is}n't prêt pour ce nouveau responsabilité mais va essayer {PRONOUN/lead_name/poss} meilleur faire quoi is correct pour le clan",
+    "ceremony_closer": "Visit lead_name's profile voir {PRONOUN/lead_name/poss} plein chef cérémonie.",
+    "ceremony_deputy_bloodthirsty": "m_c a été chosen as le nouveau lieutenant. {PRONOUN/m_c/subject/CAP} {VERB/m_c/look/looks} le clan chef avec un odd glint dans {PRONOUN/m_c/poss} eyes.",
+    "ceremony_deputy": "lead_name chooses m_c prendre au-dessus as lieutenant. %{previous}",
+    "ceremony_deputy_prev0": "{PRONOUN/lead_name/subject/CAP} {VERB/lead_name/know/knows} dep_name voudrait approve.",
+    "ceremony_deputy_prev1": "{PRONOUN/lead_name/subject/CAP} {VERB/lead_name/espoir/espère} dep_name voudrait approve.",
+    "ceremony_deputy_prev2": "{PRONOUN/lead_name/subject/CAP} {VERB/lead_name/don't/doesn't} savoir si dep_name voudrait approve, mais vie doit aller sur",
+    "ceremony_deputy_nolead_nodep": "Sans a chef ou lieutenant, le clan a été directionless. Ils tout tourner m_c avec espoir pour le futur.",
+    "ceremony_deputy_nolead_retireddep": "Le clan is sans a chef mais a nouveau lieutenant doit encore be named. m_c est choisi(e) as le nouveau lieutenant. Le retired lieutenant nods {PRONOUN/dep_name/poss} approbation.",
+    "ceremony_deputy_lead_retireddep0": "m_c a été chosen as le nouveau lieutenant. Le clan yowls {PRONOUN/m_c/poss} nom dans approbation.",
+    "ceremony_deputy_lead_retireddep1": "m_c a été chosen as le nouveau lieutenant. Quelques le older clan members question le sagesse ce choix.",
+    "ceremony_deputy_lead_retireddep2": "m_c a été chosen as le nouveau lieutenant. {PRONOUN/m_c/subject/CAP} {VERB/m_c/hold/holds} {PRONOUN/m_c/poss} tête haut haut et {VERB/m_c/promise/promises} faire {PRONOUN/m_c/poss} meilleur pour le clan",
+    "ceremony_deputy_lead_retireddep3": "lead_name a été thinking deeply tout jour propos qui {PRONOUN/lead_name/subject} voudrait confiance et respect enough se tenir debout à {PRONOUN/lead_name/poss} side. À sunhigh, {PRONOUN/lead_name/subject} {VERB/lead_name/font/fait} le announcement ce m_c va be le clan's nouveau lieutenant.",
+    "ceremony_deputy_lead_retireddep4": "m_c a été chosen as le nouveau lieutenant. {PRONOUN/m_c/subject/CAP} {VERB/m_c/pray/prays} à StarClan ce {PRONOUN/m_c/subject} {VERB/m_c/are/is} le correct choix pour le clan",
+    "ceremony_deputy_lead_retireddep5": "m_c a été chosen as le nouveau lieutenant. Although {PRONOUN/m_c/subject} {VERB/m_c/are/is} nerveux, {PRONOUN/m_c/subject} {VERB/m_c/put/puts} sur a courageux visage et {VERB/m_c/look/looks} forward serving le clan",
+    "ceremony_deputy_unsuitable": "Non chat is truly fit be lieutenant, mais le position can't remain vacant. m_c is nommé as le nouveau lieutenant.",
+    "ceremony_deputy_none": "Là are non chats fit devenir lieutenant.",
+    "adoption_kittens_single": {
+      "one": "%{names} a trouvé a %{insert} et decides adopt il",
+      "many": "%{names} a trouvé a %{insert} et decides adopt eux"
+    },
+    "adoption_kittens_pair": {
+      "one": "%{names} a trouvé a %{insert} et decide adopt il",
+      "many": "%{names} a trouvé a %{insert} et decide adopt eux"
+    },
+    "new_kit_thought": "Snuggles haut le belly r_c",
+    "event_mediator_app": "m_c a choisi utiliser {PRONOUN/m_c/poss} compétences et expérience aider solve le clan's disagreements. A réunion is called, et {PRONOUN/m_c/subject} {VERB/m_c/become/devient} le clan's newest mediator.",
+    "herbs_found": {
+      "zero": "med_name pourrait ne... pas trouver n'importe herbes ce lune",
+      "many": "med_name gathered %{insert} ce lune"
+    },
+    "prey_catch_count": {
+      "one": "Le clan managed catch %{count} piece proie ce lune",
+      "many": "Le clan managed catch %{count} pieces proie ce lune"
+    },
+    "focus_prey": {
+      "zero": "Despite le focus le clan non additional proie pourrait be gathered.",
+      "one": "avec le heightened focus le clan %{count} additional piece proie was gathered.",
+      "many": "avec le heightened focus le clan %{count} additional pieces proie were gathered."
+    },
+    "focus_herbs": {
+      "zero": "Despite le focus le clan non additional herbes pourrait be gathered.",
+      "one": "Grâce à la concentration du clan, %{herbs} a été récolté.",
+      "many": "Grâce à la concentration du clan, %{herbs} ont été récoltés."
+    },
+    "focus_raid_prey": {
+      "one": "Grâce à la concentration du clan, %{amount} pièce de gibier a été... acquise.",
+      "many": "Grâce à la concentration du clan, %{amount} pièces de gibier ont été... acquises."
+    },
+    "focus_injury_hoarding": {
+      "zero": "Luckily, nobody dans le clan a obtenu %{condition} due hoarding.",
+      "one": "A chat a obtenu %{condition} due hoarding herbes et proie",
+      "many": "Multiple chats a obtenu %{condition} due hoarding herbes et proie"
+    },
+    "focus_injury_raiding": {
+      "zero": "Luckily, nobody dans le clan a obtenu %{condition} pendant raids.",
+      "one": "A chat a obtenu %{condition} pendant que raiding other Clans pour plus proie",
+      "many": "Multiple chats a obtenu %{condition} pendant que raiding other Clans pour plus proie"
+    },
+    "event_lost1": "Après long voyage m_c has enfin returned maison c_n.",
+    "event_lost2": "m_c was a trouvé le frontière fatigué mais heureux be maison",
+    "event_lost3": "m_c strides into camp beaucoup le everyone's surprise. {PRONOUN/m_c/subject/CAP}{VERB/m_c/'re/'s} maison",
+    "event_lost4": "{PRONOUN/m_c/subject/CAP} a rencontré donc beaucoup amis sur {PRONOUN/m_c/poss} voyage mais c_n is où m_c truly belongs. avec a tearful goodbye, {PRONOUN/m_c/subject} {VERB/m_c/return/returns} maison",
+    "event_lost_kits": {
+      "one": "{PRONOUN/m_c/subject/CAP} {VERB/m_c/bring/brings} le long de {PRONOUN/m_c/poss} kitten.",
+      "many": "{PRONOUN/m_c/subject/CAP} {VERB/m_c/bring/brings} le long de {PRONOUN/m_c/poss} kittens."
+    },
+    "kittencough_spread": {
+      "one": "Kittencough has spread around le nursery. %{kits} is affected.",
+      "many": "Kittencough has spread around le nursery. %{kits} are affected."
+    },
+    "flea_spread": {
+      "one": "Fleas ont été hopping pelt pelt et maintenant %{cats} is infested.",
+      "two": "Fleas ont été hopping pelt pelt et maintenant %{cats} are both infested.",
+      "many": "Fleas ont été hopping pelt pelt et maintenant %{cats} are tout infested."
+    },
+    "illness_spread": "%{illness} has spread around le camp %{cats} ont été infected.",
+    "thought_new_cat": "Is looking around le camp avec wonder",
+    "thought_new_kitten": "Is snuggled sûr dans le nursery",
+    "thought_meeting": "Is wondering propos ceux nouveau chats",
+    "thought_new_dead": "Explores a nouveau starry monde",
+    "scar_event0": "m_c's %{injury} has healed, mais {PRONOUN/m_c/subject}'ll toujours carry evidence il sur {PRONOUN/m_c/poss} pelt.",
+    "scar_event1": "m_c healed de {PRONOUN/m_c/poss} %{injury} mais va forever be marked par a scar.",
+    "scar_event2": "m_c's %{injury} has healed, mais le blessure est parti {PRONOUN/m_c/object} scarred.",
+    "move_on_dead_mate": "m_c va toujours amour r_c, mais has decided bouger sur",
+    "expired_prey": {
+      "one": "A piece freshkill expired et was removed le freshkill pile.",
+      "many": "%{count} pieces proie expired et were removed le freshkill pile."
+    },
+    "consumed_prey": {
+      "one": "One piece proie was consumed.",
+      "many": "%{count} pieces proie were consumed."
+    }
+  }
+}

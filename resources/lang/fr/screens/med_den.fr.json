@@ -1,0 +1,28 @@
+{
+  "fr": {
+    "help_tooltip": "Les guérisseurs c_n rassembleront des herbes chaque saut temps et pendant toutes les patrouilles auxquelles ils sont envoyés. Vous pouvez voir ce qui a été rassemblé dans le Journal ci-dessous ! Les guérisseurs donneront celles-ci tous les chats blessés ou malades qui en ont besoin, aidant ces chats guérir plus rapidement.<br><br>Passez votre souris sur l'image la tanière du guérisseur pour voir quelles herbes votre clan possède !",
+    "hurt_sick_title": "Chats Blessés et Malades",
+    "hurt_sick_label": "Chats",
+    "log_title": "Journal la Tanière du Guérisseur",
+    "log_label": "Journal",
+    "in_den": "dans la tanière",
+    "out_den": "hors la tanière",
+    "minor": "mineur",
+    "meds_cover": {
+      "one": "m_c peut soigner un clan jusqu'à %{clansize} membres, {PRONOUN/m_c/self} inclus.",
+      "many": "Les guérisseurs c_n peuvent soigner un clan jusqu'à %{clansize} membres, eux-mêmes inclus."
+    },
+    "expiration": "Il a été découvert que certains stocks de %{herbs} étaient trop vieux pour être encore utiles.",
+    "better_storage": "%{nom} a fait un excellent travail stockage des herbes cette lune, %{herbs} expireront plus lentement.",
+    "gather_success": "%{nom} a collecté %{herbs} pendant cette lune.",
+    "gather_fail": "%{nom} n'a collecté aucune herbe cette lune.",
+    "herb_used": "m_c a reçu %{herb} comme traitement pour : %{condition}. %{effect}",
+    "mortality_down": "{PRONOUN/m_c/subject/CAP} sera moins susceptible mourir.",
+    "duration_down": "{PRONOUN/m_c/subject/CAP} guérira plus tôt.",
+    "risks_down": "Les risques associés à {PRONOUN/m_c/poss} condition sont diminués.",
+    "focus": "Avec la concentration supplémentaire du clan les herbes suivantes ont été rassemblées : %{herbs}.",
+    "blood_loss": "Des herbes ont été utilisées pour arrêter la perte sang de %{nom}.",
+    "loss_event": "Le clan a perdu %{herbs}.",
+    "gain_event": "Le clan a gagné %{herbs}."
+  }
+}

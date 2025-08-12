@@ -1,0 +1,116 @@
+[
+  {
+    "id": "gen_dead_kit",
+    "thoughts": [
+      "Veut trouver clan des Étoiles chats pour jouer avec",
+      "Est imagining quoi il voudrait be aimer be un guerrier",
+      "Est imagining quoi il voudrait be aimer be un guérisseur",
+      "Est imagining quoi il voudrait be aimer be un médiateur",
+      "Est triste {PRONOUN/m_c/subject} couldn't expérience being un apprenti",
+      "Doesn't vraiment understand quoi being dans clan des Étoiles means"
+    ]
+  },
+  {
+    "id": "dead_kit_to_dead_other_older",
+    "thoughts": [
+      "Est nagging r_c pour jouer avec {PRONOUN/m_c/object}",
+      "Est begging r_c dire {PRONOUN/m_c/object} stories",
+      "Est suivi r_c autour",
+      "Est sticking closely r_c",
+      "Est asking r_c uncomfortable questions propos vie et mort"
+    ],
+    "random_living_status": [
+      "starclan"
+    ],
+    "random_age_constraint": [
+      "adolescent",
+      "jeune adult",
+      "adult",
+      "senior adult",
+      "senior"
+    ]
+  },
+  {
+    "id": "dead_kit_to_dead_other_kit",
+    "thoughts": [
+      "Est heureux ont r_c pour jouer avec",
+      "Est playing hide et seek avec r_c"
+    ],
+    "random_living_status": [
+      "starclan"
+    ],
+    "random_age_constraint": [
+      "kitten"
+    ]
+  },
+  {
+    "id": "dead_kit_to_dead_other_newborn",
+    "thoughts": [
+      "Ne peut pas wait pour r_c grow haut donc ils peut jouer together"
+    ],
+    "random_living_status": [
+      "starclan"
+    ],
+    "random_age_constraint": [
+      "newborn"
+    ]
+  },
+  {
+    "id": "dead_kit_to_alive_other_kit",
+    "thoughts": [
+      "Est triste parce que {PRONOUN/m_c/subject} Ne peut pas jouer avec r_c"
+    ],
+    "random_living_status": [
+      "living"
+    ],
+    "random_age_constraint": [
+      "kitten"
+    ]
+  },
+  {
+    "id": "dead_kit_to_alive_parent",
+    "thoughts": [
+      "Est manque r_c",
+      "Wonders si r_c Est manque de {PRONOUN/m_c/object} trop",
+      "Est triste propos being apart r_c"
+    ],
+    "relationship_constraint": [
+      "child/parent"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "dead_kit_to_alive_kit_sibling",
+    "thoughts": [
+      "Souhaite {PRONOUN/m_c/subject} pourrait devenir apprentis avec r_c",
+      "Manque playing avec r_c",
+      "espère que r_c doesn't penser ce {PRONOUN/m_c/subject} {VERB/m_c/is/are} en colère avec {PRONOUN/r_c/object}"
+    ],
+    "relationship_constraint": [
+      "siblings"
+    ],
+    "random_living_status": [
+      "living"
+    ],
+    "random_age_constraint": [
+      "kitten"
+    ]
+  },
+  {
+    "id": "dead_kit_to_dead_kit_sibling",
+    "thoughts": [
+      "Est glad ce au moins {PRONOUN/m_c/subject} {VERB/m_c/have/has} r_c"
+    ],
+    "relationship_constraint": [
+      "siblings"
+    ],
+    "random_living_status": [
+      "starclan"
+    ],
+    "random_age_constraint": [
+      "kitten"
+    ]
+  }
+]

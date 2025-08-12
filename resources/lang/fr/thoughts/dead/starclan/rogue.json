@@ -1,0 +1,16 @@
+[
+  {
+    "id": "general_rogue_dead_thoughts",
+    "thoughts": [
+      "Est un bit standoffish le autre clan des Étoiles residents",
+      "admire {PRONOUN/m_c/poss} starry fur",
+      "Se sent energized",
+      "Se sent heureux ce {PRONOUN/m_c/subject} {VERB/m_c/don't/doesn't} ont compete pour gibier ici",
+      "apprécie le chaud soleil sur {PRONOUN/m_c/poss} en arrière",
+      "Runs travers starry fields"
+    ],
+    "main_status_constraint": [
+      "rogue"
+    ]
+  }
+]

@@ -1,0 +1,147 @@
+[
+  {
+    "event_id": "mtn_new_cat_eagle",
+    "location": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c trouvé un blessé loner pendant que en dehors sur a walk - clearly, {PRONOUN/n_c:0/subject}'d been attaqué par un aigle. {PRONOUN/m_c/subject/CAP} rushes {PRONOUN/n_c:0/object} dos camp be treated.",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "exists",
+        "loner"
+      ]
+    ],
+    "injury": [
+      {
+        "cats": [
+          "n_c:0"
+        ],
+        "injuries": [
+          "blunt_force_injury"
+        ],
+        "scars": [
+          "THREE",
+          "Visage"
+        ]
+      }
+    ],
+    "history:": [
+      {
+        "cats": [
+          "n_c:0"
+        ],
+        "scar": "m_c was scarred après {PRONOUN/m_c/subject} {VERB/m_c/were/was} dropped par un aigle.",
+        "reg_death": "m_c est mort après {PRONOUN/m_c/subject} {VERB/m_c/were/was} dropped par un aigle.",
+        "lead_death": "est mort après {PRONOUN/m_c/subject} {VERB/m_c/were/was} dropped par un aigle"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "comfort",
+          "aimer"
+        ],
+        "amount": 5
+      },
+      {
+        "cats_from": [
+          "n_c:0"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "confiance"
+        ],
+        "amount": 10
+      }
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "mtn_new_cat_litter1",
+    "location": [
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c finds a mort loner le bottom a cliff, near a litter chatons. {PRONOUN/m_c/subject/CAP} {VERB/m_c/take/takes} le poor chatons dos camp où they're offered a lieu dans le clan",
+    "m_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "age:has_kits",
+        "réunion",
+        "loner",
+        "mort"
+      ],
+      [
+        "new_name",
+        "parent:0",
+        "backstory:orphaned1, orphaned2",
+        "litter"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:1"
+        ],
+        "mutual": true,
+        "values": [
+          "comfort",
+          "aimer"
+        ],
+        "amount": 5
+      }
+    ],
+    "outsider": {
+      "current_rep": [
+        "welcoming",
+        "neutral"
+      ],
+      "changed": 1
+    }
+  }
+]

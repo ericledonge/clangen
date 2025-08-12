@@ -1,0 +1,560 @@
+[
+  {
+    "event_id": "fst_injury_broken_anyapprentice1",
+    "location": [
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was practicing {PRONOUN/m_c/poss} arbre escalade compétences quand {PRONOUN/m_c/subject} slipped a branch. {PRONOUN/m_c/subject/CAP}'{VERB/m_c/re/s} apporté maison badly blessé.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cassé bone",
+          "cassé jaw",
+          "cassé retour",
+          "tête damage"
+        ],
+        "scars": []
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred après falling a arbre.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après falling a arbre.",
+        "lead_death": ""
+      }
+    ]
+  },
+  {
+    "event_id": "fst_injury_clawwound_anymultistatus1",
+    "location": [
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c was chasse sur a nuit patrouille et was nearly carried éteint par un hibou. {PRONOUN/m_c/subject/CAP}'{VERB/m_c/re/s} parti badly scratched.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound",
+          "mangled leg",
+          "mangled tail"
+        ],
+        "scars": []
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred après un hibou essayé carry {PRONOUN/m_c/object} éteint",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après un hibou essayé carry {PRONOUN/m_c/object} éteint",
+        "lead_death": ""
+      }
+    ]
+  },
+  {
+    "event_id": "fst_injury_broken_anyapprentice2",
+    "location": [
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "r_c dared m_c climb one le tallest arbres dans le territoire. Le dare parti m_c tumbling le sol et r_c sprinting maison pour help.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "trait": [
+        "adventurous",
+        "bold",
+        "daring",
+        "troublesome",
+        "fierce",
+        "bloodthirsty",
+        "childish",
+        "playful",
+        "insecure",
+        "ambitious",
+        "confident",
+        "arrogant",
+        "competitive"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cassé retour",
+          "cassé jaw",
+          "cassé bone",
+          "tête damage"
+        ],
+        "scars": []
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après falling a tall arbre et breaking {PRONOUN/m_c/poss} dos.",
+        "scar": "",
+        "lead_death": ""
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "comfort",
+          "confiance"
+        ],
+        "amount": -5,
+        "mutual": false
+      },
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer"
+        ],
+        "amount": -10,
+        "mutual": false
+      }
+    ]
+  },
+  {
+    "event_id": "fst_injury_tornpelt_any1",
+    "location": [
+      "forêt"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "frequency": 3,
+    "event_text": "m_c was parti scratched et scraped après pushing travers le thick underbrush.",
+    "m_c": {
+      "age": [
+        "n'importe",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn pelt",
+          "scrapes",
+          "petit cut"
+        ],
+        "scars": []
+      }
+    ]
+  },
+  {
+    "event_id": "fst_injury_mangledtail_anyany1",
+    "location": [
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c's queue was badly blessé par a falling arbre.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "mangled tail"
+        ],
+        "scars": [
+          "MANTAIL"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a falling arbre",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures Après arbre tombé sur {PRONOUN/m_c/object}.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures Après arbre tombé sur {PRONOUN/m_c/object}"
+      }
+    ]
+  },
+  {
+    "event_id": "fst_injury_burn_greenleafany1",
+    "location": [
+      "forêt"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "frequency": 1,
+    "event_text": "A feu rages travers le forêt. m_c manages escape, though ne... pas sans burns.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "burn",
+          "severe burn"
+        ],
+        "scars": [
+          "BURNRUMP",
+          "BURNTAIL",
+          "BURNBELLY",
+          "BURNPAWS"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c's pelt was burned par a forêt feu.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} burns Après forêt feu.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} burns Après forêt feu"
+      }
+    ]
+  },
+  {
+    "event_id": "fst_injury_burn_greenleafmultiage1",
+    "location": [
+      "forêt"
+    ],
+    "season": [
+      "Saison-verte"
+    ],
+    "frequency": 1,
+    "event_text": "Le dry Saison-verte weather mené a feu starting dans camp m_c dove into le nursery save r_c et was burnt dans le process.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "trait": [
+        "ambitious",
+        "bold",
+        "daring",
+        "fierce",
+        "righteous",
+        "strict",
+        "compatissant",
+        "confident",
+        "calm",
+        "loyal",
+        "aimer",
+        "responsable",
+        "arrogant",
+        "competitive"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "kitten",
+        "newborn"
+      ],
+      "status": [
+        "kitten",
+        "newborn"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "severe burn"
+        ],
+        "scars": [
+          "BURNPAWS",
+          "BURNBELLY",
+          "BURNTAIL",
+          "BURNRUMP"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c's pelt was burned par a forêt feu.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} burns Après forêt feu.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} burns Après forêt feu"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 30,
+        "mutual": false
+      }
+    ]
+  },
+  {
+    "event_id": "fst_injury_shivering_multiapprentice1",
+    "location": [
+      "forêt"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "frequency": 2,
+    "event_text": "m_c et r_c joué sur le ice-covered étang near camp Ils n'étaient pas quick enough react le sound cracking beneath eux mais m_c réussi drag r_c en dehors le freezing eau",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "relationship_status": [
+        "likes"
+      ],
+      "trait": [
+        "daring",
+        "adventurous",
+        "oblivious",
+        "bold",
+        "competitive",
+        "arrogant",
+        "confident",
+        "ambitious",
+        "playful"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "not_skill": [
+        "SWIMMER,1"
+      ],
+      "trait": [
+        "daring",
+        "adventurous",
+        "oblivious",
+        "bold",
+        "playful",
+        "childish",
+        "ambitious",
+        "confident",
+        "arrogant",
+        "competitive"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "injuries": [
+          "cold_injury"
+        ],
+        "scars": []
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "scar": "m_c a obtenu frostbitten après falling into a frozen étang.",
+        "reg_death": "m_c est mort le froid après falling into a frozen étang.",
+        "lead_death": ""
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "confiance",
+          "respect"
+        ],
+        "amount": 5,
+        "mutual": false
+      }
+    ]
+  },
+  {
+    "event_id": "fst_injury_headache_anymultitraitmultistatus1",
+    "location": [
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c couru into a branch pendant que suivi a odeur piste. {PRONOUN/m_c/subject/CAP} revenu maison avec un aching tête.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "trait": [
+        "ambitious",
+        "childish",
+        "playful",
+        "bold",
+        "daring",
+        "confident",
+        "adventurous",
+        "competitive",
+        "oblivious"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "headache"
+        ],
+        "scars": []
+      }
+    ]
+  },
+  {
+    "event_id": "fst_injury_tornpelt_any2",
+    "location": [
+      "forêt"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was parti scratched et scraped après pushing travers thorny, bare undergrowth.",
+    "m_c": {
+      "age": [
+        "n'importe",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn pelt",
+          "scrapes",
+          "petit cut"
+        ],
+        "scars": []
+      }
+    ]
+  }
+]

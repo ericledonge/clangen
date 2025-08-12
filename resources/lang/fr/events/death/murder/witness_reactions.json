@@ -1,0 +1,46 @@
+{
+  "high_lawful": {
+    "will_not_reveal": {
+      "general": [],
+      "friends": [
+        "[witness] looks aghast as ils stumble upon [murderer] standing au-dessus [victim]. Though là is douleur dans leur yeux, ils agree keep leur muzzle shut."
+      ],
+      "parent": [
+        "[witness] peut sentir tout le fourrure le long de leur spine lifting as ils gaze into le yeux leur chaton. oreilles laid flat against leur tête, ils savoir ce ils ne peut pas dire anyone."
+      ],
+      "child": [],
+      "sibling": []
+    },
+    "will_reveal": {
+      "general": [],
+      "friends": [
+        "[witness] ne peut pas believe quoi they're seeing. Ils slowly dos loin prudent ne... pas let [murderer] spot eux"
+      ],
+      "parent": [],
+      "child": [],
+      "sibling": []
+    }
+  },
+  "low_lawful": {
+    "will_not_reveal": {
+      "general": [],
+      "friends": [
+        "[witness] looks aghast as ils stumble upon [murderer] standing au-dessus [victim]. Though là is douleur dans leur yeux, ils agree keep leur muzzle shut."
+      ],
+      "parent": [
+        "[witness] peut sentir tout le fourrure le long de leur spine lifting as ils gaze into le yeux leur chaton. oreilles laid flat against leur tête, ils savoir ce ils ne peut pas dire anyone."
+      ],
+      "child": [],
+      "sibling": []
+    },
+    "will_reveal": {
+      "general": [],
+      "friends": [
+        "[witness] ne peut pas believe quoi they're seeing. Ils slowly dos loin prudent ne... pas let [murderer] spot eux"
+      ],
+      "parent": [],
+      "child": [],
+      "sibling": []
+    }
+  }
+}

@@ -1,0 +1,2201 @@
+[
+  {
+    "patrol_id": "pln_bord_rogue1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "As La patrouille est marking le/la/les lignes de frontière, un(e) gang rogues burst le/la/les long herbe un(e) ambush!",
+    "decline_text": "La patrouille turns tail et races loin le/la/les frontières sont est parti ouvert pour le/la/les rogues muddy.",
+    "chance_of_success": 10,
+    "success_outcomes": [
+      {
+        "text": "La patrouille descends dans bataille sans un(e) deuxième a pensé finalement driving le/la/les rogues loin",
+        "exp": 30,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c immédiatement bondit protect {PRONOUN/s_c/poss} Clanmates. {PRONOUN/s_c/poss/CAP} ferocity dans bataille terrifies le rogues. Realizing ce ils/elles've sorely underestimated le clan chats le rogues tourner tail et courir",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,3"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c revels dans le bataille leaping dans le fray avec {PRONOUN/s_c/poss} teeth bared et claws unsheathed. Le rogues are quickly driven loin par La patrouille.",
+        "exp": 30,
+        "weight": 20,
+        "stat_trait": [
+          "bloodthirsty",
+          "fierce",
+          "vengeful"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "le/la/les rogues sont terrifyingly coordinated et utiliser La patrouille's shock et confusion against eux/elles. La patrouille chats sont picked éteint one par one, et seulement un(e) couple manage escape le/la/les slaughter.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "multi"
+        ],
+        "history_text": {
+          "scar": "m_c was badly scarred quand rogues ambushed {PRONOUN/m_c/poss} patrouille",
+          "reg_death": "Ce chat was killed quand rogues ambushed {PRONOUN/m_c/poss} patrouille",
+          "lead_death": "{VERB/m_c/were/was} killed dans a rogue ambush"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "prise par surprise, La patrouille scatters et perd cohesion. le/la/les rogues sont quick prendre advantage le/la/les confusion, et finalement La patrouille retreats, r_c badly blessé(e).",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "RIGHTBLIND"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was badly scarred quand rogues ambushed {PRONOUN/m_c/poss} patrouille",
+          "reg_death": "Ce chat was killed quand rogues ambushed {PRONOUN/m_c/poss} patrouille",
+          "lead_death": "{VERB/m_c/were/was} killed dans a rogue ambush"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_rogue2",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "As La patrouille est marking le/la/les lignes de frontière, un(e) gang rogues burst le/la/les long herbe un(e) ambush!",
+    "decline_text": "r_c turns tail et races loin Le rogues have {PRONOUN/r_c/object} far outnumbered; warning le clan is plus important que dying needlessly.",
+    "chance_of_success": 10,
+    "success_outcomes": [
+      {
+        "text": "Stunned pour a moment r_c is nearly caught dans le teeth le premier rogue, mais {PRONOUN/r_c/subject} {VERB/r_c/manage/manages} dodge et weave travers le onslaught attacks, finalement escaping le fray et pelting vers camp avec ychouettes warning bursting de {PRONOUN/r_c/poss} lungs.",
+        "exp": 30,
+        "weight": 20
+      },
+      {
+        "text": "s_c snarls le rogues, outnumbered mais ne... pas cowed. {PRONOUN/s_c/subject/CAP} {VERB/s_c/throw/throws} {PRONOUN/s_c/self} le intruders avec such ferocity que le rogues are prise aback. Alarmed par le clan cat's lack peur et self-preservation, le rogues freeze. s_c voit {PRONOUN/s_c/poss} opportunity courir et prend il racing retour le camp cueillir plus guerriers et return.",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,3"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "s_c snarls le rogues, outnumbered mais ne... pas cowed. {PRONOUN/s_c/subject/CAP} {VERB/s_c/throw/throws} {PRONOUN/s_c/self} le intruders avec such ferocity que le rogues are prise aback. leur shock seulement lasts a moment avant ils/elles descend upon le/la guerrier once plus Eventually, s_c has non choix mais escape avant {PRONOUN/s_c/subject}{VERB/s_c/'re/'s} killed.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "bloodthirsty",
+          "fierce",
+          "vengeful"
+        ]
+      },
+      {
+        "text": "Le rogues greatly outnumber r_c et have non trouble killing le lone chat {PRONOUN/r_c/poss/CAP} corps is discovered le suivant jour covered dans blessures et froid",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "reg_death": "Ce chat was killed quand rogues ambushed {PRONOUN/m_c/object} pendant que sur a patrouille en solitaire",
+          "lead_death": "{VERB/m_c/were/was} killed dans a rogue ambush"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_rogue3",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "As La patrouille est marking le/la/les lignes de frontière, un(e) gang rogues stride en dehors le/la/les long herbe confronte le/la clan chats",
+    "decline_text": "La patrouille turns tail et races loin le/la/les frontières sont est parti ouvert pour le/la/les rogues muddy.",
+    "chance_of_success": 10,
+    "success_outcomes": [
+      {
+        "text": "le/la/les rogues posture et jeer, finalement provoking un(e) bataille le clan chats sont fort however, et le/la/les rogues sembler be weakened par faim La patrouille easily drives le/la/les intruders loin",
+        "exp": 30,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Le rogues posture et jeer, finalement provoking a bataille le clan chats are fort however, et Après court combat le rogues are forced retreat.",
+        "exp": 30,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c prend le lead, confronting le gang avec confidence. Eventually le rogues admit ce ils/elles've been struggling trouver enough proie et were looking steal richer territoire le clan Tensions are eased quand s_c informs le rogues a prey-rich forêt outside c_n territoire",
+        "exp": 30,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c prend le lead, confronting le gang avec confidence. Eventually le rogues admit ce ils/elles've been struggling trouver enough proie et were looking steal richer territoire le clan Tensions are eased quand s_c informs le rogues a prey-rich forêt outside c_n territoire",
+        "exp": 30,
+        "weight": 20,
+        "stat_trait": [
+          "bold",
+          "confident"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "le/la/les rogues sont terrifyingly coordinated et utiliser La patrouille's momentary surprise leur advantage. La patrouille chats sont picked éteint one par one, et seulement un(e) couple manage escape le/la/les slaughter.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "multi"
+        ],
+        "history_text": {
+          "scar": "m_c was badly scarred quand rogues attacked {PRONOUN/m_c/poss} patrouille",
+          "reg_death": "Ce chat was killed quand rogues attacked {PRONOUN/m_c/poss} patrouille",
+          "lead_death": "{VERB/m_c/were/was} killed dans a rogue attaque"
+        }
+      },
+      {
+        "text": "le/la/les rogues posture et jeer, finalement provoking un(e) bataille ils/elles prove be fort fighters, et La patrouille est forced retreat, r_c badly blessé(e).",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "THROAT"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was badly scarred quand rogues attacked {PRONOUN/m_c/poss} patrouille",
+          "reg_death": "Ce chat was killed quand rogues attacked {PRONOUN/m_c/poss} patrouille",
+          "lead_death": "{VERB/m_c/were/was} killed dans a rogue attaque"
+        }
+      }
+    ],
+    "antag_fail_outcomes": [
+      {
+        "text": "Le patrouille descends into bataille sans a deuxième a pensé mais le rogues are stronger que expected, et eventually le patrouille is forced retreat.",
+        "exp": 0,
+        "weight": 20
+      }
+    ],
+    "antag_success_outcomes": [
+      {
+        "text": "Le patrouille descends into bataille sans a deuxième a pensé eventually driving le rogues loin",
+        "exp": 30,
+        "weight": 20
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_trackrogue1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_trackrogue",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que sur patrouille r_c remarque quelques suspicious pawprints dans le boue par le court herbe",
+    "decline_text": "{PRONOUN/r_c/subject/CAP} {VERB/r_c/decide/decides} ne... pas investigate.",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Le pawprints lead a trespassing rogue. r_c quickly se cache {PRONOUN/r_c/self} dans le long herbe et a rencontré en lieu une embuscade que sends le rogue fleeing éteint c_n territoire",
+        "exp": 10,
+        "weight": 20
+      },
+      {
+        "text": "r_c soon réalise que le pawprints smell c_n. Someone doit have wandered travers ceci/cela section le frontière recently, mais it's ne... pas a threat.",
+        "exp": 10,
+        "weight": 5
+      },
+      {
+        "text": "Le pawprints lead a trespassing rogue. s_c lance {PRONOUN/s_c/self} le rogue, hissing furieusement, et drives eux/elles éteint c_n territoire",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,1"
+        ]
+      },
+      {
+        "text": "audacieusement, s_c suit le pawprints a trespassing rogue et confronts eux/elles. Fur puffed haut et scchouetteing, {PRONOUN/s_c/subject} {VERB/s_c/demand/demands} le rogue partir c_n territoire Intimidated par {PRONOUN/s_c/poss} confidence, le rogue donne dans et partie sans a combat",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful",
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Il turns en dehors ils were r_c's own pawprints... r_c huffs avec embarrassment, suddenly grateful {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} seul.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Le pawprints lead a trespassing rogue. s_c essaie set haut a trap par using herbe cover un abandoned lapin burrow, mais {PRONOUN/s_c/subject} {VERB/s_c/are/is}n't as smart as {PRONOUN/s_c/subject} {VERB/s_c/think/thinks} {PRONOUN/s_c/subject} {VERB/s_c/are/is}. Le trap échoue, et le rogue wanders sur.",
+        "exp": 0,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ]
+      },
+      {
+        "text": "suivi le trail avec {PRONOUN/r_c/poss} nose le sol r_c doesn't voir le blow que tue {PRONOUN/r_c/object}.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par un invading rogue.",
+          "reg_death": "m_c was killed par un invading rogue.",
+          "lead_death": "{VERB/m_c/were/was} killed par un invading rogue"
+        }
+      },
+      {
+        "text": "suivi le trail avec {PRONOUN/r_c/poss} nose le sol r_c doesn't voir le blow coming. {PRONOUN/r_c/subject/CAP} {VERB/r_c/haul/hauls} {PRONOUN/r_c/self} à {PRONOUN/r_c/poss} feet, spitting avec outrage, mais le rogue que a fait il a déjà un(e) tourné et courir",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "BRIDGE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par un invading rogue.",
+          "reg_death": "m_c was killed par un invading rogue.",
+          "lead_death": "{VERB/m_c/were/was} killed par un invading rogue"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_trackrogue2",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_trackrogue",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que sur patrouille r_c remarque quelques suspicious pawprints dans le boue par le court herbe",
+    "decline_text": "{PRONOUN/r_c/subject/CAP} {VERB/r_c/decide/decides} ne... pas investigate.",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Le pawprints lead a trespassing rogue. r_c quickly se cache {PRONOUN/r_c/self} dans le long herbe et a rencontré en lieu une embuscade que sends le rogue fleeing éteint c_n territoire",
+        "exp": 10,
+        "weight": 20
+      },
+      {
+        "text": "r_c soon réalise que le pawprints smell c_n. Someone doit have wandered travers ceci/cela section le frontière recently, mais it's ne... pas a threat.",
+        "exp": 10,
+        "weight": 5
+      },
+      {
+        "text": "Le pawprints lead a trespassing rogue. s_c pose haut a trap par using herbe cover un abandoned lapin burrow. Le startled intruder ychouettes as ils/elles premier automne alors flee c_n territoire",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ]
+      },
+      {
+        "text": "audacieusement, s_c suit le pawprints a trespassing rogue et confronts eux/elles. Fur puffed haut et scchouetteing, {PRONOUN/s_c/subject} {VERB/s_c/demand/demands} le rogue partir c_n territoire Intimidated par {PRONOUN/s_c/poss} confidence, le rogue donne dans et partie sans a combat",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful",
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Il turns en dehors ils were r_c's own pawprints... r_c huffs avec embarrassment, suddenly grateful {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} seul.",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "Le pawprints lead a trespassing rogue. s_c lance {PRONOUN/s_c/self} le rogue, hissing furieusement, mais c'est une one battle-hardened trespasser, et s_c isn't as bon a fighter as {PRONOUN/s_c/subject}'d aimer penser Le rogue escapes {PRONOUN/s_c/poss} grasp et court éteint further dans c_n territoire",
+        "exp": 0,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,1"
+        ]
+      },
+      {
+        "text": "suivi le trail avec {PRONOUN/r_c/poss} nose le sol r_c doesn't voir le blow que tue {PRONOUN/r_c/object}.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par un invading rogue.",
+          "reg_death": "m_c was killed par un invading rogue.",
+          "lead_death": "{VERB/m_c/were/was} killed par un invading rogue"
+        }
+      },
+      {
+        "text": "suivi le trail avec {PRONOUN/r_c/poss} nose le sol r_c doesn't voir le blow coming. {PRONOUN/r_c/subject/CAP} {VERB/r_c/haul/hauls} {PRONOUN/r_c/self} à {PRONOUN/r_c/poss} feet, spitting avec outrage, mais le rogue que a fait il a déjà un(e) tourné et courir",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "BRIDGE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par un invading rogue.",
+          "reg_death": "m_c was killed par un invading rogue.",
+          "lead_death": "{VERB/m_c/were/was} killed par un invading rogue"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_trackrogue3",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_trackrogue",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que sur patrouille app1 remarque quelques suspicious pawprints dans le boue par le court herbe",
+    "decline_text": "{PRONOUN/app1/subject/CAP} {VERB/app1/decide/decides} ne... pas investigate.",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Le pawprints lead a trespassing rogue. app1 quickly se cache {PRONOUN/app1/self} dans le long herbe et a rencontré en lieu une embuscade que lets {PRONOUN/app1/object} pretend be a far bigger et plus impressive fighter. app1 sends le rogue fleeing éteint c_n territoire",
+        "exp": 10,
+        "weight": 20
+      },
+      {
+        "text": "app1 soon réalise que le pawprints smell c_n. Someone doit have wandered travers ceci/cela section le frontière recently, mais it's ne... pas a threat. dans fait {PRONOUN/app1/subject}{VERB/app1/'re/'s} joli sûr c'est une {PRONOUN/app1/poss} mentorer's odeur. et {PRONOUN/app1/poss} mentorer a été hinting {PRONOUN/app1/subject}'ll have un assessment soon.",
+        "exp": 10,
+        "weight": 5
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Il turns en dehors ils were app1's own pawprints... app1 huffs avec embarrassment, suddenly grateful {PRONOUN/app1/subject}{VERB/app1/'re/'s} seul. {PRONOUN/app1/subject/CAP} {VERB/app1/don't/doesn't} vouloir regarder dumb dans front other chats",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "audacieusement, s_c suit le pawprints a trespassing rogue et confronts eux/elles. Fur puffed haut et scchouetteing, {PRONOUN/s_c/subject} {VERB/s_c/demand/demands} le rogue partir c_n territoire Le rogue is ne... pas impressionné par ceci/cela adolescent et ignores {PRONOUN/s_c/object} completely.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful",
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ],
+        "can_have_stat": [
+          "app"
+        ]
+      },
+      {
+        "text": "suivi le trail avec {PRONOUN/r_c/poss} nose le sol app1 doesn't voir le blow que tue {PRONOUN/app1/object}.",
+        "exp": 0,
+        "weight": 10,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par un invading rogue.",
+          "reg_death": "m_c was killed par un invading rogue.",
+          "lead_death": "{VERB/m_c/were/was} killed par un invading rogue"
+        }
+      },
+      {
+        "text": "suivi le trail avec {PRONOUN/app1/poss} nose le sol app1 doesn't voir le blow coming. {PRONOUN/app1/subject/CAP} {VERB/app1/haul/hauls} {PRONOUN/app1/object} à {PRONOUN/app1/poss} feet, squealing avec douleur et {VERB/app1/run/runs} pour maison",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "CHEEK"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par un invading rogue.",
+          "reg_death": "m_c died un blessure inflicted par un invading rogue.",
+          "lead_death": "died un blessure inflicted par un invading rogue"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_trackrogue4",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_trackrogue",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que sur patrouille r_c remarque quelques suspicious pawprints dans le boue par le court herbe",
+    "decline_text": "Ils decide ne... pas investigate.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "le/la/les pawprints lead un(e) trespassing rogue. La patrouille rapidement se cache themselves dans le/la/les long herbe et a rencontré en lieu une embuscade, sending le/la/les rogue fleeing éteint c_n territoire.",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "r_c soon réalise que le pawprints smell c_n. Someone doit have wandered travers ceci/cela section le frontière recently, mais it's ne... pas a threat.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Le pawprints lead a trespassing rogue. avec a furious hiss, s_c lance {PRONOUN/s_c/self} le rogue et, together avec r_c, drives eux/elles éteint c_n territoire",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "audacieusement, s_c suit le pawprints a trespassing rogue et confronts eux/elles. Fur puffed haut et scchouetteing, s_c et r_c demand le rogue partir c_n territoire Le rogue is intimidated par leur confidence et partie sans a combat",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful",
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Il turns en dehors ils/elles were r_c's own pawprints... r_c huffs avec embarrassment, suddenly grateful que {PRONOUN/r_c/poss} patrouille is si/tellement petit Fewer eyes observe que embarrassing moment",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Le pawprints lead a trespassing rogue. s_c essaie set haut a trap par using herbe cover un abandoned lapin burrow, mais {PRONOUN/s_c/subject} {VERB/s_c/are/is}n't as smart as {PRONOUN/s_c/subject} {VERB/s_c/think/thinks} {PRONOUN/s_c/subject} {VERB/s_c/are/is}. Le trap échoue, et le rogue wanders sur.",
+        "exp": 0,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "suivi le trail avec {PRONOUN/r_c/poss} nose le sol r_c doesn't voir le blow coming. {PRONOUN/r_c/subject/CAP} {VERB/r_c/haul/hauls} {PRONOUN/r_c/self} à {PRONOUN/r_c/poss} feet, spitting avec outrage, mais le rogue que a fait il a déjà un(e) tourné et courir de La patrouille.",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "BRIDGE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par un invading rogue.",
+          "reg_death": "m_c died un blessure inflicted par un invading rogue.",
+          "lead_death": "died un blessure inflicted par un invading rogue"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_trackrogue5",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_trackrogue",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que sur patrouille r_c remarque quelques suspicious pawprints dans le boue par le court herbe",
+    "decline_text": "Ils decide ne... pas investigate.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "le/la/les pawprints lead un(e) trespassing rogue. La patrouille rapidement se cache themselves dans le/la/les long herbe et a rencontré en lieu une embuscade, sending le/la/les rogue fleeing éteint c_n territoire.",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "r_c soon réalise que le pawprints smell c_n. Someone doit have wandered travers ceci/cela section le frontière recently, mais it's ne... pas a threat.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Le pawprints lead a trespassing rogue. s_c pose haut a trap par using herbe cover un abandoned lapin burrow. Le startled intruder ychouettes as ils/elles premier automne alors flee c_n territoire",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "audacieusement, s_c suit le pawprints a trespassing rogue, et confronts {PRONOUN/r_c/object}. Fur puffed haut et scchouetteing, s_c et r_c demand le rogue partir c_n territoire Intimidated par leur confidence, le rogue donne dans et partie sans a combat",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful",
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Il turns en dehors ils/elles were r_c's own pawprints... r_c huffs avec embarrassment, suddenly grateful que {PRONOUN/r_c/poss} patrouille is si/tellement petit Fewer eyes observe que embarrassing moment",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Le pawprints lead a trespassing rogue. s_c lance {PRONOUN/s_c/object} le rogue, hissing furieusement, mais c'est une one battle-hardened trespasser, et s_c isn't as bon a fighter as {PRONOUN/s_c/subject}'d aimer penser Le rogue escapes {PRONOUN/s_c/poss} grasp et court éteint further dans c_n territoire",
+        "exp": 0,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "suivi le trail avec {PRONOUN/r_c/poss} nose le sol r_c doesn't voir le blow coming. {PRONOUN/r_c/subject/CAP} {VERB/r_c/haul/hauls} {PRONOUN/r_c/self} à {PRONOUN/r_c/poss} feet, spitting avec outrage, mais le rogue que a fait il a déjà un(e) tourné et courir",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "BRIDGE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par un invading rogue.",
+          "reg_death": "m_c died un blessure inflicted par un invading rogue.",
+          "lead_death": "died un blessure inflicted par un invading rogue"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_trackrogue6",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_trackrogue",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que sur patrouille app1 remarque quelques suspicious pawprints dans le boue par le court herbe",
+    "decline_text": "{PRONOUN/app1/subject/CAP} {VERB/app1/decide/decides} ne... pas investigate.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "le/la/les pawprints lead un(e) trespassing rogue. La patrouille rapidement se cache themselves dans le/la/les long herbe et a rencontré en lieu une embuscade, sending le/la/les rogue fleeing éteint c_n territoire.",
+        "exp": 10,
+        "weight": 20
+      },
+      {
+        "text": "app1 soon réalise que le pawprints smell c_n. Someone doit have wandered travers ceci/cela section le frontière recently, mais it's ne... pas a threat. dans fait {PRONOUN/app1/subject}{VERB/app1/'re/'s} joli sûr c'est une {PRONOUN/app1/poss} mentorer's odeur. et {PRONOUN/app1/poss} mentorer a été hinting {PRONOUN/app1/subject}'ll have un assessment soon.",
+        "exp": 10,
+        "weight": 5
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Il turns en dehors ils/elles were app1's own pawprints... app1 huffs avec embarrassment, suddenly grateful que {PRONOUN/app1/poss} patrouille is si/tellement petit Fewer eyes observe que embarrassing moment {PRONOUN/app1/subject/CAP} {VERB/app1/don't/doesn't} vouloir regarder dumb dans front other chats",
+        "exp": 0,
+        "weight": 20
+      },
+      {
+        "text": "audacieusement, s_c suit le pawprints a trespassing rogue, et confronts {PRONOUN/s_c/object}. Fur puffed haut et scchouetteing, {PRONOUN/s_c/subject} {VERB/s_c/demand/demands} le rogue partir c_n territoire Le rogue is ne... pas impressionné par le adolescent mais reluctantly partie c_n territoire",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful",
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ],
+        "can_have_stat": [
+          "app"
+        ]
+      },
+      {
+        "text": "suivi le trail avec {PRONOUN/app1/poss} nose le sol app1 doesn't voir le blow coming. {PRONOUN/app1/subject/CAP} {VERB/app1/haul/hauls} {PRONOUN/app1/object} à {PRONOUN/app1/poss} feet, squealing avec douleur et {VERB/app1/run/runs} pour maison",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "battle_injury"
+            ],
+            "scars": [
+              "CHEEK"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was scarred par un invading rogue.",
+          "reg_death": "m_c died un blessure inflicted par un invading rogue.",
+          "lead_death": "died un blessure inflicted par un invading rogue"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_trackrogue7",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_trackrogue",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Pendant que sur patrouille r_c remarque quelques suspicious pawprints dans le boue par le court herbe",
+    "decline_text": "Ils decide ne... pas investigate.",
+    "chance_of_success": 10,
+    "success_outcomes": [
+      {
+        "text": "le/la/les pawprints lead un(e) trespassing rogue. La patrouille rapidement se cache themselves dans le/la/les long herbe et a rencontré en lieu une embuscade, sending le/la/les rogue fleeing éteint c_n territoire.",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "r_c soon réalise que le pawprints smell c_n. Someone doit have wandered travers ceci/cela section le frontière recently, mais it's ne... pas a threat.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Le pawprints lead a trespassing rogue. avec a furious hiss, s_c lance {PRONOUN/s_c/self} le rogue et, together avec r_c, drives eux/elles éteint c_n territoire",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "audacieusement, s_c suit le/la/les pawprints un(e) trespassing rogue et confronte eux/elles. Fur puffed haut et scchouetteing, La patrouille demands le/la/les rogue partir c_n territoire. Intimidated par leur confidence et le/la/les numéro chats le/la/les rogue donne dans et laisse/part sans un(e) combat",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful",
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Il turns en dehors ils/elles were r_c's own pawprints... r_c huffs avec embarrassment et can't rencontrer le eyes le reste de La patrouille.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Le pawprints lead a trespassing rogue. s_c essaie set haut a trap par using herbe cover un abandoned lapin burrow, mais {PRONOUN/s_c/subject} {VERB/s_c/are/is}n't as smart as {PRONOUN/s_c/subject} {VERB/s_c/think/thinks} {PRONOUN/s_c/subject} {VERB/s_c/are/is}. Le trap échoue, et le rogue wanders sur.",
+        "exp": 0,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_trackrogue8",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_trackrogue",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Pendant que sur patrouille r_c remarque quelques suspicious pawprints dans le boue par le court herbe",
+    "decline_text": "Ils decide ne... pas investigate.",
+    "chance_of_success": 10,
+    "success_outcomes": [
+      {
+        "text": "le/la/les pawprints lead un(e) trespassing rogue. La patrouille rapidement se cache themselves dans le/la/les long herbe et a rencontré en lieu une embuscade, sending le/la/les rogue fleeing éteint c_n territoire.",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "r_c soon réalise que le pawprints smell c_n. Someone doit have wandered travers ceci/cela section le frontière recently, mais it's ne... pas a threat.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Le pawprints lead a trespassing rogue. s_c pose haut a trap par using herbe cover un abandoned lapin burrow. Le startled intruder ychouettes as ils/elles premier automne alors flee c_n territoire",
+        "exp": 10,
+        "weight": 20,
+        "stat_skill": [
+          "CLEVER,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "audacieusement, s_c suit le/la/les pawprints un(e) trespassing rogue et confronte eux/elles. Fur puffed haut et scchouetteing, La patrouille demands le/la/les rogue partir c_n territoire. Intimidated par {PRONOUN/s_c/poss} confidence et le/la/les numéro chats le/la/les rogue donne dans et laisse/part sans un(e) combat",
+        "exp": 10,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful",
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Il turns en dehors ils/elles were r_c's own pawprints... r_c huffs avec embarrassment et can't rencontrer le eyes le reste de La patrouille.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Le pawprints lead a trespassing rogue. s_c lance {PRONOUN/s_c/self} le rogue, hissing furieusement, mais c'est une one battle-hardened trespasser, et s_c isn't as bon a fighter as {PRONOUN/s_c/subject}'d aimer penser Le rogue escapes {PRONOUN/s_c/poss} grasp et court éteint further dans c_n territoire",
+        "exp": 0,
+        "weight": 20,
+        "stat_skill": [
+          "FIGHTER,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_trackrogue9",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_trackrogue",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que sur patrouille app1 remarque quelques suspicious pawprints dans le boue par le court herbe",
+    "decline_text": "{PRONOUN/app1/subject/CAP} {VERB/app1/decide/decides} ne... pas investigate.",
+    "chance_of_success": 10,
+    "success_outcomes": [
+      {
+        "text": "le/la/les pawprints lead un(e) trespassing rogue. La patrouille rapidement se cache themselves dans le/la/les long herbe et a rencontré en lieu une embuscade, sending le/la/les rogue fleeing éteint c_n territoire.",
+        "exp": 10,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "app1 soon réalise que le pawprints smell c_n. Someone doit have wandered travers ceci/cela section le frontière recently, mais it's ne... pas a threat. dans fait {PRONOUN/app1/subject}{VERB/app1/'re/'s} joli sûr c'est une {PRONOUN/app1/poss} mentorer's odeur. et {PRONOUN/app1/poss} mentorer a été hinting {PRONOUN/app1/subject}'ll have un assessment soon.",
+        "exp": 10,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Il turns en dehors ils/elles étaient app1's own pawprints... app1 huffs avec embarrassment et peut't rencontrer le/la/les eyes le/la/les reste de La patrouille. {PRONOUN/app1/subject/CAP} {VERB/app1/don't/doesn't} vouloir regarder dumb dans front other chats",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "audacieusement, s_c suit le pawprints a trespassing rogue et confronts eux/elles. Fur puffed haut et scchouetteing, {PRONOUN/s_c/subject} {VERB/s_c/demand/demands} le rogue partir c_n territoire Le rogue is ne... pas impressionné par le adolescent, mais avec le plein patrouille backing {PRONOUN/s_c/object} haut le rogue partie c_n territoire",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "froid",
+          "fierce",
+          "shameless",
+          "strict",
+          "troublesome",
+          "vengeful",
+          "adventurous",
+          "bold",
+          "charismatic",
+          "childish",
+          "confident",
+          "daring",
+          "playful",
+          "righteous"
+        ],
+        "can_have_stat": [
+          "app"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "plains_bord_story1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "bord_general_intro",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "sur {PRONOUN/r_c/poss} façon mark le far corners de {PRONOUN/r_c/poss} plains, r_c commence telling a histoire de {PRONOUN/r_c/poss} ancêtres keep chaque chat entertained.",
+    "decline_text": "r_c nearly trips dans a lapin burrow et decides watch où {PRONOUN/r_c/poss} paws are going instead.",
+    "chance_of_success": 10,
+    "success_outcomes": [
+      {
+        "text": "Il keeps le/la/les chats minds éteint le/la/les distance ils avoir cover. La patrouille va rapidement et easily.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "s_c spins un(e) vivid, engaging tale un(e) massive war leur ancêtres fought au-dessus le/la/les frontière La patrouille est headed mark. Ne... pas seulement fait il keep chaque chat entertained, mais il aussi emphasizes le/la/les importance de La patrouille et motivates everyone.",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c",
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "It's un(e) fantastic idée making La patrouille fly par as chats chat et laugh avec leur Clanmates, et everyone ends le/la/les jour feeling beaucoup closer chaque other.",
+        "exp": 20,
+        "weight": 20,
+        "stat_trait": [
+          "charismatic",
+          "childish",
+          "playful",
+          "aimer"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c",
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "{PRONOUN/r_c/subject/CAP} {VERB/r_c/try/tries}, mais {PRONOUN/r_c/poss} Clanmates sembler unenthused, donc r_c s'arrête.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c",
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort"
+            ],
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "s_c prend r_c aside et reminds {PRONOUN/r_c/object} froidement focus sur {PRONOUN/r_c/poss} duties.",
+        "exp": 0,
+        "weight": 20,
+        "stat_trait": [
+          "froid",
+          "strict",
+          "righteous",
+          "responsable",
+          "thoughtful",
+          "wise"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c",
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille",
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "comfort"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_frnight1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "halloween"
+    ],
+    "patrol_art": "pln_fresno",
+    "min_cats": 1,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "healer cats": [
+        -1,
+        -1
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "chance_of_success": 50,
+    "relationship_constraint": [],
+    "pl_skill_constraint": [],
+    "intro_text": "c'est une juste weird - what's a fait le herbe ici grow such a uniform bas height? Pourquoi is il si/tellement green? Pourquoi a il grown dans such un(e) neat circle?",
+    "decline_text": "Regarder app1 knows herbe et c'est une aussi/trop weird vouloir spend temps dans. {PRONOUN/app1/subject/CAP} {VERB/app1/head/tête} maison sans ever seeing le Fresno Nightcrawler.",
+    "success_outcomes": [
+      {
+        "text": "Okay, app1 knows ce Twolegs have, well, two legs, mais ce is juste <i>excessive</i>, le Twoleg ce owns ce weird green circle is almost rien mais leg! amicalement though, et ils don't essayer invade app1's space.",
+        "exp": 0,
+        "weight": 20
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "AH! app1 obtient courir au-dessus par un <i>enormously</i> tall Twoleg running dans random circles autour le green herbe",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "shock",
+              "minor_injury",
+              "non_lethal"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_ufo1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [
+      "halloween"
+    ],
+    "patrol_art": "pln_UFO",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "chance_of_success": 50,
+    "relationship_constraint": [],
+    "pl_skill_constraint": [],
+    "intro_text": "As La patrouille bouge travers le/la/les herbe juste après sunset, two moons rise dans le/la/les ciel",
+    "decline_text": "One ceux moons has le même metal en tant que monster, le même glowing eyes que glare le creatures que kill sur le Thunderpaths. Le chats hide son sight, trembling.",
+    "success_outcomes": [
+      {
+        "text": "Two whole moons! que's a obtenu be lucky, le chats decide, sitting sur a petit rocher encore chaud le soleil stargaze.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "One ceux moons is getting awfully... proche r_c obtient caught dans a strange vent que picks {PRONOUN/r_c/object} haut claws scrabbling wildly, sucked vers le frightening foreign lune as il prend {PRONOUN/r_c/object} loin c_n.",
+        "exp": 0,
+        "weight": 20,
+        "lost_cats": [
+          "r_c"
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_train_beautyandthebeast_storylocked1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_story",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,1"
+    ],
+    "intro_text": "As le chats remark le frontière p_l asks si ils/elles remember le tale le beau molly et le monstrous tom. Once upon a temps le mighty tom le plains a trouvé a beau molly sur le frontière son lands, skinny et trembling...",
+    "decline_text": "Ce vraiment isn't le temps stop pour a histoire",
+    "success_outcomes": [
+      {
+        "text": "Outraged, le tom drew son claws - seulement pour le molly disappear dans a burst starlight, StarClan judging le tom pour son monstrous heart. Son odeur grew foul, son whiskers fell éteint son claws blunted, et si/tellement le premier coyote was né(e), hchouetteing son anger et loss.",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_train_ghost",
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "avec a terrifying anger, le tom unsheathed son claws... mais luckily pour le molly, elle was a StarClan chat dans disguise, et avec a burst starlight, StarClan judged lui et a tourné lui dans a horrifying monster... a <i>coyote</i>.",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_train_ghost",
+        "can_have_stat": [
+          "p_l"
+        ],
+        "stat_trait": [
+          "nervous",
+          "insecure",
+          "gloomy"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Le powerful tom est allé chase elle éteint mais StarClan judged lui a monster, et cursed lui devenir a coyote. Il is a lesson tout peut prendre note de - le étoiles va judge tu pour ton actions.",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_train_ghost",
+        "can_have_stat": [
+          "p_l"
+        ],
+        "stat_trait": [
+          "froid",
+          "arrogant",
+          "righteous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Le tom drove le molly éteint et was cursed par StarClan pour son cruelty. et bon chose aussi/trop, s_c pipes haut Evil aimer que devrait toujours be punished!",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_train_ghost",
+        "can_have_stat": [
+          "not_pl"
+        ],
+        "stat_trait": [
+          "compatissant",
+          "faithful",
+          "aimer",
+          "responsable"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "La patrouille isn't intéressé(e) dans hearing p_l's fable as ils/elles work. un(e) pity - one devrait toujours remember le/la/les lessons c_n's myths.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  }
+]

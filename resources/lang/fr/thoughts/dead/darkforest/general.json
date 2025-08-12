@@ -1,0 +1,160 @@
+[
+  {
+    "id": "general_dark_forest_thoughts",
+    "thoughts": [
+      "Est practicing combat moves",
+      "Est sharpening {PRONOUN/m_c/poss} claws",
+      "Est slinking travers le shadows",
+      "Est acting suspiciously",
+      "Est reconsidering quelques de {PRONOUN/m_c/poss} choices dans vie",
+      "Est planning quelque chose",
+      "Stalks angrily travers le muck",
+      "Est lashing {PRONOUN/m_c/poss} queue pendant que pense ceux encore living",
+      "Est fatigué le constant boue staining {PRONOUN/m_c/poss} pelt",
+      "Est warily regarde le shadows",
+      "Est hissing anyone qui comes près de",
+      "Est yowling {PRONOUN/m_c/poss} woes dans le endless darkness",
+      "Est se sent affamé",
+      "Est digging {PRONOUN/m_c/poss} claws dans le boue",
+      "Est sending un message one le chats encore living",
+      "Est snarling le shadows",
+      "A été se sent plus miserable que usual",
+      "Est licking {PRONOUN/m_c/poss} blessures",
+      "Est cleaning {PRONOUN/m_c/poss} fur muck",
+      "Est hiding un limp après un récents spar",
+      "Has picked haut peur odeur",
+      "Stares travers le fog mournfully",
+      "Peut sentir {PRONOUN/m_c/self} forgetting propos de {PRONOUN/m_c/poss} vie",
+      "Almost drowned dans le boue",
+      "A pensé {PRONOUN/m_c/subject} a entendu le voice un loved one",
+      "A été behaving erratically récemment",
+      "Yearns taste gibier bon encore",
+      "Yearns sentir le soleil sur {PRONOUN/m_c/poss} pelt encore",
+      "Est whispering lies dans un living chat's ear",
+      "Gingerly checks un récents blessure",
+      "Se sent le shadows regarde {PRONOUN/m_c/object}",
+      "Souhaite be seul",
+      "Manque le se sent un chaud nest",
+      "Se sent un sharp pang faim",
+      "Wonders pourquoi clan des Étoiles abandoned {PRONOUN/m_c/object}",
+      "Est cursing clan des Étoiles pour sending {PRONOUN/m_c/object} ici",
+      "Regrette tasting le muck",
+      "Est donc donc affamé",
+      "Won against un shadowy attacker",
+      "Est floundering dans le muck",
+      "Was nearly drowned dans le muck par un attacker",
+      "Barely survived un attaque un shadowy chat",
+      "Est commiserating avec un chat {PRONOUN/m_c/subject} recognized quand ils étaient vivant",
+      "Was betrayed par un chat {PRONOUN/m_c/subject} a commencé confiance",
+      "Va jamais obtenir a utilisé le intense faim gnawing à {PRONOUN/m_c/poss} core",
+      "A été looking en arrière sur le chat {PRONOUN/m_c/subject} {VERB/m_c/were/was} dans vie"
+    ]
+  },
+  {
+    "id": "dark_forest_to_living_other",
+    "thoughts": [
+      "Pense walking dans le rêves r_c",
+      "Regarde r_c avec malice dans {PRONOUN/m_c/poss} eyes",
+      "Est whispering dans le ear r_c",
+      "Regarde r_c avec un sly smile",
+      "Wonders quoi r_c voudrait penser si {PRONOUN/r_c/subject} a vu {PRONOUN/m_c/object} maintenant"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "dark_forest_kind",
+    "thoughts": [
+      "Souhaite {PRONOUN/m_c/subject} pourrait aller à clan des Étoiles",
+      "Se sent regret pour {PRONOUN/m_c/poss} actions",
+      "Est curled haut dans un ball, crying",
+      "Sits longingly le clan des Étoiles frontière",
+      "Est whimpering pathetically",
+      "Scarcely avoided un confrontation avec un shadowy chat",
+      "Bought {PRONOUN/m_c/self} quelques temps hide après talking {PRONOUN/m_c/poss} façon en en dehors entraînement",
+      "Est se demande si tout était vraiment worth il",
+      "Est fleeing autre member le Forêt Sombre",
+      "Veut rien plus que fade loin...",
+      "Wonders où tout est allé faux",
+      "Est begging un shadowy chat pour mercy",
+      "Has a perdu tous espoir",
+      "Wonders si there's anyone ici {PRONOUN/m_c/subject} peut actually confiance",
+      "A essayé crossing le frontière dans clan des Étoiles non avail"
+    ],
+    "main_trait_status": [
+      "prudent",
+      "compatissant",
+      "aimer",
+      "gloomy",
+      "nervous",
+      "playful",
+      "responsable",
+      "sincere",
+      "strange",
+      "thoughtful"
+    ]
+  },
+  {
+    "id": "dark_forest_evil",
+    "thoughts": [
+      "Est combattre avec autre member le Forêt Sombre",
+      "Souhaite {PRONOUN/m_c/subject} pourrait mal ceux qui ont wronged {PRONOUN/m_c/object}",
+      "Veut unleash mayhem sur le chats qui mal {PRONOUN/m_c/object} dans vie",
+      "Est scheming",
+      "A trouvé un living chat ce {PRONOUN/m_c/subject} pourrait manipulate",
+      "A trouvé un living chat ce hopefully, va help {PRONOUN/m_c/poss} Prévoit venir fruition",
+      "Souhaite {PRONOUN/m_c/subject} pourrait destroy le clan ce wronged {PRONOUN/m_c/object}",
+      "Has non regrets",
+      "Est discussing {PRONOUN/m_c/poss} Prévoit eagerly",
+      "Pense revenge",
+      "Regarde pour {PRONOUN/m_c/poss} suivant victim",
+      "Est picking un combat avec autre member le Forêt Sombre",
+      "Est starting obtenir a utilisé choses autour ici",
+      "Est starting aimer le lawlessness ici",
+      "Veut lure nouveau chats pour s's'entraîner ici",
+      "Est cleaning le sang de {PRONOUN/m_c/poss} claws",
+      "Est le premier volunteer pour entraînement",
+      "Est en essayant de lure living chats pour s's'entraîner dans le Forêt Sombre",
+      "Est itching dig {PRONOUN/m_c/poss} claws dans le premier chat {PRONOUN/m_c/object} sees",
+      "Has taken un living visitor sous {PRONOUN/m_c/poss} wing",
+      "Has begun grow quite fond le muck",
+      "Has allied {PRONOUN/m_c/self} avec le strongest chats {PRONOUN/m_c/object} pourrait trouver",
+      "Befriended un weaker chat seulement happily betray eux quand ils avait besoin {PRONOUN/m_c/object} le plus"
+    ],
+    "main_trait_constraint": [
+      "arrogant",
+      "ambitious",
+      "bloodthirsty",
+      "bold",
+      "froid",
+      "cunning",
+      "faithful",
+      "fierce",
+      "grumpy",
+      "insecure",
+      "rebellious",
+      "strict",
+      "strange",
+      "vengeful"
+    ]
+  },
+  {
+    "id": "dark_forest_sneaky",
+    "thoughts": [
+      "Isn't surpris dans le slightest as pourquoi {PRONOUN/m_c/subject} ended haut ici",
+      "Easily avoided encountering autre shadowy chat",
+      "Talked {PRONOUN/m_c/poss} façon en en dehors un entraînement session",
+      "Tricked un shadowy chat dans doing {PRONOUN/m_c/poss} bidding"
+    ],
+    "main_trait_constraint": [
+      "sneaky",
+      "arrogant",
+      "shameless",
+      "wise",
+      "cunning",
+      "charismatic",
+      "strange"
+    ]
+  }
+]

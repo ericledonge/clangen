@@ -1,0 +1,23 @@
+[
+  {
+    "id": "gen_dead_deputy",
+    "thoughts": [
+      "Regarde c_n proudly",
+      "Souhaite {PRONOUN/m_c/subject} pourrait ont served c_n pour longer",
+      "Espère {PRONOUN/m_c/subject} {VERB/m_c/were/was} un bon lieutenant pour c_n"
+    ]
+  },
+  {
+    "id": "dead_deputy_to_alive_deputy",
+    "thoughts": [
+      "Est fier r_c pour {PRONOUN/r_c/poss} chefship",
+      "Pense le chef a fait un grand choix par picking r_c as c_n's lieutenant"
+    ],
+    "random_status_constraint": [
+      "lieutenant"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  }
+]

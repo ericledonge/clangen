@@ -1,0 +1,19 @@
+{
+  "fr": {
+    "heading": "Saut temps pour faire progresser la vie votre clan",
+    "season": "Saison actuelle : %{season}",
+    "age": {
+      "one": "Âge du clan : %{count} lune",
+      "many": "Âge du clan : %{count} lunes"
+    },
+    "timeskip_button": "Saut d'Une Lune",
+    "all events": "tous les événements",
+    "ceremonies": "cérémonies",
+    "births & deaths": "naissances et décès",
+    "relationships": "relations",
+    "health": "santé",
+    "other clans": "autres clans",
+    "miscellaneous": "divers",
+    "no_events": "Rien d'intéressant ne s'est passé cette lune."
+  }
+}

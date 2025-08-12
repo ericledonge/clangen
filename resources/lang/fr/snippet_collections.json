@@ -1,0 +1,1655 @@
+{
+  "comment": [
+    "add nouveau snippets le relevant list:",
+    "prophétie list peut have plus amorphous et dreamy concepts",
+    "omen list devrait be plus physical, devrait sentir odd et meaningful, mais grounded dans reality",
+    "rêve list devrait focus sur emotional feelings rather que specific happenings",
+    "clair (clairvoyance) list devrait focus sur amorphous feelings choses ce déjà est arrivé ou pourrait arriver",
+    "be sûr mettre ton snippet dans le relevant 'sense' category si le list has sense categories).",
+    "general lists are meant hold le snippets ce fit dans n'importe biome",
+    "le lists within le lists are où nous hold le snippets",
+    "snippets ce are grouped together dans one list are similar enough ce nous don't vouloir eux appearing dans le même event together",
+    "thus seulement one snippet va be chosen ce list be shuffled into le pool potential snippets"
+  ],
+  "prophecy_list": {
+    "sight": {
+      "general": [
+        [
+          "sang pooling sur le sol",
+          "sang dripping a feuille"
+        ],
+        [
+          "spread claws",
+          "a cat's paw devoid claws"
+        ],
+        [
+          "snarling teeth",
+          "bloodied teeth"
+        ],
+        [
+          "a bird's feather"
+        ],
+        [
+          "soft fur"
+        ],
+        [
+          "sunlight glinting éteint a plant"
+        ],
+        [
+          "pouring pluie",
+          "storms never-ending",
+          "a rainstorm sur a sunny jour"
+        ],
+        [
+          "hail pounding le sol"
+        ],
+        [
+          "neige falling softly",
+          "a blizzard raging"
+        ],
+        [
+          "vent howling"
+        ],
+        [
+          "bright sunshine",
+          "le soleil",
+          "le soleil blotted en en dehors par a formidable shadow",
+          "a wolf manger le soleil",
+          "a chat pulling le soleil le ciel",
+          "a lapin stealing le soleil",
+          "a guerrier's form blocking le soleil"
+        ],
+        [
+          "blinding light",
+          "a trail light stretching travers le camp"
+        ],
+        [
+          "blazing heat"
+        ],
+        [
+          "dark nuages",
+          "a bloody red nuage",
+          "rolling nuages",
+          "nuages covering le ciel",
+          "a single beam moonlight le nuages"
+        ],
+        [
+          "rushing fire",
+          "fire engulfing a chat",
+          "fire covering le camp",
+          "fire trapped dans pierre",
+          "le camp dans flames",
+          "un animal leaping flames"
+        ],
+        [
+          "flooding eau",
+          "eau flowing upwards"
+        ],
+        [
+          "boue splattered sur le rochers"
+        ],
+        [
+          "rochers falling"
+        ],
+        [
+          "le terre ripping",
+          "a deep pit dans le sol",
+          "a formidable hole opening haut dans le terre",
+          "le sol tearing itself ouvert"
+        ],
+        [
+          "a freshly-dug grave",
+          "a fore-boding grave"
+        ],
+        [
+          "le falling petals a fleur",
+          "petals drifting dans le breeze",
+          "a fleur missing one petal"
+        ],
+        [
+          "honey dripping",
+          "a dripping honeycomb"
+        ],
+        [
+          "spreading frost",
+          "a frosty matin",
+          "frost covering le camp"
+        ],
+        [
+          "falling arbres"
+        ],
+        [
+          "a dry rivière encore flowing avec eau",
+          "a clear pool eau",
+          "a rippling pool eau",
+          "a pool eau avec quelque chose juste en dessous de le surface",
+          "claw-marks sur a encore puddle",
+          "a rainbow sur le eau"
+        ],
+        [
+          "deathberries",
+          "wilting herbes",
+          "bountiful herbes"
+        ],
+        [
+          "le lune",
+          "a blackbird covering le lune",
+          "a bleeding lune"
+        ],
+        [
+          "le étoiles",
+          "le étoiles falling le ciel",
+          "Silverpelt slowly disappearing",
+          "dozens nouveau étoiles",
+          "twinkling étoiles"
+        ],
+        [
+          "frozen paws"
+        ],
+        [
+          "un unyielding fog",
+          "a suffocating fog"
+        ],
+        [
+          "un oppressive darkness",
+          "darkness unending",
+          "a panther-black nuit",
+          "darkness despite le shining soleil"
+        ],
+        [
+          "le apprentices' den",
+          "le chef's den",
+          "le nursery",
+          "le guerriers den",
+          "le anciens den"
+        ],
+        [
+          "a deep lac"
+        ],
+        [
+          "a snake manger it's own tail"
+        ],
+        [
+          "a ghostly pair eyes"
+        ],
+        [
+          "two pawprints overlapping"
+        ],
+        [
+          "a cassé Twoleg collar"
+        ],
+        [
+          "le glowing eyes a monster"
+        ],
+        [
+          "skeletal arbres against le ciel"
+        ],
+        [
+          "abandoned Twoleg dens",
+          "spreading Twoleg dens"
+        ],
+        [
+          "a tattered Twoleg pelt"
+        ],
+        [
+          "le reflection a lion",
+          "a tiger's reflection"
+        ],
+        [
+          "a twig burning both ends"
+        ],
+        [
+          "le grin a wolf"
+        ],
+        [
+          "a a perdu object enfin returned",
+          "a missing possession enfin a trouvé"
+        ],
+        [
+          "a figure avec le voice de StarClan"
+        ],
+        [
+          "a chat ne... pas yet né"
+        ],
+        [
+          "a chat nearly forgotten"
+        ],
+        [
+          "a chat covered dans sang"
+        ],
+        [
+          "a chat standing beside a Twoleg"
+        ],
+        [
+          "pierres dissolving dans eau"
+        ]
+      ],
+      "forest": [
+        [
+          "le forêt folding dans sur itself"
+        ]
+      ],
+      "plains": [
+        [
+          "a sang soaked champ"
+        ]
+      ],
+      "beach": [
+        [
+          "un eerily encore ocean"
+        ]
+      ],
+      "mountainous": [
+        [
+          "le mountains crumbling loin"
+        ]
+      ],
+      "wetlands": [
+        [
+          "un endless champ boue"
+        ]
+      ],
+      "desert": [
+        [
+          "le skeleton a beast long gone"
+        ]
+      ]
+    },
+    "sound": {
+      "general": [
+        [
+          "echoing snarls",
+          "le snarl a ami",
+          "le snarls un ennemi",
+          "snarling le dark",
+          "hissing",
+          "le hiss a ami",
+          "un enemy's hiss"
+        ],
+        [
+          "wailing cries"
+        ],
+        [
+          "a thundering voice"
+        ],
+        [
+          "a kit's mew",
+          "le mewl a newborn",
+          "le squeal kittens"
+        ],
+        [
+          "le sound barking"
+        ],
+        [
+          "howling dans le distance",
+          "a distant howl douleur",
+          "chats howling le lune"
+        ],
+        [
+          "a monster roaring"
+        ],
+        [
+          "le purring a ami",
+          "le purr un ennemi",
+          "le purr a mother",
+          "a rumbling purr"
+        ],
+        [
+          "le squeak proie being killed",
+          "le squeal dying proie"
+        ],
+        [
+          "a oiseau call",
+          "oiseau song sur a clear matin"
+        ],
+        [
+          "crashing waves",
+          "le roar waves dans le distance"
+        ],
+        [
+          "le sounds bataille",
+          "le screams combattre chats"
+        ],
+        [
+          "le rushing sound a rivière"
+        ],
+        [
+          "{PRONOUN/cat_tag/poss} own voice answering {PRONOUN/cat_tag/object}"
+        ],
+        [
+          "le sound cracking ice"
+        ],
+        [
+          "le sound a heartbeat"
+        ],
+        [
+          "a whispered message",
+          "whispers espoir long past"
+        ],
+        [
+          "a dying promise"
+        ],
+        [
+          "a cat's final words"
+        ]
+      ],
+      "forest": [
+        [
+          "le endess crashing arbres"
+        ]
+      ],
+      "plains": [
+        [
+          "le rustling herbe dans le vent"
+        ],
+        [
+          "le drilling a woodpecker"
+        ]
+      ],
+      "beach": [
+        [
+          "le crashing waves le long de le shore"
+        ],
+        [
+          "a gull's cry"
+        ]
+      ],
+      "mountainous": [
+        [
+          "le whistling vent travers mountaintops"
+        ],
+        [
+          "le roar a cougar"
+        ]
+      ],
+      "wetlands": [
+        [
+          "le endless croaking frogs"
+        ],
+        [
+          "le sound squelching boue"
+        ]
+      ],
+      "desert": [
+        [
+          "le rattling a snake",
+          "le hiss a snake"
+        ],
+        [
+          "le sound a duststorm"
+        ]
+      ]
+    },
+    "smell": {
+      "general": [
+        [
+          "le smell le médecine chat den"
+        ],
+        [
+          "le odeur catmint"
+        ],
+        [
+          "le odeur another clan"
+        ],
+        [
+          "le odeur someone long mort"
+        ],
+        [
+          "le smell sickness"
+        ],
+        [
+          "le odeur traveling herbes"
+        ],
+        [
+          "pawsteps ce smell aimer non chat"
+        ],
+        [
+          "le odeur milk far le nursery"
+        ]
+      ],
+      "forest": [
+        [
+          "le odeur decaying wood"
+        ],
+        [
+          "le odeur bark"
+        ]
+      ],
+      "plains": [
+        [
+          "le smell a thousand fleurs"
+        ],
+        [
+          "le smell bon herbe"
+        ]
+      ],
+      "beach": [
+        [
+          "le odeur salty air"
+        ],
+        [
+          "le odeur decaying poisson"
+        ]
+      ],
+      "mountainous": [
+        [
+          "le smell damp rochers"
+        ]
+      ],
+      "wetlands": [
+        [
+          "le stink a skunk cabbage"
+        ],
+        [
+          "le odeur boue"
+        ],
+        [
+          "le smell reeds"
+        ]
+      ],
+      "desert": [
+        [
+          "le smell a carcass"
+        ],
+        [
+          "le smell a cactus dans bloom"
+        ]
+      ]
+    },
+    "emotional": {
+      "general": [
+        [
+          "le excitement un apprenti",
+          "un apprenti(e)'s vigor",
+          "le naivety un apprenti"
+        ],
+        [
+          "le force a guerrier",
+          "le steadfastness a guerrier",
+          "a guerrier's loyauté"
+        ],
+        [
+          "le ache un elder's bones",
+          "le sagesse un ancien"
+        ],
+        [
+          "le sensation falling"
+        ],
+        [
+          "le weightlessness flight"
+        ],
+        [
+          "a half-remembered promise"
+        ],
+        [
+          "a foreboding feeling",
+          "a foreboding dread"
+        ],
+        [
+          "le embrace a famille"
+        ],
+        [
+          "le ache blessures"
+        ]
+      ],
+      "forest": [
+        [
+          "le thrill running travers le arbres"
+        ]
+      ],
+      "plains": [
+        [
+          "le freedom le vast plains"
+        ]
+      ],
+      "beach": [
+        [
+          "le wrath le ocean"
+        ]
+      ],
+      "mountainous": [
+        [
+          "le wonder le mountains"
+        ]
+      ],
+      "wetlands": [
+        [
+          "le security le wetlands"
+        ]
+      ],
+      "desert": [
+        [
+          "le emptiness le desert"
+        ]
+      ]
+    },
+    "touch": {
+      "general": [
+        [
+          "le brush a pelt against {PRONOUN/cat_tag/poss} own"
+        ],
+        [
+          "le touch a mentorer un apprenti(e)'s forehead"
+        ],
+        [
+          "a tail twining avec {PRONOUN/cat_tag/poss} own"
+        ],
+        [
+          "le warmth a parent"
+        ],
+        [
+          "le dampness pluie"
+        ],
+        [
+          "le solidity pierre underpaw"
+        ]
+      ],
+      "forest": [
+        [
+          "le clawing bark"
+        ]
+      ],
+      "plains": [
+        [
+          "le tickle herbe"
+        ]
+      ],
+      "beach": [
+        [
+          "le spray eau"
+        ]
+      ],
+      "mountainous": [
+        [
+          "le vent ruffling {PRONOUN/cat_tag/poss} fur"
+        ]
+      ],
+      "wetlands": [
+        [
+          "le softness boue underpaw"
+        ]
+      ],
+      "desert": [
+        [
+          "le dryness le air"
+        ]
+      ]
+    }
+  },
+  "omen_list": {
+    "sight": {
+      "general": [
+        [
+          "a five-pointed feuille",
+          "a star-shaped feuille",
+          "un oddly torn feuille"
+        ],
+        [
+          "a pierre two halves perfectly fitting together",
+          "a pierre avec shining chips dans il",
+          "a pierre avec odd patterns sur il",
+          "a sparkling pierre"
+        ],
+        [
+          "un odd pile soft downy fur",
+          "a tuft fox fur",
+          "a tuft badger fur",
+          "a charred scrap fur"
+        ],
+        [
+          "a shard glass"
+        ],
+        [
+          "withered deathberries"
+        ],
+        [
+          "a strangely shaped nuage",
+          "a chat shaped nuage"
+        ],
+        [
+          "a gleaming feather",
+          "un oddly shaped feather",
+          "a cassé feather",
+          "tattered feathers"
+        ],
+        [
+          "le tooth a grand predator",
+          "le claw a grand predator",
+          "un vieux bloody claw"
+        ],
+        [
+          "un eagle's talon",
+          "le talon a hawk"
+        ],
+        [
+          "a piece bon proie déjà rotting"
+        ],
+        [
+          "a two-headed adder",
+          "a mort snake manger it's own tail",
+          "a perfectly shed snake-skin"
+        ],
+        [
+          "a glowing bug fallen le sol"
+        ],
+        [
+          "a pawprint red sur rocher"
+        ],
+        [
+          "destroyed herbes",
+          "wilting herbes"
+        ],
+        [
+          "a bird's cassé egg",
+          "a perfectly intact yet hollow bird's egg"
+        ],
+        [
+          "a dew-covered spider's web"
+        ],
+        [
+          "a torn collar"
+        ],
+        [
+          "le bones bon-kill",
+          "a cracked souris skull",
+          "a cracked lapin skull"
+        ],
+        [
+          "a shining beetle shell"
+        ],
+        [
+          "a green moth"
+        ],
+        [
+          "un emaciated vole",
+          "un emaciated lapin",
+          "un emaciated souris"
+        ],
+        [
+          "a headless centipede"
+        ],
+        [
+          "un abandoned bee-stinger"
+        ],
+        [
+          "a shed whisker"
+        ]
+      ],
+      "forest": [
+        [
+          "a crooked-jawed squirrel",
+          "a dying rat"
+        ],
+        [
+          "a split acorn",
+          "a perfect walnut",
+          "a massive slab tree-bark",
+          "a scorched pine cone"
+        ],
+        [
+          "a branch ce looks whole mais comes apart avec a gentle touch",
+          "a stick rotted travers"
+        ]
+      ],
+      "plains": [
+        [
+          "a patch dying herbe",
+          "wilted herbe",
+          "a single burnt stalk herbe",
+          "sprouting herbe"
+        ],
+        [
+          "a towering thundercloud",
+          "le vast blue clear ciel",
+          "le flat horizon simmering dans le far distance"
+        ],
+        [
+          "a crooked-jawed squirrel",
+          "a white lapin",
+          "a white spotted lapin"
+        ]
+      ],
+      "beach": [
+        [
+          "a three-eyed poisson"
+        ],
+        [
+          "a miraculously burning reed"
+        ],
+        [
+          "a shell shining avec le colors eau"
+        ]
+      ],
+      "mountainous": [
+        [
+          "a crooked-jawed squirrel"
+        ],
+        [
+          "a one-winged vulture"
+        ],
+        [
+          "a dark nuage towering endlessly"
+        ]
+      ],
+      "wetlands": [
+        [
+          "a three-eyed poisson"
+        ],
+        [
+          "a miraculously burning reed"
+        ],
+        [
+          "a shell shining avec le colors eau"
+        ]
+      ],
+      "desert": [
+        [
+          "a lizard missing son tail"
+        ],
+        [
+          "a cactus sans spikes"
+        ],
+        [
+          "a seven-legged beetle"
+        ]
+      ]
+    },
+    "sound": {
+      "general": [
+        [
+          "a whispering sur le vent"
+        ],
+        [
+          "le sound a chat non longer ici"
+        ]
+      ],
+      "forest": [
+        [
+          "le hooting un owl"
+        ],
+        [
+          "le falling a arbre",
+          "le crack a arbre falling"
+        ]
+      ],
+      "plains": [
+        [
+          "le rustle vent travers le herbe",
+          "le howl vent au-dessus un vide plain"
+        ],
+        [
+          "le cry a hawk",
+          "le screech un eagle"
+        ]
+      ],
+      "beach": [
+        [
+          "le cry a gull"
+        ],
+        [
+          "le scuttling endless crabs"
+        ],
+        [
+          "le slam waves"
+        ]
+      ],
+      "mountainous": [
+        [
+          "le cry a hawk",
+          "le screech un eagle"
+        ]
+      ],
+      "wetlands": [
+        [
+          "le chorus a thousand frogs"
+        ]
+      ],
+      "desert": [
+        [
+          "le thunder pluie hitting arid land"
+        ]
+      ]
+    },
+    "smell": {
+      "general": [
+        [
+          "le odeur spoiled queen's milk"
+        ],
+        [
+          "le odeur a long mort chat"
+        ],
+        [
+          "le choking odeur monsters"
+        ]
+      ],
+      "forest": [
+        [
+          "pine sap odeur fort dans le air"
+        ]
+      ],
+      "plains": [],
+      "beach": [],
+      "mountainous": [],
+      "wetlands": [],
+      "desert": []
+    },
+    "emotional": {
+      "general": [
+        [
+          "a pervasive feeling dread",
+          "le dread quoi is venir"
+        ],
+        [
+          "le feeling ants crawling travers fur",
+          "le drag a claw travers fur"
+        ],
+        [
+          "le imprint fangs sur skin",
+          "le piercing fangs travers skin"
+        ],
+        [
+          "le feeling a hidden onlooker",
+          "le oppressive feeling eyes unseen",
+          "le dangereux prickle a glare"
+        ],
+        [
+          "le stillness ce comes avant disaster"
+        ],
+        [
+          "le silence avant a storm"
+        ],
+        [
+          "le chill vent"
+        ],
+        [
+          "le warmth sunlight sur fur"
+        ],
+        [
+          "le weight actions unknown"
+        ],
+        [
+          "le heat fire",
+          "le anger fire",
+          "le rage fire"
+        ],
+        [
+          "le cunning a fox",
+          "le force a lion",
+          "le intelligence a raven",
+          "le slyness a snake",
+          "le voice un eagle"
+        ]
+      ],
+      "forest": [
+        [
+          "le softness feuilles"
+        ],
+        [
+          "le stickiness sap"
+        ],
+        [
+          "le grace a deer"
+        ]
+      ],
+      "plains": [
+        [
+          "le gentleness herbe"
+        ],
+        [
+          "le agility a lapin"
+        ]
+      ],
+      "beach": [
+        [
+          "le pouvoir le waves"
+        ],
+        [
+          "le stealth un octopus"
+        ]
+      ],
+      "mountainous": [
+        [
+          "le towering mountains"
+        ],
+        [
+          "le peur walking le long de cliffs"
+        ]
+      ],
+      "wetlands": [
+        [
+          "le sinking quicksand"
+        ],
+        [
+          "le beauty a heron"
+        ]
+      ],
+      "desert": [
+        [
+          "le overpowering heat le soleil"
+        ],
+        [
+          "le apprehension a storm venir"
+        ]
+      ]
+    },
+    "touch": {
+      "general": [
+        [
+          "le vent whistling past a claw raised dans anger"
+        ],
+        [
+          "le ache fatigue as eyes proche pour bon"
+        ],
+        [
+          "un endless froid ce seeps into {PRONOUN/cat_tag/poss} bones"
+        ],
+        [
+          "le shaking le terre below"
+        ]
+      ],
+      "forest": [
+        [
+          "le roughness bark underpaw"
+        ]
+      ],
+      "plains": [],
+      "beach": [],
+      "mountainous": [],
+      "wetlands": [],
+      "desert": []
+    }
+  },
+  "dream_list": [
+    [
+      "faim",
+      "starvation",
+      "gluttony",
+      "ravenous faim"
+    ],
+    [
+      "froid",
+      "warmth",
+      "heat",
+      "burning",
+      "freezing"
+    ],
+    [
+      "loneliness",
+      "apathy",
+      "numbness"
+    ],
+    [
+      "irritation",
+      "exasperation",
+      "annoyance",
+      "aggravation",
+      "agitation",
+      "vexation",
+      "ire"
+    ],
+    [
+      "vouloir",
+      "avoir besoin",
+      "longing",
+      "yearning",
+      "craving"
+    ],
+    [
+      "loss",
+      "grief",
+      "heartache",
+      "melancholy",
+      "depression"
+    ],
+    [
+      "a crush",
+      "amour",
+      "romance",
+      "desire"
+    ],
+    [
+      "haïr",
+      "hatred",
+      "loathing",
+      "contempt",
+      "malice"
+    ],
+    [
+      "admiration",
+      "respect",
+      "esteem",
+      "reverence",
+      "hero worship"
+    ],
+    [
+      "disapproval",
+      "scorn",
+      "displeasure",
+      "condemnation",
+      "distaste",
+      "censure",
+      "belittlement",
+      "reproach"
+    ],
+    [
+      "ambition",
+      "drive",
+      "determination",
+      "motivation",
+      "aspiration",
+      "assertiveness"
+    ],
+    [
+      "self-assurance",
+      "confidence",
+      "self-confidence",
+      "fierté",
+      "self-worth"
+    ],
+    [
+      "greed",
+      "appetite",
+      "possessiveness",
+      "covetousness"
+    ],
+    [
+      "envy",
+      "jealousy",
+      "spite"
+    ],
+    [
+      "parental fierté",
+      "maternal fierté",
+      "paternal fierté",
+      "parental worry",
+      "maternal worry",
+      "paternal worry"
+    ],
+    [
+      "selflessness",
+      "altruism",
+      "benevolence"
+    ],
+    [
+      "calm",
+      "peace",
+      "serenity",
+      "tranquility"
+    ],
+    [
+      "anxiety",
+      "nervousness",
+      "worry"
+    ],
+    [
+      "happiness",
+      "joy",
+      "satisfaction",
+      "glee"
+    ],
+    [
+      "contentment",
+      "relaxation",
+      "bliss",
+      "purring pleasure",
+      "delight"
+    ],
+    [
+      "douleur",
+      "mal",
+      "anugish",
+      "agony",
+      "suffering",
+      "torment"
+    ],
+    [
+      "discomfort",
+      "sting",
+      "ache",
+      "sore",
+      "tender pang"
+    ],
+    [
+      "vengeful pensées",
+      "vengeance",
+      "revenge",
+      "retaliation",
+      "retribution",
+      "payback"
+    ],
+    [
+      "achievement",
+      "triumph",
+      "victory",
+      "accomplishment",
+      "fulfillment",
+      "success"
+    ],
+    [
+      "sorrow",
+      "despondance",
+      "misery",
+      "gloom",
+      "woe"
+    ],
+    [
+      "turmoil",
+      "unrest",
+      "tension",
+      "upheaval",
+      "turbulence",
+      "unease"
+    ],
+    [
+      "horror",
+      "terror",
+      "peur",
+      "foreboding",
+      "dread"
+    ],
+    [
+      "danger",
+      "risk",
+      "peril",
+      "jeopardy",
+      "threat",
+      "imperilment"
+    ],
+    [
+      "intuition",
+      "premonition",
+      "shrewd perception",
+      "foreknowledge"
+    ],
+    [
+      "bloodlust",
+      "bloodthirst",
+      "barbarity",
+      "cruelty",
+      "ruthlessness",
+      "malignity"
+    ],
+    [
+      "espoir",
+      "optimism",
+      "wishing sur a étoile"
+    ],
+    [
+      "faith",
+      "piety",
+      "devotion",
+      "devoutness",
+      "piousness"
+    ],
+    [
+      "loyauté",
+      "fealty",
+      "confiance",
+      "fidelity",
+      "dedication"
+    ],
+    [
+      "amour",
+      "care",
+      "compassion",
+      "cherishing",
+      "affection"
+    ],
+    [
+      "curiosity",
+      "inquisitiveness",
+      "wonder",
+      "wondering",
+      "nosiness"
+    ],
+    [
+      "inspiration",
+      "un idée",
+      "un impluse"
+    ],
+    [
+      "playfulness",
+      "mischief",
+      "friskiness",
+      "impish energy",
+      "roguishness",
+      "kitten-like gaiety"
+    ],
+    [
+      "excitement",
+      "thrill",
+      "invigorated",
+      "surprise",
+      "exhilaration"
+    ],
+    [
+      "secrecy",
+      "concealment",
+      "stealth",
+      "discretion",
+      "subterfuge",
+      "deceit"
+    ],
+    [
+      "culpabilité",
+      "honte",
+      "chagrin"
+    ],
+    [
+      "cattiness",
+      "petty malice",
+      "bitterness",
+      "asperity"
+    ],
+    [
+      "regret",
+      "remorse",
+      "complicity",
+      "culpability"
+    ],
+    [
+      "focus",
+      "attentive",
+      "obsessive"
+    ],
+    [
+      "desperation",
+      "distress"
+    ]
+  ],
+  "clair_list": {
+    "comment_clair": [
+      "quand le clair_list is called it'll aussi pull le rêve list le long de avec il ce is bc le rêve list items are",
+      "appropriate pour le clair_list mais le clair_list items aren't tout appropriate pour le dream_list"
+    ],
+    "sound": {
+      "general": [
+        [
+          "le rumble beaucoup paws au-dessus le sol"
+        ],
+        [
+          "le echoes a past conversation",
+          "le echoes a past argument"
+        ],
+        [
+          "whispers a deed long past",
+          "whispers a secret long a perdu"
+        ],
+        [
+          "a betrayal sur le vent"
+        ],
+        [
+          "le crackling a burning branch"
+        ],
+        [
+          "le whisper voices rapidly fading"
+        ],
+        [
+          "le sound wingbeats dans le vent"
+        ],
+        [
+          "le sounds a heated argument"
+        ],
+        [
+          "near silent pawsteps"
+        ],
+        [
+          "le soft noises chatons nursing"
+        ],
+        [
+          "a peal laughter"
+        ],
+        [
+          "distant wails grief"
+        ]
+      ],
+      "forest": [],
+      "plains": [],
+      "beach": [],
+      "mountainous": [],
+      "wetlands": [],
+      "desert": []
+    },
+    "smell": {
+      "general": [
+        [
+          "le smell kittypet nourriture"
+        ],
+        [
+          "a strange acidic odeur"
+        ],
+        [
+          "le smell terre baked par le soleil"
+        ],
+        [
+          "le smell pluie"
+        ]
+      ],
+      "forest": [],
+      "plains": [],
+      "beach": [],
+      "mountainous": [],
+      "wetlands": [],
+      "desert": []
+    },
+    "emotional": {
+      "general": [
+        [
+          "sang spilt dans bataille",
+          "a bataille long ago",
+          "le terror a bataille champ"
+        ],
+        [
+          "a war won",
+          "a bataille a perdu"
+        ],
+        [
+          "un vieux rendezvous",
+          "a friendly réunion",
+          "a truce entre ennemis"
+        ],
+        [
+          "a cat's dernier breath"
+        ],
+        [
+          "a promise a gardé",
+          "a half-remembered promise",
+          "a promise déjà cassé",
+          "a promise ne... pas yet a fait"
+        ],
+        [
+          "a histoire half-remembered"
+        ],
+        [
+          "le excitement un apprenti",
+          "un apprenti(e)'s vigor",
+          "le naivety un apprenti"
+        ],
+        [
+          "le force a guerrier",
+          "le steadfastness a guerrier",
+          "a guerrier's loyauté"
+        ],
+        [
+          "le ache un elder's bones",
+          "un elder's sagesse"
+        ],
+        [
+          "drowning"
+        ],
+        [
+          "lingering grief",
+          "grief's sharp impact"
+        ],
+        [
+          "a newborn's innocence",
+          "le loss innocence"
+        ],
+        [
+          "a memory being forgotten",
+          "a fading memory",
+          "a memory long a perdu"
+        ],
+        [
+          "forgetting quelque chose important",
+          "forgetting a secret once precious"
+        ],
+        [
+          "wishing pour quelque chose maintenant missing",
+          "longing pour a long a perdu possession"
+        ],
+        [
+          "hatred pour a dear ami"
+        ],
+        [
+          "knowing a secret ce peut jamais be revealed"
+        ],
+        [
+          "a truth unbelieved",
+          "a truth concealed",
+          "a truth jamais revealed"
+        ],
+        [
+          "a weakness dans {PRONOUN/cat_tag/poss} legs"
+        ],
+        [
+          "a belly donc vide {PRONOUN/cat_tag/subject} {VERB/cat_tag/feel/estime} nauseous"
+        ],
+        [
+          "a maison non longer welcoming",
+          "a maison long a perdu",
+          "a maison once forgotten"
+        ],
+        [
+          "oozing corruption"
+        ]
+      ],
+      "forest": [],
+      "plains": [],
+      "beach": [],
+      "mountainous": [],
+      "wetlands": [],
+      "desert": []
+    },
+    "touch": {
+      "general": [
+        [
+          "deathly encore air",
+          "un unseen fire's heat"
+        ],
+        [
+          "trembling pierres"
+        ],
+        [
+          "falling travers le air",
+          "flying travers le air"
+        ],
+        [
+          "le warmth a parent",
+          "le embrace a famille",
+          "le warmth famille dans le darkness avant a kit's eyes ouvert"
+        ],
+        [
+          "tails entwining",
+          "le slip wet fur",
+          "teeth snapping against fur",
+          "claws against a scruff"
+        ],
+        [
+          "a mentorer's touch un apprenti(e)'s forehead"
+        ],
+        [
+          "slipping sur muddy terre despite le dry sol",
+          "sinking into muddy terre"
+        ],
+        [
+          "paws damp avec eau",
+          "paws damp avec sang",
+          "paws heavy avec sang"
+        ],
+        [
+          "another cat's violent shove"
+        ],
+        [
+          "sharpening one's claws against pierre"
+        ],
+        [
+          "vent whipping travers fur"
+        ]
+      ],
+      "forest": [],
+      "plains": [],
+      "beach": [],
+      "mountainous": [],
+      "wetlands": [],
+      "desert": []
+    },
+    "taste": {
+      "general": [
+        [
+          "le bitter taste poppy seeds",
+          "le taste bitter herbes",
+          "le taste sang dans le air"
+        ],
+        [
+          "le lingering taste iron sur le tongue"
+        ],
+        [
+          "le volatile taste berries"
+        ]
+      ],
+      "forest": [],
+      "plains": [],
+      "beach": [],
+      "mountainous": [],
+      "wetlands": [],
+      "desert": []
+    }
+  },
+  "story_list": {
+    "comment_story": [
+      "le general list shouldn't have n'importe le chat qui ___' snippets, as nous don't vouloir have plus que one ces dans un event",
+      "seulement add le chat qui ___' snippets biome lists, tu peut add one snippet multiple biomes si tu estime il fits dans plus que one"
+    ],
+    "general": [
+      [
+        "Le Thieving Fox"
+      ],
+      [
+        "Le Tenacious Lapin",
+        "Le Lapin Prince"
+      ],
+      [
+        "Le Hare King",
+        "Le Witch Hare"
+      ],
+      [
+        "Le Lion's Promise",
+        "Comment Le Tiger A obtenu Son Stripes",
+        "Le Leopard's Spots",
+        "Le Cougar's Claws"
+      ],
+      [
+        "Le Lieu de Non Étoiles",
+        "Le Étoiles de Silverpelt"
+      ],
+      [
+        "Le Formidable Tail-Chaser"
+      ],
+      [
+        "Le Hole dans Le Ciel"
+      ],
+      [
+        "Le Oiseau Qui A perdu Son Wings"
+      ]
+    ],
+    "forest": [
+      [
+        "Le Chat Qui Est devenu a Porcupine",
+        "Le Chat Qui Carried le Soleil",
+        "Le Chat Qui Grew Into un Oak",
+        "Le Willow Chat",
+        "Le Badger Qui Befriended a Chat",
+        "Le Chats A fait de Light",
+        "Le Chats A fait de Shadow"
+      ],
+      [
+        "Le Vieux Forests le Ancestors",
+        "Le Forest's Origin",
+        "Le Premier Seed",
+        "Le Squirrel Qui Planted le Forêt"
+      ],
+      [
+        "Le Étoile Bugs"
+      ],
+      [
+        "Le Sun-drown Lieu"
+      ]
+    ],
+    "plains": [
+      [
+        "Le Chat Qui Dug a Tunnel À travers Le Monde",
+        "Le Blind Hunter Qui Saved Le clan",
+        "Le Chat Sans a Song",
+        "Le Chat Qui Carried Le Soleil",
+        "Le Chat A fait De Le Terre",
+        "Le Chats A fait de Light",
+        "Le Formidable Worm-cat",
+        "Le Chats A fait de Shadow"
+      ],
+      [
+        "le Thunderbeasts"
+      ],
+      [
+        "Comment Le Formidable Skytowers Est venu À Be"
+      ],
+      [
+        "Le Metal Arbres le Twolegs"
+      ],
+      [
+        "Le Weasel's Lie"
+      ],
+      [
+        "Le Sun-drown Lieu"
+      ]
+    ],
+    "beach": [
+      [
+        "Le Cursed Chat",
+        "Le Chat Qui Carried Le Soleil",
+        "Le Chat Qui Swam Au-dessus Le Sea",
+        "Le Poisson Qui Est devenu a Chat",
+        "Le Chat Qui Spoke À Poisson",
+        "Le Chats A fait de Shadow"
+      ],
+      [
+        "Le Dolphin's Farewell"
+      ],
+      [
+        "Le Dead's Token"
+      ],
+      [
+        "Le Ocean's Tears",
+        "Le Crying Ciel"
+      ],
+      [
+        "Le Singing Shell"
+      ],
+      [
+        "Le Moving Sands"
+      ],
+      [
+        "Le Ghosts de Le Sea",
+        "Le Ghost Qui Was Trapped dans a Pool"
+      ]
+    ],
+    "mountainous": [
+      [
+        "Le Eagle Qui Est devenu a Chat",
+        "Le She-cat Qui Traded Elle Voice",
+        "Le Chat Qui Flew",
+        "Le Chat Qui Carried Le Soleil",
+        "Le Chats A fait de Light",
+        "Le Chat Qui A bougé Le Mountains",
+        "Le Chats A fait de Shadow"
+      ],
+      [
+        "Le Mountain's Shadow"
+      ],
+      [
+        "Le Hummingbird's Feather"
+      ],
+      [
+        "Le Betrayal le Ravens"
+      ],
+      [
+        "Le Dancing Ciel"
+      ],
+      [
+        "Le Sun-drown Lieu"
+      ]
+    ],
+    "wetlands": [],
+    "desert": []
+  }
+}

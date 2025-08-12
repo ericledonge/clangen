@@ -1,0 +1,7236 @@
+[
+  {
+    "event_id": "gen_injury_bruises_anykitten1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c essayé sneak en dehors le camp mais tombé et a obtenu a bruise avant {PRONOUN/m_c/subject} even parti le sécurité le camp walls.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "trait": [
+        "daring",
+        "impulsive",
+        "troublesome"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_bruises_anykitten2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c snuck en dehors camp et revenu a bit bruised, mais brimming avec fierté despite le scolding {PRONOUN/m_c/subject} {VERB/m_c/were/was} given.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "trait": [
+        "daring",
+        "impulsive",
+        "troublesome"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_bruises_anykitten3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c play-fought a bit trop difficile et a obtenu a petit bruised.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "trait": [
+        "daring",
+        "bouncy",
+        "bullying",
+        "impulsive",
+        "noisy",
+        "troublesome"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_scrapes_anykitten1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c essayé sneak en dehors le camp mais tombé et scraped {PRONOUN/m_c/poss} patte avant {PRONOUN/m_c/subject} even parti le sécurité le camp walls.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "trait": [
+        "daring",
+        "impulsive",
+        "troublesome"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_scrapes_anykitten2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c snuck en dehors camp et revenu scraped haut mais brimming avec fierté despite le scolding {PRONOUN/m_c/subject} {VERB/m_c/were/was} given.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "trait": [
+        "daring",
+        "impulsive",
+        "troublesome"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_scrapes_anykitten3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c play-fought a bit trop difficile et scraped {PRONOUN/m_c/self} haut",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "trait": [
+        "daring",
+        "bouncy",
+        "bullying",
+        "impulsive",
+        "noisy",
+        "troublesome"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_headache_anykitten1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c réveillé haut avec a mild headache, mais a obtenu haut jouer anyways, en essayant de ignore le nagging douleur",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "headache"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_severeheadache_anykit1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c réveillé haut avec a splitting headache, et ne pouvait pas obtenir en dehors de {PRONOUN/m_c/poss} nid. {PRONOUN/m_c/subject/CAP} spent le entire jour curled haut dans le nursery, en essayant de avoid light et noise donc ce le throbbing douleur pourrait subside.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "severe headache"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_bruisessore_anymultiage1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c avait a mauvais automne pendant que prendre a walk travers le territoire, returning camp sore et bruised.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises",
+          "sore"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_bruisessore_anymultiageclankits1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan:chaton"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was play-combat avec le chatons, mais peut have overdone il a bit. {PRONOUN/m_c/subject/CAP}'ll be sore pour le suivant peu days.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "chaton,1"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises",
+          "sore"
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "cats_to": [
+          "r_c"
+        ],
+        "cats_from": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "confiance",
+          "comfort"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_jointpain_anysenioradultsenior1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "Le weather a été mauvais lately, et m_c peut sentir il dans {PRONOUN/m_c/poss} bones.",
+    "m_c": {
+      "age": [
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "joint douleur"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_jointpain_anysenioradultsenior2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c peut sentir {PRONOUN/m_c/poss} bones et joints aching. Mauvais weather doit be sur son façon",
+    "m_c": {
+      "age": [
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "joint douleur"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_jointpain_anysenioradultsenior3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c n'est pas as jeune as {PRONOUN/m_c/subject} a utilisé be, et {PRONOUN/m_c/poss} aching joints are making ce extremely clear.",
+    "m_c": {
+      "age": [
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "joint douleur"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_jointpain_anymultiage1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c spent le jour tending le dens, et pourrait have travaillé a bit trop difficile - {PRONOUN/m_c/poss} joints are maintenant quite sore.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "camp,2"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "joint douleur"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_brokenbone_anymultiage1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c avait a mauvais automne pendant que prendre a walk travers le territoire et once trouvé, has be carried dos maison",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "camp,2"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cassé bone",
+          "dislocated joint"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après prendre a mauvais automne",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures a mauvais automne"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_tickbites_anysenioradultsenior1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c a collected quite un(e) lot ticks dans {PRONOUN/m_c/poss} pelt, et grumbles propos le itchy mord dotted throughout.",
+    "m_c": {
+      "age": [
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "tick bites"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_tickbites_anysenioradultsenior2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c a été hurlant propos de {PRONOUN/m_c/poss} ticks pour le mieux partie le jour, le itchy mord maddening à {PRONOUN/m_c/object}.",
+    "m_c": {
+      "age": [
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "froid",
+        "fierce",
+        "shameless",
+        "strict",
+        "troublesome",
+        "vengeful",
+        "bold"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "tick bites"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_tickbites_anysenioradultsenior3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan:apprenti"
+    ],
+    "frequency": 4,
+    "event_text": "m_c keeps pointedly reminding other chats ce {PRONOUN/m_c/poss} ticks n'ont pas been seen yet, clearly uncomfortable avec le itchy mord dotting {PRONOUN/m_c/poss} pelt.",
+    "m_c": {
+      "age": [
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "froid",
+        "fierce",
+        "shameless",
+        "strict",
+        "troublesome",
+        "vengeful",
+        "bold"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "tick bites"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_tickbites_anysenioradultsenior4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan:guerrier"
+    ],
+    "frequency": 4,
+    "event_text": "m_c a été getting plus et plus frustrated par le numéro ticks {PRONOUN/m_c/subject} {VERB/m_c/have/has}, mais ne fait pas vouloir bother anyone avec {PRONOUN/m_c/poss} troubles. Regardless, {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} trouvé en dehors quand someone spots {PRONOUN/m_c/object} griffant le mord.",
+    "m_c": {
+      "age": [
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "calm",
+        "prudent",
+        "insecure",
+        "lonesome",
+        "nervous",
+        "thoughtful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "tick bites"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_clawwound_anymultitraitmultiage1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "clan:guerrier"
+    ],
+    "frequency": 2,
+    "event_text": "m_c essayé interject et de-escalate un argument entre two Clanmates, mais r_c retaliated le interruption. m_c limps loin bon clawmarks scored travers {PRONOUN/m_c/poss} pelt.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "skill": [
+        "médiateur,1"
+      ],
+      "trait": [
+        "calm",
+        "compatissant",
+        "thoughtful",
+        "wise"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "bold",
+        "childish",
+        "daring",
+        "fierce",
+        "insecure",
+        "righteous",
+        "shameless",
+        "strict",
+        "troublesome",
+        "vengeful"
+      ],
+      "relationship_status": [
+        "dislikes"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par r_c.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après r_c blessé {PRONOUN/m_c/object} pour en essayant de stop un argument.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures r_c a donné {PRONOUN/m_c/object}"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect",
+          "confiance",
+          "comfort",
+          "aimer"
+        ],
+        "amount": -20
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_clawwound_anymultitraitmultiage2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c was sur a walk quand {PRONOUN/m_c/subject} vu r_c being attaqué par a rogue! {PRONOUN/m_c/subject/CAP} aidé r_c escape, mais ne... pas avant gaining a peu blessures",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "trait": [
+        "calm",
+        "compatissant",
+        "thoughtful",
+        "daring",
+        "bold",
+        "fierce",
+        "bloodthirsty",
+        "vengeful"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound"
+        ],
+        "scar": [
+          "TWO"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred pendant que en essayant de save r_c a rogue.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après en essayant de save r_c a rogue.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures given à {PRONOUN/m_c/object} par a rogue"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect",
+          "confiance",
+          "comfort",
+          "aimer"
+        ],
+        "amount": 20
+      },
+      {
+        "cats_from": [
+          "n_c:0"
+        ],
+        "cats_to": [
+          "m_c",
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer"
+        ],
+        "amount": -10
+      }
+    ],
+    "new_cat": [
+      [
+        "réunion",
+        "rogue"
+      ]
+    ]
+  },
+  {
+    "event_id": "gen_injury_bitewound_anymultitraitmultiage1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c was sur a walk quand {PRONOUN/m_c/subject} vu r_c being attaqué par a chien! {PRONOUN/m_c/subject/CAP} aidé r_c escape, mais ne... pas avant gaining a peu blessures",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "calm",
+        "compatissant",
+        "thoughtful",
+        "daring",
+        "bold",
+        "fierce",
+        "bloodthirsty",
+        "vengeful"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bite-wound"
+        ],
+        "scar": [
+          "LEGBITE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred pendant que en essayant de save r_c a chien.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après en essayant de save r_c a chien.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "respect",
+          "confiance",
+          "comfort",
+          "aimer"
+        ],
+        "amount": 20
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_bruises_anymultiagestatustrait1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c overdid {PRONOUN/m_c/poss} dernier sparring session, et a été wincing tout jour. Seems {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} a bit bruised.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bold",
+        "daring",
+        "fierce",
+        "troublesome"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_war_clawwound_anymultitraitmultistatus2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "A brutal bataille against o_c_n feuilles m_c blessé.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound"
+        ],
+        "scars": [
+          "SIDE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred dans a combat against o_c_n.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures Après bataille avec o_c_n.",
+        "lead_death": "{PRONOUN/m_c/poss} blessé Après bataille avec o_c_n"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_injury_war_catbite_anymultitraitmultistatus1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c venu en dehors pire pour wear Après frontière skirmish avec o_c_n.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "chat bite"
+        ],
+        "scars": [
+          "SIDE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred dans a combat against o_c_n.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures Après bataille avec o_c_n.",
+        "lead_death": "{PRONOUN/m_c/poss} blessé Après bataille avec o_c_n"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_injury_catbite_anyotherclanhostileany1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "Sur a frontière patrouille near le o_c_n frontière, m_c pourrait non longer prendre o_c_n's jeers et smirks. {PRONOUN/m_c/subject/CAP} lashed en dehors le premier jeering chat {PRONOUN/m_c/subject} vu, although le hotheaded bouger n'était pas smart as m_c ne pouvait pas escape le skirmish sans blessure",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "adult",
+        "jeune adult",
+        "senior adult",
+        "senior"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "troublesome",
+        "fierce",
+        "bloodthirsty",
+        "froid",
+        "bold",
+        "daring",
+        "righteous",
+        "ambitious",
+        "confident",
+        "adventurous",
+        "shameless",
+        "vengeful",
+        "arrogant",
+        "competitive",
+        "flamboyant",
+        "rebellious"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "chat bite"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred dans a combat against o_c_n.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures Après bataille avec o_c_n.",
+        "lead_death": "{PRONOUN/m_c/poss} blessé Après bataille avec o_c_n"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_injury_clawwound_anyclankitsmultistatus1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [
+      "clan:chaton"
+    ],
+    "frequency": 4,
+    "event_text": "Pendant que o_c_n attempted a surprise attaque sur le c_n camp m_c fiercely guarded le nursery. However, il n'ont pas fait end avec m_c unscathed.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred dans a combat against o_c_n.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures Après bataille avec o_c_n.",
+        "lead_death": "{PRONOUN/m_c/poss} blessé Après bataille avec o_c_n"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "multi_injury_anysprain2",
+    "location": [
+      "plains",
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c trips au-dessus un unseen lapin hole, spraining {PRONOUN/m_c/poss} paw.",
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sprain"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "multi_injury_multikitfrostbite1",
+    "location": [
+      "plains",
+      "forêt",
+      "mountainous"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent",
+      "Saison-des-feuilles-nues"
+    ],
+    "frequency": 3,
+    "event_text": "m_c snuck en dehors camp et revenu froid et shivering, frostbite nipping à {PRONOUN/m_c/poss} pattes.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ],
+      "trait": [
+        "daring",
+        "impulsive",
+        "troublesome"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "frostbite"
+        ],
+        "scars": [
+          "FROSTMITT"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred en tant que chaton par frostbite.",
+        "reg_death": "m_c est mort après {PRONOUN/m_c/subject} a obtenu frostbite sneaking en dehors camp"
+      }
+    ]
+  },
+  {
+    "event_id": "multi_injury_anykithawk1",
+    "location": [
+      "plains",
+      "forêt",
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was grabbed par a faucon, mais luckily r_c saves {PRONOUN/m_c/object}! Le chaton is encore parti blessé le ordeal.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "apprenti",
+        "médiateur apprenti",
+        "guérisseur apprenti",
+        "guerrier",
+        "médiateur",
+        "guérisseur",
+        "lieutenant",
+        "chef",
+        "ancien"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound"
+        ],
+        "scars": [
+          "TWO"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred en tant que chaton, quand un aigle essayé carry {PRONOUN/m_c/object} éteint",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après un aigle essayé carry {PRONOUN/m_c/object} éteint"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": false,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 15
+      }
+    ]
+  },
+  {
+    "event_id": "multi_injury_multiwaterinthelungs1",
+    "location": [
+      "plains",
+      "forêt",
+      "mountainous"
+    ],
+    "season": [
+      "Saison-verte",
+      "Saison-des-nouvelles-feuilles",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "frequency": 3,
+    "event_text": "m_c tombé into a rivière, et inhaled a lot eau avant managing obtenir en dehors {PRONOUN/m_c/subject/CAP}{VERB/m_c/'ve/'s} been hacking et sputtering ever depuis",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "eau dans leur lungs"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort water-inhalation après falling dans le rivière.",
+        "lead_death": "est mort water-inhalation"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_multifrostbite1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-qui-tombent",
+      "Saison-des-feuilles-nues"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was en dehors wandering le territoire pour a bit trop long et venu dos avec frostbite.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "frostbite"
+        ],
+        "scars": [
+          "FROSTTAIL"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par frostbite.",
+        "reg_death": "m_c est mort après {PRONOUN/m_c/subject} a obtenu frostbite.",
+        "lead_death": "est mort frostbite"
+      }
+    ]
+  },
+  {
+    "event_id": "multi_injury_leafbarebrokenbone1",
+    "location": [
+      "plains",
+      "mountainous",
+      "forêt"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "frequency": 3,
+    "event_text": "m_c allé en dehors pour a walk, mais slipped sur le ice et broke a bone.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cassé bone"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après slipping sur ice.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures après slipping sur ice"
+      }
+    ]
+  },
+  {
+    "event_id": "multi_injury_anybrokenbone1",
+    "location": [
+      "plains",
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was grabbed et dropped par un aigle, mais {PRONOUN/m_c/subject} somehow survived.",
+    "m_c": {
+      "status": [
+        "kitten"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cassé bone"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après un aigle grabbed {PRONOUN/m_c/object}."
+      }
+    ]
+  },
+  {
+    "event_id": "multi_injury_anysmallcut1",
+    "location": [
+      "beach",
+      "mountainous",
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was escalade a arbre et a obtenu a splinter one le branches.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "petit cut"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "multi_injury_anybruisestree1",
+    "location": [
+      "beach",
+      "mountainous",
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was escalade a arbre quand {PRONOUN/m_c/subject} tombé. Luckily, {PRONOUN/m_c/subject} {VERB/m_c/were/was} seulement bruised par le incident.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "multi_injury_anybruisesshowoff1",
+    "location": [
+      "beach",
+      "forêt",
+      "mountainous"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c ne pouvait pas help mais essayer montrer éteint par escalade le tallest arbre {PRONOUN/m_c/subject} pourrait trouver {PRONOUN/m_c/poss/CAP} plan backfired quand {PRONOUN/m_c/subject} tombé en dehors le arbre.",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ],
+      "status": [
+        "apprenti"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bold",
+        "childish",
+        "confident",
+        "daring",
+        "playful",
+        "troublesome"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cassé bone"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après falling a tall arbre."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_sore_anymultiage1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c avait a mauvais automne pendant que prendre a walk travers le territoire, et comes dos camp quite sore.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sore"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_cliffbreak1",
+    "location": [
+      "mountainous",
+      "beach",
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c tombé a cliff et somehow survived, though ne... pas sans breaking {PRONOUN/m_c/poss} patte.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cassé bone"
+        ],
+        "scars": [
+          "MANLEG"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred quand {PRONOUN/m_c/subject} tombé éteint a cliff.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après falling éteint a cliff.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures après falling éteint a cliff"
+      }
+    ]
+  },
+  {
+    "event_id": "multi_injury_clawwound_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c survived a vicious aigle attaque - avec le griffe marks prove il",
+    "m_c": {
+      "status": [
+        "kitten",
+        "apprenti"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound"
+        ],
+        "scars": [
+          "ONE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par un eagle.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après combattre un aigle.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures après combattre un aigle"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_smallcut_any2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was moving quelques branches en dehors le façon quand {PRONOUN/m_c/subject} a obtenu a splinter.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "petit cut"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_sprain_anymultiage6",
+    "location": [
+      "forest:camp1_camp2_camp4",
+      "plains:camp1_camp3"
+    ],
+    "season": [
+      "Saison-des-nouvelles-feuilles",
+      "Saison-des-feuilles-qui-tombent"
+    ],
+    "frequency": 4,
+    "event_text": "Le sol inside le camp a a tourné into un(e) muddy mess le pluie m_c sprains {PRONOUN/m_c/poss} patte pendant que en essayant de walk travers le muck.",
+    "m_c": {},
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sprain"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_bruises_anymultiagestatustraitfighter1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c combattu a rogue, mais was barely even blessé! {PRONOUN/m_c/subject/CAP}{VERB/m_c/'re/'s} a bit bruised, mais bruises are mieux que clawmarks.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      }
+    ],
+    "new_cat": [
+      [
+        "réunion",
+        "rogue",
+        "exists"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "n_c:0"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer"
+        ],
+        "amount": -5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_bruises_anymultiagestatustraitfighter2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c combattu a renard, mais was barely even blessé! {PRONOUN/m_c/subject/CAP}{VERB/m_c/'re/'s} a bit bruised, mais bruises are mieux que clawmarks.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_bruises_anymultiagestatustraitfighter3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c combattu a chien, mais was barely even blessé! {PRONOUN/m_c/subject/CAP}{VERB/m_c/'re/'s} a bit bruised, mais bruises are mieux que clawmarks.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_bruises_anymultiagestatustraitfighter4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c sauvé r_c un ennemi guerrier, both making il en dehors avec hardly even a griffer.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "compatissant",
+        "aimer",
+        "responsable",
+        "loyal",
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ],
+        "scars": []
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 5,
+        "mutual": false
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_bruises_anymultiagestatustraitfighter5",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c sauvé r_c a chien, et was barely even blessé! {PRONOUN/m_c/subject/CAP}{VERB/m_c/'re/'s} a bit bruised, mais bruises are mieux que clawmarks.",
+    "m_c": {
+      "status": [
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "compatissant",
+        "aimer",
+        "responsable",
+        "loyal",
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_scrapes_anymultiagestatustrait1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c overdid {PRONOUN/m_c/poss} dernier sparring session, et a été wincing tout jour. Seems {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} a bit scraped haut",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bold",
+        "daring",
+        "fierce",
+        "troublesome"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_scrapes_anymultiagestatustraitfighter1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c combattu a rogue, mais was barely even blessé! {PRONOUN/m_c/subject/CAP}{VERB/m_c/'re/'s} a bit scraped haut mais a peu scrapes are mieux que clawmarks.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      }
+    ],
+    "new_cat": [
+      [
+        "réunion",
+        "rogue"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "n_c:0"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer"
+        ],
+        "amount": -5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_scrapes_anymultiagestatustraitfighter2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c combattu a renard, mais was barely even blessé! {PRONOUN/m_c/subject/CAP}{VERB/m_c/'re/'s} a bit scraped haut mais a peu scrapes are mieux que clawmarks.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_scrapes_anymultiagestatustraitfighter3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c sauvé r_c a renard, et was barely even blessé! {PRONOUN/m_c/subject/CAP}{VERB/m_c/'re/'s} a bit scraped haut mais a peu scrapes are mieux que clawmarks.",
+    "m_c": {
+      "status": [
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "compatissant",
+        "aimer",
+        "responsable",
+        "loyal",
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_sprain_anymultiagestatustrait1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c overdid {PRONOUN/m_c/poss} dernier sparring session et sprained a paw.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bold",
+        "daring",
+        "fierce",
+        "troublesome"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sprain"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_bitewound_anymultiagestatustraitnotfighter1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c fought a dog et a obtenu mal",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bite-wound"
+        ],
+        "scars": [
+          "NECKBITE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a dog.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après combattre a chien.",
+        "lead_death": "est mort après combattre a dog"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_bitewound_anymultiagestatustraitnotfighterothercat1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c sauvé r_c a renard, mais was blessé.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "compatissant",
+        "aimer",
+        "responsable",
+        "loyal",
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bite-wound"
+        ],
+        "scars": [
+          "LEGBITE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a renard pendant que rescuing r_c.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après saving r_c a renard.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures après saving r_c a renard"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_bitewound_anymultiagestatustraitnotfighterothercatleader1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was blessé pendant que protecting r_c, le chef, a renard.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "compatissant",
+        "aimer",
+        "responsable",
+        "loyal",
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "chef"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bite-wound"
+        ],
+        "scars": [
+          "NECKBITE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a renard pendant que protecting r_c.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après protecting r_c a renard."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_catbite_anymultiagestatustraitnotfighter1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c fought a rogue et a obtenu mal",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "chat bite"
+        ],
+        "scars": [
+          "CATBITE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a rogue.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après combattre a rogue.",
+        "lead_death": "est mort après combattre a rogue"
+      }
+    ],
+    "new_cat": [
+      [
+        "rogue",
+        "réunion",
+        "exists"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer"
+        ],
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_brokenbone_anymultiagestatustraitnotfighter1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c combattu a grand chien et was badly blessé.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,3"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cassé bone"
+        ],
+        "scars": [
+          "MANLEG"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a grand chien.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après combattre a grand chien.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures après combattre a grand chien"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_brokenbone_anymultiagestatustraitnotfighterothercat1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c sauvé r_c a grand chien, mais was badly blessé.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,3"
+      ],
+      "trait": [
+        "compatissant",
+        "aimer",
+        "responsable",
+        "loyal",
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cassé bone"
+        ],
+        "scars": [
+          "MANTAIL"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a grand chien pendant que rescuing r_c.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après saving r_c a grand chien.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures après saving r_c a grand chien"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": false,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_clawwound_anymultiagestatustraitnotfighter1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c fought a hawk et a obtenu mal",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound"
+        ],
+        "scars": [
+          "ONE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a hawk.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après combattre a faucon.",
+        "lead_death": "est mort après combattre a hawk"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_clawwound_anymultiagestatustraitnotfighterothercat1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c sauvé r_c a faucon, mais was blessé.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "compatissant",
+        "aimer",
+        "responsable",
+        "loyal",
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound"
+        ],
+        "scars": [
+          "TWO"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a faucon pendant que rescuing r_c.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après saving r_c a faucon.",
+        "lead_death": "est mort après protecting r_c a faucon"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_clawwound_anymultiagemultistatusnotfightermultitraitothercatleader1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was blessé pendant que protecting le chef, r_c, a rogue.",
+    "m_c": {
+      "status": [
+        "guerrier",
+        "lieutenant"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ],
+      "trait": [
+        "compatissant",
+        "aimer",
+        "responsable",
+        "loyal",
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "daring",
+        "fierce",
+        "vengeful"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "chef"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound"
+        ],
+        "scars": [
+          "SNOUT"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a rogue pendant que protecting r_c.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après protecting r_c a rogue."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": 10
+      },
+      {
+        "cats_from": [
+          "n_c:0"
+        ],
+        "cats_to": [
+          "m_c",
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer"
+        ],
+        "amount": -5
+      }
+    ],
+    "new_cat": [
+      [
+        "réunion",
+        "rogue"
+      ]
+    ]
+  },
+  {
+    "event_id": "gen_injury_clawwoundcatbite_anymultiagenotfighterothercatmultitrait3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was blessé pendant a harsh formation exercise lead par r_c.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "lieutenant",
+        "chef"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "daring",
+        "strict",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound",
+          "chat bite"
+        ],
+        "scars": [
+          "BELLY",
+          "CATBITE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred pendant a harsh formation exercise avec r_c.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures Après harsh formation exercise avec r_c."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_clawwoundcatbite_anymultiagenotfighterothercatmultitrait2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was blessé par o_c_n guerriers après being ordered par r_c aller au-dessus le frontière.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "chef",
+        "lieutenant"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "daring",
+        "bold",
+        "righteous",
+        "strict",
+        "vengeful"
+      ],
+      "relationship_status": [
+        "dislikes"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound",
+          "chat bite"
+        ],
+        "scars": [
+          "CHEEK",
+          "CATBITE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par o_c_n guerriers, après being ordered aller au-dessus le frontière par r_c.",
+        "reg_death": "m_c est mort blessures caused par o_c_n guerriers, après being ordered aller au-dessus le frontière par r_c."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -15
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile",
+        "neutral"
+      ],
+      "changed": -2
+    }
+  },
+  {
+    "event_id": "gen_injury_clawwoundcatbite_anymultiagenotfighterothercatmultitrait1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was blessé Après combat avec a Clanmate ce r_c encouragé.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "not_skill": [
+        "FIGHTER,3"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "trait": [
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "froid",
+        "daring",
+        "fierce",
+        "strict",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound",
+          "chat bite"
+        ],
+        "scars": [
+          "ONE",
+          "CATBITE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a Clanmate ce r_c encouragé {PRONOUN/m_c/object} combat.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures Après combat avec a Clanmate ce r_c encouragé."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_mangledleg_anyapprenticenotfighterothercatmultistatusmultitrait2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c's queue was badly blessé par a renard pendant que {PRONOUN/m_c/subject} {VERB/m_c/were/was} en essayant de follow r_c's orders.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "not_skill": [
+        "FIGHTER,3"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "lieutenant",
+        "chef"
+      ],
+      "trait": [
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "froid",
+        "daring",
+        "fierce",
+        "strict",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "mangled tail"
+        ],
+        "scars": [
+          "MANTAIL"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a renard, pendant que en essayant de follow r_c's orders.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après combattre a renard sur r_c's orders."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_mangledleg_multidislikeforcefight1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c's patte was badly blessé après r_c forced {PRONOUN/m_c/object} combat a grand chien.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier"
+      ],
+      "not_skill": [
+        "FIGHTER,3"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "lieutenant",
+        "chef"
+      ],
+      "trait": [
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "froid",
+        "daring",
+        "fierce",
+        "strict",
+        "vengeful"
+      ],
+      "relationship_status": [
+        "dislikes"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "mangled leg"
+        ],
+        "scars": [
+          "MANLEG"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a grand chien, pendant que en essayant de follow r_c's orders.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après combattre a grand chien sur r_c's orders."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_damagedeyes_anyapprentice1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c mistook a hare pour a lapin pendant que chasse et {PRONOUN/m_c/poss} yeux were scratched, a valuable lesson learnt.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "damaged eyes"
+        ],
+        "scars": [
+          "Visage"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred quand a hare scratched {PRONOUN/m_c/poss} yeux.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures Après hare scratched {PRONOUN/m_c/poss} yeux."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_sore_war_anyapprentice2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "Heightened bataille formation has parti m_c sore et fatigué.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sore"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_bruises_war_anyapprentice1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "A harsh sparring session a parti m_c bruised. {PRONOUN/m_c/subject/CAP} {VERB/m_c/worry/worries} ce {PRONOUN/m_c/subject} va faire badly dans un(e) real combat against o_c_n.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_mangledtail_war_anyapprenticehostile1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "A horrible bataille occurred entre c_n et o_c_n patrouilles après le two patrouilles traded insults le frontière. m_c et r_c were parti badly blessé.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "chef",
+        "lieutenant"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "chef",
+        "lieutenant",
+        "guerrier",
+        "apprenti"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "injuries": [
+          "battle_injury"
+        ],
+        "scars": []
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "scar": "m_c was scarred Après combat avec o_c_n chats",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après combattre avec o_c_n chats",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures après combattre avec o_c_n chats"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "gen_injury_catbite_anyapprenticemultitraitappmentor4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was blessé recklessly combattre a rogue ce {PRONOUN/m_c/poss} mentorer, r_c, encouragé {PRONOUN/m_c/object} attaque",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "skill": [
+        "FIGHTER,1"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "froid",
+        "daring",
+        "fierce",
+        "righteous",
+        "shameless",
+        "strict",
+        "troublesome",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "chat bite"
+        ],
+        "scars": [
+          "CATBITE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred combattre a rogue ce {PRONOUN/m_c/poss} mentorer, r_c, encouragé {PRONOUN/m_c/object} attaque",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après {PRONOUN/m_c/poss} mentorer encouragé {PRONOUN/m_c/object} combat a rogue."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -5
+      },
+      {
+        "cats_from": [
+          "n_c:0"
+        ],
+        "cats_to": [
+          "m_c",
+          "r_c"
+        ],
+        "mutual": false,
+        "values": [
+          "aimer"
+        ],
+        "amount": -15
+      }
+    ],
+    "new_cat": [
+      [
+        "réunion",
+        "rogue",
+        "exists"
+      ]
+    ]
+  },
+  {
+    "event_id": "gen_injury_catbite_anyapprenticemultitraitappmentor3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was blessé recklessly combattre un ennemi guerrier ce {PRONOUN/m_c/poss} mentorer, r_c, encouragé {PRONOUN/m_c/object} attaque",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "FIGHTER,1"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "froid",
+        "daring",
+        "fierce",
+        "righteous",
+        "shameless",
+        "strict",
+        "troublesome",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "chat bite"
+        ],
+        "scars": [
+          "CATBITE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred combattre un ennemi guerrier ce {PRONOUN/m_c/poss} mentorer, r_c, encouragé {PRONOUN/m_c/object} attaque",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après {PRONOUN/m_c/poss} mentorer encouragé {PRONOUN/m_c/object} combat un ennemi guerrier."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -5
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -3
+    }
+  },
+  {
+    "event_id": "gen_injury_bitewound_anyapprenticeappmentorfightermultitrait2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was blessé recklessly combattre a chien ce {PRONOUN/m_c/poss} mentorer, r_c, encouragé {PRONOUN/m_c/object} attaque",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "FIGHTER,1"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "froid",
+        "daring",
+        "fierce",
+        "righteous",
+        "shameless",
+        "strict",
+        "troublesome",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bite-wound"
+        ],
+        "scars": [
+          "LEGBITE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred combattre a chien ce {PRONOUN/m_c/poss} mentorer, r_c, encouragé {PRONOUN/m_c/object} attaque",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après {PRONOUN/m_c/poss} mentorer encouragé {PRONOUN/m_c/object} combat a chien."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_bitewound_anyapprenticeappmentorfightermultitrait1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was blessé recklessly combattre a renard ce {PRONOUN/m_c/poss} mentorer, r_c, encouragé {PRONOUN/m_c/object} attaque",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "FIGHTER,1"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "froid",
+        "daring",
+        "fierce",
+        "righteous",
+        "shameless",
+        "strict",
+        "troublesome",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bite-wound"
+        ],
+        "scars": [
+          "LEGBITE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred combattre a renard ce {PRONOUN/m_c/poss} mentorer, r_c, encouragé {PRONOUN/m_c/object} attaque",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après {PRONOUN/m_c/poss} mentorer encouragé {PRONOUN/m_c/object} combat a renard."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_catbite_anyapprenticemultitraitappmentor1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c pourrait ne... pas handle r_c's harsh formation et was blessé en tant que result.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ],
+      "trait": [
+        "prudent",
+        "compatissant",
+        "childish",
+        "insecure",
+        "lonesome",
+        "aimer",
+        "nervous",
+        "playful",
+        "strange",
+        "thoughtful"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "froid",
+        "fierce",
+        "righteous",
+        "strict",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "chat bite"
+        ],
+        "scars": [
+          "CATBITE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par {PRONOUN/m_c/poss} mentorer, r_c's, harsh formation",
+        "reg_death": "m_c est mort blessures caused par {PRONOUN/m_c/poss} mentorer's harsh formation"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -5
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_bruises_anyapprenticemultitraitappmentor1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c entraîné extra difficile impress {PRONOUN/m_c/poss} mentorer, r_c, mais was a bit trop rough avec {PRONOUN/m_c/poss} corps et has le bruises montrer il",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ],
+      "trait": [
+        "ambitious",
+        "daring",
+        "bold",
+        "loyal"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_bruises_anyapprentice2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c pris a tumble éteint a rocher pendant que practicing {PRONOUN/m_c/poss} bataille moves. {PRONOUN/m_c/subject/CAP}'ll be a bit tender pour le suivant peu days.",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ],
+      "status": [
+        "apprenti"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_bruises_anyapprentice1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was practicing {PRONOUN/m_c/poss} chasse bondir quand {PRONOUN/m_c/subject} pounced correct into a rocher! Ow! {PRONOUN/m_c/subject/CAP} pourrait be sore depuis un moment",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_bruises_anyapprenticemultitrait1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c overdid {PRONOUN/m_c/poss} dernier bataille formation session, et a été wincing tout jour. Seems {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} a bit bruised.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bold",
+        "daring",
+        "fierce",
+        "troublesome"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_scrapes_anyapprenticemultitrait1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c overdid {PRONOUN/m_c/poss} dernier bataille formation session, et a été wincing tout jour. Seems {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} a bit scraped haut",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bold",
+        "daring",
+        "fierce",
+        "troublesome"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "scrapes"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_sprain_anyapprenticemultitraitappmentor1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c trained extra difficile impress {PRONOUN/m_c/poss} mentorer, r_c, mais twisted {PRONOUN/m_c/poss} paw un awkward angle.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ],
+      "trait": [
+        "ambitious",
+        "daring",
+        "bold",
+        "loyal"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sprain"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_sprain_anyapprenticemultitrait3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was rushing around le camp dans excitement pour a patrouille quand {PRONOUN/m_c/poss} patte landed faux sur a rocher! {PRONOUN/m_c/subject/CAP} pris a tumble, et ne peut pas help limping le repos le jour.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "trait": [
+        "adventurous",
+        "bold",
+        "daring",
+        "playful",
+        "childish"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sprain"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_sprain_anyapprenticemultitrait2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c snuck en dehors nuit sur a dare, mais soon venu hobbling dos camp tête lowered dans embarrassment. Seems aimer {PRONOUN/m_c/poss} patte a obtenu attrapé sur quelque chose dans le dark et caused {PRONOUN/m_c/object} trip!",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "trait": [
+        "adventurous",
+        "bold",
+        "childish",
+        "daring",
+        "playful",
+        "ambitious",
+        "troublesome",
+        "insecure",
+        "lonesome",
+        "nervous",
+        "sneaky"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sprain"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_sprain_anyapprenticemultitrait1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c overdid {PRONOUN/m_c/poss} dernier bataille formation session et sprained a paw.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "trait": [
+        "adventurous",
+        "ambitious",
+        "bold",
+        "daring",
+        "fierce",
+        "troublesome"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sprain"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_crackedpads_anyapprenticemultitraitappmentor1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c entraîné extra difficile impress {PRONOUN/m_c/poss} mentorer, r_c, mais maintenant finds {PRONOUN/m_c/poss} pattes be sore et bleeding.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ],
+      "trait": [
+        "ambitious",
+        "daring",
+        "bold",
+        "loyal"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cracked pads"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_sore_anyapprenticemultitraitappmentor1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c entraîné extra difficile impress {PRONOUN/m_c/poss} mentorer, r_c, mais is extremely sore quand {PRONOUN/m_c/subject} {VERB/m_c/wake/wakes} haut le suivant matin.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ],
+      "trait": [
+        "ambitious",
+        "daring",
+        "bold",
+        "loyal"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sore"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_clawwoundcatbite_anydefensepunish1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was blessé par r_c pour ne... pas défense le territoire well enough.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ],
+      "trait": [
+        "insecure",
+        "nervous",
+        "prudent",
+        "aimer"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "froid",
+        "fierce",
+        "righteous",
+        "strict",
+        "vengeful",
+        "loyal"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound",
+          "chat bite"
+        ],
+        "scars": [
+          "BRIDGE",
+          "CATBITE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par {PRONOUN/m_c/poss} mentorer, r_c, pour failing défendre le territoire well enough.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après {PRONOUN/m_c/poss} mentorer, r_c, blessé {PRONOUN/m_c/object} pour failing défendre le territoire well enough."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_clawwoundcatbite_anyapprenticemultitraitappmentorothercat3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was blessé par {PRONOUN/m_c/poss} mentorer, r_c, en tant que punishment pour accidentally wandering au-dessus le frontière.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "froid",
+        "fierce",
+        "righteous",
+        "strict",
+        "vengeful",
+        "loyal"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound",
+          "chat bite"
+        ],
+        "scars": [
+          "TOETRAP",
+          "CATBITE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par {PRONOUN/m_c/poss} mentorer, r_c, pour accidentally crossing le frontière.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après {PRONOUN/m_c/poss} mentorer blessé {PRONOUN/m_c/object} pour accidentally crossing le frontière."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_clawwoundcatbite_anyapprenticemultitraitappmentorothercat2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was blessé par {PRONOUN/m_c/poss} mentorer, r_c, en tant que punishment pour messing avec a Twoleg object.",
+    "m_c": {
+      "age": [
+        "adolescent"
+      ],
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ],
+      "trait": [
+        "troublesome",
+        "childish",
+        "playful",
+        "adventurous"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "froid",
+        "fierce",
+        "righteous",
+        "strict",
+        "vengeful",
+        "loyal"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound",
+          "chat bite"
+        ],
+        "scars": [
+          "TAILSCAR",
+          "CATBITE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par {PRONOUN/m_c/poss} mentorer, r_c, pour messing avec a Twoleg object.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après {PRONOUN/m_c/poss} mentorer blessé {PRONOUN/m_c/object} pour messing avec a Twoleg object."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_clawwound_anyapprenticemultitraitappmentorothercatskillfighter",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c et r_c were practicing bataille moves. r_c insisted ils keep leur griffes en dehors et m_c a obtenu blessé.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "FIGHTER,1"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "froid",
+        "fierce",
+        "righteous",
+        "strict",
+        "vengeful",
+        "daring",
+        "bold"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound"
+        ],
+        "scars": [
+          "RIGHTEAR"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par {PRONOUN/m_c/poss} mentorer, r_c, pendant bataille formation",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après {PRONOUN/m_c/poss} mentorer insisted sur formation avec unsheathed griffes."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_clawwoundcatbite_anydisobeypunish1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was mal par {PRONOUN/m_c/poss} mentorer, r_c, en tant que punishment pour disobeying {PRONOUN/r_c/object}.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ],
+      "trait": [
+        "troublesome",
+        "childish",
+        "playful"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "froid",
+        "fierce",
+        "righteous",
+        "strict",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound",
+          "chat bite"
+        ],
+        "scars": [
+          "LEFTEAR",
+          "CATBITE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par {PRONOUN/m_c/poss} mentorer, r_c, pour disobeying {PRONOUN/r_c/object}.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après {PRONOUN/m_c/poss} mentorer blessé {PRONOUN/m_c/object} pour disobeying {PRONOUN/r_c/object}."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_clawwoundcatbite_anymentorfight1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c combattu avec {PRONOUN/m_c/poss} mentorer, r_c, et was blessé.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "FIGHTER,1"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "froid",
+        "fierce",
+        "righteous",
+        "strict",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound",
+          "chat bite"
+        ],
+        "scars": [
+          "CHEEK",
+          "CATBITE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred après combattre avec {PRONOUN/m_c/poss} mentorer, r_c.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après combattre avec {PRONOUN/m_c/poss} mentorer."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_clawwound_anyapprenticemultitraitappmentorothercat1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 3,
+    "event_text": "m_c pourrait ne... pas handle {PRONOUN/m_c/poss} mentorer's, r_c, harsh formation et was blessé en tant que result.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ],
+      "trait": [
+        "prudent",
+        "compatissant",
+        "childish",
+        "insecure",
+        "lonesome",
+        "aimer",
+        "nervous",
+        "playful",
+        "strange",
+        "thoughtful"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "froid",
+        "fierce",
+        "righteous",
+        "strict",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound"
+        ],
+        "scars": [
+          "BELLY"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par {PRONOUN/m_c/poss} mentorer, r_c's, harsh formation",
+        "reg_death": "m_c est mort blessures caused par {PRONOUN/m_c/poss} mentorer's harsh formation"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_mangledleg_anyapprenticeappmentorothercat1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c's patte was badly blessé après r_c, {PRONOUN/m_c/poss} mentorer, a utilisé a Twoleg trap pendant a formation exercise.",
+    "m_c": {
+      "status": [
+        "apprenti"
+      ],
+      "relationship_status": [
+        "app/mentorer"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "froid",
+        "fierce",
+        "strict",
+        "adventurous"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "mangled leg"
+        ],
+        "scars": [
+          "MANLEG"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par {PRONOUN/m_c/poss} mentorer, r_c, quand {PRONOUN/r_c/subject} a utilisé a Twoleg trap pour formation",
+        "reg_death": "m_c est mort blessures caused par {PRONOUN/m_c/poss} mentorer using a Twoleg trap pour formation"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -10
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_crackedpads_anymultiage1",
+    "location": [
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c stepped sur quelques sharp pierres pendant que walking le long de le shoreline.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cracked pads"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_snakebite_anymultiage1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was bitten par a serpent, et miraculously survived!",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "snake bite"
+        ],
+        "scars": [
+          "SNAKE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a snake bite.",
+        "reg_death": "m_c est mort après {PRONOUN/m_c/subject} {VERB/m_c/were/was} bitten par a serpent.",
+        "lead_death": "après {PRONOUN/m_c/subject} {VERB/m_c/were/was} bitten par a serpent"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_bruises_anymultisage2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c n'était pas looking où {PRONOUN/m_c/subject} {VERB/m_c/were/was} going et tripped au-dessus a petit trunk, gaining a peu bruises.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bruises"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_dislocatedjoint_anymultiage2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c misstepped et slipped a rocher, dislocating a joint.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "dislocated joint"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_dislocatedjoint_anymultiage1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c slipped sur quelques rochers et dislocated {PRONOUN/m_c/poss} patte.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "dislocated joint"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_sprain_anymultiage5",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c slipped sur quelques rochers et twisted {PRONOUN/m_c/poss} patte.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sprain"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_sprain_anymultiage4",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c leapt a rocher, mais {PRONOUN/m_c/subject} n'ont pas fait land quite correct",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sprain"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_sprain_anymultiage3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c misstepped et slipped a rocher, spraining {PRONOUN/m_c/poss} patte.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sprain"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_sprain_anymultiage2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c n'était pas looking où {PRONOUN/m_c/subject} {VERB/m_c/were/was} going et tripped au-dessus a petit trunk, spraining {PRONOUN/m_c/poss} patte.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sprain"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_sprain_anymultiage1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c a obtenu {PRONOUN/m_c/poss} patte stuck dans a Twoleg trap, mais luckily échappé avec seulement a sprain.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sprain"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_crackedpads_any2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c a couru trop rapide au-dessus harsh sol et mal {PRONOUN/m_c/poss} paws.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cracked pads"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_crackedpads_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-des-feuilles-nues"
+    ],
+    "frequency": 4,
+    "event_text": "Le weather a été froid et dry, et m_c's patte pads have cracked en tant que result.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cracked pads"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_crackedpads_anyskillcampmultitrait1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c aidé strengthen le camp walls, mais scraped haut {PRONOUN/m_c/poss} patte pads dans le process.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "camp,2"
+      ],
+      "trait": [
+        "ambitious",
+        "loyal",
+        "responsable",
+        "strict",
+        "thoughtful",
+        "wise"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "cracked pads"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_sore_anymultiage2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c overexerted {PRONOUN/m_c/self}, et est feeling extremely sore.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sore"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_tornpelt_anyskillclevermultitrait2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was en dehors sur a walk seul quand {PRONOUN/m_c/subject} entendu a chien approaching! {PRONOUN/m_c/subject/CAP} crawled into a thorny shrub hide, mais a obtenu quelques nasty griffe dans le process.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "CLEVER,1"
+      ],
+      "trait": [
+        "nervous",
+        "wise",
+        "insecure",
+        "prudent",
+        "calm",
+        "sneaky",
+        "strange"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn pelt",
+          "scrapes",
+          "petit cut"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_tornpelt_anyskillclevermultitrait1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was en dehors sur a walk seul quand {PRONOUN/m_c/subject} entendu a renard approaching! {PRONOUN/m_c/subject/CAP} crawled into a thorny shrub hide, mais a obtenu quelques nasty griffe dans le process.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "skill": [
+        "CLEVER,1"
+      ],
+      "trait": [
+        "nervous",
+        "wise",
+        "insecure",
+        "prudent",
+        "calm",
+        "sneaky",
+        "strange"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn pelt",
+          "scrapes",
+          "petit cut"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_clawwound_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c combattu a rogue et pendant que {PRONOUN/m_c/subject} drove le trespasser loin {PRONOUN/m_c/subject} eu besoin be rushed le guérisseur tanière afterwards.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "new_cat": [
+      [
+        "rogue",
+        "réunion",
+        "exists"
+      ]
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "n_c:0"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer"
+        ],
+        "amount": -30
+      }
+    ],
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound"
+        ],
+        "scars": [
+          "SIDE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred quand {PRONOUN/m_c/subject} combattu a trespassing rogue.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après {PRONOUN/m_c/subject} combattu a trespassing rogue.",
+        "lead_death": "ne pouvait pas survive {PRONOUN/m_c/poss} blessures après {PRONOUN/m_c/subject} combattu a trespassing rogue"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_mangledtail_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c a obtenu {PRONOUN/m_c/poss} patte stuck dans a Twoleg trap, et pendant que {PRONOUN/m_c/subject} eventually échappé, {PRONOUN/m_c/poss} patte is heavily blessé.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "mangled leg"
+        ],
+        "scars": [
+          "MANLEG"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a Twoleg trap.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures caused par a Twoleg trap.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures caused par a Twoleg trap."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_mangledtail_anyothercatleader1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was maimed par r_c pour questioning {PRONOUN/r_c/poss} leadership.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "not_trait": [
+        "loyal",
+        "ambitious"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "chef"
+      ],
+      "trait": [
+        "ambitious",
+        "bloodthirsty",
+        "bold",
+        "froid",
+        "daring",
+        "fierce",
+        "righteous",
+        "strict",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "mangled leg"
+        ],
+        "scars": [
+          "MANLEG"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was maimed par r_c pour questioning {PRONOUN/r_c/poss} leadership.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après being maimed par r_c pour questioning {PRONOUN/r_c/poss} leadership."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_mangledtail_anynotskillfighter2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c's queue was badly blessé par a chien.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "mangled tail"
+        ],
+        "scars": [
+          "MANTAIL"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a dog.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après {PRONOUN/m_c/subject} {VERB/m_c/were/was} blessé par a chien.",
+        "lead_death": "est mort de {PRONOUN/m_c/poss} blessures après being blessé par a chien"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_mangledtail_anynotskillfighter1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c's queue was badly blessé par a renard.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "not_skill": [
+        "FIGHTER,2"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "mangled tail"
+        ],
+        "scars": [
+          "MANTAIL"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a fox.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après {PRONOUN/m_c/subject} {VERB/m_c/were/was} blessé par a renard.",
+        "lead_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après being blessé par a renard"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_catbite_anyothercat1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was mal par r_c pour disobeying orders.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "médiateur",
+        "médiateur apprenti",
+        "guérisseur",
+        "guérisseur apprenti"
+      ],
+      "not_trait": [
+        "loyal",
+        "ambitious"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "chef",
+        "lieutenant"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "bold",
+        "froid",
+        "fierce",
+        "righteous",
+        "strict",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "chat bite",
+          "claw-wound"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par r_c pour disobeying orders.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après being blessé par r_c pour disobeying {PRONOUN/r_c/object}."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_catbite_anyothercat2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 1,
+    "event_text": "m_c was mal par r_c pour éloquence en dehors against {PRONOUN/r_c/object}.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "médiateur",
+        "médiateur apprenti",
+        "guérisseur",
+        "guérisseur apprenti"
+      ],
+      "not_trait": [
+        "loyal"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "chef",
+        "lieutenant"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "bold",
+        "froid",
+        "fierce",
+        "righteous",
+        "strict",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "chat bite",
+          "claw-wound"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par r_c pour éloquence en dehors against {PRONOUN/r_c/object}.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après being blessé par r_c pour {PRONOUN/m_c/poss} dissent."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -15
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_catbite_anyothercatleader1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was blessé par r_c faire un example en dehors de {PRONOUN/m_c/object}.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "chef"
+      ],
+      "trait": [
+        "bloodthirsty",
+        "bold",
+        "froid",
+        "fierce",
+        "righteous",
+        "strict",
+        "vengeful"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "chat bite",
+          "claw-wound"
+        ],
+        "scars": [
+          "CATBITE",
+          "ONE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par r_c faire un example en dehors de {PRONOUN/m_c/object}.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après being blessé par r_c faire un example en dehors de {PRONOUN/m_c/object}."
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "m_c"
+        ],
+        "cats_to": [
+          "r_c"
+        ],
+        "mutual": true,
+        "values": [
+          "aimer",
+          "comfort",
+          "confiance",
+          "respect"
+        ],
+        "amount": -20
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_smallcut_anymultiage1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was helping reinforce le camp walls quand {PRONOUN/m_c/subject} a obtenu a thorn stuck dans {PRONOUN/m_c/poss} patte.",
+    "m_c": {
+      "age": [
+        "senior",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "petit cut"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_smallcut_any1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was en essayant de fluff haut {PRONOUN/m_c/poss} nid quand {PRONOUN/m_c/subject} découvert ce {PRONOUN/m_c/subject} {VERB/m_c/were/was} le victim a prank. renard-dung! Il y a maintenant a sharp thorn embedded dans {PRONOUN/m_c/poss} patte.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "petit cut"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_beesting_multiany3",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-verte",
+      "Saison-des-nouvelles-feuilles"
+    ],
+    "frequency": 4,
+    "event_text": "m_c trouvé a patch flowering catmint! Non one else is around, donc {PRONOUN/m_c/subject} {VERB/m_c/bend/bends} bas et {VERB/m_c/take/takes} a grand mordre-- Yowch! A bee! {PRONOUN/m_c/subject/CAP} {VERB/m_c/come/comes} maison avec a swollen visage",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bee sting"
+        ],
+        "scars": [
+          "BRIDGE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c, unbelievably, was scarred quand {PRONOUN/m_c/subject} essayé manger a bee.",
+        "reg_death": "m_c est mort complications caused par a bee sting.",
+        "lead_death": "est mort complications caused par a bee sting"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_tornear_anymultistatus2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c accidentally crossed le frontière sur patrouille et a obtenu {PRONOUN/m_c/poss} oreille torn par un ennemi guerrier.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "apprenti",
+        "lieutenant",
+        "chef",
+        "guerrier",
+        "guérisseur",
+        "guérisseur apprenti"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn ear"
+        ],
+        "scars": [
+          "LEFTEAR"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c's oreille was torn quand {PRONOUN/m_c/subject} accidentally crossed le frontière et was attrapé par un ennemi guerrier.",
+        "reg_death": "m_c est mort un blessure un ennemi guerrier.",
+        "lead_death": "succumbed un blessure un ennemi guerrier"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile",
+        "neutral"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "gen_injury_tornear_anymultistatus1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c attrapé a chat another clan trespassing sur leur territoire et {PRONOUN/m_c/poss} oreille was torn dans le ensuing scuffle.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "apprenti",
+        "guerrier",
+        "chef",
+        "lieutenant",
+        "guérisseur",
+        "guérisseur apprenti"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "torn ear"
+        ],
+        "scars": [
+          "RIGHTEAR"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c's oreille was torn dans a scuffle quand {PRONOUN/m_c/subject} chased éteint un ennemi guerrier.",
+        "reg_death": "m_c est mort après un ennemi guerrier blessé {PRONOUN/m_c/object}.",
+        "lead_death": "après being blessé par un ennemi guerrier"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile",
+        "neutral"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "gen_injury_ratbite_anyany1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was attaqué par a groupe rats! {PRONOUN/m_c/subject/CAP} réussi combat eux éteint mais n'ont pas fait escape unscathed.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "médiateur",
+        "médiateur apprenti",
+        "guérisseur",
+        "guérisseur apprenti"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "rat bite"
+        ],
+        "scars": [
+          "RATBITE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred quand {PRONOUN/m_c/subject} {VERB/m_c/were/was} attaqué par a groupe rats.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après {PRONOUN/m_c/subject} {VERB/m_c/were/was} attaqué par a groupe rats.",
+        "lead_death": "ne pouvait pas survive {PRONOUN/m_c/poss} blessures après {PRONOUN/m_c/subject} {VERB/m_c/were/was} attaqué par a groupe rats"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_beesting_multiany2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-verte",
+      "Saison-des-nouvelles-feuilles"
+    ],
+    "frequency": 4,
+    "event_text": "Le jour is donc agréable en dehors aujourd'hui ce m_c décidé de sneak en dehors camp et aller jouer dans le fleurs sans anyone noticing. {PRONOUN/m_c/subject/CAP} venir dos avec a swollen patte, having stepped sur a bee.",
+    "m_c": {
+      "age": [
+        "kitten"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bee sting"
+        ],
+        "scars": [
+          "QUILLCHUNK"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c, unbelievably, was scarred quand {PRONOUN/m_c/subject} stepped sur a bee.",
+        "reg_death": "m_c est mort complications caused par a bee sting."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_beesting_multiany1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "Saison-verte",
+      "Saison-des-nouvelles-feuilles"
+    ],
+    "frequency": 4,
+    "event_text": "camp was supposed be sûr mais m_c trouvé bees en essayant de form a hive dans a corner camp Annoyed par leur buzzing, m_c attaqué eux et a obtenu swarmed par bees.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "bee sting"
+        ],
+        "scars": [
+          "BRIDGE"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred par a swarm bees.",
+        "reg_death": "m_c est mort complications caused par bee stings.",
+        "lead_death": "est mort complications caused par bee stings"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_headache_anyany1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c réveillé haut avec a mild headache, mais allé propos de {PRONOUN/m_c/poss} jour anyway, en essayant de ignore le nagging douleur",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "headache"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_severeheadache_anyany1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c réveillé haut avec a splitting headache, et ne pouvait pas obtenir en dehors de {PRONOUN/m_c/poss} nid. {PRONOUN/m_c/subject/CAP} spent le entire jour curled haut en essayant de avoid light et noise donc ce le throbbing douleur pourrait subside.",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "n'importe"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "severe headache"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_mangledleg_anymultistatusnotcareful1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 2,
+    "event_text": "Pendant que patrolling le o_c_n frontières m_c stepped sur a concealed pit trap set par quoi semblait be o_c_n guerriers. m_c freezes avec shock as {PRONOUN/m_c/subject} {VERB/m_c/plunge/plunges} into le depths le trap. Le other chats sur le patrouille flank {PRONOUN/m_c/object} comme {PRONOUN/m_c/subject} {VERB/m_c/limp/limps} dos le camp",
+    "m_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "apprenti",
+        "guerrier",
+        "guérisseur",
+        "guérisseur apprenti",
+        "chef",
+        "lieutenant"
+      ],
+      "not_trait": [
+        "prudent"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "mangled leg"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred après falling into a o_c_n trap.",
+        "reg_death": "m_c est mort après falling into a o_c_n trap.",
+        "lead_death": "est mort après falling into a o_c_n trap"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -2
+    }
+  },
+  {
+    "event_id": "gen_injury_war_clawwound_anymultitraitmultistatus1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "Pendant a skirmish avec o_c_n, m_c pris a blow meant pour r_c.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "chef",
+        "lieutenant"
+      ],
+      "trait": [
+        "fierce",
+        "bloodthirsty",
+        "charismatic",
+        "bold",
+        "daring",
+        "ambitious",
+        "confident",
+        "adventurous",
+        "vengeful",
+        "competitive",
+        "rebellious",
+        "flamboyant"
+      ]
+    },
+    "r_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "chef",
+        "lieutenant"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "battle_injury"
+        ],
+        "scars": []
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred dans a combat against o_c_n.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures Après bataille avec o_c_n.",
+        "lead_death": "{PRONOUN/m_c/poss} blessé Après bataille avec o_c_n"
+      }
+    ],
+    "relationships": [
+      {
+        "cats_from": [
+          "r_c"
+        ],
+        "cats_to": [
+          "m_c"
+        ],
+        "mutual": true,
+        "values": [
+          "confiance",
+          "respect"
+        ],
+        "amount": 15
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": -1
+    }
+  },
+  {
+    "event_id": "gen_injury_freshkill_anyrat1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was prendre quelques proie le gibier bon pile seulement trouver a horde rats! {PRONOUN/m_c/subject/CAP} appelé r_c pour help et together ils combattu éteint le rats, mais ne... pas avant being blessé.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "r_c": {
+      "age": [
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "injuries": [
+          "rat_bite"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c",
+          "r_c"
+        ],
+        "scar": "m_c {VERB/m_c/were/was} blessé pendant que défense le gibier bon pile rats.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après défense le gibier bon pile rats.",
+        "lead_death": "{VERB/m_c/were/was} tué par rats pendant que défense le gibier bon pile"
+      }
+    ],
+    "supplies": [
+      {
+        "type": "freshkill",
+        "trigger": [
+          "excess"
+        ],
+        "adjust": "reduce_eighth"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_freshkill_anyrat2",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was prendre quelques proie le gibier bon pile seulement trouver a horde rats! Pendant que m_c réussi combat éteint chaque dernier rat, {PRONOUN/m_c/subject} a obtenu blessé dans le process.",
+    "m_c": {
+      "age": [
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "rat_bite"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c {VERB/m_c/were/was} blessé pendant que défense le gibier bon pile rats.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après défense le gibier bon pile rats.",
+        "lead_death": "{VERB/m_c/were/was} tué par rats pendant que défense le gibier bon pile"
+      }
+    ],
+    "supplies": [
+      {
+        "type": "freshkill",
+        "trigger": [
+          "excess"
+        ],
+        "adjust": "reduce_eighth"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_misc_war_medcat_assist1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "tags": [
+      "clan:guérisseur"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was parti badly blessé pendant a bataille avec o_c_n. Surprisingly, le o_c_n guérisseur cares pour {PRONOUN/m_c/object} jusqu'à {PRONOUN/m_c/poss} Clanmates obtenir là",
+    "m_c": {
+      "status": [
+        "guerrier",
+        "chef",
+        "lieutenant",
+        "apprenti"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "battle_injury"
+        ],
+        "scars": []
+      },
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "battle_injury"
+        ],
+        "scars": []
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred Après skirmish avec a warring clan",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures Après skirmish avec a warring clan",
+        "lead_death": "est mort blessures Après skirmish avec a warring clan"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": 1
+    }
+  },
+  {
+    "event_id": "gen_misc_war_medcat_assist2_excess",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "Having entendu ce o_c_n was running bas sur vital emergency herbes m_c gathers haut quelques excess stock et fait le trek. However, avec a bouche plein feuilles m_c takes a griffe le visage avant {PRONOUN/m_c/subject} peut explain {PRONOUN/m_c/poss} intentions.",
+    "m_c": {
+      "status": [
+        "guérisseur"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound"
+        ],
+        "scars": [
+          "SNOUT",
+          "Visage",
+          "BRIDGE",
+          "CHEEK"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred après bringing herbes a warring clan",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après bringing herbes a warring clan",
+        "lead_death": "est mort blessures après bringing herbes a warring clan"
+      }
+    ],
+    "supplies": [
+      {
+        "type": "any_herb",
+        "trigger": [
+          "excess"
+        ],
+        "adjust": "reduce_eighth"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": 2
+    }
+  },
+  {
+    "event_id": "gen_misc_war_medcat_assist2_low",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "Despite le clan's alarmingly bas stock herbes m_c brings quoi scant amount ils have o_c_n, having entendu leur crisis. However, avec a plein bouche, m_c takes a griffe le visage avant {PRONOUN/m_c/subject} peut explain {PRONOUN/m_c/poss} intentions.",
+    "m_c": {
+      "status": [
+        "guérisseur"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "claw-wound"
+        ],
+        "scars": [
+          "SNOUT",
+          "Visage",
+          "BRIDGE",
+          "CHEEK"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred après bringing herbes a warring clan",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après bringing herbes a warring clan",
+        "lead_death": "est mort blessures après bringing herbes a warring clan"
+      }
+    ],
+    "supplies": [
+      {
+        "type": "any_herb",
+        "trigger": [
+          "bas"
+        ],
+        "adjust": "reduce_full"
+      }
+    ],
+    "other_clan": {
+      "current_rep": [
+        "hostile"
+      ],
+      "changed": 4
+    }
+  },
+  {
+    "event_id": "gen_injury_war_showmercy1",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c gazes fearfully haut le o_c_n guerrier, whose dents are bared et prêt deliver le killing blow. quelque chose dans {PRONOUN/m_c/poss} yeux doit have shaken eux however, as ils bound loin sans finishing le travail",
+    "m_c": {
+      "status": [
+        "n'importe"
+      ],
+      "age": [
+        "kitten",
+        "adolescent",
+        "jeune adult",
+        "adult",
+        "senior adult",
+        "senior"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "battle_injury"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred Après vicious attaque a warring clan",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures Après vicious attaque a warring clan",
+        "lead_death": "est mort blessures après un attaque a warring clan"
+      }
+    ],
+    "other_clan": {
+      "changed": 2
+    }
+  },
+  {
+    "event_id": "gen_injury_war_predatorsaved",
+    "location": [
+      "n'importe"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "m_c acts sans thinking, saving le vie a o_c_n guerrier par chasing éteint le predator attempting faire eux leur lunch.",
+    "m_c": {
+      "status": [
+        "guerrier",
+        "lieutenant",
+        "chef",
+        "guérisseur",
+        "guérisseur apprenti",
+        "apprenti"
+      ],
+      "trait": [
+        "fierce",
+        "righteous",
+        "daring",
+        "compatissant",
+        "responsable",
+        "arrogant",
+        "confident"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "small_bite_injury"
+        ],
+        "scars": []
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c was scarred après protecting un ennemi guerrier.",
+        "reg_death": "m_c est mort de {PRONOUN/m_c/poss} blessures après protecting un ennemi guerrier.",
+        "lead_death": "est mort blessures après protecting un ennemi guerrier"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_sprain_anyapprentice1",
+    "location": [
+      "forêt",
+      "plains",
+      "mountainous",
+      "desert"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "frequency": 4,
+    "event_text": "m_c was running around sur patrouille quand {PRONOUN/m_c/poss} patte landed correct dans a lapin hole. {PRONOUN/m_c/subject/CAP} limped le whole façon maison",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guérisseur apprenti",
+        "médiateur apprenti"
+      ],
+      "trait": [
+        "adventurous",
+        "bold",
+        "daring",
+        "playful",
+        "childish",
+        "ambitious",
+        "confident",
+        "competitive",
+        "oblivious"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "sprain"
+        ],
+        "scars": []
+      }
+    ]
+  },
+  {
+    "event_id": "gen_injury_war_cliffsaved",
+    "location": [
+      "mountainous",
+      "beach"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 4,
+    "event_text": "A o_c_n guerrier nearly tombé a cliff pendant a frontière skirmish. m_c pulled {PRONOUN/m_c/poss} ennemi dos haut certain death, despite {PRONOUN/m_c/poss} bataille blessures",
+    "m_c": {
+      "status": [
+        "guerrier",
+        "lieutenant",
+        "chef",
+        "apprenti"
+      ],
+      "trait": [
+        "bold",
+        "charismatic",
+        "daring",
+        "righteous",
+        "strict",
+        "compatissant",
+        "thoughtful",
+        "confident",
+        "adventurous",
+        "prudent",
+        "calm",
+        "aimer",
+        "responsable",
+        "wise",
+        "sincere"
+      ]
+    },
+    "injury": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "injuries": [
+          "battle_injury"
+        ],
+        "scars": []
+      }
+    ],
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "scar": "m_c gained a scar a frontière skirmish.",
+        "reg_death": "m_c est mort à {PRONOUN/m_c/poss} blessures a frontière skirmish.",
+        "lead_death": "est mort à {PRONOUN/m_c/poss} blessures a frontière skirmish"
+      }
+    ],
+    "other_clan": {
+      "changed": 2,
+      "current_rep": [
+        "hostile",
+        "neutral"
+      ]
+    }
+  }
+]

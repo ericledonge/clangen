@@ -1,0 +1,64 @@
+[
+  {
+    "id": "gen_newborn",
+    "thoughts": [
+      "Mewls pitifully pour milk",
+      "Essaie figure en en dehors tous le smells autour {PRONOUN/m_c/object}",
+      "Snoozes peacefully",
+      "Essaie ouvert {PRONOUN/m_c/poss} eyes, mais it's tous blurry",
+      "Tête vide",
+      "Almost rolled en en dehors le nest",
+      "A essayé suckling sur un piece bedding",
+      "Est squealing loudly",
+      "Mewls someone nudging {PRONOUN/m_c/object}",
+      "Hisses tous le strange nouveau smells",
+      "Mewls pour attention",
+      "Puffs {PRONOUN/m_c/poss} fur en en dehors un nouveau smell"
+    ],
+    "main_age_constraint": [
+      "newborn"
+    ]
+  },
+  {
+    "id": "gen_newborn_to_parent",
+    "thoughts": [
+      "Snuggles closer r_c",
+      "Smells r_c et immédiatement perks haut",
+      "Mews r_c as {PRONOUN/r_c/subject} {VERB/r_c/shift/shifts} dans le nest",
+      "Squeaks pitifully as r_c checks sur {PRONOUN/m_c/object}",
+      "Nuzzles haut r_c avec un purr",
+      "Squeaks pitifully as r_c Fait la toilette de {PRONOUN/m_c/object}",
+      "Purrs pendant que suckling milk",
+      "Squeals quand r_c gets en en dehors le nest"
+    ],
+    "main_age_constraint": [
+      "newborn"
+    ],
+    "relationship_constraint": [
+      "child/parent"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "gen_newborn_to_sibling",
+    "thoughts": [
+      "A essayé suckling sur r_c's queue",
+      "Est being buried sous r_c",
+      "Was almost shoved en en dehors le nest par r_c"
+    ],
+    "main_age_constraint": [
+      "newborn"
+    ],
+    "random_age_constraint": [
+      "newborn"
+    ],
+    "relationship_constraint": [
+      "siblings"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "general_death_starclan_thoughts",
+    "thoughts": [
+      "Est surpris se retrouver {PRONOUN/m_c/self} marchant parmi les étoiles du Pelage d'Argent",
+      "Supplie le clan des Étoiles renvoyer {PRONOUN/m_c/object} en arrière",
+      "Regarde {PRONOUN/m_c/poss} sa propre veillée",
+      "Veut consoler un camarade de clan qui pleure sur {PRONOUN/m_c/object}",
+      "Est submergé après avoir rencontré tant chats étoilés",
+      "Regrette d'avoir quitté {PRONOUN/m_c/poss} le clan sans {PRONOUN/m_c/object}",
+      "Est surpris le chats qui stayed à {PRONOUN/m_c/poss} veillée le longest",
+      "Se sent coupable pour le grief {PRONOUN/m_c/poss} mort a apporté",
+      "Ne peut pas se tenir debout le sight de {PRONOUN/m_c/poss} own mort corps",
+      "A essayé pressing against {PRONOUN/m_c/poss} grieving camarades de clan",
+      "Est shocked hearing quoi {PRONOUN/m_c/poss} camarades de clan penser de {PRONOUN/m_c/object} à {PRONOUN/m_c/poss} veillée",
+      "Was a apporté tears regarde {PRONOUN/m_c/poss} camarades de clan grieve pour {PRONOUN/m_c/object}"
+    ]
+  },
+  {
+    "id": "parent_death_to_newborn",
+    "thoughts": [
+      "S'accroche le warmth de {PRONOUN/m_c/poss} litter",
+      "Doesn't vouloir partir {PRONOUN/m_c/poss} litter derrière",
+      "Est heureux {PRONOUN/m_c/poss} litter gets grow haut even si il Est sans {PRONOUN/m_c/object}",
+      "Sanglote knowing {PRONOUN/m_c/poss} chatons won't grow haut knowing {PRONOUN/m_c/object}",
+      "Se sent peace knowing {PRONOUN/m_c/poss} camarades de clan va care pour {PRONOUN/m_c/poss} chatons"
+    ],
+    "random_age_constraint": [
+      "newborn"
+    ],
+    "relationship_constraint": [
+      "parent/child"
+    ]
+  }
+]

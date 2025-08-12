@@ -1,0 +1,304 @@
+[
+  {
+    "id": "med_cat_app_gen",
+    "thoughts": [
+      "Est se demande si {PRONOUN/m_c/subject} {VERB/m_c/are/is} bon enough devenir un guérisseur",
+      "Helps apply un poultice un petit blessure",
+      "Est enjoying apprentissage tous le herbes médicinales un guérisseur needs!",
+      "Est memorizing le names tous le herbes médicinales",
+      "Est practicing applying cobwebs blessures",
+      "Est sorting en en dehors tous le ancien herbes médicinales le den",
+      "fait sûr le nests dans le guérisseur den sont as comfortable as possible",
+      "Est prêt prendre care n'importe patients",
+      "Est un bit dépassé tout là Est pour apprendre propos guérison",
+      "Est apprentissage le meilleur façon remove un thorn un patte pad",
+      "Est apprentissage comment treat un burn",
+      "Est apprentissage comment dire le difference entre whitecough et greencough un sûr distance",
+      "Est prendre {PRONOUN/m_c/poss} entraînement très seriously",
+      "Est apprentissage le tôt signs infection",
+      "Est memorizing tous le places chatmint grows",
+      "Wonders si clan des Étoiles va send {PRONOUN/m_c/object} un practice sign avant un real one",
+      "Est neatly stacking bundles herbes médicinales après drying"
+    ]
+  },
+  {
+    "id": "med_cat_alive_apprentice",
+    "thoughts": [
+      "Wonders si r_c voudrait ont been un mieux healer",
+      "Souhaite le autre apprentis pourrait understand comment {PRONOUN/m_c/subject} sentir",
+      "Souhaite {PRONOUN/m_c/subject} understood l'apprenti's inside jokes",
+      "Espère r_c va venir avec {PRONOUN/m_c/object} pour aider cueillir herbes médicinales",
+      "Est assuring r_c ce tout Est okay",
+      "Est se demande si clan des Étoiles Est visiting r_c ses rêves",
+      "Est realizing comment seul il peut be be un guérisseur apprenti",
+      "Regarde autre apprentis s's'entraîner"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "mediator apprenti",
+      "médecine chat apprenti"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "medicine_cat_apprentice_alive_elder",
+    "thoughts": [
+      "Was a demandé cueillir bon moss pour l'anciens' bedding",
+      "Prévoit pour visiter l'anciens soon",
+      "Est checking dans sur l'anciens' den",
+      "Prévoit pour aider l'anciens avec leur ticks",
+      "Est helping repair l'anciens' den",
+      "S'assure que r_c Est breathing okay",
+      "Est espérer faire r_c sentir younger aujourd'hui",
+      "Est apprentissage comment relieve r_c's joint douleur",
+      "Est studying le effects aging avec r_c's reluctant help"
+    ],
+    "random_status_constraint": [
+      "ancien"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "medicine_cat_apprentice_to_medicine_cat",
+    "thoughts": [
+      "Veut pour aider r_c cueillir bon herbes médicinales",
+      "Regarde r_c work",
+      "Demande r_c propos le meilleur façon pour aider avec bee stings",
+      "Est asking r_c pour guidance propos un récents rêve",
+      "Demande r_c comment dire quelque chose Est un sign de clan des Étoiles",
+      "Espère pour apprendre r_c's expertise",
+      "Demande r_c comment dire le difference entre un sprain et un dislochated joint"
+    ],
+    "random_status_constraint": [
+      "médecine chat"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "insecure_medicine_cat_apprentice",
+    "thoughts": [
+      "Est se demande si {PRONOUN/m_c/subject} {VERB/m_c/are/is} un bon enough guérisseur apprenti",
+      "Est toujours s'inquiète propos de {PRONOUN/m_c/poss} patients",
+      "Est inquiet propos un greencough outbreak",
+      "Est terrified misdiagnosing quelque chose serious",
+      "Isn't sûr si {PRONOUN/m_c/subject} peut handle le stress caring pour le clan",
+      "Est holding en arrière tears après using le faux herbes médicinales",
+      "Est upset après {PRONOUN/m_c/subject} froze le sight sang un minor blessure"
+    ],
+    "main_trait_constraint": [
+      "insecure",
+      "nervous"
+    ]
+  },
+  {
+    "id": "meanie_medicine_cat_apprentice",
+    "thoughts": [
+      "Est espérer {PRONOUN/m_c/poss} guérisseur nom va end dans -claw",
+      "Veut pour apprendre quelques combat moves... juste dans case",
+      "Est keeping quelque chose hidden dans le en arrière guérisseur den",
+      "Est se demande si clan des Étoiles uses greencough weed en en dehors le weaker members le clan",
+      "Doesn't understand le point keeping sickly ancien anciens en bonne santé avec precious herbes médicinales",
+      "Est seen secretly leaving camp wash {PRONOUN/m_c/poss} pattes dans un creek",
+      "Est studying le effects mortberries"
+    ],
+    "main_trait_constraint": [
+      "bloodthirsty",
+      "froid",
+      "vengeful",
+      "fierce"
+    ]
+  },
+  {
+    "id": "nice_medicine_cat_apprentice",
+    "thoughts": [
+      "Est vowing pour aider n'importe chat dans avoir besoin",
+      "Est looking à clan des Étoiles pour guidance dans un difficult decision",
+      "Pense comment keep le clan sûr et en bonne santé",
+      "Est rêveing propos prendre care un patient",
+      "Est arguing ce chats errants et solitaires deserve help trop"
+    ],
+    "main_trait_constraint": [
+      "thoughtful",
+      "righteous",
+      "aimer",
+      "compatissant",
+      "sincere"
+    ]
+  },
+  {
+    "id": "nice_medicine_cat_apprentice_to_meanie_med",
+    "thoughts": [
+      "Est unsure r_c's treatment methods",
+      "Wonders pourquoi r_c decided be un guérisseur",
+      "Est inquiet r_c likes mal patients",
+      "Est skeptical de clan des Étoiles's choix r_c as un guérisseur",
+      "Est startled trouver r_c un a stockpile mortberries"
+    ],
+    "main_trait_constraint": [
+      "thoughtful",
+      "righteous",
+      "aimer",
+      "compatissant",
+      "sincere"
+    ],
+    "random_trait_constraint": [
+      "bloodthirsty",
+      "froid",
+      "vengeful",
+      "fierce"
+    ],
+    "random_status_constraint": [
+      "médecine chat"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "medicine_cat_apprentice_meanie_to_meanie_med",
+    "thoughts": [
+      "Est plotting le downfall c_n avec r_c",
+      "Est réunion secretly avec r_c discuss un nouveau 'treatment' method",
+      "Est helping r_c secretly cueillir mortberries",
+      "Est delighted trouver r_c Se sent le même façon propos faible chats",
+      "Est glad r_c Est against partage vie-saving herbes médicinales avec ennemi Clans",
+      "Est standing avec r_c, les deux glaring sur leur newest vict-, erm, 'patients'",
+      "Est apprentissage le meilleur façon faire un mort regarder aimer un accident r_c",
+      "Est discussing attaquer autre guérisseurs le suivant half-lune avec r_c"
+    ],
+    "random_trait_constraint": [
+      "bloodthirsty",
+      "froid",
+      "vengeful",
+      "fierce"
+    ],
+    "random_status_constraint": [
+      "médecine chat"
+    ],
+    "main_trait_constraint": [
+      "bloodthirsty",
+      "froid",
+      "vengeful",
+      "fierce"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "meanie_medicine_cat_apprentice_to_nice_med",
+    "thoughts": [
+      "Pense r_c Est loin trop soft avec {PRONOUN/r_c/poss} patients",
+      "Souhaite r_c wasn't donc soft",
+      "Has promise r_c {PRONOUN/m_c/subject} won't cueillir mortberries encore"
+    ],
+    "random_trait_constraint": [
+      "thoughtful",
+      "righteous",
+      "aimer",
+      "compatissant",
+      "sincere"
+    ],
+    "random_status_constraint": [
+      "médecine chat"
+    ],
+    "main_trait_constraint": [
+      "bloodthirsty",
+      "froid",
+      "vengeful",
+      "fierce"
+    ],
+    "random_living_status": [
+      "living"
+    ]
+  },
+  {
+    "id": "med_cat_app_to_dead_SC_kit",
+    "thoughts": [
+      "Est se demande si r_c voudrait ont bothered {PRONOUN/m_c/object} pendant que {PRONOUN/m_c/subject} {VERB/m_c/were/was} sorting herbes médicinales",
+      "Wonders si {PRONOUN/m_c/subject} voudrait ont avait treat r_c pour chatontencough",
+      "Wonders si r_c voudrait ont voulait be un guérisseur trop"
+    ],
+    "random_status_constraint": [
+      "kitten"
+    ],
+    "random_living_status": [
+      "starclan"
+    ]
+  },
+  {
+    "id": "general_med_cat_app_to_dead_starclan_newborn1",
+    "thoughts": [
+      "Wonders si {PRONOUN/m_c/subject} voudrait ont gotten le chance faire r_c's premier vérification-up",
+      "Peut encore smell le bitter herbes médicinales ce {PRONOUN/m_c/subject} desperately fetched essayer et save r_c sa vie",
+      "A pensé {PRONOUN/m_c/subject} a entendu r_c's mewls, mais était faux",
+      "Contemplates comment court r_c sa vie était et comment beaucoup {PRONOUN/r_c/subject} {VERB/m_c/are/is} missing",
+      "Est questioning si r_c voudrait grow haut dans clan des Étoiles ou stay un nouveau-né",
+      "Prays ce r_c Est en bonne santé et receives le force {PRONOUN/r_c/subject} avoir besoin grow dans clan des Étoiles",
+      "Est finalement accepting {PRONOUN/m_c/subject} a fait tous {PRONOUN/m_c/subject} pourrait save r_c",
+      "Est pondering which role r_c voudrait ont been",
+      "Ponders comment clan des Étoiles voudrait deal avec r_c",
+      "A pensé {PRONOUN/m_c/subject} encountered r_c pendant que scavenging pour herbes médicinales, mais il était un trick de {PRONOUN/m_c/poss} mind",
+      "Est écoute le reason derrière r_c's nom avec un fond smile",
+      "Wonders si nouveau-né chatons grow haut be adults ou stay jeune forever dans clan des Étoiles",
+      "Est asking clan des Étoiles pourquoi ils prendre nouveau-nés à Pelage d'Argent",
+      "Prays ce tous le nouveau-né chatons dans clan des Étoiles obtenir enough nourriture stay fort",
+      "Est contemplating clan des Étoiles et pourquoi ils voudrait allow nouveau-nés pass",
+      "Est reflecting sur r_c's pelt, et Est triste {PRONOUN/m_c/subject} jamais savait {PRONOUN/r_c/poss} œil color",
+      "Was startled rencontrer un nouveau-né chaton pendant que rêveing et ponders quoi il meant",
+      "Was spooked quand {PRONOUN/m_c/subject} était en en dehors collecting herbes médicinales et encountered un ghostly nouveau-né, which disappeared quand noticed",
+      "Est asking {PRONOUN/m_c/poss} mentorer pourquoi clan des Étoiles allows nouveau-nés join Pelage d'Argent",
+      "Est vowing jamais let autre nouveau-né join clan des Étoiles's ranks"
+    ],
+    "random_status_constraint": [
+      "newborn"
+    ],
+    "random_living_status": [
+      "starclan"
+    ]
+  },
+  {
+    "id": "plain_med_cat_app_to_dead_starclan_newborn",
+    "thoughts": [
+      "Est se demande si r_c était un partie le étoiles la nuit dernière",
+      "A pensé {PRONOUN/m_c/subject} a entendu r_c's mewls, mais il était juste le vent",
+      "Est questioning qui voudrait provide pour r_c dans clan des Étoiles",
+      "Wonders si r_c voudrait ont a joué avec le insects dans le herbe si {PRONOUN/r_c/subject} avait temps grow haut",
+      "Questions si r_c's esprit exists dans le tall herbe",
+      "A pensé {PRONOUN/m_c/subject} a vu r_c's esprit hanging autour le nursery tunnel",
+      "Wonders si r_c gets venture en en dehors le tunnels dans clan des Étoiles",
+      "A pensé {PRONOUN/m_c/subject} a vu r_c playing avec le roots le arbre mais sadly shakes éteint le a pensé",
+      "Was surpris trouver r_c's spot dans le nursery chaud malgré {PRONOUN/r_c/object} being avec le étoiles maintenant",
+      "Est pondering si r_c voudrait stay dans tunnels ou aller en en dehors un explore le territoire dans clan des Étoiles",
+      "Wonders si le nouveau-nés dans clan des Étoiles va ever obtenir pour jouer et courir travers ouvert fields",
+      "Prays à clan des Étoiles ce le passed nouveau-né chatons obtenir sentir le vent travers leur pelt"
+    ],
+    "biome": [
+      "plains"
+    ],
+    "random_living_status": [
+      "starclan"
+    ]
+  },
+  {
+    "id": "med_cat_app_dead_app",
+    "thoughts": [
+      "Est se demande si r_c voudrait ont been {PRONOUN/m_c/poss} ami",
+      "Wonders si {PRONOUN/m_c/subject} voudrait ont swapped secrets avec r_c"
+    ],
+    "random_status_constraint": [
+      "apprenti",
+      "mediator apprenti",
+      "médecine chat apprenti"
+    ],
+    "random_living_status": [
+      "starclan"
+    ]
+  }
+]

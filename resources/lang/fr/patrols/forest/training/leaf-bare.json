@@ -1,0 +1,507 @@
+[
+  {
+    "patrol_id": "fst_train_leafbareromanticstroll_20locked1",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [
+      "romance"
+    ],
+    "patrol_art": "gen_flower_date_warrior_warrior",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "all apprentices": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l thinks r_c is, well, vraiment, juste - uh, juste swell, et {PRONOUN/p_l/subject} {VERB/p_l/think/thinks} r_c pourrait aimer {PRONOUN/p_l/object} aussi/trop. {PRONOUN/p_l/subject/CAP}{VERB/p_l/'ve/'s} been building haut {PRONOUN/p_l/poss} confidence, et {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} going demander r_c spend quelques temps together, juste le two eux/elles, ceci/cela après-midi",
+    "decline_text": "Unfortunately, r_c is sent sur un après-midi frontière patrouille avant p_l peut say n'importe quoi",
+    "chance_of_success": 60,
+    "relationship_constraint": [
+      "fancies",
+      "not_mates"
+    ],
+    "success_outcomes": [
+      {
+        "text": "r_c agrees le walk, tail-tip twitching avec excitement. It's a feeling p_l openly mirrors, ears forward, pelt prickling avec anxiety dans le meilleur façon comme ils/elles pad travers le forêt together. Le mildest leaf-bare frosts is un excuse huddle proche pour warmth.",
+        "exp": 20,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Tout p_l's bravoure is rewarded quand r_c dit oui Le pair tête en dehors pour leur romantic stroll, paws et tails leaving sweeping traque dans le frosted forêt floor, un artwork irrelevant two chats beaucoup plus absorbed dans chaque other que le monde autour eux/elles.",
+        "exp": 20,
+        "weight": 5,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c a toujours avait a skilled tongue, mais it's rarely ever un(e) senti ceci/cela important choose {PRONOUN/s_c/poss} words carefully. It's tout worth il entendre r_c's oui leur stroll together is awkward avec le nouveau/nouvelle tension acknchouetteedged romance, mais neither chat voudrait change il pour le monde",
+        "exp": 20,
+        "weight": 20,
+        "stat_skill": [
+          "SPEAKER,1",
+          "MEDIATOR,1",
+          "INSIGHTFUL,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l awkwardly stutters {PRONOUN/p_l/poss} façon travers asking r_c en dehors - et {PRONOUN/r_c/subject} {VERB/r_c/say/says} non It's gentle, mais it's a non Tail tucked, p_l slinks éteint be seul.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "romance",
+              "aimer",
+              "comfort"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_train_leafbare_snowmyth_storylocked1",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_vision",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        2,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,1"
+    ],
+    "intro_text": "Neige swirls autour c_n's camp piling haut dans unusually deep snowdrifts. p_l gathers quelques apprentices à {PRONOUN/p_l/object} pour a histoire",
+    "decline_text": "en essayant de obtenir apprentices faire n'importe quoi is aimer - well, herding chats",
+    "success_outcomes": [
+      {
+        "text": "Voir ceux bright, pure white drifts? That's stardust, swept bas de StarClan as ils propre en dehors leur nests dans deep leaf-bare.",
+        "exp": 30,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "One le apprentices commence a snowball combat instead, et p_l devient a soaked, shivering casualty le conflict.",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "shivering"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was soaked dans leaf-bare, et il progressed scarring frostbite.",
+          "reg_death": "m_c was soaked dans leaf-bare, eventually killing {PRONOUN/m_c/object}.",
+          "lead_death": "soaked dans leaf-bare, eventually killing {PRONOUN/m_c/object}"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -10
+          },
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "app2"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "s_c, wary n'importe plus work, stalks éteint avant p_l peut assign {PRONOUN/s_c/object} plus chores - et misses en dehors sur p_l's excellent storytelling en tant que result.",
+        "exp": 0,
+        "weight": 20,
+        "can_have_stat": [
+          "n'importe",
+          "app"
+        ],
+        "stat_trait": [
+          "shameless",
+          "arrogant",
+          "bold",
+          "froid"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "s_c"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_train_leafbare_underwaterpanthermyth_storylocked1",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_med_medwarriorapp_curiosity",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "récit,1"
+    ],
+    "intro_text": "Le vent blows across le lac almost sounding aimer le moans a affamé chat p_l a a gleam dans {PRONOUN/p_l/poss} œil que dit app1 {PRONOUN/p_l/subject} {VERB/p_l/have/has} un(e) histoire dire",
+    "decline_text": "app1 is trop affamé et froid stop pour a histoire maintenant {PRONOUN/app1/subject/CAP} {VERB/app1/pad/pads} loin dans search nourriture",
+    "success_outcomes": [
+      {
+        "text": "p_l dit a tale a formidable chat qui vit sous le ice et controls le lac Long ago, a trickster a pensé himself smarter que le lac chat et padded en dehors onto le ice covering le lac tease elle Elle broke le ice et drowned lui dans revenge, flooding le entire forêt dans nouvelle saison que's pourquoi it's toujours important respect le ice dans leaf-bare.",
+        "exp": 30,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": true,
+            "values": [
+              "aimer"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Hearing p_l describe le Underwater Panther, comment she's toujours waiting, juste en dehors reach, prêt pull chats bas - app1 commence shivering, et p_l convoque le whole chose éteint aller obtenir {PRONOUN/app1/object} warmed haut",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "shivering"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was soaked dans leaf-bare, et il progressed scarring frostbite.",
+          "reg_death": "m_c was soaked dans leaf-bare, eventually killing {PRONOUN/m_c/object}.",
+          "lead_death": "soaked dans leaf-bare, eventually killing {PRONOUN/m_c/object}"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort"
+            ],
+            "amount": -10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "fst_train_leafbare_thecurseofleafbare_lorelocked1",
+    "biome": [
+      "forêt"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "formation"
+    ],
+    "tags": [],
+    "patrol_art": "gen_bord_story",
+    "min_cats": 4,
+    "max_cats": 6,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 40,
+    "chance_of_success": 60,
+    "pl_skill_constraint": [
+      "tradition,1"
+    ],
+    "intro_text": "beaucoup saisons ago, p_l begins, a powerful, gifted apprenti walked le land, leur compétences coveted par le Clans autour eux/elles. Pulled dans beaucoup directions, ils/elles pourrait ne... pas keep le peace, as tout demanded leur temps et energy.",
+    "decline_text": "r_c doesn't have temps listen p_l's histoire - {PRONOUN/r_c/subject} {VERB/r_c/apologize/apologizes}, mais {PRONOUN/r_c/subject} rather {VERB/r_c/feel/estime} aimer ce long mort overworked apprenti {PRONOUN/r_c/self}, correct maintenant",
+    "success_outcomes": [
+      {
+        "text": "Après moons having leur clan attacked et targeted, le apprenti raged, calling sur leur hidden pouvoir ils/elles summoned a powerful snowstorm et created leaf-bare dans leur anger avant fleeing le Clans jamais return et jamais walk le étoiles leur vie et talents wasted par cruel, petty combattre",
+        "exp": 30,
+        "weight": 20,
+        "art": "scaryghost_INTRO",
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "aimer"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance",
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "grossièrement, r_c partie dans le middle p_l's tale, ruining son suspense. p_l trails éteint embarrassed.",
+        "exp": 0,
+        "weight": 20,
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "respect",
+              "aimer",
+              "comfort"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "s_c is si/tellement concerned avec le health le long-dead apprenti il en réalité derails p_l's histoire et {PRONOUN/p_l/subject} {VERB/p_l/have/has} gently remind {PRONOUN/s_c/object} que ceci/cela apprenti is long beyond helping.",
+        "exp": 0,
+        "weight": 20,
+        "art": "scaryghost_INTRO",
+        "can_have_stat": [
+          "not_pl"
+        ],
+        "stat_trait": [
+          "nervous",
+          "insecure",
+          "gloomy"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "respect",
+              "aimer",
+              "comfort"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  }
+]

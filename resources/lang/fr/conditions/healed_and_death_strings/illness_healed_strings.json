@@ -1,0 +1,95 @@
+{
+  "seizure": [
+    "m_c s'est rétabli de {PRONOUN/m_c/poss} seizure.",
+    "m_c est en haut et moving encore après {PRONOUN/m_c/poss} seizure."
+  ],
+  "diarrhea": [
+    "m_c un stopped constamment running au lieu d'aisance. Il seems {PRONOUN/m_c/poss} brush avec diarrhée un ended.",
+    "m_c est finalement feeling meilleur, {PRONOUN/m_c/poss} expérience avec diarrhée maintenant au-dessus."
+  ],
+  "fleas": [
+    "m_c un finalement a attrapé rid tous {PRONOUN/m_c/poss} puces.",
+    "m_c est libre puces dernier."
+  ],
+  "greencough": [
+    "m_c s'est rétabli toux verte.",
+    "m_c n'a plus coughing et sputtering, {PRONOUN/m_c/poss} case toux verte maintenant cured.",
+    "m_c n'a plus toux verte."
+  ],
+  "kittencough": [
+    "m_c est libre toux du chaton, once encore able jouer et frolic.",
+    "m_c s'est rétabli toux du chaton.",
+    "m_c n'a plus toux du chaton."
+  ],
+  "an infected wound": [
+    "le infection dans m_c's plaie un abated.",
+    "m_c's plaie n'a plus infected.",
+    "m_c's infection a disparu."
+  ],
+  "redcough": [
+    "Somehow, miraculously, m_c s'est rétabli redcough."
+  ],
+  "running nose": [
+    "m_c's running nez un finalement stopped running.",
+    "m_c n'a plus un running nez.",
+    "m_c's running nez a disparu."
+  ],
+  "whitecough": [
+    "m_c s'est rétabli toux blanche.",
+    "m_c n'a plus toux blanche.",
+    "m_c's toux blanche a disparu."
+  ],
+  "yellowcough": [
+    "m_c un a survécu toux jaune.",
+    "m_c s'est rétabli toux jaune.",
+    "m_c n'a plus toux jaune.",
+    "m_c's toux jaune a disparu."
+  ],
+  "a festering wound": [
+    "m_c's plaie n'a plus festering, le infection a disparu.",
+    "m_c's festering plaie semble ont a attrapé un bit meilleur."
+  ],
+  "heat stroke": [
+    "m_c n'a plus suffering coup chaleur.",
+    "m_c s'est rétabli coup chaleur.",
+    "m_c est feeling beaucoup meilleur, {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} s'est rétabli du coup chaleur."
+  ],
+  "heat exhaustion": [
+    "m_c s'est rétabli du épuisement dû la chaleur.",
+    "m_c's épuisement dû la chaleur un abated.",
+    "m_c managed récupérer de {PRONOUN/m_c/poss} épuisement dû la chaleur."
+  ],
+  "stomachache": [
+    "m_c est glad qui {PRONOUN/m_c/poss} mal ventre est finalement gone.",
+    "m_c's mal ventre un est parti",
+    "m_c n'a plus un mal ventre."
+  ],
+  "constant nightmares": [
+    "m_c's constant cauchemars ont finalement calmed.",
+    "m_c était struggling avec un récents flood cauchemars mais thankfully ils sembler avoir stopped.",
+    "m_c's cauchemars ont stopped.",
+    "m_c n'a plus having constant cauchemars"
+  ],
+  "grief stricken": [
+    "m_c va toujours sentir {PRONOUN/m_c/poss} grief, mais temps un softened il au moins un peu.",
+    "m_c gazes en haut into Silverpelt et finds qui, finalement, le grief un begun lessen.",
+    "m_c wakes one jour après moons numbness, et ressent comme si le monde est moins dull.",
+    "m_c tells {PRONOUN/m_c/self} qui {PRONOUN/m_c/subject} can't let ces feelings consume {PRONOUN/m_c/object}, instead {PRONOUN/m_c/subject} {VERB/m_c/have/has} apprendre vivre avec il",
+    "m_c picks {PRONOUN/m_c/self} en haut en en dehors de {PRONOUN/m_c/poss} nest et begins le jour anew, un bon conviction dans {PRONOUN/m_c/poss} heart."
+  ],
+  "carrionplace disease": [
+    "le stench coming m_c est finalement fading. {PRONOUN/m_c/subject/CAP}{VERB/m_c/'ve/'s} s'est rétabli maladie du charnier.",
+    "Against tous odds, m_c s'est rétabli maladie du charnier."
+  ],
+  "malnourished": [
+    "m_c finalement ressent energized encore Il seems le newly consistent meals ont done {PRONOUN/m_c/object} bon."
+  ],
+  "starving": [
+    "m_c's paws n'a plus sentir assez donc heavy. {PRONOUN/m_c/subject/CAP} peut dire qui {PRONOUN/m_c/subject} encore {VERB/m_c/need/needs} manger plus, mais au moins le situation isn't as dire.",
+    "m_c encore ressent le rumbles faim dans {PRONOUN/m_c/poss} ventre, mais it's rien compared au emptiness {PRONOUN/m_c/subject}'d donc récemment un ressenti."
+  ],
+  "tick fever": [
+    "m_c sighs dans relief as le rashes fade, promising StarClan vérifier <i>twice</i> pour ticks suivant temps",
+    "r_c purrs as m_c starts asking obtenir dos à {PRONOUN/m_c/poss} duties. fièvre des tiques peut be donc touch-et-go, mais m_c pulled travers"
+  ]
+}

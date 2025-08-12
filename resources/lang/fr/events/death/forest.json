@@ -1,0 +1,166 @@
+[
+  {
+    "event_id": "fst_death_war_any1",
+    "location": [
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "sub_type": [
+      "guerre"
+    ],
+    "frequency": 1,
+    "event_text": "m_c was tué par a falling branch pendant a bataille dans a heavily wooded area le forêt.",
+    "m_c": {
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant",
+        "chef"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was crushed par a falling branch.",
+        "lead_death": "{VERB/m_c/were/was} crushed par a falling branch.",
+        "scar": ""
+      }
+    ]
+  },
+  {
+    "event_id": "fst_death_dog_any1",
+    "location": [
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 3,
+    "event_text": "m_c was trouvé mort underneath un oak arbre avec chien odeur wreathing around {PRONOUN/m_c/object}.",
+    "m_c": {
+      "not_skill": [
+        "CLIMBER,2"
+      ],
+      "trait": [
+        "nervous",
+        "daring",
+        "ambitious",
+        "oblivious"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c tombé en dehors a arbre pendant que en essayant de escape a chien.",
+        "lead_death": "tombé en dehors a arbre pendant que en essayant de escape a chien"
+      }
+    ]
+  },
+  {
+    "event_id": "fst_death_tree_any1",
+    "location": [
+      "forêt"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [],
+    "frequency": 1,
+    "event_text": "m_c was crushed quand a arbre tombé into camp",
+    "m_c": {
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was crushed par a falling arbre",
+        "lead_death": "{VERB/m_c/were/was} crushed par a falling arbre"
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_owl_anylead3",
+    "location": [
+      "forest:camp1_camp2_camp4"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "no_body"
+    ],
+    "frequency": 2,
+    "event_text": "m_c was carried éteint par un hibou, jamais be seen encore",
+    "m_c": {
+      "age": [
+        "kitten",
+        "adolescent"
+      ],
+      "dies": true
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was carried loin par un owl."
+      }
+    ]
+  },
+  {
+    "event_id": "gen_death_owl_any1",
+    "location": [
+      "forest:camp1_camp2_camp4"
+    ],
+    "season": [
+      "n'importe"
+    ],
+    "tags": [
+      "no_body"
+    ],
+    "frequency": 2,
+    "event_text": "r_c spotted a circling shadow et yowled a warning m_c. {PRONOUN/r_c/subject/CAP} {VERB/r_c/were/was}n't rapide enough save m_c le hibou.",
+    "m_c": {
+      "age": [
+        "kitten",
+        "adolescent"
+      ],
+      "status": [
+        "n'importe"
+      ],
+      "dies": true
+    },
+    "r_c": {
+      "age": [
+        "n'importe"
+      ],
+      "status": [
+        "apprenti",
+        "guerrier",
+        "lieutenant"
+      ],
+      "not_skill": [
+        "RUNNER,2"
+      ]
+    },
+    "history": [
+      {
+        "cats": [
+          "m_c"
+        ],
+        "reg_death": "m_c was grabbed par un hibou, jamais be seen encore"
+      }
+    ]
+  }
+]

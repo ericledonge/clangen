@@ -1,0 +1,70 @@
+[
+  {
+    "id": "lost_kitten_thoughts",
+    "thoughts": [
+      "Est wandering autour aimlessly",
+      "Est attempting pour attraper un oiseau",
+      "Est se sent épuisé",
+      "Est fatigué moving autour tous le temps",
+      "Est hiding de Bipèdes",
+      "Est hiding un grand dog",
+      "Est running un chat errant",
+      "Est manger bugs",
+      "A pensé {PRONOUN/m_c/subject} smelled autre chat earlier",
+      "Hears distant howling",
+      "Curls haut dans un makeshift den"
+    ]
+  },
+  {
+    "id": "lost_clan_kitten_thoughts",
+    "thoughts": [
+      "Manque playing balle mousse",
+      "Est looking desperately pour {PRONOUN/m_c/poss} parent",
+      "Manque le chaud smells le nursery",
+      "Se sent hungrier que {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} ever a senti avant",
+      "Deeply misses {PRONOUN/m_c/poss} famille",
+      "Est en essayant de trouver {PRONOUN/m_c/poss} façon maison",
+      "Hides chaque noise",
+      "Est terrified being a perdu forever",
+      "Souhaite {PRONOUN/m_c/poss} parent était ici",
+      "Est crying quietly"
+    ],
+    "main_backstory_constraint": [
+      "outsider1",
+      "halfclan1",
+      "outsider_roots1",
+      "halfclan2",
+      "outsider_roots2",
+      "abandoned1",
+      "abandoned2",
+      "abandoned3",
+      "abandoned4",
+      "orphaned1",
+      "orphaned2",
+      "orphaned3",
+      "orphaned4",
+      "orphaned5",
+      "orphaned6",
+      "clanborn",
+      "clan_founder"
+    ]
+  },
+  {
+    "id": "lost_new_kitten_thoughts",
+    "thoughts": [
+      "Wonders propos de {PRONOUN/m_c/poss} true maison",
+      "Doesn't understand pourquoi chats vivre dans Clans",
+      "Est apprentissage propos le Clans",
+      "Est écoute stories propos c_n chats",
+      "Est spending quelques temps seul",
+      "Hisses le smell autre chats",
+      "Doesn't vouloir aller en arrière maison",
+      "Dayrêves propos de clan vie",
+      "Wonders quoi clan des Étoiles Est"
+    ],
+    "main_backstory_constraint": [
+      "outsider2",
+      "outsider3"
+    ]
+  }
+]

@@ -1,0 +1,5318 @@
+[
+  {
+    "patrol_id": "pln_bord_leafbare_longdistancemarking_group1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_hunt_leafbaresnowstorm",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Ici sur le plains, le reaches c_n's territoire are vast, particularly dans le direction p_l et {PRONOUN/p_l/poss} patrouille are heading, où là is endless herbe sous le blanket neige mais non permanent eau sources.",
+    "decline_text": "La patrouille est interrupted par un(e) chasser patrouille que a besoin help carrying proie au camp - frontière marking va wait til later.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "Le neige is disturbed où formidable towering herbivores have pulled il éteint obtenir le herbe underneath. p_l fait note il Le smaller plant eaters va feast sur le leftovers le grand ones. ceci/cela pourrait faire a useful chasser sol si c_n peut obtenir il avant le suivant snowfall.",
+        "exp": 30,
+        "weight": 5,
+        "art": "gen_speaking_cat_w1",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c isn't juste talented running rapide - {PRONOUN/s_c/subject} {VERB/s_c/have/has} quelques très bon advice propos moving dans neige aussi/trop et {PRONOUN/s_c/subject} {VERB/s_c/slièvre/slièvres} {PRONOUN/s_c/poss} tips pour endurance. Le other chats purr gratitude le end le jour Everyone's épuisé mais ils/elles a fait il le entire length que far éteint frontière thanks s_c.",
+        "exp": 40,
+        "weight": 20,
+        "art": "fst_hunt_fun3",
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_skill": [
+          "RUNNER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 15
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 8
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c remarque r_c beginning shiver as {PRONOUN/r_c/subject} {VERB/r_c/trudge/trudges} avec puffed en dehors fur. {PRONOUN/s_c/subject/CAP} prendre le/la/les suivant opportunity herd La patrouille sous le/la/les cover un(e) rocher avec un(e) scrappy bush accrochées il là's non reason risk frostbite ici, temps chaud haut",
+        "exp": 20,
+        "weight": 20,
+        "can_have_stat": [
+          "not_pl_rc"
+        ],
+        "stat_trait": [
+          "responsable",
+          "compatissant",
+          "thoughtful",
+          "prudent",
+          "wise"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 15
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "ils/elles trek, et ils/elles wander, et ils/elles amble, et ils/elles pad. mais as le soleil creeps au-dessus le ciel avant ils/elles reach le far frontière itself, p_l aperçoit r_c limping. It's rien {PRONOUN/r_c/subject} {VERB/r_c/say/says}, juste slept sur le leg faux mais far camp isn't le correct lieu be limping, et p_l convoque La patrouille éteint",
+        "exp": 0,
+        "weight": 10,
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "sprain",
+              "sore"
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": true,
+            "values": [
+              "confiance",
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "Avant ils/elles reach le/la/les far frontière itself, p_l aperçoit s_c limping. It's rien {PRONOUN/s_c/subject} {VERB/s_c/say/says}, et refuse stop. mais dans ces far reaches, dans territoire ne... pas communément checked, other predators intrude. quand un(e) jeune inexperienced cougar chargers La patrouille, s_c <i>devrait</i> avoir been able courir vite enough escape. <i>devrait.</i>",
+        "exp": 0,
+        "weight": 20,
+        "art": "running_two_warriors",
+        "can_have_stat": [
+          "not_pl"
+        ],
+        "stat_trait": [
+          "troublesome",
+          "fierce",
+          "confident",
+          "arrogant",
+          "competitive",
+          "rebellious"
+        ],
+        "dead_cats": [
+          "s_c"
+        ],
+        "history_text": {
+          "reg_death": "Ce chat was killed après continuing patrouille le far frontière pendant que injured par a jeune inexperienced cougar.",
+          "lead_death": "par a cougar pendant que patrolling le far frontière"
+        }
+      },
+      {
+        "text": "p_l vraiment pousse eux/elles be able patrouille tout le far frontière dans a single patrouille ils/elles faire il et sont congratulated sur le achievement quand ils/elles reviens dans camp après dark, panting, mais everyone qui est allé en dehors dans le neige is plus fatigué que ils/elles devrait be, et quelques have clearly gotten frostbite.",
+        "exp": 0,
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "shivering"
+            ]
+          },
+          {
+            "cats": [
+              "multi"
+            ],
+            "injuries": [
+              "frostbite"
+            ],
+            "scars": [
+              "FROSTSOCK",
+              "FROSTTAIL"
+            ],
+            "no_results": false
+          }
+        ],
+        "history_text": {
+          "scar": "r_c carried le marks frostbite sur {PRONOUN/r_c/poss} pelt a freezing frontière patrouille dans leaf-bare.",
+          "reg_death": "r_c died a freezing frontière patrouille dans leaf-bare après getting frostbitten.",
+          "lead_death": "de a freezing frontière patrouille dans leaf-bare"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "p_l vraiment pousse eux/elles be able patrouille tout le/la/les far frontière dans un(e) single patrouille mais s_c apporte tout un(e) halt, spotting que quelques de La patrouille sont beginning sentir le/la/les effects le/la/les froid et insisting ils/elles return maison Il sauve anyone else being harmed par le/la/les froid",
+        "exp": 0,
+        "weight": 20,
+        "can_have_stat": [
+          "not_pl_rc"
+        ],
+        "stat_skill": [
+          "HEALER,0"
+        ],
+        "injury": [
+          {
+            "cats": [
+              "multi"
+            ],
+            "injuries": [
+              "shivering"
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -10
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 15
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_leafbare_coyote1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_border_dogscent_clanmember",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "p_l is en dehors nuit enjoying le peaceful silence le snowy prairies, quand {PRONOUN/p_l/subject} {VERB/p_l/come/comes} across le bon odeur a coyote. Dangereux - ne... pas juste p_l, mais tout c_n.",
+    "decline_text": "p_l decides ne... pas pursue such a dangereux creature, especially avec le knchouetteedge que coyotes souvent feast sur chats",
+    "chance_of_success": 20,
+    "success_outcomes": [
+      {
+        "text": "p_l bolts au camp feet slipping wildly sur le frosty sol Il prend a moment pour {PRONOUN/p_l/object} catch {PRONOUN/p_l/poss} breath avant {PRONOUN/p_l/subject} are able manage gasp en dehors a single mot <i>Coyote!</i>",
+        "exp": 40,
+        "weight": 20,
+        "art": "running_warrior",
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "text": "p_l bolts au camp feet slipping wildly sur le frosty sol {PRONOUN/p_l/poss} heart pounding. {PRONOUN/p_l/subject/CAP} {VERB/p_l/have/has} dire {PRONOUN/p_l/poss} Clanmates. {PRONOUN/p_l/subject/CAP} {VERB/p_l/burst/bursts} dans camp ychouetteing a warning!",
+        "exp": 40,
+        "weight": 10,
+        "art": "running_warrior",
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "text": "Frozen dans le visage le grand threat, {PRONOUN/s_c/subject} {VERB/s_c/muster/musters} a surge courage As le coyote vient dans sight {PRONOUN/s_c/subject/} {VERB/s_c/manage/manages} flee le coyote, sprinting sur le snowcrust au camp warn le clan",
+        "exp": 40,
+        "weight": 20,
+        "art": "running_warrior",
+        "stat_trait": [
+          "insecure",
+          "nervous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "s_c doesn't have beaucoup temps penser as {PRONOUN/s_c/subject} {VERB/s_c/hear/hears} le yips. Le coyote a {PRONOUN/s_c/poss} odeur. Seeing quelques thunderbeast dung nearby, encore chaud s_c plonge pour il rolling autour dans il avant slinking travers le tall snowdrifts, being prudent keep hidden. It's un(e) tense moment mais s_c {VERB/s_c/manage/manages} faire il maison sûr",
+        "exp": 40,
+        "weight": 20,
+        "art": "gen_hunt_strange",
+        "stat_skill": [
+          "HUNTER,2",
+          "CLEVER,2",
+          "INSIGHTFUL,2"
+        ]
+      },
+      {
+        "text": "s_c entend le yips. Le coyote a {PRONOUN/s_c/poss} odeur. {PRONOUN/s_c/subject/CAP} {VERB/s_c/run/runs}. {VERB/s_c/Run/Runs} as rapide as {PRONOUN/s_c/subject} peut parce que {PRONOUN/s_c/poss} vie depends sur il mais s_c can't courir forever, le thudding footsteps are catching haut {PRONOUN/s_c/subject/CAP} voir un(e) groupe dormir thunderbeasts, et dart eux/elles, ychouetteing. en tant que thunderbeast slchouettey se dresse, le coyote turns tail et flees.",
+        "exp": 40,
+        "weight": 20,
+        "art": "gen_coyote_danger1",
+        "stat_skill": [
+          "RUNNER,2",
+          "CLEVER,2",
+          "INSIGHTFUL,2"
+        ]
+      },
+      {
+        "text": "s_c entend le yips. Le coyote a {PRONOUN/s_c/poss} odeur. {PRONOUN/s_c/subject/CAP} {VERB/s_c/run/runs}. {VERB/s_c/Run/Runs} as rapide as {PRONOUN/s_c/subject} peut parce que {PRONOUN/s_c/poss} vie depends sur il mais s_c can't courir forever, le thudding footsteps are catching haut {PRONOUN/s_c/subject/CAP} voir a groupe dormir thunderbeasts, et dart eux/elles, ychouetteing. s_c observe avec un(e) nouveau/nouvelle respect et peur comme le thunderbeasts kill le predator avec ease.",
+        "exp": 40,
+        "weight": 10,
+        "art": "gen_coyote_danger1",
+        "prey": [
+          "grand"
+        ],
+        "stat_skill": [
+          "RUNNER,2",
+          "CLEVER,2",
+          "INSIGHTFUL,2"
+        ]
+      },
+      {
+        "text": "s_c bolts au camp easily keeping ahead le beast, même avec le unstable snowy footing. {PRONOUN/s_c/subject/CAP} {VERB/s_c/burst/bursts} dans camp ychouetteing a warning avec plenty temps pour c_n prepare drive le coyote loin",
+        "exp": 40,
+        "weight": 20,
+        "art": "running_warrior",
+        "stat_skill": [
+          "RUNNER,3"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 20
+          }
+        ]
+      },
+      {
+        "text": "s_c a rencontré en lieu une embuscade pour le wandering coyote, bloodying son snout et leading il sur a wild chasing dance travers midnight neige across le frontière et en dehors c_n territoire",
+        "exp": 40,
+        "weight": 20,
+        "art": "gen_coyote_danger2_w2",
+        "stat_skill": [
+          "FIGHTER,3"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "text": "{PRONOUN/s_c/subject/CAP} {VERB/s_c/don't/doesn't} sentir aimer {PRONOUN/s_c/subject} {VERB/s_c/have/has} n'importe quoi aimer le compétence ou pouvoir mais s_c voudrait donner {PRONOUN/s_c/poss} vie pour c_n, charging dans courageusement lead le coyote loin c_n territoire Chaque yip et bark has be le herald de {PRONOUN/s_c/poss} doom, chaque rancid breath le dernier chose {PRONOUN/s_c/subject}'ll ever smell, mais somehow, finalement, limbs et lungs burning, {PRONOUN/s_c/subject} {VERB/s_c/leap/leaps} refuge.",
+        "exp": 40,
+        "weight": 20,
+        "art": "gen_coyote_danger2_w2",
+        "stat_trait": [
+          "ambitious",
+          "compatissant",
+          "confident",
+          "faithful",
+          "fierce",
+          "aimer",
+          "loyal",
+          "responsable",
+          "righteous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 15
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "r_c voudrait donner {PRONOUN/r_c/poss} vie protect c_n, et as {PRONOUN/r_c/subject} {VERB/r_c/lead/leads} le huge coyote loin le clan dans {PRONOUN/r_c/poss} heart, {PRONOUN/r_c/subject} {VERB/r_c/accept/accepts} que's quoi {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} doing. As darkness closes dans autour de {PRONOUN/r_c/object} et le coyote's jaws descend encore r_c essaie sink {PRONOUN/r_c/poss} claws dans son visage et hopes desperately que {PRONOUN/r_c/subject} led il far enough.",
+        "exp": 0,
+        "weight": 10,
+        "art": "gen_dead_cat_EXPLICIT",
+        "art_clean": "gen_coyote_danger2_w2",
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "reg_death": "Ce chat died lead a coyote loin c_n.",
+          "lead_death": "died lead a coyote loin c_n"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "text": "r_c voudrait donner {PRONOUN/r_c/poss} vie protect c_n, et as {PRONOUN/r_c/subject} {VERB/r_c/charger/chargers} past le huge coyote lead il far, far c_n, {PRONOUN/r_c/subject} {VERB/r_c/accept/accepts} il Peur donne {PRONOUN/r_c/object} vitesse mais il seulement prend one successful hit. Miraculously {PRONOUN/r_c/subject} {VERB/r_c/fly/flies} en dehors le coyote's jaws pendant que il shakes {PRONOUN/r_c/object}, landing dans a refuge. r_c is injured, desperate, et terrified - mais {PRONOUN/r_c/subject}{VERB/r_c/'re/'s} vivant",
+        "exp": 0,
+        "weight": 10,
+        "art": "gen_coyote_danger2_w2",
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "big_bite_injury"
+            ],
+            "scars": [
+              "BRIGHTHEART"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "Ce chat is scarred bravely leading a coyote loin le clan",
+          "reg_death": "Ce chat died blessures après en essayant de lead a coyote loin c_n.",
+          "lead_death": "died blessures après en essayant de lead a coyote loin c_n"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": 30
+          }
+        ]
+      },
+      {
+        "text": "s_c knows coyotes are dangereux mais {PRONOUN/s_c/subject} {VERB/s_c/are/is} stronger et mieux que a simple beast. However, s_c underestimates le coyote's pouvoir et slips dans le neige dans le struggle, le coyote manages overpower {PRONOUN/s_c/object} et delivers a vicious bite, leaving {PRONOUN/s_c/object} avec a deep blessure sur {PRONOUN/s_c/poss} leg. {PRONOUN/s_c/subject/CAP} malheureusement escapes avec {PRONOUN/s_c/poss} vie",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_coyote_danger2_w2",
+        "stat_trait": [
+          "ambitious",
+          "arrogant"
+        ],
+        "injury": [
+          {
+            "cats": [
+              "s_c"
+            ],
+            "injuries": [
+              "mangled leg"
+            ],
+            "scars": [
+              "MANLEG"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "Ce chat bears a mangled leg après thinking {PRONOUN/m_c/subject} pourrait prendre sur a coyote par {PRONOUN/m_c/self}",
+          "reg_death": "Ce chat died de {PRONOUN/m_c/poss} blessures après en essayant de prendre sur a coyote seul.",
+          "lead_death": "died de {PRONOUN/m_c/poss} blessures après en essayant de prendre sur a coyote seul"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "s_c knows coyotes are dangereux mais {PRONOUN/s_c/subject} {VERB/s_c/are/is} stronger et mieux que a simple beast. However, s_c underestimates le coyote's pouvoir et slips dans le neige dans le struggle, le coyote manages overpower {PRONOUN/s_c/object} et delivers a vicious bite, pulling s_c bas le sol",
+        "exp": 0,
+        "weight": 10,
+        "art": "gen_dead_cat_EXPLICIT",
+        "art_clean": "gen_coyote_danger2_w2",
+        "stat_trait": [
+          "ambitious",
+          "arrogant"
+        ],
+        "dead_cats": [
+          "s_c"
+        ],
+        "history_text": {
+          "reg_death": "Ce chat died après en essayant de prendre sur a coyote seul.",
+          "lead_death": "died après en essayant de prendre sur a coyote seul"
+        }
+      },
+      {
+        "text": "Frozen dans le visage le grand threat, s_c is unable bouger as le jaws descend upon {PRONOUN/s_c/object}. c_n va trouver a tale written dans sang sur neige dans le matin",
+        "exp": 0,
+        "weight": 10,
+        "art": "gen_dead_cat_EXPLICIT",
+        "art_clean": "gen_dead_cat",
+        "stat_trait": [
+          "nervous",
+          "insecure"
+        ],
+        "dead_cats": [
+          "s_c"
+        ],
+        "history_text": {
+          "reg_death": "Ce chat died par le jaws a coyote après freezing haut",
+          "lead_death": "died par le jaws a coyote après freezing haut"
+        }
+      },
+      {
+        "text": "Maybe s_c devrait ont été paying plus attention. {PRONOUN/s_c/subject/CAP} {VERB/s_c/see/sees} darkness autour de {PRONOUN/s_c/object}, et {VERB/s_c/realize/realizes} le terrible mistake de {PRONOUN/s_c/poss} distraction.",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_dead_cat_EXPLICIT",
+        "art_clean": "gen_dead_cat",
+        "dead_cats": [
+          "s_c"
+        ],
+        "stat_trait": [
+          "childish",
+          "playful",
+          "insecure",
+          "strange",
+          "oblivious"
+        ],
+        "history_text": {
+          "reg_death": "Ce chat died due ne... pas paying attention à {PRONOUN/m_c/poss} surroundings.",
+          "lead_death": "died due ne... pas paying attention à {PRONOUN/m_c/poss} surroundings"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_leafbare_coyote_small_patrol1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_border_dogscent_clanmember",
+    "min_cats": 2,
+    "max_cats": 4,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Padding le long de le frontière le chats trouver bon coyote scat, steaming dans le neige Il y a a yip dans le distance.",
+    "decline_text": "La patrouille décide ne... pas pursue such un(e) dangereux creature, surtout seeing as il hasn't crossed le/la/les frontière",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "que yip semblait un(e) petit weird. Ears pricked, La patrouille stalks closer, crossing le/la/les frontière sur le/la/les other side, un(e) female assesses le/la/les males en essayant de court elle None remarque le/la/les chats mais La patrouille regarde chaque other avec dismay - c_n vraiment doesn't avoir besoin un(e) breeding pair setting haut près eux/elles, ils/elles avoir besoin report ceci/cela retour straight loin",
+        "exp": 60,
+        "weight": 20,
+        "art": "running_two_warriors",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "La patrouille shadows le/la/les coyote, sending un(e) message retour warn camp It's un(e) exhausting et stressful jour mais par le/la/les temps nuit tombe ils/elles've confirmed que le/la/les coyote est leaving le/la/les local area, et La patrouille un(e) assured c_n's sécurité.",
+        "exp": 30,
+        "weight": 5,
+        "art": "running_two_warriors",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "là's un(e) lone oak près ici. p_l darts vers il avec La patrouille, scrambling haut et oui, là's le/la/les scrabbling paws, le/la/les yip frustration comme le/la/les coyote reaches eux/elles far aussi/trop tard Well, si ils/elles avait besoin confirmation que le/la/les beast était both vraiment ici et vraiment intéressé(e) dans chat meat, là il est. ils/elles wait pour le/la/les predator donner haut si/tellement ils peut aller warn c_n.",
+        "exp": 40,
+        "weight": 10,
+        "art": "gen_coyote2",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance",
+              "aimer"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "La patrouille gathers leur courage et valiantly essaie lead loin le/la/les coyote. avec such un(e) petit groupe chats ils peut seulement lead il un(e) court distance, mais it's mieux que rien",
+        "exp": 30,
+        "weight": 5,
+        "art": "running_two_warriors",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c pose haut a prudent ambush ahead le coyote, et le surprising, darting attaque bloodies le coyote's flank, dissuading il heading further dans c_n territoire",
+        "exp": 30,
+        "weight": 10,
+        "art": "gen_coyote_danger2_w2",
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_skill": [
+          "FIGHTER,3"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "text": "avec le frontière ici si/tellement flat, Il y a non arbres climb escape. mais s_c thinks tout ils/elles aller a well connu burrow que le apprentices jouer dans tout le temps It's ne... pas a moment aussi/trop soon, le coyote wanders straight past le entrance comme il chasse pour champ souris le chats within crouched et silent.",
+        "exp": 50,
+        "weight": 20,
+        "art": "gen_coyote2",
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_skill": [
+          "CLEVER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "text": "que isn't juste le sound a coyote, que's le sound a coyote calling pour a mate, s_c hisses. It's ne... pas bon il means there'll be males attracted dans par que female, et le chats return maison quickly et silently. c_n a besoin savoir propos le danger dans le borderlands.",
+        "exp": 50,
+        "weight": 20,
+        "art": "gen_coyote2",
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_skill": [
+          "CLEVER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "text": "s_c selflessly prend le/la/les lion's slièvre le/la/les courir as La patrouille leads le/la/les coyote sur, exhausting {PRONOUN/s_c/self} presque le/la/les point danger, mais leading le/la/les coyote far loin c_n frontières. {PRONOUN/s_c/poss/CAP} Clanmates support {PRONOUN/s_c/object} sur le/la/les long walk maison once it's tout au-dessus leur purrs mixing avec s_c's épuisé halète.",
+        "exp": 30,
+        "weight": 10,
+        "art": "running_warrior2",
+        "stat_trait": [
+          "compatissant",
+          "confident",
+          "faithful",
+          "fierce",
+          "aimer",
+          "loyal",
+          "responsable",
+          "righteous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Ears pricked, La patrouille stalks closer et fans en dehors crossing le/la/les frontière sur le/la/les other side, un(e) female assesses le/la/les males en essayant de court elle One offers un(e) gift le/la/les female, et p_l's stomach lâche. {PRONOUN/r_c/subject/CAP} {VERB/r_c/were/was} seulement en dehors sight pour seconds - mais r_c won't be coming maison",
+        "exp": 0,
+        "art": "gen_dead_cat_EXPLICIT",
+        "art_clean": "gen_dead_cat",
+        "weight": 20,
+        "injury": [
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "shock"
+            ],
+            "scars": []
+          }
+        ],
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "",
+          "reg_death": "r_c was killed par a coyote male en essayant de offer a courting gift a female.",
+          "lead_death": "keeping coyotes loin c_n's frontières"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "que yip semblait un(e) petit weird. Ears pricked, La patrouille stalks closer, crossing le/la/les frontière sur le/la/les other side, un(e) female assesses le/la/les males en essayant de court elle One discovers r_c, et décide que chat voudrait faire un(e) agréable courting gift.La patrouille court dans save {PRONOUN/r_c/object}, finding refuge crammed dans un(e) lapin burrow as le/la/les coyotes hchouette outside.",
+        "exp": 0,
+        "weight": 40,
+        "art": "gen_coyote_danger1",
+        "injury": [
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "minor_injury"
+            ],
+            "scars": []
+          },
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "big_bite_injury"
+            ],
+            "scars": [
+              "NECKBITE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "Courting coyotes scarred r_c's pelt.",
+          "reg_death": "r_c was killed par a coyote male en essayant de offer a courting gift a female.",
+          "lead_death": "keeping coyotes loin c_n's frontières"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "que yip semblait un(e) petit weird. Ears pricked, La patrouille stalks closer, crossing le/la/les frontière sur le/la/les other side, un(e) female assesses le/la/les males en essayant de court elle One discovers r_c, et décide que chat voudrait faire un(e) agréable courting gift. s_c court dans save {PRONOUN/r_c/object}, combattre aimer un(e) entire patrouille juste par {PRONOUN/s_c/self}.",
+        "exp": 0,
+        "weight": 40,
+        "art": "gen_coyote_danger2_w2",
+        "can_have_stat": [
+          "not_pl_rc"
+        ],
+        "stat_skill": [
+          "FIGHTER,3"
+        ],
+        "injury": [
+          {
+            "cats": [
+              "multi"
+            ],
+            "injuries": [
+              "minor_injury",
+              "torn ear"
+            ],
+            "scars": [
+              "LEFTEAR"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "Driving éteint coyotes est parti son scars sur r_c.",
+          "reg_death": "r_c died blessures sustained dans keeping coyotes loin c_n's frontières",
+          "lead_death": "de blessures gotten keeping coyotes loin c_n's frontières"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "La patrouille essaie keep watch sur le/la/les coyote distance, mais il aperçoit le/la/les chats et ils/elles avoir scatter. Everyone escapes juste fine, mais ils/elles perdre track le/la/les coyote. Il pourrait be anywhere encore en dehors là, lurking, waiting attaque",
+        "exp": 0,
+        "weight": 5,
+        "art": "running_warrior",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "s_c essaie prendre le/la/les lion's slièvre le/la/les effort lead le/la/les coyote loin mais {PRONOUN/s_c/poss} force échoue {PRONOUN/s_c/object} et le/la/les reste de La patrouille a besoin rescue {PRONOUN/s_c/object}, cutting court le/la/les results de La patrouille. Instead, everyone knows le/la/les coyote pourrait encore be lurking sur leur frontières.",
+        "exp": 0,
+        "weight": 5,
+        "art": "gen_coyote_danger1",
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "troublesome",
+          "vengeful"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "La patrouiller les frontières de essaie lead le/la/les coyote loin le clan, mais avec si/tellement peu chats it's impossible cover chaque other's backs. r_c tombe le/la/les coyote comme le/la/les reste de La patrouille court pour leur vit au camp terrified en dehors leur pelts et mourning leur Clanmate.",
+        "exp": 0,
+        "weight": 10,
+        "art": "gen_dead_cat_EXPLICIT",
+        "art_clean": "gen_dead_cat",
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "Ce chat is scarred bravely défense le clan against a coyote.",
+          "reg_death": "Ce chat died keep le clan sûr a grand coyote.",
+          "lead_death": "died keep c_n sûr a grand coyote"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "La patrouille essaie courageusement lead le/la/les coyote loin c_n frontières, mais avec si/tellement peu chats it's impossible cover chaque other's backs. r_c obtient caught pendant que running, et it's tout le/la/les reste de La patrouille peut faire distract le/la/les coyote long enough obtenir {PRONOUN/r_c/object} sécurité.",
+        "exp": 0,
+        "weight": 10,
+        "art": "running_two_warriors",
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "big_bite_injury"
+            ],
+            "scars": [
+              "BRIGHTHEART"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "Ce chat is scarred bravely défense le clan against a coyote.",
+          "reg_death": "Ce chat died keep le clan sûr a grand coyote.",
+          "lead_death": "died keep c_n sûr a grand coyote"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_leafbare_coyote_big_patrol1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_border_dogscent_clanmember",
+    "min_cats": 5,
+    "max_cats": 6,
+    "min_max_status": {},
+    "weight": 20,
+    "intro_text": "Approaching le/la/les frontière La patrouille s'arrête dans leur traque. un(e) coyote un(e) marked au-dessus c_n's frontière markings - si/tellement recently que il stinks several renard lengths loin sharply disgusting dans le/la/les muffled frosty monde si/tellement recently que le/la/les canine pourrait be encore ici.",
+    "decline_text": "La patrouille décide ne... pas pursue such un(e) dangereux creature. c_n va juste avoir espoir il doesn't venir n'importe nearer camp",
+    "chance_of_success": 10,
+    "success_outcomes": [
+      {
+        "text": "le/la/les guerriers slièvre un(e) glance et un(e) nod. ils/elles avoir enough chats essayer et tackle ceci/cela problème Spreading en dehors ils/elles utiliser un(e) search pattern ils/elles've tout been trained dans isolate le/la/les adult coyote's location, et le/la/les cover le/la/les neige drifts approach stealthily. r_c commence le/la/les bataille fort sinking {PRONOUN/r_c/poss} teeth dans le/la/les coyote's hamstring, et le/la/les reste de La patrouille break cover avec screeches, driving le/la/les coyote loin c_n.",
+        "exp": 60,
+        "weight": 15,
+        "art": "gen_coyote1",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "s_c uses {PRONOUN/s_c/poss} pistage talents lead La patrouille leur ennemi ils/elles trouver le/la/les coyote huddled haut tail tucked au-dessus son running nose, avec proie stolen c_n lying son feet pendant que il warms haut le/la/les frost. Ne... pas seulement fait La patrouille manage maul le/la/les canine, ils/elles aussi recapture le/la/les nourriture",
+        "exp": 70,
+        "weight": 20,
+        "prey": [
+          "petit"
+        ],
+        "art": "gen_coyote1",
+        "can_have_stat": [
+          "not_pl_rc"
+        ],
+        "stat_skill": [
+          "CLEVER,2",
+          "INSIGHTFUL,2",
+          "HUNTER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "que yip semblait un(e) petit weird. Ears pricked, La patrouille stalks closer, crossing le/la/les frontière sur le/la/les other side, un(e) female assesses le/la/les males en essayant de court elle None remarque le/la/les chats mais La patrouille regarde chaque other avec dismay. It's extrêmement dangereux attaque si/tellement beaucoup coyotes once, même avec un(e) grand frontière patrouille ils/elles report au camp instead.",
+        "exp": 70,
+        "weight": 20,
+        "art": "running_two_warriors",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "que yip semblait un(e) petit weird. Ears pricked, La patrouille stalks closer, crossing le/la/les frontière sur le/la/les other side, un(e) female assesses le/la/les males en essayant de court elle None remarque le/la/les chats mais La patrouille regarde chaque other avec dismay. It's extrêmement dangereux attaque si/tellement beaucoup coyotes once, même avec un(e) grand frontière patrouille mais s_c leads eux/elles attaque anyway, et miraculously, le/la/les chats drive le/la/les pack loin c_n.",
+        "exp": 90,
+        "weight": 10,
+        "art": "gen_coyote1",
+        "can_have_stat": [
+          "p_l"
+        ],
+        "stat_trait": [
+          "bloodthirsty",
+          "confident",
+          "fierce",
+          "righteous",
+          "arrogant",
+          "ambitious",
+          "daring",
+          "bold"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "que yip semblait un(e) petit weird. Ears pricked, La patrouille stalks closer, crossing le/la/les frontière sur le/la/les other side, un(e) female assesses le/la/les males en essayant de court elle None remarque le/la/les chats mais La patrouille regarde chaque other avec dismay. It's seulement parce que s_c est avec eux/elles, sprinting as vite comme le/la/les vent dans le/la/les pire le/la/les vie threatening relay race, que/qui/cela ils/elles're able lead le/la/les stinking pack loin",
+        "exp": 70,
+        "weight": 20,
+        "art": "running_warrior",
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_skill": [
+          "RUNNER,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "ils/elles decide que non chat est going be surpris par ceci/cela predator encore et La patrouille shadows le/la/les coyote, sending un(e) message warn camp avec enough chats keep watch, repos track, et send messages forward et au camp c_n est a gardé sûr le/la/les wandering coyote.",
+        "exp": 40,
+        "weight": 5,
+        "art": "fst_hunt_fun3",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "La patrouille gathers leur courage et valiantly drives loin le/la/les coyote. Together, working as one, et avec tout le/la/les force de StarClan behind eux/elles, La patrouille presses le/la/les coyote. par keeping haut un(e) series petit skirmishes travers le/la/les entire jour ils/elles drive il far éteint c_n territoire.",
+        "exp": 40,
+        "weight": 5,
+        "art": "fst_hunt_fun3",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "A yip sounds proche par. s_c a juste enough temps yell en dehors a plan, leading le whole grand patrouille dans un(e) skillful bataille plan against le coyote que protects le chats le chance blessure Le coyote tucks tail, et court pour plus amicalement lands.",
+        "exp": 60,
+        "weight": 10,
+        "art": "gen_coyote1",
+        "stat_skill": [
+          "FIGHTER,3",
+          "INSIGHTFUL,2"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c selflessly lance {PRONOUN/s_c/self} dans le/la/les combat et chaque temps le/la/les coyote essaie grab à {PRONOUN/s_c/poss} Clanmates, {PRONOUN/s_c/subject}{VERB/s_c/'re/'s} là avec claws, fur puffed en dehors twice {PRONOUN/s_c/poss} normal size. avec s_c défense eux/elles, La patrouille drives le/la/les coyote éteint ychouetteing triomphalement.",
+        "exp": 50,
+        "weight": 5,
+        "art": "gen_angry_cat_warrior",
+        "stat_trait": [
+          "compatissant",
+          "confident",
+          "faithful",
+          "fierce",
+          "aimer",
+          "loyal",
+          "responsable",
+          "righteous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "le/la/les guerriers slièvre un(e) glance et un(e) nod. ils/elles avoir enough chats essayer et tackle ceci/cela problème Spreading en dehors ils/elles utiliser un(e) search pattern ils/elles've tout been trained dans isolate le/la/les adult coyote's location, et le/la/les cover le/la/les neige approach stealthily. mais r_c misjudges le/la/les premier attaque et instead La patrouille un(e) focus sur defence et getting en dehors là principalement unscathed.",
+        "exp": 0,
+        "weight": 15,
+        "art": "gen_coyote_danger2_w2",
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "torn ear"
+            ],
+            "scars": [
+              "LEFTEAR"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "A coyote encounter est parti son scars sur r_c.",
+          "reg_death": "r_c died blessures sustained keeping coyotes loin c_n's frontières",
+          "lead_death": "de blessures sustained keeping coyotes loin c_n's frontières"
+        }
+      },
+      {
+        "text": "Ears pricked, La patrouille stalks closer et fans en dehors crossing le/la/les frontière sur le/la/les other side, un(e) female assesses le/la/les males en essayant de court elle One offers un(e) gift le/la/les female, et p_l's stomach lâche. {PRONOUN/r_c/subject/CAP} {VERB/r_c/were/was} seulement en dehors sight pour seconds - mais r_c won't be coming maison",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_dead_cat_ghost_EXPLICIT",
+        "art_clean": "gen_dead_cat",
+        "injury": [
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "shock"
+            ],
+            "scars": []
+          }
+        ],
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "",
+          "reg_death": "r_c was killed par a coyote male en essayant de offer a courting gift a female.",
+          "lead_death": "keeping coyotes loin c_n's frontières"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "que yip semblait un(e) petit weird. Ears pricked, La patrouille stalks closer, crossing le/la/les frontière sur le/la/les other side, un(e) female assesses le/la/les males en essayant de court elle One discovers r_c, et décide que chat voudrait faire un(e) agréable courting gift. La patrouille court dans save {PRONOUN/r_c/object}, finding refuge crammed dans un(e) lapin burrow as le/la/les coyotes hchouette outside.",
+        "exp": 0,
+        "weight": 10,
+        "art": "gen_coyote_danger1",
+        "injury": [
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "minor_injury"
+            ],
+            "scars": []
+          },
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "big_bite_injury"
+            ],
+            "scars": [
+              "NECKBITE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "Courting coyotes scarred r_c's pelt.",
+          "reg_death": "r_c was killed par a coyote male en essayant de offer a courting gift a female.",
+          "lead_death": "keeping coyotes loin c_n's frontières"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "que yip semblait un(e) petit weird. Ears pricked, La patrouille stalks closer, crossing le/la/les frontière sur le/la/les other side, un(e) female assesses le/la/les males en essayant de court elle One discovers r_c, et décide que chat voudrait faire un(e) agréable courting gift. s_c court dans save {PRONOUN/r_c/object}, combattre aimer un(e) entire patrouille juste par {PRONOUN/s_c/self}.",
+        "exp": 0,
+        "weight": 40,
+        "art": "gen_coyote_danger2_w2",
+        "can_have_stat": [
+          "not_pl_rc"
+        ],
+        "stat_skill": [
+          "FIGHTER,3"
+        ],
+        "injury": [
+          {
+            "cats": [
+              "multi"
+            ],
+            "injuries": [
+              "minor_injury",
+              "torn ear"
+            ],
+            "scars": [
+              "LEFTEAR"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "Driving éteint coyotes est parti son scars sur r_c.",
+          "reg_death": "r_c died blessures sustained dans keeping coyotes loin c_n's frontières",
+          "lead_death": "de blessures gotten keeping coyotes loin c_n's frontières"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "que yip semblait un(e) petit weird. Ears pricked, La patrouille stalks closer, crossing le/la/les frontière sur le/la/les other side, un(e) female assesses le/la/les males en essayant de court elle None remarque le/la/les chats mais La patrouille regarde chaque other avec dismay. It's extrêmement dangereux attaque si/tellement beaucoup coyotes once, même avec un(e) grand frontière patrouille mais s_c leads eux/elles attaque anyway. Il est un(e) mistake.",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_coyote_danger1",
+        "can_have_stat": [
+          "p_l"
+        ],
+        "stat_trait": [
+          "bloodthirsty",
+          "confident",
+          "fierce",
+          "righteous",
+          "arrogant",
+          "ambitious",
+          "daring",
+          "bold"
+        ],
+        "injury": [
+          {
+            "cats": [
+              "multi"
+            ],
+            "injuries": [
+              "big_bite_injury",
+              "scrapes"
+            ],
+            "scars": [
+              "NECKBITE"
+            ]
+          },
+          {
+            "cats": [
+              "multi"
+            ],
+            "injuries": [
+              "scrapes"
+            ],
+            "scars": []
+          }
+        ],
+        "dead_cats": [
+          "multi"
+        ],
+        "history_text": {
+          "scar": "Courting coyotes scarred r_c's pelt.",
+          "reg_death": "r_c died blessures sustained keeping coyotes loin c_n's frontières",
+          "lead_death": "de blessures sustained keeping coyotes loin c_n's frontières"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "que yip semblait un(e) petit weird. Ears pricked, La patrouille stalks closer, crossing le/la/les frontière sur le/la/les other side, un(e) female assesses le/la/les males en essayant de court elle None remarque le/la/les chats mais La patrouille regarde chaque other avec dismay. La patrouille essaie lead le/la/les pack loin avec un(e) relay chats distracting eux/elles, mais r_c obtient caught par un(e) male's jaws, et it's seulement s_c's premier aid que sauve {PRONOUN/r_c/object} dying dans le/la/les neige",
+        "exp": 0,
+        "weight": 40,
+        "art": "fst_hunt_howl",
+        "can_have_stat": [
+          "not_pl_rc"
+        ],
+        "stat_skill": [
+          "HEALER,0"
+        ],
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "bite-wound"
+            ],
+            "scars": [
+              "NECKBITE"
+            ]
+          },
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "sang loss"
+            ],
+            "scars": []
+          }
+        ],
+        "history_text": {
+          "scar": "Courting coyotes scarred r_c's pelt.",
+          "reg_death": "r_c died blessures sustained keeping coyotes loin c_n's frontières",
+          "lead_death": "de blessures sustained keeping coyotes loin c_n's frontières"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 30
+          }
+        ]
+      },
+      {
+        "text": "La patrouille essaie keep watch sur le/la/les coyote distance, mais il aperçoit le/la/les chats et ils/elles avoir scatter. It's ne... pas as mauvais as il pourrait've been though; r_c manages keep track le/la/les coyote's position, et il doesn't venir n'importe further dans c_n territoire.",
+        "exp": 0,
+        "weight": 5,
+        "art": "gen_coyote_danger1"
+      },
+      {
+        "text": "s_c essaie montrer éteint {PRONOUN/s_c/poss} force as La patrouille bounds toward bataille mais il obtient dans le/la/les façon le/la/les attaque Sans everyone committed driving le/la/les coyote éteint La patrouille un(e) automne retour mais ils/elles faire si/tellement dans bon order.",
+        "exp": 0,
+        "weight": 5,
+        "art": "gen_coyote_danger1",
+        "stat_trait": [
+          "ambitious",
+          "bloodthirsty",
+          "troublesome",
+          "vengeful",
+          "insecure",
+          "rebellious"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "avec si/tellement beaucoup chats tout working as one, le coyote a commencé obtenir beaten retour mais juste comme le tide le combat seems propos tourner one lucky strike hits r_c, et ceux vicious jaws prendre {PRONOUN/r_c/object} à StarClan.",
+        "exp": 0,
+        "weight": 5,
+        "art": "gen_dead_cat_ghost_EXPLICIT",
+        "art_clean": "gen_coyote_danger2_w2",
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "Ce chat is scarred bravely défense le clan against a coyote.",
+          "reg_death": "Ce chat died keep le clan sûr a grand coyote.",
+          "lead_death": "died keep c_n sûr a grand coyote"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": -3
+          }
+        ]
+      },
+      {
+        "text": "La patrouille fights courageusement, mais tu seulement avoir besoin be unlucky once. r_c obtient prise en dehors le/la/les combat avec one snap le/la/les beast's huge jaws. le/la/les reste de La patrouille rallies défendre {PRONOUN/r_c/object}, et r_c est en sécurité helped au camp où le/la/les guérisseur/guérisseuse den awaits.",
+        "exp": 0,
+        "weight": 10,
+        "art": "gen_coyote_danger2_w2",
+        "injury": [
+          {
+            "cats": [
+              "r_c"
+            ],
+            "injuries": [
+              "big_bite_injury"
+            ],
+            "scars": [
+              "BRIGHTHEART"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "Ce chat is scarred bravely défense le clan against a coyote.",
+          "reg_death": "Ce chat died keep le clan sûr a grand coyote.",
+          "lead_death": "died keep c_n sûr a grand coyote"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "r_c"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_leafbare_tunnel1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_hunt_leafbaresnowstorm",
+    "min_cats": 3,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        5
+      ],
+      "normal adult": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Patrolling le/la/les frontière et updating le/la/les markings, p_l estime le/la/les temperature drop. Rearing haut {PRONOUN/p_l/subject} peut juste faire en dehors le/la/les distant ciel au-dessus de le/la/les vallée trampled neige La patrouille pads dans. un(e) sheer wall grey s'approche de. ils/elles avoir besoin prendre cover!!",
+    "decline_text": "Fortunately ils/elles haven't padded far camp yet, et La patrouille fait il retour avant le/la/les storm hits.",
+    "chance_of_success": 40,
+    "success_outcomes": [
+      {
+        "text": "p_l knows un(e) set tunnels près ici, et chargers travers le/la/les snowbanks, leading La patrouille le/la/les entrance et digging frantically as le/la/les vent commence capter. ils/elles faire il inside par le/la/les skin leur teeth, mais le/la/les important chose est que/qui/cela ils/elles faire il",
+        "exp": 30,
+        "weight": 10,
+        "art": "fst_hunt_fun3",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "text": "Fox-dung. Controlling le/la/les urge panic, s_c prend éteint running le/la/les un abri {PRONOUN/s_c/subject} {VERB/s_c/were/was} keeping dans le/la/les retour de {PRONOUN/s_c/poss} mind quand La patrouille set en dehors ceci/cela matin et leading le/la/les façon pour le/la/les repos le/la/les chats It's ne... pas paranoia quand le/la/les weather vraiment est en dehors obtenir tu",
+        "exp": 30,
+        "weight": 30,
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_trait": [
+          "nervous",
+          "insecure",
+          "gloomy"
+        ],
+        "art": "running_two_warriors",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "text": "It's important ne... pas panic. s_c prend one deep breath. Two. par {PRONOUN/s_c/poss} troisième {PRONOUN/s_c/subject}{VERB/s_c/'ve/'s} remembered le/la/les route le/la/les nearest set connu, sûr tunnels. le/la/les reste de La patrouille est snappish et impatient, mais ils/elles tout apologise later, packed snugly et en sécurité dans un(e) vieux terrier de blaireau as le/la/les storm rages outside.",
+        "exp": 30,
+        "weight": 30,
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_trait": [
+          "calm",
+          "prudent",
+          "wise",
+          "thoughtful"
+        ],
+        "art": "fst_bord_sett1",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "text": "s_c is un expert sur le network tunnels et burrows que dot le plains, et le entire patrouille immédiatement regarde à {PRONOUN/s_c/object}. {PRONOUN/s_c/subject/CAP} {VERB/s_c/nod/nods}- {PRONOUN/s_c/subject} {VERB/s_c/know/knows} juste le lieu un vieux sett. par le/la smell le vent le storm blowing bas sur eux/elles va be one sleet capable wicking loin tout warmth a pelt. La patrouille a besoin un abri et wait il en dehors",
+        "exp": 40,
+        "weight": 30,
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_skill": [
+          "CAMP,1"
+        ],
+        "art": "pln_train_sett",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "text": "le/la/les storm hits minutes avant La patrouille trouve le/la/les entrance quelques tunnels un abri dans. Once inside, s_c instructs everyone commencer partage tongues. ils/elles tout avoir besoin obtenir leur pelts dry et chaud encore as soon as possible",
+        "exp": 40,
+        "weight": 30,
+        "art": "pln_bord_tunnel",
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_skill": [
+          "HEALER,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "text": "s_c aperçoit un(e) lapin bolting pour maison Tu savoir quoi/que? que's bon enough. Calling La patrouille dans, s_c traque il son burrow, et le/la/les chats cram themselves dans, one un(e) temps et completely squished, wait en dehors le/la/les storm. It's ne... pas comfortable, mais il works.",
+        "exp": 30,
+        "weight": 30,
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_skill": [
+          "HUNTER,2"
+        ],
+        "art": "gen_hunt_rabbit",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "là's absolument non un abri ici, non tunnels, non burrow, non bushes ou valleys, rien La patrouille begins panic, mais s_c fronce les sourcils, concentrating, remembering le/la/les histories chats qui vivre sur hills ice. le/la/les neige itself peut be leur den, un(e) snow-den, froid mais mieux que rien",
+        "exp": 30,
+        "weight": 30,
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_skill": [
+          "tradition,2"
+        ],
+        "injury": [
+          {
+            "cats": [
+              "multi"
+            ],
+            "injuries": [
+              "shivering"
+            ],
+            "scars": [
+              "FROSTFACE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was caught en dehors dans le froid sur a frontière patrouille et le froid burned {PRONOUN/m_c/object}.",
+          "reg_death": "m_c was killed par le consequences de {PRONOUN/m_c/poss} frontière patrouille failing trouver shelter dans a sleet storm.",
+          "lead_death": "consequences de {PRONOUN/m_c/poss} frontière patrouille failing trouver shelter dans a sleet storm"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "non one peut remember n'importe tunnels près ceci/cela stretch frontière et La patrouille huddles sous un(e) bush instead. le/la/les storm hits, ne... pas avec neige ou hail, mais avec dreadful, bonechilling sleet, half melted specks hail et ice froid eau que suck le/la/les heat le/la/les chats pelts et slick eux/elles bas wet against le/la/les skin.",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_bord_flashflood",
+        "injury": [
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "scars": [
+              "FROSTFACE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was caught en dehors dans le froid sur a frontière patrouille et le froid burned {PRONOUN/m_c/object}.",
+          "reg_death": "m_c was killed par le consequences de {PRONOUN/m_c/poss} frontière patrouille failing trouver shelter dans a sleet storm.",
+          "lead_death": "consequences de {PRONOUN/m_c/poss} frontière patrouille failing trouver shelter dans a sleet storm"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "non one peut remember n'importe tunnels près ceci/cela stretch frontière et La patrouille huddles sous un(e) bush instead. le/la/les storm hits, ne... pas avec neige ou hail, mais avec dreadful, bonechilling sleet, half melted specks hail et ice froid eau que suck le/la/les heat le/la/les chats pelts et slick eux/elles bas wet against le/la/les skin. r_c devient unresponsive.",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_bord_flashflood",
+        "injury": [
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "scars": [
+              "FROSTFACE"
+            ]
+          }
+        ],
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "m_c was caught en dehors dans le froid sur a frontière patrouille et le froid burned {PRONOUN/m_c/object}.",
+          "reg_death": "m_c was killed par le consequences de {PRONOUN/m_c/poss} frontière patrouille failing trouver shelter dans a sleet storm.",
+          "lead_death": "consequences de {PRONOUN/m_c/poss} frontière patrouille failing trouver shelter dans a sleet storm"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "s_c insists ils peut tout obtenir au camp avant le/la/les storm hits. le/la/les reste de La patrouille won't risk il ils/elles're going hide dans quelques tunnels, mais s_c prend un(e) chance et fait quoi/que {PRONOUN/s_c/subject} {VERB/s_c/do/does} meilleur racing le/la/les vent maison {PRONOUN/s_c/subject/CAP} {VERB/s_c/arrive/arrives} dans one piece. One shivering, sodden piece.",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_train_soggykitty_mad_warrior",
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_skill": [
+          "RUNNER,3"
+        ],
+        "injury": [
+          {
+            "cats": [
+              "s_c"
+            ],
+            "injuries": [
+              "frostbite"
+            ],
+            "scars": [
+              "FROSTFACE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was caught en dehors dans le froid sur a frontière patrouille et le froid burned {PRONOUN/m_c/object}.",
+          "reg_death": "m_c was killed par le consequences failing trouver shelter dans a sleet storm.",
+          "lead_death": "consequences failing trouver shelter dans a sleet storm"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "s_c insists ils peut tout obtenir au camp avant le/la/les storm hits. le/la/les reste de La patrouille hesitates, mais... s_c knows quoi/que {PRONOUN/s_c/subject}{VERB/s_c/'re/'s} doing, sûrement. le/la/les storm overtakes eux/elles sur le/la/les façon maison shards ice dans le/la/les sleet washing leur pelts sodden et frozen.",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_bord_flashflood",
+        "can_have_stat": [
+          "p_l"
+        ],
+        "stat_skill": [
+          "RUNNER,3"
+        ],
+        "stat_trait": [
+          "arrogant",
+          "competitive",
+          "confident",
+          "bold",
+          "daring",
+          "oblivious"
+        ],
+        "injury": [
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "frostbite"
+            ],
+            "scars": [
+              "FROSTFACE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was caught en dehors dans le froid sur a frontière patrouille et le froid burned {PRONOUN/m_c/object}.",
+          "reg_death": "m_c was killed par le consequences failing trouver shelter dans a sleet storm.",
+          "lead_death": "consequences failing trouver shelter dans a sleet storm"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "s_c insists ils peut tout obtenir au camp avant le/la/les storm hits. le/la/les reste de La patrouille hesitates, mais... s_c knows quoi/que {PRONOUN/s_c/subject}{VERB/s_c/'re/'s} doing, sûrement. None de La patrouille va faire il maison",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_bord_flashflood",
+        "can_have_stat": [
+          "p_l"
+        ],
+        "stat_skill": [
+          "RUNNER,3"
+        ],
+        "stat_trait": [
+          "arrogant",
+          "competitive",
+          "confident",
+          "bold",
+          "daring",
+          "oblivious"
+        ],
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "scar": "m_c was caught en dehors dans le froid sur a frontière patrouille et le froid burned {PRONOUN/m_c/object}.",
+          "reg_death": "m_c was killed par le consequences failing trouver shelter dans a sleet storm.",
+          "lead_death": "consequences failing trouver shelter dans a sleet storm"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "s_c insists ils peut tout obtenir au camp avant le/la/les storm hits. le/la/les reste de La patrouille won't risk il ils/elles're going hide dans quelques tunnels, mais s_c prend un(e) chance et fait quoi/que {PRONOUN/s_c/subject} {VERB/s_c/do/does} meilleur racing le/la/les vent maison {PRONOUN/s_c/subject/CAP} {VERB/s_c/don't/doesn't} arrive camp",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_bord_flashflood",
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_skill": [
+          "RUNNER,3"
+        ],
+        "dead_cats": [
+          "s_c"
+        ],
+        "history_text": {
+          "scar": "m_c was caught en dehors dans le froid sur a frontière patrouille et le froid burned {PRONOUN/m_c/object}.",
+          "reg_death": "m_c was killed par le consequences failing trouver shelter dans a sleet storm.",
+          "lead_death": "consequences failing trouver shelter dans a sleet storm"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_leafbare_warriorpairtunnel1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "pln_bord_tunnel",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "normal adult": [
+        2,
+        6
+      ],
+      "apprentice": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Pendant que sur a aube frontière patrouille avec le soleil encore hugging le distant horizon, p_l finds un opening quoi seems be a nouveau/nouvelle set tunnels.",
+    "decline_text": "La patrouille décide ne... pas vérification le/la/les tunnels. Après tout qui knows quoi/que pourrait be hiding inside?",
+    "chance_of_success": 20,
+    "success_outcomes": [
+      {
+        "text": "ceci/cela pourrait be a burrow, r_c agrees. mais digging il en dehors vérification va chill leur paws, et possibly disturb a hibernating occupant, si ils/elles're unlucky. Reporting il au camp is worth doing, mais let's ne... pas poke half buried neige mounds, oui",
+        "exp": 25,
+        "weight": 30,
+        "art": "gen_train_talkingWW",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance",
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "r_c congratulates p_l sur le discovery - ceci/cela'll be accueillent news au camp mais once p_l turns loin {PRONOUN/r_c/subject} can't help le petit twitches le end de {PRONOUN/r_c/poss} tail. {PRONOUN/r_c/subject/CAP} {VERB/r_c/were/was} si/tellement proche finding ceux tunnels {PRONOUN/r_c/self}! si seulement r_c avait spotted hole, half buried et disguised dans le neige",
+        "exp": 25,
+        "weight": 20,
+        "art": "gen_train_talkingWW",
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "r_c"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 15
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "text": "Non ces aren't nouveau/nouvelle... mais le smell blaireau sur eux/elles is. Something's très odd ici Non blaireau, non matter le species, devrait be moving dans nouveau/nouvelle tunnels pendant leaf-bare. Maybe it's injured, ou malade maybe il was driven en dehors son cete, mais ils/elles devrait report ceci/cela le repos c_n.",
+        "exp": 30,
+        "weight": 20,
+        "art": "fst_bord_sett",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Non ces aren't nouveau/nouvelle... mais le smell eux/elles is. Something's weird ici possibly a blaireau? Ne... pas a grand one, both chats agree, mais one le smaller variety, though quoi it's doing si/tellement far son cete is a mystery, que kind devrait bouger dans packs. s_c devises a plan block le entrance avec neige mark le lieu pour another, bigger frontière patrouille deal avec.",
+        "exp": 30,
+        "weight": 20,
+        "art": "fst_bord_sett",
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_skill": [
+          "CLEVER,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c pauses avant entering le/la/les tunnels. Après un(e) prudent inspection le/la/les half buried entrance, s_c concludes que un(e) wolverine un(e) claimed ceci/cela as son maison le/la/les predator seems be loin pour le/la/les moment mais pourrait return soon. La patrouille rapidement bouge sur.",
+        "exp": 20,
+        "weight": 2,
+        "art": "gen_warrior_crouching",
+        "stat_skill": [
+          "HUNTER,3",
+          "CLEVER,1",
+          "TEACHER,3"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "s_c pauses avant entering le/la/les tunnels. Après un(e) prudent inspection le/la/les half buried entrance, s_c concludes que un(e) wolverine un(e) claimed ceci/cela as son maison le/la/les predator seems be loin pour le/la/les moment mais pourrait return soon. La patrouille rapidement bouge sur.",
+        "exp": 20,
+        "weight": 2,
+        "art": "gen_warrior_crouching",
+        "stat_trait": [
+          "prudent",
+          "wise",
+          "responsable"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "p_l et r_c pull neige loin le entrance, digging bas confirm le discovery. It's a nouveau/nouvelle set tunnels, oui mais tout le excavations dans le froid partir eux/elles both shivering.",
+        "exp": 0,
+        "weight": 20,
+        "art": "mtn_hunt_newleafsnowstorm",
+        "injury": [
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "shivering"
+            ],
+            "scars": [
+              "FROSTTAIL"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "Digging en dehors a tunnel dans saison froide wasn't a bon idée et est parti m_c marked par frostbite.",
+          "reg_death": "Digging en dehors a tunnel dans saison froide wasn't a bon idée et le froid killed m_c.",
+          "lead_death": "digging en dehors a tunnel dans saison froide wasn't a bon idée et le froid killed m_c"
+        }
+      },
+      {
+        "text": "p_l et r_c pull neige loin le entrance, digging bas confirm le discovery. ils/elles nearly automne sur le jeune coyote sheltering inside le shallow hole, et Il y a a shocked, violent scramble as chaque animal involved lashes en dehors et retreats, everyone coming en dehors pire pour wear.",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_coyote1",
+        "injury": [
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "big_bite_injury"
+            ],
+            "scars": [
+              "MANLEG"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was injured après disturbing a sheltering coyote dans leaf-bare.",
+          "reg_death": "Ce chat was killed après disturbing a sheltering coyote dans leaf-bare.",
+          "lead_death": "{VERB/m_c/were/was} killed après disturbing a sheltering coyote dans leaf-bare"
+        }
+      },
+      {
+        "text": "p_l et r_c pull neige loin le entrance, digging bas confirm le discovery. Inside, le indignant nouveau/nouvelle owner le burrow pousse retour violently, leaving p_l bleeding as le blaireau snarls.",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_scarybadger",
+        "injury": [
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "claw-wound"
+            ],
+            "scars": [
+              "MANLEG"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was injured après disturbing a sheltering coyote dans leaf-bare.",
+          "reg_death": "Ce chat was killed après disturbing a sheltering coyote dans leaf-bare.",
+          "lead_death": "{VERB/m_c/were/was} killed après disturbing a sheltering coyote dans leaf-bare"
+        }
+      },
+      {
+        "text": "Il seems ceci/cela hole est maison un(e) cranky wolverine, un(e) fait que La patrouille learns très rapidement quand r_c est snagged par le/la/les jaws le/la/les predator. r_c won't be making il au camp",
+        "exp": 0,
+        "weight": 5,
+        "dead_cats": [
+          "r_c"
+        ],
+        "history_text": {
+          "scar": "m_c was injured après disturbing a wolverine dans son burrow.",
+          "reg_death": "Ce chat was killed après un unfortunate réunion avec a wolverine.",
+          "lead_death": "{VERB/m_c/were/was} killed par a predator hiding dans son burrow"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_leafbare_warriorappenticepairtunnel1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "gen_hunt_mentor_app",
+    "min_cats": 2,
+    "max_cats": 2,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        6
+      ],
+      "apprentice": [
+        1,
+        6
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Trotting le long de le track que marks le frontière avec app1, p_l aperçoit le entrance un unfamiliar hole dans le sol",
+    "decline_text": "p_l decides ne... pas vérification le tunnels. Après tout qui knows quoi pourrait be hiding inside?",
+    "chance_of_success": 20,
+    "success_outcomes": [
+      {
+        "text": "Checking le nouveau/nouvelle tunnels proves a bon bouger - ne... pas seulement are ils/elles sound et sûr abet avec a pile neige et herbe stalks blown dans le sole shallow chamber's terminus, mais ils/elles immédiatement prove necessary. A rainstorm rolls dans, chaud pour neige ou sleet mais aussi/trop froid be en dehors walking dans, et p_l et app1 un abri dans leur newly a trouvé refuge.",
+        "exp": 25,
+        "weight": 20,
+        "art": "pln_bord_tunnel",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "comfort"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "Checking le nouveau/nouvelle tunnels is froid difficile work. Digging dans leaf-bare is non fun, whether it's neige soil, ou plant debris, et tout eux/elles clog le entrance dans a soggy froid mess. mais p_l et app1 persist, et quand ils/elles return camp p_l fait sûr dire app1 {PRONOUN/app1/subject}{VERB/app1/'ve/'s} done a bon day's work, et prendre {PRONOUN/app1/poss} pick le gibier pile.",
+        "exp": 25,
+        "weight": 20,
+        "art": "pln_bord_tunnel",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "text": "Le tunnels prove be a nouveau/nouvelle entrance a set tunnels c_n déjà uses. ceci/cela pourrait be helpful dans le futur, c_n peut toujours utiliser another point sur leur network p_l fait sûr quiz app1 sur comment trouver il encore enseignement {PRONOUN/app1/object} le façon mark le location.",
+        "exp": 25,
+        "weight": 5,
+        "art": "pln_bord_tunnel",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "ceci/cela est worth diverting La patrouille pour. c_n peut toujours send en dehors another frontière patrouille mais si ils/elles perdre ceci/cela discovery facile faire sans un(e) marked chemin si il snows encore soon), le/la/les frontière region doesn't obtenir n'importe safer. le/la/les plus connu, checked, en sécurité refuges près du/de la frontière le/la/les mieux p_l reminds app1.",
+        "exp": 25,
+        "weight": 10,
+        "art": "pln_bord_tunnel",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "Wait, quoi Comment a fait app1 miss que, {PRONOUN/app1/subject} padded correct past il p_l montre {PRONOUN/app1/object} le signs {PRONOUN/p_l/subject} spotted, le freshly overturned terre le sale blobs neige It's a bon lesson, mais it's encore p_l's discovery, ne... pas app1's, et le younger chat is clearly jealous.",
+        "exp": 25,
+        "weight": 20,
+        "art": "pln_bord_tunnel",
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 15
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "prudent, p_l warns. Mais {PRONOUN/p_l/subject} {VERB/p_l/don't/doesn't} avoir besoin warn app1, app1 prend sécurité sérieusement. {PRONOUN/app1/subject/CAP} {VERB/app1/want/wants} savoir comment p_l spotted ce nouveau burrow, quoi fait p_l penser ce Il y a rien dangereux inside, comment vérification sans running visage premier dans a blaireau. p_l appreciates app1's caution.",
+        "exp": 30,
+        "weight": 20,
+        "art": "pln_bord_tunnel",
+        "can_have_stat": [
+          "app1"
+        ],
+        "stat_trait": [
+          "nervous",
+          "insecure",
+          "prudent",
+          "gloomy"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance",
+              "respect"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "prudent, p_l warns. Mais {PRONOUN/p_l/subject} {VERB/p_l/don't/doesn't} avoir besoin warn app1, app1 prend sécurité sérieusement. Quoi si someone a obtenu mal {PRONOUN/app1/subject/CAP} {VERB/app1/want/wants} savoir comment p_l spotted ce nouveau burrow, quoi fait p_l penser ce Il y a rien dangereux inside, comment vérification sans running visage premier dans a blaireau. p_l appreciates app1's selflessness.",
+        "exp": 30,
+        "weight": 20,
+        "art": "pln_bord_tunnel",
+        "can_have_stat": [
+          "app1"
+        ],
+        "stat_trait": [
+          "responsable",
+          "righteous",
+          "aimer",
+          "loyal",
+          "sincere"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance",
+              "respect"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "prudent, p_l warns. mais {PRONOUN/p_l/subject} {VERB/p_l/don't/doesn't} avoir besoin warn app1, burrow investigation is serious. {PRONOUN/app1/subject/CAP} {VERB/app1/want/wants} savoir comment p_l spotted ceci/cela nouveau/nouvelle burrow, quoi fait p_l penser que Il y a rien dangereux inside, comment vérification sans running visage premier dans a blaireau. p_l appreciates app1's focus.",
+        "exp": 30,
+        "weight": 20,
+        "art": "pln_bord_tunnel",
+        "can_have_stat": [
+          "app1"
+        ],
+        "stat_trait": [
+          "wise",
+          "thoughtful",
+          "strict",
+          "calm",
+          "froid"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance",
+              "respect"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "prudent, p_l warns, prêt yank app1 retour par le tail. mais app1, pendant que frighteningly keen sur attaquer a thankfully imaginary blaireau hiding dans le hole, is easily redirected dans a bon enseignement conversation propos comment a bon guerrier fait que sans getting mauled dans return.",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_train_talkingWA.png",
+        "can_have_stat": [
+          "app1"
+        ],
+        "stat_trait": [
+          "bloodthirsty",
+          "fierce"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance",
+              "respect"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Checking le nouveau/nouvelle tunnels is froid difficile work. Digging dans leaf-bare is non fun, whether it's neige soil, ou plant debris, et tout eux/elles clog le entrance dans a soggy froid mess. p_l donne haut quand {PRONOUN/p_l/subject} {VERB/p_l/see/sees} app1 starting shiver, et prend le younger chat au camp avant le froid commence vraiment bite.",
+        "exp": 0,
+        "weight": 20,
+        "art": "mtn_hunt_newleafsnowstorm",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Checking le nouveau/nouvelle tunnels is froid difficile work. Digging dans leaf-bare is non fun, whether it's neige soil, ou plant debris, et tout eux/elles clog le entrance dans a soggy froid mess. ils/elles clear le shallow hideaway, mais par le temps ils/elles return camp p_l is shivering et app1 can't sentir {PRONOUN/app1/poss} paws anymore.",
+        "exp": 0,
+        "weight": 30,
+        "art": "mtn_hunt_newleafsnowstorm",
+        "injury": [
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "shivering"
+            ],
+            "scars": [
+              "FROSTMITT"
+            ]
+          },
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "frostbite"
+            ],
+            "scars": [
+              "FROSTMITT"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "Digging travers nouveau tunnels dans leaf-bare was a mauvais idée et marked haut m_c's pelt.",
+          "reg_death": "Digging travers nouveau tunnels dans leaf-bare was a mauvais idée et le consequences killed m_c.",
+          "lead_death": "digging travers nouveau tunnels dans leaf-bare was a mauvais idée et est venu avec consequences"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "It's a bon chose p_l spotted le entrance, mais a mauvais <i>bad</i> jour be en dehors dans le borderlands. Le weather closes dans, et though both chats huddle proche avec juste le two eux/elles neither escapes le bite le vent même si le sleet can't touch eux/elles.",
+        "exp": 0,
+        "weight": 30,
+        "art": "mtn_hunt_newleafsnowstorm",
+        "injury": [
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "shivering"
+            ],
+            "scars": [
+              "FROSTMITT"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "Le weather caved dans pendant que m_c was en dehors patrolling dans leaf-bare, causing le froid bite dans a façon ce marked {PRONOUN/m_c/poss} coat.",
+          "reg_death": "Le weather caved dans pendant que m_c was en dehors patrolling dans leaf-bare, killing {PRONOUN/m_c/object}.",
+          "lead_death": "le weather caved dans pendant que m_c was en dehors patrolling dans leaf-bare"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "Darting au-dessus p_l's side, app1 shoves dans front de {PRONOUN/p_l/object}, determined be le premier dans le nouveau/nouvelle burrow. Le blaireau inside is ne... pas pleased rencontrer {PRONOUN/app1/object}, et it's seulement p_l's lightning rapide reflexes que haul app1 en dehors par le scruff rapide enough. Quoi was app1 thinking? <i>{VERB/app1/Were/Was} {PRONOUN/app1/subject} même thinking all?</i>",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_scarybadger",
+        "can_have_stat": [
+          "app1"
+        ],
+        "stat_trait": [
+          "ambitious",
+          "arrogant",
+          "bloodthirsty",
+          "competitive",
+          "daring"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance",
+              "respect"
+            ],
+            "amount": -10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 20
+          },
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Darting au-dessus p_l's side, app1 shoves dans front de {PRONOUN/p_l/object}, determined be le premier dans le nouveau/nouvelle burrow. Le blaireau inside is ne... pas pleased rencontrer {PRONOUN/app1/object}, et it's seulement p_l's lightning rapide reflexes que haul app1 en dehors avant il peut cuff app1 propos aussi/trop badly. p_l berates app1 tout le façon au camp et dans le médecine den.",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_scarybadger",
+        "can_have_stat": [
+          "app1"
+        ],
+        "stat_trait": [
+          "ambitious",
+          "arrogant",
+          "bloodthirsty",
+          "competitive",
+          "daring"
+        ],
+        "injury": [
+          {
+            "cats": [
+              "s_c"
+            ],
+            "injuries": [
+              "claw-wound",
+              "torn ear",
+              "scrapes",
+              "shock"
+            ],
+            "scars": [
+              "THREE"
+            ]
+          },
+          {
+            "cats": [
+              "s_c"
+            ],
+            "injuries": [
+              "torn ear",
+              "scrapes",
+              "shock"
+            ],
+            "scars": [
+              "LEFTEAR"
+            ]
+          },
+          {
+            "cats": [
+              "s_c"
+            ],
+            "injuries": [
+              "scrapes",
+              "shock"
+            ],
+            "scars": []
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was injured après disturbing a badger dans son sett.",
+          "reg_death": "Ce chat was killed après un unfortunate réunion avec a badger.",
+          "lead_death": "{VERB/m_c/were/was} killed par a predator hiding dans son burrow"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance",
+              "respect"
+            ],
+            "amount": -10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 20
+          },
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "Darting au-dessus p_l's side, app1 shoves dans front de {PRONOUN/p_l/object}, determined be le premier dans le nouveau/nouvelle burrow. Le blaireau inside is ne... pas pleased rencontrer {PRONOUN/app1/object}, et p_l can't obtenir app1 dans temps",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_scarybadger",
+        "can_have_stat": [
+          "app1"
+        ],
+        "stat_trait": [
+          "ambitious",
+          "arrogant",
+          "bloodthirsty",
+          "competitive",
+          "daring"
+        ],
+        "dead_cats": [
+          "app1"
+        ],
+        "history_text": {
+          "scar": "m_c was injured après disturbing a badger dans son sett.",
+          "reg_death": "Ce chat was killed après un unfortunate réunion avec a badger.",
+          "lead_death": "{VERB/m_c/were/was} killed par a predator hiding dans son burrow"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "p_l"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort",
+              "confiance",
+              "respect"
+            ],
+            "amount": -10
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance"
+            ],
+            "amount": 20
+          },
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -5
+          },
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "prudent, p_l warns. app1 sneers eux/elles, et bounds forward vérification en dehors le nouveau/nouvelle discovery, crawling dans le hole. p_l is aussi/trop far loin faire n'importe quoi quand le wolverine inside tue {PRONOUN/app1/object}.",
+        "exp": 30,
+        "weight": 20,
+        "art": "gen_dead_cat_EXPLICIT",
+        "art_clean": "gen_train_soloapp",
+        "can_have_stat": [
+          "app1"
+        ],
+        "stat_trait": [
+          "rebellious",
+          "troublesome"
+        ],
+        "dead_cats": [
+          "app1"
+        ],
+        "history_text": {
+          "scar": "m_c was injured après disturbing a badger dans son sett.",
+          "reg_death": "m_c was killed après un unfortunate réunion avec a wolverine.",
+          "lead_death": "{VERB/m_c/were/was} killed par a wolverine hiding dans son burrow"
+        }
+      },
+      {
+        "text": "s_c rushes dans le tunnels avec a gleeful meow! A nouveau/nouvelle lieu explore et discover! {PRONOUN/s_c/subject/CAP}{VERB/s_c/'re/'s} a apporté haut court quand le tunnel abruptly ends. Il seems ceci/cela tunnel leads rien mais a mort end seulement a peu renard-lengths le entrance.",
+        "exp": 0,
+        "weight": 10,
+        "art": "gen_train_patrolapprenticesessionfail",
+        "can_have_stat": [
+          "app1"
+        ],
+        "stat_trait": [
+          "childish",
+          "playful",
+          "adventurous"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "As p_l investigates le nouveau/nouvelle tunnel, son owner vient snuffling travers le herbe app1 convoque en dehors mais p_l has {PRONOUN/p_l/poss} tête bas le burrow, et app1 court dans instead, distracting le blaireau, jumping sur son retour avec claws stretched en dehors Il sauve p_l's vie Il costs app1 {PRONOUN/app1/poss}s.",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_scarybadger",
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect",
+              "confiance",
+              "aimer"
+            ],
+            "amount": 25
+          }
+        ],
+        "injury": [
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "shock"
+            ],
+            "scars": []
+          }
+        ],
+        "dead_cats": [
+          "app1"
+        ],
+        "history_text": {
+          "scar": "m_c was injured après disturbing a badger dans son sett.",
+          "reg_death": "Ce chat was killed saving un older guerrier a badger as un apprenti",
+          "lead_death": "{VERB/m_c/were/was} killed par a predator hiding dans son burrow"
+        }
+      },
+      {
+        "text": "le/la/les tunnels prove be un(e) currently dans-use terrier de blaireau. La patrouille rapidement retreats, mais ne... pas avant p_l gains un(e) nasty blessure",
+        "exp": 0,
+        "weight": 5,
+        "art": "gen_scarybadger",
+        "injury": [
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "big_bite_injury"
+            ],
+            "scars": [
+              "THREE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was injured après disturbing a badger dans son sett.",
+          "reg_death": "Ce chat was killed après un unfortunate réunion avec a wolverine.",
+          "lead_death": "{VERB/m_c/were/was} killed par a predator hiding dans son burrow"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_leafbare_warriorsolotunnel1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "pln_bord_tunnel",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "normal adult": [
+        1,
+        1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "p_l is sur haut alert as {PRONOUN/p_l/subject} {VERB/p_l/pad/pads} le long de le frontière - après tout {PRONOUN/p_l/subject}{VERB/p_l/'re/'s} ici seul. mais en dehors le corner de {PRONOUN/p_l/poss} œil {PRONOUN/p_l/subject} {VERB/p_l/spot/spots} a weird splash shadows dans le white le snow-dabbed fields. Is que a burrow entrance?",
+    "decline_text": "p_l decides ne... pas vérification le tunnels. Après tout qui knows quoi pourrait be hiding inside?",
+    "chance_of_success": 30,
+    "success_outcomes": [
+      {
+        "text": "Pendant que p_l notes le possible-tunnel's location, {PRONOUN/p_l/subject} {VERB/p_l/don't/doesn't} partir le safe-ish tracked chemin le frontière {PRONOUN/p_l/subject/CAP} {VERB/p_l/don't/doesn't} savoir si neige has built haut dans que dip dans le landscape, si le tunnel is inhabited, si le soil is stable, et seul et vulnerable is ne... pas le temps investigate.",
+        "exp": 20,
+        "weight": 20,
+        "art": "gen_hunt_strange"
+      },
+      {
+        "text": "Le weather is caving dans. Le burrow is petit cramped, et difficile wiggle dans - mais it's en dehors le vent et froid pluie et que's quoi counts pour le suivant couple hours. p_l emerges uncomfortable, covered dans terre et stinking lapin, mais sûr et sound.",
+        "exp": 20,
+        "weight": 40,
+        "art": "gen_bord_flashflood"
+      },
+      {
+        "text": "Il y a quelque chose odd propos ceci/cela burrow, a tang odeur que hits le roof p_l's mouth et reminds {PRONOUN/p_l/object} de Twoleg trash. Tail swishing, p_l reste outside, et resolves aller au camp report ceci/cela not-burrow.",
+        "exp": 20,
+        "weight": 10,
+        "art": "pln_hunt_gonetwolegtrap1",
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "c'est une non burrow. p_l backs loin le metal mesh. {PRONOUN/p_l/subject/CAP} {VERB/p_l/find/finds} a herbe stalk long enough poke le depths le Twoleg trap avec, setting il éteint et shutting il avec a violent snap. Non one is going utiliser ceci/cela kind renard-dung against c_n, ne... pas pendant que p_l is ici faire quelque chose propos il",
+        "exp": 20,
+        "weight": 20,
+        "art": "pln_hunt_gonetwolegtrap1",
+        "stat_skill": [
+          "CLEVER,1",
+          "CAMP,1"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "Le tunnels are un abandoned terrier de blaireau! Non one a été ici dans a pendant que ceci/cela pourrait be a bon location return à.",
+        "exp": 20,
+        "weight": 2,
+        "art": "gen_hunt_burrow"
+      },
+      {
+        "text": "Le tunnels prove be a nouveau/nouvelle entrance a set tunnels c_n déjà uses. ceci/cela pourrait be helpful dans le futur.",
+        "exp": 20,
+        "weight": 5,
+        "art": "gen_hunt_burrow"
+      },
+      {
+        "text": "s_c pauses avant entering le tunnels. Après prudent inspection le entrance, s_c concludes que a wolverine has claimed ceci/cela as son maison Le predator seems be loin pour le moment mais pourrait return soon. s_c quickly bouge sur.",
+        "exp": 20,
+        "weight": 20,
+        "art": "running_warrior",
+        "stat_skill": [
+          "HUNTER,3",
+          "CLEVER,1",
+          "TEACHER,3"
+        ]
+      },
+      {
+        "text": "s_c pauses avant entering le tunnels. Après prudent inspection le entrance, s_c concludes que a wolverine has claimed ceci/cela as son maison Le predator seems be loin pour le moment mais pourrait return soon. s_c quickly bouge sur.",
+        "exp": 20,
+        "weight": 20,
+        "art": "running_warrior",
+        "stat_trait": [
+          "prudent",
+          "wise",
+          "responsable"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Il y a quelque chose odd propos ceci/cela burrow, a tang odeur que hits le roof p_l's mouth et reminds {PRONOUN/p_l/object} de Twoleg trash. Padding inside pour a mieux regarder p_l jolts as le trap door slams bas",
+        "exp": 20,
+        "weight": 20,
+        "art": "pln_hunt_gonetwolegtrap1",
+        "lost_cats": [
+          "p_l"
+        ]
+      },
+      {
+        "text": "Le weather is caving dans. Le burrow is petit cramped, et difficile wiggle dans - mais it's en dehors le vent et froid pluie et que's quoi counts pour le suivant couple hours. p_l emerges uncomfortable, covered dans terre et shivering. Ugh.",
+        "exp": 20,
+        "weight": 20,
+        "art": "gen_bord_flashflood",
+        "injury": [
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "shivering"
+            ],
+            "scars": [
+              "FROSTMITT"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "Le weather caved dans pendant que m_c was en dehors patrolling dans leaf-bare, causing le froid bite dans a façon ce marked {PRONOUN/m_c/poss} coat.",
+          "reg_death": "Le weather caved dans pendant que m_c was en dehors patrolling dans leaf-bare, killing {PRONOUN/m_c/object}.",
+          "lead_death": "le weather caved dans pendant que m_c was en dehors patrolling dans leaf-bare"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "p_l"
+            ],
+            "cats_from": [
+              "app1"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      },
+      {
+        "text": "s_c rushes dans le tunnels avec a gleeful meow! A nouveau/nouvelle lieu explore et discover! {PRONOUN/s_c/subject/CAP}{VERB/s_c/'re/'s} a apporté haut court quand le tunnel abruptly ends. Il seems ceci/cela tunnel leads rien mais a mort end seulement a peu renard-lengths le entrance.",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_hunt_heat",
+        "stat_trait": [
+          "childish",
+          "troublesome",
+          "playful",
+          "adventurous"
+        ]
+      },
+      {
+        "text": "s_c rushes dans le tunnels avec a gleeful meow! A nouveau/nouvelle lieu explore et discover! Le wolverine inside is moins pleased have company.",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_hunt_heat",
+        "stat_trait": [
+          "childish",
+          "troublesome",
+          "playful",
+          "adventurous"
+        ],
+        "dead_cats": [
+          "s_c"
+        ],
+        "history_text": {
+          "scar": "m_c was injured après disturbing a wolverine dans son sett.",
+          "reg_death": "Ce chat was killed après un unfortunate réunion avec a wolverine.",
+          "lead_death": "{VERB/m_c/were/was} killed par a predator hiding dans son burrow"
+        }
+      },
+      {
+        "text": "Il seems ce hole is maison a cranky wolverine, a fait ce p_l experiences très quickly quand il snags p_l's pelt dans son jaws. p_l won't be making il au camp",
+        "exp": 0,
+        "weight": 5,
+        "art": "gen_dead_cat_EXPLICIT",
+        "art_clean": "gen_dead_cat",
+        "dead_cats": [
+          "p_l"
+        ],
+        "history_text": {
+          "scar": "m_c was injured après disturbing a wolverine dans son sett.",
+          "reg_death": "Ce chat was killed après un unfortunate réunion avec a wolverine.",
+          "lead_death": "{VERB/m_c/were/was} killed par a predator hiding dans son burrow"
+        }
+      },
+      {
+        "text": "Le tunnels prove be a currently dans-use terrier de blaireau. p_l retreats avec a nasty blessure",
+        "exp": 0,
+        "weight": 5,
+        "art": "gen_scarybadger",
+        "injury": [
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "big_bite_injury"
+            ],
+            "scars": [
+              "THREE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was injured après disturbing a badger dans son sett.",
+          "reg_death": "Ce chat was killed après un unfortunate réunion avec a badger.",
+          "lead_death": "{VERB/m_c/were/was} killed par a predator hiding dans son burrow"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_leafbare_apprenticesolotunnel1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "pln_bord_tunnel",
+    "min_cats": 1,
+    "max_cats": 1,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "app1's ears swivel retour et forth, pressing flat against {PRONOUN/app1/poss} tête chaque si/tellement souvent as {PRONOUN/app1/poss} emotions slip travers avec fur bristled en dehors plein puff against froid et danger {PRONOUN/app1/subject} nevertheless {VERB/app1/pad/pads} le frontière seul. A strange mismash shadows catches {PRONOUN/app1/poss} œil Is que a tunnel entrance?",
+    "decline_text": "app1 decides ne... pas vérification. Après tout qui knows quoi pourrait be hiding inside? Non it's temps aller maison avant n'importe quoi mauvais happens à {PRONOUN/app1/object}.",
+    "chance_of_success": 20,
+    "success_outcomes": [
+      {
+        "text": "app1 pokes {PRONOUN/app1/poss} tête dans le shallow cave, one whisker a temps eyes wide. Huh. Well, Il y a non one maison et le regarder le soggy herbe blown dans par le vent et le frost escalade le walls, non one a été maison dans a pendant que Il y a aussi non c_n odeur though. Perhaps parce que c'est une aussi/trop shallow be a refuge predators?",
+        "exp": 20,
+        "weight": 20,
+        "art": "gen_hunt_huntassessment"
+      },
+      {
+        "text": "Ce burrow is weird. app1's jamais seen a tunnel avec straight walls, ou metal ones, pour ce matter. Pelt standing haut dans a petit mofaucon le long de {PRONOUN/app1/poss} spine, {PRONOUN/app1/subject} {VERB/app1/back/backs} loin",
+        "exp": 20,
+        "weight": 10,
+        "art": "pln_hunt_gonetwolegtrap1"
+      },
+      {
+        "text": "As app1 shivers, {PRONOUN/app1/poss} paws froid sur le frosty sol a ruisseau chaud air escapes le unknown tunnel entrance. que can't be bon something's breathing dans là app1 has avait enough aventure pour one jour et va au camp",
+        "exp": 20,
+        "weight": 30,
+        "art": "gen_hunt_huntassessment"
+      },
+      {
+        "text": "c'est une non burrow. app1 shivers. {PRONOUN/app1/subject/CAP} {VERB/app1/don't/doesn't} savoir quoi il <i>is</i>, mais tunnels don't have straight edges et sharp corners, app1 knows que beaucoup. {PRONOUN/app1/subject/CAP} devrait aller report ceci/cela à {PRONOUN/app1/poss} mentorer maybe? Yeah, yeah que sounds bon",
+        "exp": 20,
+        "weight": 10,
+        "art": "pln_hunt_gonetwolegtrap1",
+        "stat_skill": [
+          "CLEVER,1",
+          "CAMP,0"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "text": "app1 is courageux mais {PRONOUN/app1/subject}{VERB/app1/'re/'s} ne... pas stupid. {PRONOUN/app1/subject/CAP} {VERB/app1/don't/doesn't} juste stick {PRONOUN/app1/poss} tête dans un unknown tunnel, instead wait et scenting et observe pour vieillit jusqu'à a furry flat tête pokes au-dessus de sol A stoat. Il eyes app1, mais both are far loin enough shuffle awkwardly autour eachother rather que combattre as le thin predator tête éteint trouver nourriture et app1 turns pour maison",
+        "exp": 20,
+        "weight": 10,
+        "art": "gen_angry_cat_app",
+        "stat_trait": [
+          "prudent",
+          "wise",
+          "responsable",
+          "thoughtful",
+          "cunning"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "text": "app1 carefully explores le tunnel {PRONOUN/app1/subject} spotted, seeing comment a bush normally conceals son entrance. Le idée having a secret, hidden lieu que seulement {PRONOUN/app1/subject} {VERB/app1/know/knows} propos is incredibly appealing.",
+        "exp": 20,
+        "weight": 10,
+        "art": "gen_train_patrolapprenticesessionsuccess",
+        "stat_trait": [
+          "strange",
+          "sneaky",
+          "cunning"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "text": "Ce is yet another chose deal avec sur un aventure ce est devenu terrifying a long temps ago. Non app1 tête maison instead, retour à {PRONOUN/app1/poss} agréable sûr den.",
+        "exp": 20,
+        "weight": 10,
+        "art": "gen_hunt_huntassessment",
+        "stat_trait": [
+          "nervous",
+          "insecure",
+          "gloomy"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "text": "c'est une going be such a bon histoire dire au camp app1 dit {PRONOUN/app1/self}. Checking le tunnel en dehors il regarde aimer a collapsed roof dans a wider tunnel system, smelling faintly quelque chose app1 can't identify. Awesome!",
+        "exp": 20,
+        "weight": 20,
+        "art": "gen_train_patrolapprenticesessionsuccess",
+        "stat_trait": [
+          "adventurous",
+          "rebellious",
+          "daring",
+          "bold",
+          "childish",
+          "playful"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "clan"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "text": "app1 sticks {PRONOUN/app1/poss} tête dans {PRONOUN/app1/poss} nouveau discovery et finds a furious prairie dog. {PRONOUN/app1/subject/CAP} exchange blows et chatter chaque other, both escaping unscathed et irritated.",
+        "exp": 20,
+        "weight": 20,
+        "art": "pln_hunt_prairiedog1",
+        "stat_skill": [
+          "FIGHTER,0"
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "As app1 shivers, {PRONOUN/app1/poss} paws froid sur le frosty sol a ruisseau chaud air escapes le unknown tunnel entrance. It's chaud dans là {PRONOUN/app1/subject/CAP} {VERB/app1/bound/bounds} forward, mais le tunnel is chaud parce que it's inhabited.",
+        "exp": 0,
+        "weight": 30,
+        "art": "gen_dead_cat_app_EXPLICIT",
+        "art_clean": "gen_dead_cat_app",
+        "dead_cats": [
+          "app1"
+        ],
+        "history_text": {
+          "scar": "m_c was injured après disturbing a wolverine dans son sett.",
+          "reg_death": "Ce chat was killed après un unfortunate réunion avec a wolverine.",
+          "lead_death": "{VERB/m_c/were/was} killed par a predator hiding dans son burrow"
+        }
+      },
+      {
+        "text": "As app1 shivers, {PRONOUN/app1/poss} paws froid sur le frosty sol {PRONOUN/app1/subject} {VERB/app1/consider/considers} approaching le tunnel. It's juste si/tellement froid en dehors ici colder que {PRONOUN/app1/subject} {VERB/app1/were/was} expecting, et le wind's starting capter. mais non non {PRONOUN/app1/subject} devrait aller au camp instead. {PRONOUN/app1/poss/CAP} inexperience lets le leaf-bare storm catch haut avec {PRONOUN/app1/object}.",
+        "exp": 0,
+        "weight": 30,
+        "art": "gen_bord_flashflood",
+        "dead_cats": [
+          "app1"
+        ],
+        "history_text": {
+          "scar": "",
+          "reg_death": "Ce chat was killed Après leaf-bare storm caught {PRONOUN/s_c/object} sur patrouille as un apprenti",
+          "lead_death": "a leaf-bare storm caught {PRONOUN/s_c/object} sur patrouille as un apprenti"
+        }
+      },
+      {
+        "text": "As app1 shivers, {PRONOUN/app1/poss} paws froid sur le frosty sol {PRONOUN/app1/subject} {VERB/app1/consider/considers} approaching le tunnel. It's juste si/tellement froid en dehors ici colder que {PRONOUN/app1/subject} {VERB/app1/were/was} expecting, et le wind's starting capter. {PRONOUN/app1/subject/CAP} {VERB/app1/huddle/huddles} bas dans le tunnel, en essayant de obtenir as beaucoup un abri le vent as possible",
+        "exp": 0,
+        "weight": 30,
+        "art": "gen_bord_flashflood",
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "sore"
+            ],
+            "scars": []
+          },
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "frostbite"
+            ],
+            "scars": [
+              "FROSTFACE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c est allé en dehors sur a frontière patrouille seul as un apprenti pendant leaf-bare, et encore bears le marks ce lesson.",
+          "reg_death": "Ce chat was killed Après leaf-bare storm caught {PRONOUN/s_c/object} sur patrouille as un apprenti",
+          "lead_death": "a leaf-bare storm caught {PRONOUN/s_c/object} sur patrouille as un apprenti"
+        }
+      },
+      {
+        "text": "app1 sticks {PRONOUN/app1/poss} tête dans {PRONOUN/app1/poss} nouveau/nouvelle discovery et trouve un/une furious prairie dog. Il delivers a stinging lesson propos putting one's tête dans random holes dans le sol",
+        "exp": 0,
+        "weight": 20,
+        "art": "pln_hunt_prairiedog1",
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "bruises"
+            ],
+            "scars": []
+          },
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "torn ear"
+            ],
+            "scars": [
+              "LEFTEAR"
+            ]
+          },
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "torn pelt"
+            ],
+            "scars": [
+              "BRIDGE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was injured après disturbing a wrathful prairie dog.",
+          "reg_death": "Ce chat was killed après blessures given par a prairie dog progressed quelque chose pire",
+          "lead_death": "après blessures given par a prairie dog progressed quelque chose pire"
+        }
+      },
+      {
+        "text": "ceci/cela burrow is weird. app1's jamais seen a tunnel avec straight walls, ou metal ones, pour que matter. mais c_n peut toujours benefit knowing propos nouveau/nouvelle tunnels, si/tellement {PRONOUN/app1/subject} {VERB/app1/creep/creeps} dans. Le trap door slams shut behind {PRONOUN/app1/object}.",
+        "exp": 0,
+        "weight": 20,
+        "art": "pln_hunt_gonetwolegtrap1",
+        "lost_cats": [
+          "app1"
+        ]
+      },
+      {
+        "text": "c'est une going be such a bon histoire dire au camp app1 dit {PRONOUN/app1/self}. Checking le tunnel en dehors il regarde aimer a collapsed roof dans a wider tunnel system, smelling faintly quelque chose app1 can't identify. Huh, app1 wonders what-",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_train_patrolapprenticesessionsuccess",
+        "stat_trait": [
+          "adventurous",
+          "rebellious",
+          "daring",
+          "bold",
+          "childish",
+          "playful"
+        ],
+        "dead_cats": [
+          "app1"
+        ],
+        "history_text": {
+          "scar": "m_c was injured après disturbing a wrathful prairie dog.",
+          "reg_death": "Ce chat was killed as un apprenti patrolling le frontière seul et investigating choses {PRONOUN/m_c/subject} shouldn't have.",
+          "lead_death": "patrolling le frontière seul et investigating choses {PRONOUN/m_c/subject} shouldn't have"
+        }
+      },
+      {
+        "text": "Okay, si/tellement que pourrait be a tunnel. app1 devrait aller vérification il en dehors correct c_n cares propos tunnels et stuff. {PRONOUN/app1/subject/CAP} {VERB/app1/clamber/clambers} dans, et alors Il y a a sharp douleur",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_dead_cat_app_EXPLICIT",
+        "art_clean": "gen_dead_cat_app",
+        "stat_trait": [
+          "oblivious",
+          "grumpy"
+        ],
+        "dead_cats": [
+          "app1"
+        ],
+        "history_text": {
+          "scar": "",
+          "reg_death": "Ce chat was killed as un apprenti patrolling le frontière seul et investigating choses {PRONOUN/m_c/subject} shouldn't have.",
+          "lead_death": "patrolling le frontière seul et investigating choses {PRONOUN/m_c/subject} shouldn't have"
+        }
+      },
+      {
+        "text": "Le shallow cave is maison a jeune blaireau, inexperienced, far son natal famille et dangereux p_l escapes, battered, bruised, et bleeding, mais le subadult predator won't follow p_l au camp ne... pas dans territoire que's unfamiliar et nouveau/nouvelle il",
+        "exp": 20,
+        "weight": 20,
+        "art": "gen_scarybadger",
+        "injury": [
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "bruises"
+            ],
+            "scars": []
+          },
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "torn ear"
+            ],
+            "scars": [
+              "LEFTEAR"
+            ]
+          },
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "torn pelt"
+            ],
+            "scars": [
+              "BRIDGE"
+            ]
+          },
+          {
+            "cats": [
+              "p_l"
+            ],
+            "injuries": [
+              "mangled tail"
+            ],
+            "scars": [
+              "MANTAIL"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was injured après disturbing a badger dans son sett.",
+          "reg_death": "Ce chat was killed après un unfortunate réunion avec a badger.",
+          "lead_death": "{VERB/m_c/were/was} killed par a predator hiding dans son burrow"
+        }
+      },
+      {
+        "text": "s_c rushes dans le tunnels avec a gleeful meow! A nouveau/nouvelle lieu explore et discover! Le wolverine inside is moins pleased have company.",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_dead_cat_app_EXPLICIT",
+        "art_clean": "gen_dead_cat_app",
+        "stat_trait": [
+          "childish",
+          "playful",
+          "adventurous"
+        ],
+        "dead_cats": [
+          "s_c"
+        ],
+        "history_text": {
+          "scar": "m_c was injured après disturbing a wolverine dans son sett.",
+          "reg_death": "Ce chat was killed après un unfortunate réunion avec a wolverine.",
+          "lead_death": "{VERB/m_c/were/was} killed par a predator hiding dans son burrow"
+        }
+      }
+    ]
+  },
+  {
+    "patrol_id": "pln_bord_leafbare_apprenticegrouptunnel1",
+    "biome": [
+      "plains"
+    ],
+    "season": [
+      "leaf-bare"
+    ],
+    "types": [
+      "frontière"
+    ],
+    "tags": [],
+    "patrol_art": "mtn_train_snowcrunching",
+    "min_cats": 2,
+    "max_cats": 6,
+    "min_max_status": {
+      "apprentice": [
+        1,
+        6
+      ],
+      "normal adult": [
+        -1,
+        -1
+      ]
+    },
+    "weight": 20,
+    "intro_text": "Le apprentices are le frontière - ne... pas exactement a patrouille ils/elles were sent sur. Ne... pas exactement a patrouille ils/elles're supposed faire sans a guerrier en réalité. Ne... pas a patrouille <i>anyone</i> is supposed faire avec a storm rolling dans. Anyway, is que a tunnel entrance au-dessus là",
+    "decline_text": "Eventually le apprentices obtenir fatigué Whatever, they're ne... pas supposed be en dehors ici sans a guerrier anyway.",
+    "chance_of_success": 20,
+    "success_outcomes": [
+      {
+        "text": "ils/elles don't savoir ceci/cela tunnel - mais il knows eux/elles, marked par odeur et claw as one le sûr refuges dans le network c_n constantly maintains et expands dans leur territoire Il knows eux/elles, et il sauve eux/elles, parce que pendant que ils/elles explore il le storm casse outside, et quoi was a fun aventure devient a petit plus scary as ils/elles huddle underground escape le froid",
+        "exp": 20,
+        "weight": 10,
+        "art": "pln_bord_tunnel",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "aimer"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "app1 claims le discovery pour {PRONOUN/app1/self}, shoving app2 aside avec {PRONOUN/app1/poss} shoulder quand app2 vient prendre a regarder Quoi a furball, app2 isn't staying ici be treated aimer ce {PRONOUN/app2/subject}{VERB/app2/'re/'s} going maison",
+        "exp": 20,
+        "weight": 5,
+        "art": "gen_train_argueAA",
+        "can_have_stat": [
+          "app1"
+        ],
+        "stat_trait": [
+          "arrogant",
+          "competitive",
+          "rebellious"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -10
+          }
+        ]
+      },
+      {
+        "text": "app1 a a trouvé un(e) wonderful set tunnels, et juste dans temps Everyone cowers bas le sol as thunder sweeps le plains, sending le apprentices scurrying underground et impressing sur eux/elles comment crucial sûr refuge is pendant que sleet pelts bas outside.",
+        "exp": 20,
+        "weight": 10,
+        "art": "gen_bord_flashflood",
+        "relationships": [
+          {
+            "cats_to": [
+              "app1"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "confiance"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "Oh hey bon what's ceci/cela? Le apprentices cueillir round le weird dead-ended metal tunnel, poking son rusty sides, digging le soil que's been piled sur top il éteint vraiment weird, mais ceci/cela'll faire a formidable histoire dire au camp",
+        "exp": 20,
+        "weight": 5,
+        "art": "pln_hunt_gonetwolegtrap1",
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "aimer"
+            ],
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "text": "Oh hey bon what's ce Le apprentices cueillir round le weird dead-ended metal tunnel, poking son rusty sides. s_c suddenly flinches backwards. Obtenir loin ce it's a trap!",
+        "exp": 20,
+        "weight": 10,
+        "art": "gen_scared_cat_app",
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_skill": [
+          "CLEVER,1",
+          "CAMP,0"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance",
+              "aimer"
+            ],
+            "amount": 5
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "text": "le/la/les tunnels sont marked avec c_n odeur, déjà connu et therefore moins enticing. mais s_c refuse partir leur sécurité, arguing avec le/la/les reste de La patrouille jusqu'à thunder claps outside. le/la/les froid pluie que voudrait've soaked eux/elles tout plutôt proves {PRONOUN/s_c/poss} point.",
+        "exp": 20,
+        "weight": 20,
+        "art": "gen_speaking_cat_app",
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_trait": [
+          "nervous",
+          "insecure",
+          "gloomy"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "s_c"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort"
+            ],
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "text": "Le apprentices huddle autour le burrow entrance prudemment. mais as thunder rolls dans au-dessus le flat horizon, sending le monde dans almost nuit levels darkness, s_c convinces eux/elles aller dans - ils/elles avoir besoin un abri, ils/elles avoir besoin le protection walls autour eux/elles. ils/elles have chaque other, ils/elles're going be fine.",
+        "exp": 20,
+        "weight": 20,
+        "art": "gen_bord_flashflood",
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_trait": [
+          "compatissant",
+          "charismatic",
+          "sincere",
+          "calm"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "respect",
+              "confiance"
+            ],
+            "amount": 10
+          },
+          {
+            "cats_to": [
+              "patrouille"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "aimer",
+              "comfort"
+            ],
+            "amount": 15
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "comfort"
+            ],
+            "amount": 15
+          }
+        ]
+      },
+      {
+        "text": "app1 sticks {PRONOUN/app1/poss} tête dans {PRONOUN/app1/poss} nouveau discovery et finds a furious prairie dog. Ils exchange blows et chatter chaque other, both escaping unscathed et irritated.",
+        "exp": 20,
+        "weight": 2,
+        "art": "pln_hunt_prairiedog1",
+        "stat_skill": [
+          "FIGHTER,0"
+        ],
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -5
+          }
+        ]
+      }
+    ],
+    "fail_outcomes": [
+      {
+        "text": "Oh hey bon what's ce Le apprentices cueillir round le tunnel, investigating. Hey s_c, fait ce regarder sûr Quand s_c nods, app2 scrambles inside - mais inside lurks a sleepy wolverine.",
+        "exp": 20,
+        "weight": 10,
+        "art": "gen_dead_cat_app_EXPLICIT",
+        "art_clean": "gen_dead_cat_app",
+        "can_have_stat": [
+          "app1"
+        ],
+        "stat_skill": [
+          "CLEVER,0",
+          "CAMP,0"
+        ],
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "constant cauchemars"
+            ],
+            "scars": []
+          }
+        ],
+        "dead_cats": [
+          "app2"
+        ],
+        "history_text": {
+          "scar": "",
+          "reg_death": "m_c was killed quand another apprenti a fait le faux jugement call sur a frontière patrouille",
+          "lead_death": "another apprenti a fait le faux jugement call sur a frontière patrouille"
+        },
+        "relationships": [
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "confiance"
+            ],
+            "amount": -15
+          },
+          {
+            "cats_to": [
+              "s_c"
+            ],
+            "cats_from": [
+              "patrouille"
+            ],
+            "mutual": false,
+            "values": [
+              "respect"
+            ],
+            "amount": -15
+          }
+        ]
+      },
+      {
+        "text": "app1 sticks {PRONOUN/app1/poss} tête dans {PRONOUN/app1/poss} nouveau/nouvelle discovery et trouve un/une furious prairie dog. Il delivers a stinging lesson propos putting one's tête dans random holes dans le sol",
+        "exp": 0,
+        "weight": 5,
+        "art": "pln_hunt_prairiedog1",
+        "injury": [
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "bruises"
+            ],
+            "scars": []
+          },
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "torn ear"
+            ],
+            "scars": [
+              "LEFTEAR"
+            ]
+          },
+          {
+            "cats": [
+              "app1"
+            ],
+            "injuries": [
+              "torn pelt"
+            ],
+            "scars": [
+              "BRIDGE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c was injured après disturbing a wrathful prairie dog.",
+          "reg_death": "Ce chat was killed après blessures given par a prairie dog progressed quelque chose pire",
+          "lead_death": "après blessures given par a prairie dog progressed quelque chose pire"
+        }
+      },
+      {
+        "text": "ceci/cela burrow is weird. app1's jamais seen a tunnel avec straight walls, ou metal ones, pour que matter. mais c_n peut toujours benefit knowing propos nouveau/nouvelle tunnels, si/tellement {PRONOUN/app1/subject} {VERB/app1/creep/creeps} dans. Le trap door slams shut behind {PRONOUN/app1/object}.",
+        "exp": 0,
+        "weight": 5,
+        "art": "pln_hunt_gonetwolegtrap1",
+        "lost_cats": [
+          "app1"
+        ],
+        "injury": [
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "shock"
+            ],
+            "scars": []
+          }
+        ],
+        "history_text": {
+          "scar": "",
+          "reg_death": "Ce chat was killed par le shock observe a fellow apprenti be kidnapped par Twolegs.",
+          "lead_death": "le shock observe a fellow apprenti be kidnapped par Twolegs"
+        }
+      },
+      {
+        "text": "Oh hey bon what's ceci/cela? Le apprentices cueillir round le weird dead-ended metal tunnel, poking son rusty sides, digging le soil que's been piled sur top il éteint crawling dans claw le retour Le trap shuts avec a violent snap.",
+        "exp": 20,
+        "weight": 5,
+        "art": "pln_hunt_gonetwolegtrap1",
+        "lost_cats": [
+          "multi"
+        ],
+        "injury": [
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "shock"
+            ],
+            "scars": []
+          }
+        ],
+        "history_text": {
+          "scar": "",
+          "reg_death": "Ce chat was killed par le shock observe fellow apprentices be kidnapped par Twolegs.",
+          "lead_death": "le shock observe fellow apprentices be kidnapped par Twolegs"
+        }
+      },
+      {
+        "text": "Venir sur, let's vérification il en dehors s_c bounds forward le entrance, tail lashing avec excitation. Il y a a shriek, et quelque chose tire {PRONOUN/s_c/subject} dans.",
+        "exp": 0,
+        "weight": 5,
+        "art": "gen_train_patrolapprenticesessionsuccess",
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_trait": [
+          "adventurous",
+          "rebellious",
+          "daring",
+          "bold",
+          "childish",
+          "playful"
+        ],
+        "dead_cats": [
+          "s_c"
+        ],
+        "history_text": {
+          "scar": "",
+          "reg_death": "Ce chat was killed as un apprenti patrolling le frontière et investigating choses {PRONOUN/m_c/subject} shouldn't have.",
+          "lead_death": "patrolling le frontière et investigating choses {PRONOUN/m_c/subject} shouldn't have"
+        }
+      },
+      {
+        "text": "s_c rushes dans le tunnels avec a gleeful meow! A nouveau/nouvelle lieu explore et discover! Le wolverine inside is moins pleased have company.",
+        "exp": 0,
+        "weight": 5,
+        "art": "gen_dead_cat_app_EXPLICIT",
+        "art_clean": "gen_dead_cat_app",
+        "can_have_stat": [
+          "n'importe"
+        ],
+        "stat_trait": [
+          "childish",
+          "playful",
+          "adventurous"
+        ],
+        "dead_cats": [
+          "s_c"
+        ],
+        "history_text": {
+          "scar": "m_c was injured après disturbing a wolverine dans son sett.",
+          "reg_death": "Ce chat was killed après un unfortunate réunion avec a wolverine.",
+          "lead_death": "{VERB/m_c/were/was} killed par a predator hiding dans son burrow"
+        }
+      },
+      {
+        "text": "Neige half-blocks le/la/les entrance. Ugh. avec non one voulant obtenir leur paws chilled digging il en dehors La patrouille continues sur, comme overhead thunder rumbles threateningly. Sleet et hail await eux/elles. le/la/les apprentices sont a trouvé dans un(e) huddled, soaked, frostbitten ball misery. Ne... pas tout eux/elles peut be revived au camp",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_train_soggykitty_mad_app",
+        "dead_cats": [
+          "multi"
+        ],
+        "injury": [
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "shock",
+              "constant cauchemars"
+            ],
+            "scars": []
+          },
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "scars": [
+              "FROSTFACE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c est allé en dehors avec a groupe amis comme un apprenti et ils were tout caught dans sleet, which has est parti son marks sur {PRONOUN/m_c/poss} pelt.",
+          "reg_death": "Ce chat was killed as un apprenti après {PRONOUN/m_c/subject} est allé sur a frontière patrouille avec {PRONOUN/m_c/poss} amis et a obtenu caught dans a sleetstorm.",
+          "lead_death": "est allé sur a frontière patrouille avec {PRONOUN/m_c/poss} amis et a obtenu caught dans a sleetstorm"
+        }
+      },
+      {
+        "text": "Neige half-blocks le/la/les entrance. Ugh. avec non one voulant obtenir leur paws chilled digging il en dehors La patrouille continues sur, comme overhead thunder rumbles threateningly. Sleet et hail await eux/elles. le/la/les apprentices sont a trouvé dans un(e) huddled, soaked, frostbitten ball misery. leur bodies sont tout froid",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_bord_flashflood",
+        "dead_cats": [
+          "patrouille"
+        ],
+        "history_text": {
+          "scar": "m_c est allé en dehors avec a groupe amis comme un apprenti et ils were tout caught dans sleet, which has est parti son marks sur {PRONOUN/m_c/poss} pelt.",
+          "reg_death": "Ce chat was killed as un apprenti après {PRONOUN/m_c/subject} est allé sur a frontière patrouille avec {PRONOUN/m_c/poss} amis et a obtenu caught dans a sleetstorm.",
+          "lead_death": "est allé sur a frontière patrouille avec {PRONOUN/m_c/poss} amis et a obtenu caught dans a sleetstorm"
+        }
+      },
+      {
+        "text": "Neige half-blocks le/la/les entrance. Ugh. avec non one voulant obtenir leur paws chilled digging il en dehors La patrouille continues sur, comme overhead thunder rumbles threateningly. Sleet et hail await eux/elles. le/la/les apprentices sont a trouvé dans un(e) huddled, soaked, frostbitten ball misery.",
+        "exp": 0,
+        "weight": 20,
+        "art": "gen_train_soggykitty_mad_app",
+        "injury": [
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "shock",
+              "constant cauchemars"
+            ],
+            "scars": []
+          },
+          {
+            "cats": [
+              "patrouille"
+            ],
+            "injuries": [
+              "cold_injury"
+            ],
+            "scars": [
+              "FROSTFACE"
+            ]
+          }
+        ],
+        "history_text": {
+          "scar": "m_c est allé en dehors avec a groupe amis comme un apprenti et ils were tout caught dans sleet, which has est parti son marks sur {PRONOUN/m_c/poss} pelt.",
+          "reg_death": "Ce chat was killed as un apprenti après {PRONOUN/m_c/subject} est allé sur a frontière patrouille avec {PRONOUN/m_c/poss} amis et a obtenu caught dans a sleetstorm.",
+          "lead_death": "est allé sur a frontière patrouille avec {PRONOUN/m_c/poss} amis et a obtenu caught dans a sleetstorm"
+        }
+      }
+    ]
+  }
+]
